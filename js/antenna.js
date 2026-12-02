@@ -37,6 +37,24 @@ const COPYABLE_SKU_KEYS = new Set(['sku', 'legacy_sku']);
 const COPY_ICON = '<rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>';
 const CHECK_ICON = '<path d="M20 6 9 17l-5-5"/>';
 
+// GoatCounter (usage.js): antenna/<vendor-sku> when the antenna opens and
+// antenna/<vendor-sku>/<section> when a visitor opens an image or picks a
+// pattern port. Nothing on this page expands, so these are the section
+// interactions (see tracking.md). No-op when GoatCounter is blocked.
+const TRACK_SECTION_BY_KIND = { pattern: 'patterns', dimension: 'drawing', photo: 'photos' };
+const TRACK_SECTION_LABEL = { patterns: 'Radiation patterns', drawing: 'Mechanical drawing', photos: 'Photos' };
+
+function trackAntenna(section) {
+  if (!currentEntry || !window.trackView) return;
+  const base = 'antenna/' + window.slug(currentEntry.vendor, currentEntry.sku || currentEntry.model);
+  const name = `${currentEntry.vendor || ''} ${currentEntry.sku || currentEntry.model || ''}`.trim();
+  if (!section) {
+    window.trackView(base, name);
+    return;
+  }
+  window.trackView(`${base}/${section}`, `${name} · ${TRACK_SECTION_LABEL[section] || section}`);
+}
+
 function readId() {
   return new URLSearchParams(window.location.search).get('id') || '';
 }
@@ -286,7 +304,10 @@ function galleryFigure(item, kind, title) {
   img.src = url;
   img.alt = displayLabel || title;
   btn.appendChild(img);
-  btn.addEventListener('click', () => openLightbox(url, displayLabel || title));
+  btn.addEventListener('click', () => {
+    trackAntenna(TRACK_SECTION_BY_KIND[kind]);
+    openLightbox(url, displayLabel || title);
+  });
   fig.appendChild(btn);
   if (displayLabel) {
     const cap = document.createElement('figcaption');
@@ -340,7 +361,10 @@ function addPortPicker(section, grid, groups, title) {
     b.className = 'pattern-port-chip' + (opt.key === ALL ? ' pattern-port-chip-all' : '');
     b.dataset.port = opt.key;
     b.textContent = opt.label;
-    b.addEventListener('click', () => show(opt.key));
+    b.addEventListener('click', () => {
+      trackAntenna('patterns');
+      show(opt.key);
+    });
     buttons.push(b);
     bar.appendChild(b);
   });
@@ -477,6 +501,7 @@ async function load() {
       return;
     }
     currentEntry = entry;
+    trackAntenna();
     if (window.Fresh) Fresh.addEditedDate(document.getElementById('catalog-disclaimer'), slugifyAntenna(entry));
 
     const editLink = document.getElementById('edit-link');
@@ -509,7 +534,10 @@ async function load() {
       imageWrapper.style.display = 'block';
       heroZoom.hidden = false;
       heroZoom.setAttribute('aria-label', `Expand product photo for ${heading}`);
-      heroZoom.onclick = () => openLightbox(imgUrl, heading);
+      heroZoom.onclick = () => {
+        trackAntenna('photos');
+        openLightbox(imgUrl, heading);
+      };
       imageEl.onerror = () => {
         imageWrapper.style.display = 'none';
         heroZoom.hidden = true;
