@@ -16,7 +16,10 @@ const sharedGlobals = Object.fromEntries(
     ...exportedNames('./antenna-submit.js'), // Object.assign(globalThis, api) in the browser
     'AntennaCompatibility', // compatibility-matcher.js
     'ConnectorNormalize', // connector-normalize.js
-    'Fresh' // fresh.js
+    'Fresh', // fresh.js
+    'trackView', // usage.js (GoatCounter)
+    'trackPage', // usage.js
+    'slug' // usage.js
   ].map(name => [name, 'readonly'])
 );
 
@@ -30,7 +33,7 @@ const sharedHelpers = [
 
 export default [
   {
-    ignores: ['node_modules/**', 'images/**', 'fonts/**']
+    ignores: ['node_modules/**', 'images/**', 'fonts/**', 'js/vendor/**']
   },
   js.configs.recommended,
   {

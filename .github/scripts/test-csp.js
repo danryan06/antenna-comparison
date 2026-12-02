@@ -7,7 +7,8 @@
  * that policy would block:
  *   - inline <script> bodies, inline <style> blocks, style="" attributes
  *   - on*="" event-handler attributes, javascript: URLs
- *   - third-party scripts, stylesheets, or fonts
+ *   - third-party scripts, stylesheets, or fonts (GoatCounter's count.js is
+ *     self-hosted in js/vendor/ for this reason)
  * Put page logic in js/<page>.js and page styles in css/<page>.css.
  */
 
@@ -19,9 +20,11 @@ const EXPECTED_CSP = [
   "default-src 'self'",
   "script-src 'self'",
   "style-src 'self'",
-  "img-src 'self' data:",
+  // GoatCounter (self-hosted js/vendor/goatcounter-count.v5.js) sends counts
+  // to this one host only, by sendBeacon (connect-src) or 1x1 image (img-src).
+  "img-src 'self' data: https://antennacomparison.goatcounter.com",
   "font-src 'self'",
-  "connect-src 'self'",
+  "connect-src 'self' https://antennacomparison.goatcounter.com",
   "object-src 'none'",
   "base-uri 'self'",
   "form-action 'self'",
