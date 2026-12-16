@@ -1,7 +1,7 @@
 {
   "schema_name": "antennacomparison.ap-antenna-index",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-27T17:01:32.847Z",
+  "generated_at": "2026-12-16T23:48:26.854Z",
   "ap_export": {
     "schema_name": "apcomparison.external-antenna-profiles",
     "schema_version": "1.0.0",
@@ -21,14 +21,14 @@
       "note": "Snapshot of the APComparison v1 export from ap-comparison main. Refresh by copying exports/antenna-compatibility/v1/ap-profiles.json and updating this file."
     }
   },
-  "antenna_count": 607,
+  "antenna_count": 610,
   "status_counts": {
     "direct_fit": 314,
     "requires_cable": 0,
     "requires_adapter": 0,
     "vendor_listed_unverified": 0,
-    "review_required": 3848,
-    "incompatible": 24974
+    "review_required": 3869,
+    "incompatible": 25097
   },
   "disclaimer": "Compatibility results are best-effort informational guidance, not a manufacturer approval, warranty, installation instruction, regulatory determination, or guarantee of performance. Verify all part numbers, accessories, restrictions, and regional requirements with the manufacturers before purchase or installation.",
   "by_ap": {
@@ -41,9 +41,9 @@
       },
       "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1570-datasheet-en.pdf",
       "result_count": 20,
-      "excluded_count": 587,
+      "excluded_count": 590,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 317,
+        "CONNECTOR_FAMILY_MISMATCH": 320,
         "CONNECTOR_EXACT": 110,
         "BAND_MISSING": 127,
         "CONNECTOR_GENDER_MISMATCH": 120,
@@ -375,10 +375,10 @@
       },
       "datasheet_url": "https://www.alliedtelesis.com/sites/default/files/file/2023-09/ati-tq6702e-gen2-ds.pdf",
       "result_count": 21,
-      "excluded_count": 586,
+      "excluded_count": 589,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 586,
-        "CONNECTOR_FAMILY_MISMATCH": 317,
+        "AP_PROFILE_INCOMPLETE": 589,
+        "CONNECTOR_FAMILY_MISMATCH": 320,
         "CONNECTOR_GENDER_UNKNOWN": 255,
         "PATHS_INSUFFICIENT": 140,
         "PATHS_EXTRA": 15,
@@ -723,11 +723,11 @@
       },
       "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-C-460E-Datasheet.pdf",
       "result_count": 34,
-      "excluded_count": 573,
+      "excluded_count": 576,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 573,
-        "CONNECTOR_GENDER_UNKNOWN": 138,
-        "BAND_MISSING": 103,
+        "AP_PROFILE_INCOMPLETE": 576,
+        "CONNECTOR_GENDER_UNKNOWN": 141,
+        "BAND_MISSING": 106,
         "CONNECTOR_FAMILY_MISMATCH": 419,
         "PATHS_EXTRA": 33,
         "PATHS_INSUFFICIENT": 22
@@ -1338,10 +1338,10 @@
       },
       "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-O-405E-Datasheet.pdf",
       "result_count": 47,
-      "excluded_count": 560,
+      "excluded_count": 563,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 560,
-        "CONNECTOR_FAMILY_MISMATCH": 317,
+        "AP_PROFILE_INCOMPLETE": 563,
+        "CONNECTOR_FAMILY_MISMATCH": 320,
         "CONNECTOR_GENDER_UNKNOWN": 227,
         "BAND_MISSING": 302,
         "PATHS_EXTRA": 49
@@ -2191,10 +2191,10 @@
       },
       "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-O-435E-Datasheet.pdf",
       "result_count": 35,
-      "excluded_count": 572,
+      "excluded_count": 575,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 572,
-        "CONNECTOR_FAMILY_MISMATCH": 317,
+        "AP_PROFILE_INCOMPLETE": 575,
+        "CONNECTOR_FAMILY_MISMATCH": 320,
         "CONNECTOR_GENDER_UNKNOWN": 239,
         "BAND_MISSING": 317,
         "PATHS_EXTRA": 25,
@@ -2814,13 +2814,13 @@
         "missing": []
       },
       "datasheet_url": "https://www.arubanetworks.com/assets/ds/DS_AP500Series.pdf",
-      "result_count": 51,
-      "excluded_count": 556,
+      "result_count": 52,
+      "excluded_count": 558,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 419,
         "CONNECTOR_EXACT": 94,
-        "PATHS_EXTRA": 136,
-        "CONNECTOR_GENDER_UNKNOWN": 25,
+        "PATHS_EXTRA": 138,
+        "CONNECTOR_GENDER_UNKNOWN": 27,
         "BAND_MISSING": 1
       },
       "results": [
@@ -3411,6 +3411,24 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:aio-dd15020-rpsma",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "extreme:ml-2452-apa2-01",
           "status": "review_required",
           "confidence": "low",
@@ -3744,15 +3762,15 @@
         "missing": []
       },
       "datasheet_url": "https://www.arubanetworks.com/assets/ds/DS_AP510Series.pdf",
-      "result_count": 110,
-      "excluded_count": 497,
+      "result_count": 112,
+      "excluded_count": 498,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 419,
         "CONNECTOR_EXACT": 48,
         "PATHS_EXTRA": 65,
-        "CONNECTOR_GENDER_UNKNOWN": 14,
+        "CONNECTOR_GENDER_UNKNOWN": 15,
         "PATHS_INSUFFICIENT": 9,
-        "BAND_MISSING": 4
+        "BAND_MISSING": 5
       },
       "results": [
         {
@@ -5232,6 +5250,42 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:aio-dd15020-rpsma",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-dq15021-rpsma",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "extreme:ml-2452-apa2-01",
           "status": "review_required",
           "confidence": "low",
@@ -5772,14 +5826,14 @@
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00096371enw",
       "result_count": 38,
-      "excluded_count": 569,
+      "excluded_count": 572,
       "exclusion_reason_counts": {
         "CONNECTOR_EXACT": 102,
-        "PATHS_INSUFFICIENT": 113,
+        "PATHS_INSUFFICIENT": 115,
         "CONNECTOR_FAMILY_MISMATCH": 419,
         "PATHS_EXTRA": 33,
-        "CONNECTOR_GENDER_UNKNOWN": 32,
-        "BAND_MISSING": 4
+        "CONNECTOR_GENDER_UNKNOWN": 35,
+        "BAND_MISSING": 5
       },
       "results": [
         {
@@ -6449,9 +6503,9 @@
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00096370enw",
       "result_count": 32,
-      "excluded_count": 575,
+      "excluded_count": 578,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 317,
+        "CONNECTOR_FAMILY_MISMATCH": 320,
         "CONNECTOR_EXACT": 99,
         "PATHS_INSUFFICIENT": 80,
         "CONNECTOR_GENDER_MISMATCH": 120,
@@ -7008,9 +7062,9 @@
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00121675enw",
       "result_count": 91,
-      "excluded_count": 516,
+      "excluded_count": 519,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 317,
+        "CONNECTOR_FAMILY_MISMATCH": 320,
         "CONNECTOR_GENDER_MISMATCH": 120,
         "CONNECTOR_EXACT": 51,
         "PATHS_EXTRA": 46,
@@ -8676,13 +8730,13 @@
       },
       "datasheet_url": "https://www.arubanetworks.com/assets/ds/DS_AP730Series.pdf",
       "result_count": 31,
-      "excluded_count": 576,
+      "excluded_count": 579,
       "exclusion_reason_counts": {
         "CONNECTOR_EXACT": 111,
-        "BAND_MISSING": 83,
+        "BAND_MISSING": 86,
         "CONNECTOR_FAMILY_MISMATCH": 419,
         "PATHS_EXTRA": 65,
-        "CONNECTOR_GENDER_UNKNOWN": 30,
+        "CONNECTOR_GENDER_UNKNOWN": 33,
         "PATHS_INSUFFICIENT": 13
       },
       "results": [
@@ -9218,14 +9272,14 @@
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00140933enw.pdf",
       "result_count": 21,
-      "excluded_count": 586,
+      "excluded_count": 589,
       "exclusion_reason_counts": {
         "CONNECTOR_EXACT": 121,
-        "BAND_MISSING": 109,
+        "BAND_MISSING": 112,
         "CONNECTOR_FAMILY_MISMATCH": 419,
         "PATHS_INSUFFICIENT": 47,
         "PATHS_EXTRA": 15,
-        "CONNECTOR_GENDER_UNKNOWN": 32
+        "CONNECTOR_GENDER_UNKNOWN": 35
       },
       "results": [
         {
@@ -9561,14 +9615,14 @@
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00147705enw",
       "result_count": 31,
-      "excluded_count": 576,
+      "excluded_count": 579,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 576,
+        "AP_PROFILE_INCOMPLETE": 579,
         "CONNECTOR_EXACT": 111,
-        "BAND_MISSING": 83,
+        "BAND_MISSING": 86,
         "CONNECTOR_FAMILY_MISMATCH": 419,
         "PATHS_EXTRA": 65,
-        "CONNECTOR_GENDER_UNKNOWN": 30,
+        "CONNECTOR_GENDER_UNKNOWN": 33,
         "PATHS_INSUFFICIENT": 13
       },
       "results": [
@@ -10137,10 +10191,10 @@
       },
       "datasheet_url": "https://brandcentral.cambiumnetworks.com/m/1605ffefa3814519/original/XE3-4TN-Wi-Fi-6-Outdoor-Access-Point-Data-Sheet.pdf",
       "result_count": 20,
-      "excluded_count": 587,
+      "excluded_count": 590,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 587,
-        "CONNECTOR_FAMILY_MISMATCH": 317,
+        "AP_PROFILE_INCOMPLETE": 590,
+        "CONNECTOR_FAMILY_MISMATCH": 320,
         "CONNECTOR_EXACT": 110,
         "BAND_MISSING": 139,
         "CONNECTOR_GENDER_MISMATCH": 120,
@@ -10490,9 +10544,9 @@
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9163-series-access-points/catalyst-9163e-ds.html",
       "result_count": 28,
-      "excluded_count": 579,
+      "excluded_count": 582,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 317,
+        "CONNECTOR_FAMILY_MISMATCH": 320,
         "CONNECTOR_EXACT": 102,
         "BAND_MISSING": 115,
         "CONNECTOR_GENDER_MISMATCH": 120,
@@ -10976,10 +11030,10 @@
       },
       "datasheet_url": "https://www.cisco.com/site/us/en/products/collateral/networking/wireless/access-points/wireless-9174-series-access-points-ds.html",
       "result_count": 34,
-      "excluded_count": 573,
+      "excluded_count": 576,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 573,
-        "CONNECTOR_FAMILY_MISMATCH": 555,
+        "AP_PROFILE_INCOMPLETE": 576,
+        "CONNECTOR_FAMILY_MISMATCH": 558,
         "PATHS_EXTRA": 14,
         "CONNECTOR_VARIANT_MISMATCH": 4
       },
@@ -11525,9 +11579,9 @@
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/networking/wireless/access-points/wireless-9177-series-access-points-ds.html",
       "result_count": 21,
-      "excluded_count": 586,
+      "excluded_count": 589,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 317,
+        "CONNECTOR_FAMILY_MISMATCH": 320,
         "CONNECTOR_EXACT": 113,
         "BAND_MISSING": 127,
         "CONNECTOR_GENDER_MISMATCH": 120,
@@ -11860,9 +11914,9 @@
       },
       "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/CW9179F_Datasheet",
       "result_count": 91,
-      "excluded_count": 516,
+      "excluded_count": 519,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 317,
+        "CONNECTOR_FAMILY_MISMATCH": 320,
         "CONNECTOR_GENDER_MISMATCH": 120,
         "CONNECTOR_EXACT": 51,
         "PATHS_EXTRA": 46,
@@ -13531,10 +13585,10 @@
       },
       "datasheet_url": "https://documentation.meraki.com/MR/MR_Datasheets/MR46E_Datasheet",
       "result_count": 92,
-      "excluded_count": 515,
+      "excluded_count": 518,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 515,
-        "CONNECTOR_FAMILY_MISMATCH": 492,
+        "AP_PROFILE_INCOMPLETE": 518,
+        "CONNECTOR_FAMILY_MISMATCH": 495,
         "PATHS_EXTRA": 23,
         "CONNECTOR_GENDER_UNKNOWN": 7
       },
@@ -14981,9 +15035,9 @@
       },
       "datasheet_url": "https://documentation.meraki.com/MR/MR_Datasheets/MR76_Datasheet",
       "result_count": 91,
-      "excluded_count": 516,
+      "excluded_count": 519,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 317,
+        "CONNECTOR_FAMILY_MISMATCH": 320,
         "CONNECTOR_GENDER_MISMATCH": 120,
         "CONNECTOR_EXACT": 51,
         "PATHS_EXTRA": 46,
@@ -16651,10 +16705,10 @@
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/datasheet-c78-741988.html",
       "result_count": 58,
-      "excluded_count": 549,
+      "excluded_count": 552,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 549,
-        "CONNECTOR_FAMILY_MISMATCH": 492,
+        "AP_PROFILE_INCOMPLETE": 552,
+        "CONNECTOR_FAMILY_MISMATCH": 495,
         "CONNECTOR_GENDER_UNKNOWN": 41,
         "PATHS_EXTRA": 43,
         "BAND_MISSING": 14
@@ -17722,10 +17776,10 @@
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9120ax-series-access-points/datasheet-c78-742115.html",
       "result_count": 58,
-      "excluded_count": 549,
+      "excluded_count": 552,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 549,
-        "CONNECTOR_FAMILY_MISMATCH": 492,
+        "AP_PROFILE_INCOMPLETE": 552,
+        "CONNECTOR_FAMILY_MISMATCH": 495,
         "CONNECTOR_GENDER_UNKNOWN": 41,
         "PATHS_EXTRA": 43,
         "BAND_MISSING": 14
@@ -18792,10 +18846,10 @@
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat-9130-ser-ap-ds-cte-en.html",
       "result_count": 34,
-      "excluded_count": 573,
+      "excluded_count": 576,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 573,
-        "CONNECTOR_FAMILY_MISMATCH": 555,
+        "AP_PROFILE_INCOMPLETE": 576,
+        "CONNECTOR_FAMILY_MISMATCH": 558,
         "PATHS_EXTRA": 14,
         "CONNECTOR_VARIANT_MISMATCH": 4
       },
@@ -19341,9 +19395,9 @@
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9163-series-access-points/catalyst-9163e-ds.html",
       "result_count": 28,
-      "excluded_count": 579,
+      "excluded_count": 582,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 317,
+        "CONNECTOR_FAMILY_MISMATCH": 320,
         "CONNECTOR_EXACT": 102,
         "BAND_MISSING": 115,
         "CONNECTOR_GENDER_MISMATCH": 120,
@@ -19827,10 +19881,10 @@
       },
       "datasheet_url": "https://www.cisco.com/site/us/en/products/collateral/networking/wireless/access-points/wireless-9174-series-access-points-ds.html",
       "result_count": 34,
-      "excluded_count": 573,
+      "excluded_count": 576,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 573,
-        "CONNECTOR_FAMILY_MISMATCH": 555,
+        "AP_PROFILE_INCOMPLETE": 576,
+        "CONNECTOR_FAMILY_MISMATCH": 558,
         "PATHS_EXTRA": 14,
         "CONNECTOR_VARIANT_MISMATCH": 4
       },
@@ -20376,9 +20430,9 @@
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/networking/wireless/access-points/wireless-9177-series-access-points-ds.html",
       "result_count": 21,
-      "excluded_count": 586,
+      "excluded_count": 589,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 317,
+        "CONNECTOR_FAMILY_MISMATCH": 320,
         "CONNECTOR_EXACT": 113,
         "BAND_MISSING": 127,
         "CONNECTOR_GENDER_MISMATCH": 120,
@@ -20711,9 +20765,9 @@
       },
       "datasheet_url": "https://www.cisco.com/c/dam/en/us/products/collateral/wireless/access-points/wireless-9179-series-access-points/wireless-9179f-access-point-ds.pdf",
       "result_count": 91,
-      "excluded_count": 516,
+      "excluded_count": 519,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 317,
+        "CONNECTOR_FAMILY_MISMATCH": 320,
         "CONNECTOR_GENDER_MISMATCH": 120,
         "CONNECTOR_EXACT": 51,
         "PATHS_EXTRA": 46,
@@ -22383,10 +22437,10 @@
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-iw9167-series/cat-iw9167e-heavy-duty-ap-ds.html",
       "result_count": 275,
-      "excluded_count": 332,
+      "excluded_count": 335,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 332,
-        "CONNECTOR_FAMILY_MISMATCH": 317,
+        "AP_PROFILE_INCOMPLETE": 335,
+        "CONNECTOR_FAMILY_MISMATCH": 320,
         "PATHS_EXTRA": 15,
         "CONNECTOR_GENDER_UNKNOWN": 1
       },
@@ -26760,13 +26814,13 @@
         ]
       },
       "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/683d99cb0cda4cb0b1c7f35275426fb6?v=f22e6320",
-      "result_count": 51,
-      "excluded_count": 556,
+      "result_count": 52,
+      "excluded_count": 558,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 556,
+        "AP_PROFILE_INCOMPLETE": 558,
         "CONNECTOR_FAMILY_MISMATCH": 419,
-        "CONNECTOR_GENDER_UNKNOWN": 119,
-        "PATHS_EXTRA": 136,
+        "CONNECTOR_GENDER_UNKNOWN": 121,
+        "PATHS_EXTRA": 138,
         "BAND_MISSING": 1
       },
       "results": [
@@ -27209,6 +27263,25 @@
         },
         {
           "antenna_id": "extreme:ai0-dd75060-rpsma",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-dd15020-rpsma",
           "status": "review_required",
           "confidence": "low",
           "units_required": 1,
@@ -27710,11 +27783,11 @@
       },
       "datasheet_url": "https://documentation.extremenetworks.com/AP4020FX%20Installation%20Guide/Wireless/Wireless_Hardware/ap4020fx_access_point_installation_guide/overview.shtml",
       "result_count": 21,
-      "excluded_count": 586,
+      "excluded_count": 589,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 586,
-        "CONNECTOR_GENDER_UNKNOWN": 151,
-        "BAND_MISSING": 109,
+        "AP_PROFILE_INCOMPLETE": 589,
+        "CONNECTOR_GENDER_UNKNOWN": 154,
+        "BAND_MISSING": 113,
         "CONNECTOR_FAMILY_MISMATCH": 419,
         "PATHS_EXTRA": 33,
         "PATHS_INSUFFICIENT": 35
@@ -28077,15 +28150,15 @@
         ]
       },
       "datasheet_url": "https://documentation.extremenetworks.com/AP4020X%20Installation%20Guide/Wireless/Wireless_Hardware/AP4020X/overview.shtml",
-      "result_count": 66,
-      "excluded_count": 541,
+      "result_count": 67,
+      "excluded_count": 543,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 541,
-        "CONNECTOR_GENDER_UNKNOWN": 106,
-        "PATHS_INSUFFICIENT": 53,
+        "AP_PROFILE_INCOMPLETE": 543,
+        "CONNECTOR_GENDER_UNKNOWN": 108,
+        "PATHS_INSUFFICIENT": 54,
         "CONNECTOR_FAMILY_MISMATCH": 419,
         "PATHS_EXTRA": 65,
-        "BAND_MISSING": 10
+        "BAND_MISSING": 12
       },
       "results": [
         {
@@ -28503,6 +28576,25 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-dq15021-rpsma",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         },
@@ -29302,10 +29394,10 @@
       },
       "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/7d50fe82f75041e1a2876b1c9862b02f?v=b19b8e5b",
       "result_count": 32,
-      "excluded_count": 575,
+      "excluded_count": 578,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 575,
-        "CONNECTOR_FAMILY_MISMATCH": 317,
+        "AP_PROFILE_INCOMPLETE": 578,
+        "CONNECTOR_FAMILY_MISMATCH": 320,
         "CONNECTOR_GENDER_UNKNOWN": 242,
         "BAND_MISSING": 357,
         "PATHS_EXTRA": 49,
@@ -29872,7 +29964,7 @@
         ]
       },
       "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/8575c683463142ea8e0b9685b38e9a28?v=531b8602",
-      "result_count": 155,
+      "result_count": 158,
       "excluded_count": 452,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 452,
@@ -30954,6 +31046,54 @@
         },
         {
           "antenna_id": "extreme:ai0-dd75060-rpsma",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATH_GROUPS_UNKNOWN",
+            "PATHS_INSUFFICIENT",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-dd15020-rpsma",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATH_GROUPS_UNKNOWN",
+            "PATHS_INSUFFICIENT",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-dq15021-rpsma",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATH_GROUPS_UNKNOWN",
+            "PATHS_INSUFFICIENT",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-hq17020",
           "status": "review_required",
           "confidence": "low",
           "units_required": null,
@@ -32318,10 +32458,10 @@
       },
       "datasheet_url": "https://www.extremenetworks.com/products/wi-fi-access-points/universal-aps-indoor/ap5022",
       "result_count": 12,
-      "excluded_count": 595,
+      "excluded_count": 598,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 595,
-        "CONNECTOR_FAMILY_MISMATCH": 590,
+        "AP_PROFILE_INCOMPLETE": 598,
+        "CONNECTOR_FAMILY_MISMATCH": 593,
         "PATHS_EXTRA": 5
       },
       "results": [
@@ -32497,10 +32637,10 @@
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf",
       "result_count": 61,
-      "excluded_count": 546,
+      "excluded_count": 549,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 546,
-        "CONNECTOR_FAMILY_MISMATCH": 317,
+        "AP_PROFILE_INCOMPLETE": 549,
+        "CONNECTOR_FAMILY_MISMATCH": 320,
         "CONNECTOR_GENDER_UNKNOWN": 211,
         "PATHS_EXTRA": 126,
         "BAND_MISSING": 103
@@ -33629,11 +33769,11 @@
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortiap-series.pdf",
       "result_count": 31,
-      "excluded_count": 576,
+      "excluded_count": 579,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 576,
-        "CONNECTOR_GENDER_UNKNOWN": 141,
-        "BAND_MISSING": 83,
+        "AP_PROFILE_INCOMPLETE": 579,
+        "CONNECTOR_GENDER_UNKNOWN": 144,
+        "BAND_MISSING": 86,
         "CONNECTOR_FAMILY_MISMATCH": 419,
         "PATHS_EXTRA": 65,
         "PATHS_INSUFFICIENT": 13
@@ -34251,10 +34391,10 @@
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortiap-series.pdf",
       "result_count": 123,
-      "excluded_count": 484,
+      "excluded_count": 487,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 484,
-        "CONNECTOR_FAMILY_MISMATCH": 317,
+        "AP_PROFILE_INCOMPLETE": 487,
+        "CONNECTOR_FAMILY_MISMATCH": 320,
         "CONNECTOR_GENDER_UNKNOWN": 151,
         "PATHS_EXTRA": 49,
         "BAND_MISSING": 114,
@@ -36794,15 +36934,15 @@
         ]
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortiap-series.pdf",
-      "result_count": 110,
-      "excluded_count": 497,
+      "result_count": 112,
+      "excluded_count": 498,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 497,
+        "AP_PROFILE_INCOMPLETE": 498,
         "CONNECTOR_FAMILY_MISMATCH": 419,
-        "CONNECTOR_GENDER_UNKNOWN": 62,
+        "CONNECTOR_GENDER_UNKNOWN": 63,
         "PATHS_EXTRA": 65,
         "PATHS_INSUFFICIENT": 9,
-        "BAND_MISSING": 4
+        "BAND_MISSING": 5
       },
       "results": [
         {
@@ -37674,6 +37814,44 @@
             "AP_PROFILE_INCOMPLETE",
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-dd15020-rpsma",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-dq15021-rpsma",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
           ],
@@ -38855,11 +39033,11 @@
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortiap-series.pdf",
       "result_count": 21,
-      "excluded_count": 586,
+      "excluded_count": 589,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 586,
-        "CONNECTOR_GENDER_UNKNOWN": 153,
-        "BAND_MISSING": 109,
+        "AP_PROFILE_INCOMPLETE": 589,
+        "CONNECTOR_GENDER_UNKNOWN": 156,
+        "BAND_MISSING": 112,
         "CONNECTOR_FAMILY_MISMATCH": 419,
         "PATHS_INSUFFICIENT": 47,
         "PATHS_EXTRA": 15
@@ -39253,11 +39431,11 @@
       },
       "datasheet_url": "https://h20195.www2.hpe.com/v2/getpdf.aspx/a00156795enw.pdf",
       "result_count": 31,
-      "excluded_count": 576,
+      "excluded_count": 579,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 576,
-        "CONNECTOR_GENDER_UNKNOWN": 141,
-        "BAND_MISSING": 83,
+        "AP_PROFILE_INCOMPLETE": 579,
+        "CONNECTOR_GENDER_UNKNOWN": 144,
+        "BAND_MISSING": 86,
         "CONNECTOR_FAMILY_MISMATCH": 419,
         "PATHS_EXTRA": 65,
         "PATHS_INSUFFICIENT": 13
@@ -39808,14 +39986,14 @@
         "missing": []
       },
       "datasheet_url": "https://www.juniper.net/content/dam/www/assets/datasheets/us/en/access-points/ap32.pdf",
-      "result_count": 30,
-      "excluded_count": 577,
+      "result_count": 32,
+      "excluded_count": 578,
       "exclusion_reason_counts": {
         "CONNECTOR_GENDER_MISMATCH": 128,
         "CONNECTOR_FAMILY_MISMATCH": 419,
         "PATHS_EXTRA": 25,
-        "CONNECTOR_GENDER_UNKNOWN": 14,
-        "BAND_MISSING": 3,
+        "CONNECTOR_GENDER_UNKNOWN": 15,
+        "BAND_MISSING": 4,
         "PATHS_INSUFFICIENT": 2
       },
       "results": [
@@ -39932,6 +40110,46 @@
           "reason_codes": [
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:aio-dd15020-rpsma",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:aio-dq15021-rpsma",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
           ],
@@ -40378,7 +40596,7 @@
         ]
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a50014091enw",
-      "result_count": 607,
+      "result_count": 610,
       "excluded_count": 0,
       "exclusion_reason_counts": {},
       "results": [
@@ -43264,6 +43482,42 @@
         },
         {
           "antenna_id": "extreme:ai0-dd75060-rpsma",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-dd15020-rpsma",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-dq15021-rpsma",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-hq17020",
           "status": "review_required",
           "confidence": "low",
           "units_required": null,
@@ -47679,10 +47933,10 @@
       },
       "datasheet_url": "https://www.juniper.net/content/dam/www/assets/datasheets/us/en/access-points/ap45-datasheet.pdf",
       "result_count": 9,
-      "excluded_count": 598,
+      "excluded_count": 601,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 598,
-        "CONNECTOR_FAMILY_MISMATCH": 582,
+        "AP_PROFILE_INCOMPLETE": 601,
+        "CONNECTOR_FAMILY_MISMATCH": 585,
         "PATHS_EXTRA": 16
       },
       "results": [
@@ -47835,10 +48089,10 @@
       },
       "datasheet_url": "https://www.juniper.net/content/dam/www/assets/datasheets/us/en/access-points/ap47-access-point-datasheet.pdf",
       "result_count": 9,
-      "excluded_count": 598,
+      "excluded_count": 601,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 598,
-        "CONNECTOR_FAMILY_MISMATCH": 582,
+        "AP_PROFILE_INCOMPLETE": 601,
+        "CONNECTOR_FAMILY_MISMATCH": 585,
         "PATHS_EXTRA": 16
       },
       "results": [
@@ -47990,10 +48244,10 @@
       },
       "datasheet_url": "https://downloads.linksys.com/downloads/datasheet/WRT54GL_V11_DS_NC-WEB,0.pdf",
       "result_count": 32,
-      "excluded_count": 575,
+      "excluded_count": 578,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 575,
-        "CONNECTOR_FAMILY_MISMATCH": 492,
+        "AP_PROFILE_INCOMPLETE": 578,
+        "CONNECTOR_FAMILY_MISMATCH": 495,
         "CONNECTOR_GENDER_UNKNOWN": 65,
         "PATHS_EXTRA": 83
       },
@@ -48577,10 +48831,10 @@
       },
       "datasheet_url": "https://docs.meter.com/hardware/access-points/mw09",
       "result_count": 9,
-      "excluded_count": 598,
+      "excluded_count": 601,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 598,
-        "CONNECTOR_FAMILY_MISMATCH": 582,
+        "AP_PROFILE_INCOMPLETE": 601,
+        "CONNECTOR_FAMILY_MISMATCH": 585,
         "PATHS_EXTRA": 16
       },
       "results": [
@@ -48711,7 +48965,7 @@
         "missing": []
       },
       "datasheet_url": "https://webresources.ruckuswireless.com/datasheets/t350/ds-ruckus-t350.pdf",
-      "result_count": 607,
+      "result_count": 610,
       "excluded_count": 0,
       "exclusion_reason_counts": {},
       "results": [
@@ -51597,6 +51851,42 @@
         },
         {
           "antenna_id": "extreme:ai0-dd75060-rpsma",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-dd15020-rpsma",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-dq15021-rpsma",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-hq17020",
           "status": "review_required",
           "confidence": "low",
           "units_required": null,
@@ -56009,7 +56299,7 @@
         "missing": []
       },
       "datasheet_url": "https://webresources.commscope.com/download/assets/RUCKUS+T750+Data+Sheet/b363d8c63bd511f0b896d2e4a07eb9db",
-      "result_count": 607,
+      "result_count": 610,
       "excluded_count": 0,
       "exclusion_reason_counts": {},
       "results": [
@@ -58895,6 +59185,42 @@
         },
         {
           "antenna_id": "extreme:ai0-dd75060-rpsma",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-dd15020-rpsma",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-dq15021-rpsma",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-hq17020",
           "status": "review_required",
           "confidence": "low",
           "units_required": null,

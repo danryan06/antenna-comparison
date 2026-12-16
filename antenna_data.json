@@ -45683,6 +45683,239 @@
     ]
   },
   {
+    "vendor": "Extreme",
+    "sku": "AIO-DD15020-RPSMA",
+    "antenna_id": "extreme:aio-dd15020-rpsma",
+    "name": "Dual-band indoor/outdoor panel, RP-SMA",
+    "form": "Patch",
+    "indoor_outdoor": "Indoor/Outdoor",
+    "bands": [
+      "2.4",
+      "5"
+    ],
+    "gain_dbi": {
+      "2.4": 12,
+      "5": 15
+    },
+    "beamwidth": {
+      "horizontal": {
+        "2.4": "20°",
+        "5": "20°"
+      }
+    },
+    "connector": "RP-SMA",
+    "lead_count": 2,
+    "dimensions": "305 x 305 x 32 mm (12.0 in. x 12.0 in x 1.26 in.)",
+    "weight": "1.5 kg (3.31 lb)",
+    "field_notes": {
+      "source": "Multi-model source: Extreme Wi-Fi 7 Antenna Guide (9039550-00 Rev AC). Values come only from this model's own row in the Antenna Specifications Matrix, its own install section, and the 'Antenna Part Numbers Explained' decode page.",
+      "gain_dbi": "From the guide's spec table row for this model: \"12 / 15\" (2.4/5.0/6.0 GHz columns). Part-number gain digits are not used.",
+      "beamwidth": "Horizontal 20° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 45°/20°, Vertical 45°/20°. Vertical not stated: the guide does not label the pairs per band.",
+      "lead_count": "Install text: 'Attach the 2 cables to the AP' (matches part-number feed D).",
+      "indoor_outdoor": "Indoor/Outdoor from the part number (decode page: \"AIO = indoor and outdoor\"), per Dan, 2026-12-16. The guide's spec table says \"Indoor\": \"AIO- Indoor Panel 2, RP-SMA 12 / 15 / N/A 45°/20° 45°/20°\".",
+      "connector": "RP-SMA connectors must be weatherized before outdoor use (Extreme). Decode page: \"Some AIO - indoor and outdoor - antennas have a RP-SMA connector, which has to be weatherized before you use them outdoors.\""
+    },
+    "datasheet_urls": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide (9039550-00 Rev AC, October 01, 2026)",
+        "id": "9039550-00-Rev-AC",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
+        "id": "antenna-part-numbers-explained",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "rp-sma",
+        "connector_variant": null,
+        "gender": null,
+        "orientation": null,
+        "connector_count": 2,
+        "physical_lead_count": 2,
+        "rf_path_count": 2,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "mount_type": "Mounting bracket to wall or pole",
+    "notes": "RP-SMA connectors must be weatherized before outdoor use (Extreme)."
+  },
+  {
+    "vendor": "Extreme",
+    "sku": "AIO-DQ15021-RPSMA",
+    "antenna_id": "extreme:aio-dq15021-rpsma",
+    "name": "Dual-band indoor/outdoor panel, RP-SMA",
+    "form": "Patch",
+    "indoor_outdoor": "Indoor/Outdoor",
+    "bands": [
+      "2.4",
+      "5"
+    ],
+    "gain_dbi": {
+      "2.4": 11.1,
+      "5": 15
+    },
+    "beamwidth": {
+      "horizontal": {
+        "2.4": "21°",
+        "5": "21°"
+      }
+    },
+    "connector": "RP-SMA",
+    "lead_count": 4,
+    "dimensions": "373.3 x 411.4 mm (14.7 x 16.2 inches)",
+    "weight": "1.05 kg (2.31 lbs)",
+    "field_notes": {
+      "source": "Multi-model source: Extreme Wi-Fi 7 Antenna Guide (9039550-00 Rev AC). Values come only from this model's own row in the Antenna Specifications Matrix, its own install section, and the 'Antenna Part Numbers Explained' decode page.",
+      "gain_dbi": "From the guide's spec table row for this model: \"11.1 / 15\" (2.4/5.0/6.0 GHz columns). Part-number gain digits are not used.",
+      "beamwidth": "Horizontal 21° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 47°/20°, Vertical 48°/18°. Vertical not stated: the guide does not label the pairs per band.",
+      "lead_count": "Install text: 'Attach the 4 cables to the AP' (matches part-number feed Q).",
+      "connector": "RP-SMA connectors must be weatherized before outdoor use (Extreme). Decode page: \"Some AIO - indoor and outdoor - antennas have a RP-SMA connector, which has to be weatherized before you use them outdoors.\""
+    },
+    "datasheet_urls": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide (9039550-00 Rev AC, October 01, 2026)",
+        "id": "9039550-00-Rev-AC",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
+        "id": "antenna-part-numbers-explained",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "rp-sma",
+        "connector_variant": null,
+        "gender": null,
+        "orientation": null,
+        "connector_count": 4,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "mount_type": "Mounting bracket to wall or pole",
+    "notes": "RP-SMA connectors must be weatherized before outdoor use (Extreme)."
+  },
+  {
+    "vendor": "Extreme",
+    "sku": "AIO-HQ17020",
+    "antenna_id": "extreme:aio-hq17020",
+    "name": "Dual-band (5/6 GHz) indoor/outdoor panel, RP-SMA",
+    "form": "Patch",
+    "indoor_outdoor": "Indoor/Outdoor",
+    "bands": [
+      "5",
+      "6"
+    ],
+    "gain_dbi": {
+      "5": 16.4,
+      "6": 17.0
+    },
+    "beamwidth": {
+      "horizontal": {
+        "5": "20°",
+        "6": "20°"
+      }
+    },
+    "connector": "RP-SMA",
+    "lead_count": 4,
+    "polarization": "Dual polarized",
+    "dimensions": "290mm x 185mm x 50 mm (11.41 inches x 7.28 inches x 1.96 inches)",
+    "field_notes": {
+      "source": "Multi-model source: Extreme Wi-Fi 7 Antenna Guide (9039550-00 Rev AC). Values come only from this model's own row in the Antenna Specifications Matrix, its own install section, and the 'Antenna Part Numbers Explained' decode page.",
+      "gain_dbi": "From the guide's spec table row for this model: \"AIO-HQ17020 Indoor Panel 4, RP-SMA n/a / 16.4 / 17.0 21°/20° 20°/16°\" (2.4/5.0/6.0 GHz columns); 2.4 GHz is n/a, so gain_dbi holds 5 GHz 16.4 and 6 GHz 17.0. Part-number gain digits are not used.",
+      "beamwidth": "Horizontal 20° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 21°/20°, Vertical 20°/16°. Vertical not stated: the guide does not label the pairs per band.",
+      "lead_count": "Install text: 'Attach the 4 cables to the AP' (matches part-number feed Q).",
+      "connector": "RP-SMA connectors must be weatherized before outdoor use (Extreme). Decode page: \"Some AIO - indoor and outdoor - antennas have a RP-SMA connector, which has to be weatherized before you use them outdoors.\"",
+      "indoor_outdoor": "Indoor/Outdoor from the part number (decode page: \"AIO = indoor and outdoor\"), per Dan, 2026-12-16. The guide's spec table says \"Indoor\": \"AIO-HQ17020 Indoor Panel 4, RP-SMA n/a / 16.4 / 17.0 21°/20° 20°/16°\". The table adds \"(Indoor use. For outdoor use, connectors must be weatherized.)\" and the install steps say \"The AIO-HQ17020 is considered an indoor antenna. If the antenna is deployed outdoor, weatherize the RP-SMA connectors.\""
+    },
+    "datasheet_urls": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide (9039550-00 Rev AC, October 01, 2026)",
+        "id": "9039550-00-Rev-AC",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
+        "id": "antenna-part-numbers-explained",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "rp-sma",
+        "connector_variant": null,
+        "gender": null,
+        "orientation": null,
+        "connector_count": 4,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "mount_type": "Mounting bracket to wall or pole",
+    "notes": "RP-SMA connectors must be weatherized before outdoor use (Extreme)."
+  },
+  {
     "vendor": "Fortinet",
     "sku": "FANT-04ABGN-2504-O-R",
     "name": "2.4/5 GHz 2.5/4 dBi Wi-Fi Omni Micro Antenna with 4 RPSMA",
