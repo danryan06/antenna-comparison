@@ -62,6 +62,16 @@ data.forEach((entry, index) => {
       });
     }
   }
+  // notes: optional public note, shown on the antenna page and in compare. Omit it rather than leave it empty.
+  if (Object.prototype.hasOwnProperty.call(entry, 'notes')) {
+    if (typeof entry.notes !== 'string' || !entry.notes.trim()) {
+      fail(`${label}: notes must be a non-empty string (omit the field when there is no note)`);
+    } else if (entry.notes !== entry.notes.trim() || /[\r\n<>]/.test(entry.notes)) {
+      fail(`${label}: notes must be one line of plain text with no leading/trailing spaces or angle brackets`);
+    } else if (entry.notes.length > 300) {
+      fail(`${label}: notes is ${entry.notes.length} characters; keep it under 300`);
+    }
+  }
   const slug = `${String(entry.vendor || '').toLowerCase()}|${String(entry.sku || '').toLowerCase()}`;
   if (seen.has(slug)) fail(`${label}: duplicate vendor+sku (also entry[${seen.get(slug)}])`);
   else seen.set(slug, index);

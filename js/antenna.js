@@ -28,7 +28,8 @@ const PUBLIC_FIELDS = [
   ['wind_rating', 'Wind Rating'],
   ['vswr', 'VSWR'],
   ['isolation', 'Isolation'],
-  ['operating_temp', 'Operating Temperature']
+  ['operating_temp', 'Operating Temperature'],
+  ['notes', 'Notes']
 ];
 
 // Never render these in the UI (maintainer / merge notes only)
