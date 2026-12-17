@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02",
+ "generated": "2026-12-17",
  "entries": {
   "acceltex-hubbell-ats-03414": "2026-11-23",
   "acceltex-hubbell-ats-01050": "2026-11-23",
@@ -367,6 +367,9 @@
   "extreme-ai-ds0305360-rpsma": "2026-11-23",
   "extreme-ai0-dd75060-rpsma": "2026-11-23",
   "extreme-ai0-dd05120-rpsma": "2026-11-23",
+  "extreme-aio-dd15020-rpsma": "2026-12-16",
+  "extreme-aio-dq15021-rpsma": "2026-12-16",
+  "extreme-aio-hq17020": "2026-12-16",
   "fortinet-fant-04abgn-2504-o-r": "2026-11-23",
   "fortinet-fant-04abgn-0606-o-r": "2026-11-23",
   "fortinet-fant-04abgn-0606-o-n": "2026-11-23",
@@ -611,6 +614,11 @@
  },
  "changes": [
   {
+   "date": "2026-12-16",
+   "pr": 80,
+   "title": "Public notes field; Extreme AIO RP-SMA antennas with weatherizing note"
+  },
+  {
    "date": "2026-12-02",
    "pr": 78,
    "title": "Add GoatCounter page, device and section counting"
@@ -754,11 +762,6 @@
    "date": "2026-11-22",
    "pr": 44,
    "title": "Add Meraki OEM external Wi-Fi antennas (24 SKUs)"
-  },
-  {
-   "date": "2026-11-22",
-   "pr": 42,
-   "title": "Add Cambium XE3-4TN Wi-Fi external antennas"
   }
  ]
 }

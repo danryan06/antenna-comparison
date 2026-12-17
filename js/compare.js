@@ -21,7 +21,8 @@ const FIELDS = [
   ['vswr', 'VSWR'],
   ['isolation', 'Isolation'],
   ['operating_temp', 'Operating Temp'],
-  ['legacy_sku', 'Alt. part number']
+  ['legacy_sku', 'Alt. part number'],
+  ['notes', 'Notes']
 ];
 const hidden = new Set(['cable_type', 'radome', 'wind_rating', 'vswr', 'isolation', 'operating_temp']);
 let selected = [];
@@ -40,6 +41,11 @@ function formatField(key, value) {
 function escapeCsvValue(value) {
   const s = String(value || '');
   return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
+}
+
+// Notes are optional: the row (and CSV column) appears only when a selected antenna has one.
+function shownFields() {
+  return FIELDS.filter(([key]) => !hidden.has(key) && (key !== 'notes' || selected.some(e => e.notes)));
 }
 
 function buildColumnsPanel() {
@@ -91,8 +97,7 @@ function render() {
     card.appendChild(title);
     const body = document.createElement('div');
     body.className = 'card-body';
-    FIELDS.forEach(([key, label]) => {
-      if (hidden.has(key)) return;
+    shownFields().forEach(([key, label]) => {
       const row = document.createElement('div');
       row.className = 'spec-row';
       // Empty structural shell; label/value filled via textContent below.
@@ -107,7 +112,7 @@ function render() {
 }
 
 function exportCsv() {
-  const keys = ['vendor', 'sku', ...FIELDS.map(([k]) => k).filter(k => !hidden.has(k))];
+  const keys = ['vendor', 'sku', ...shownFields().map(([k]) => k)];
   const lines = [keys.map(escapeCsvValue).join(',')];
   selected.forEach(entry => {
     lines.push(keys.map(k => escapeCsvValue(k === 'vendor' || k === 'sku' ? (entry[k] || '') : formatField(k, entry[k]))).join(','));
