@@ -38242,6 +38242,189 @@
     ]
   },
   {
+    "vendor": "Cisco",
+    "sku": "AIR-ANT2566P4W-DS",
+    "name": "2.4/5 GHz MIMO 4-Element Patch, 4-DART",
+    "form": "Patch",
+    "indoor_outdoor": "Indoor/Outdoor",
+    "bands": [
+      "2.4",
+      "5"
+    ],
+    "frequency_range": "2400 to 2484 MHz / 5150–5850 MHz",
+    "gain_dbi": {
+      "2.4": 6,
+      "5": 5
+    },
+    "beamwidth": {
+      "horizontal": {
+        "2.4": "105°",
+        "5": "110°"
+      },
+      "vertical": {
+        "2.4": "65°",
+        "5": "55°"
+      }
+    },
+    "connector": "4-DART",
+    "lead_count": 4,
+    "polarization": "Linear, vertical",
+    "cable_length": "3 ft. (91.4 cm)",
+    "cable_type": "plenum rated",
+    "dimensions": "6.3 × 11 × 1.2 in (16 × 27.9 × 3.05 cm)",
+    "weight": "1.4 lbs",
+    "ip_rating": "IP54",
+    "vswr": "2:1 or less",
+    "operating_temp": "-40° to 70° C",
+    "datasheet_urls": [
+      {
+        "label": "Cisco installation guide",
+        "url": "https://www.cisco.com/c/en/us/td/docs/wireless/antenna/installation/guide/ant2566p4w-ds.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cisco installation guide (ant2566p4w-ds)",
+        "id": "ant2566p4w-ds",
+        "url": "https://www.cisco.com/c/en/us/td/docs/wireless/antenna/installation/guide/ant2566p4w-ds.html"
+      }
+    ],
+    "internal_notes": {
+      "compatible_aps": [
+        "This antenna is designed for indoor and outdoor use with any Cisco Catalyst 91xx Series access point that requires dual-band 4-DART antennas.",
+        "The Self Identifying Antenna model AIR-ANT2566P4W-DS= is supported only on Cisco Catalyst 9800 Series Wireless Controllers running an IOS-XE 17.4.1 release or a later release. This antenna model is not supported on Cisco AireOS Wireless Controllers."
+      ],
+      "orderable_spare": "AIR-ANT2566P4W-DS="
+    },
+    "antenna_id": "cisco:air-ant2566p4w-ds",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "proprietary_multiport",
+        "connector_family": "dart",
+        "connector_variant": "dart-4",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 914,
+          "type": "plenum rated",
+          "removable": false
+        }
+      }
+    ],
+    "mount_type": "Wall mount",
+    "field_notes": {
+      "self_identifying": "Vendor: 'The antenna also includes self-identifying circuitry.' DART (-DS) variant; separate entry from AIR-ANT2566P4W-R and -RS.",
+      "gain_dbi": "Spec table gives 6 dBi (2.4 GHz) and 5 dBi (5 GHz); the -R/-RS entries on the site list 6/6.",
+      "rf_interfaces": "cable.length_mm 914 is the vendor's 91.4 cm written in millimetres, as in the sibling DART entries."
+    }
+  },
+  {
+    "vendor": "Cisco",
+    "sku": "AIR-ANT2588P4M-NS",
+    "name": "2.4/5 GHz 4-Port Directional, N Female, Self-Identifying",
+    "form": "Patch",
+    "indoor_outdoor": "Indoor/Outdoor",
+    "bands": [
+      "2.4",
+      "5"
+    ],
+    "frequency_range": "2400–2500 MHz/5150–5900 MHz",
+    "gain_dbi": {
+      "2.4": 9.1,
+      "5": 9.6
+    },
+    "beamwidth": {
+      "horizontal": {
+        "2.4": "95°",
+        "5": "148°"
+      },
+      "vertical": {
+        "2.4": "44°",
+        "5": "30°"
+      }
+    },
+    "connector": "N-Female Bulkhead",
+    "lead_count": 4,
+    "polarization": "Vertical (2 ports), Horizontal (2 ports)",
+    "dimensions": "12 × 7 × 1.0 in (30.48 × 17.78 × 2.62 cm)",
+    "weight": "1.54 lbs. (0.69 kg)",
+    "ip_rating": "IP67",
+    "mount_type": "Pole or vertical surface (wall) mount",
+    "included_parts": [
+      {
+        "item": "Antenna mount kit",
+        "part_number": null,
+        "qty": null
+      }
+    ],
+    "vswr": "<2.0",
+    "operating_temp": "-30 to 70°C",
+    "datasheet_urls": [
+      {
+        "label": "Cisco installation guide",
+        "url": "https://www.cisco.com/c/en/us/td/docs/wireless/antenna/installation/guide/b-air-ant2588p4m-ns.html"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cisco installation guide (b-air-ant2588p4m-ns.html)",
+        "id": "b-air-ant2588p4m-ns",
+        "url": "https://www.cisco.com/c/en/us/td/docs/wireless/antenna/installation/guide/b-air-ant2588p4m-ns.html"
+      }
+    ],
+    "field_notes": {
+      "name": "Page title reads 'Cisco Aironet 2.4-GHz/5-GHz 8-dBi Directional Antenna (AIR-ANT2588P4M-NS)'; the spec table's V-Pol peak gain is 9.1 / 9.6 dBi, so the title's 8 dBi is not used in the name or the gain.",
+      "gain_dbi": "Stored values are the V-Pol peak gain rows. H-Pol peak gain rows are 7.1 (2.4 GHz) and 7.8 (5 GHz). The title's 8-dBi matches neither. Spec table value used.",
+      "beamwidth": "Stored values are the V-Pol 3-dB beamwidths. H-Pol azimuth 3-dB is 144° (2.4 GHz) and 150° (5 GHz). Azimuth 6-dB and elevation H-Pol values are in the table but not stored.",
+      "indoor_outdoor": "Conflict: the About section says 'designed for outdoor use'; the System Requirements section says 'designed for indoor and outdoor use'. Stored as Indoor/Outdoor (IP67).",
+      "form": "The datasheet says only \"Dual-polarized directional antenna\"; classed as Patch (directional).",
+      "self_identifying": "Vendor says the antenna \"includes self-identifying circuitry\". The mount diagram marks \"Port A (SIA supported)\" and \"Ports B, C, C (Non SIA)\".",
+      "weight": "Weight is stated without mount.",
+      "included_parts": "Datasheet says \"Remove antenna and mount kit from packaging\" but does not state the kit's part list or quantity. Cable is not described as included; Cisco offers AIR-CAB005LL-N and AIR-CAB010LL-N cables for purchase.",
+      "model": "The About text names 'AIR-ANT2588P4M-N' while the page title and spec heading say AIR-ANT2588P4M-NS. Entry kept as -NS (page title); the text also says the antenna includes self-identifying circuitry."
+    },
+    "internal_notes": {
+      "compatible_aps": [
+        "Supported Cisco access points that require four (4) dual-band antennas (no AP models named in the datasheet)."
+      ]
+    },
+    "antenna_id": "cisco:air-ant2588p4m-ns",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "bulkhead",
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": 4,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
     "vendor": "Aruba",
     "sku": "AP-ANT-311",
     "name": "Tri-band articulating omni dipole, direct-mount RP-SMA",
@@ -59249,6 +59432,2234 @@
     ]
   },
   {
+    "vendor": "Mobile Mark",
+    "sku": "DOD5-2400/5500-3C3C-BLK",
+    "name": "2× MIMO Dual-Band Omni, Black",
+    "form": "Omni",
+    "indoor_outdoor": null,
+    "bands": [
+      "2.4",
+      "5"
+    ],
+    "frequency_range": "2.4-2.5 GHz & 5150-5925 MHz",
+    "gain_dbi": {
+      "2.4": 5,
+      "5": 5
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {
+        "2.4": "40°",
+        "5": "45°"
+      }
+    },
+    "connector": "SMA Plug (male)",
+    "lead_count": 2,
+    "cable_length": "not stated",
+    "dimensions": "29 5/8” H x 1” D (75 cm x 3 cm)",
+    "radome": "Fiberglass, black",
+    "mount_type": "Mounts to up to 2 1/2” OD pipe, U-bolt kit included",
+    "vswr": "2:1 max",
+    "isolation": ">20 dB",
+    "operating_temp": "-40 to 85 °C",
+    "included_parts": [
+      {
+        "item": "U-bolt kit",
+        "part_number": null,
+        "qty": null
+      }
+    ],
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark DOD5-2400/5500-3C3C-BLK spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7460/pnd8-2400-5500-dod5-2400-5500-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark DOD5-2400/5500-3C3C-BLK spec sheet",
+        "id": "pnd8-2400-5500-dod5-2400-5500-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7460/pnd8-2400-5500-dod5-2400-5500-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "field_notes": {
+      "source": "Source is a shared PND8/DOD5 spec sheet covering four SKUs (PND8 2- and 3-input, DOD5 2- and 3-input); values are from the rows labelled for this series.",
+      "cable_length": "Sheet's cable row is shared between the 2- and 3-input models and does not say which lengths a 2-cable unit has, so not stated. Spec row reads \"DOD 2 or 3 Cables 9”, 12”, 15” w/ SMA plug (male) connectors; custom lengths avail.\"",
+      "dimensions": "Dimensions from the spec table row. Intro text says \"just under 30” (76.2cm) tall x 1” (2.54cm) in\" diameter; spec table says 29 5/8”H x 1”D (75 cm x 3 cm). Spec table used.",
+      "beamwidth": "Spec table labels the 5 GHz beamwidth row \"4.9-6.0 GHz\" while the DOD5 frequency row says \"5150-5925 MHz\". Both quoted from the same sheet; 45° El used for 5 GHz."
+    },
+    "antenna_id": "mobile-mark:dod5-2400-5500-3c3c-blk",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "pigtail",
+        "connector_family": "sma",
+        "connector_variant": null,
+        "gender": "male",
+        "orientation": null,
+        "connector_count": 2,
+        "physical_lead_count": 2,
+        "rf_path_count": 2,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "vendor": "Mobile Mark",
+    "sku": "DOD5-2400/5500-3C3C3C-BLK",
+    "name": "3× MIMO Dual-Band Omni, Black",
+    "form": "Omni",
+    "indoor_outdoor": null,
+    "bands": [
+      "2.4",
+      "5"
+    ],
+    "frequency_range": "2.4-2.5 GHz & 5150-5925 MHz",
+    "gain_dbi": {
+      "2.4": 5,
+      "5": 5
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {
+        "2.4": "40°",
+        "5": "45°"
+      }
+    },
+    "connector": "SMA Plug (male)",
+    "lead_count": 3,
+    "cable_length": "9”, 12”, 15”",
+    "dimensions": "29 5/8” H x 1” D (75 cm x 3 cm)",
+    "radome": "Fiberglass, black",
+    "mount_type": "Mounts to up to 2 1/2” OD pipe, U-bolt kit included",
+    "vswr": "2:1 max",
+    "isolation": ">20 dB",
+    "operating_temp": "-40 to 85 °C",
+    "included_parts": [
+      {
+        "item": "U-bolt kit",
+        "part_number": null,
+        "qty": null
+      }
+    ],
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark DOD5-2400/5500-3C3C3C-BLK spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7460/pnd8-2400-5500-dod5-2400-5500-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark DOD5-2400/5500-3C3C3C-BLK spec sheet",
+        "id": "pnd8-2400-5500-dod5-2400-5500-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7460/pnd8-2400-5500-dod5-2400-5500-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "field_notes": {
+      "source": "Source is a shared PND8/DOD5 spec sheet covering four SKUs (PND8 2- and 3-input, DOD5 2- and 3-input); values are from the rows labelled for this series.",
+      "cable_length": "Spec row reads \"DOD 2 or 3 Cables 9”, 12”, 15” w/ SMA plug (male) connectors; custom lengths avail.\" Intro text says the cables are \"typically staggered at 9” (22.86 cm), 12” (30.48cm) and 15” (38.1cm)\".",
+      "dimensions": "Dimensions from the spec table row. Intro text says \"just under 30” (76.2cm) tall x 1” (2.54cm) in\" diameter; spec table says 29 5/8”H x 1”D (75 cm x 3 cm). Spec table used.",
+      "beamwidth": "Spec table labels the 5 GHz beamwidth row \"4.9-6.0 GHz\" while the DOD5 frequency row says \"5150-5925 MHz\". Both quoted from the same sheet; 45° El used for 5 GHz."
+    },
+    "antenna_id": "mobile-mark:dod5-2400-5500-3c3c3c-blk",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "pigtail",
+        "connector_family": "sma",
+        "connector_variant": null,
+        "gender": "male",
+        "orientation": null,
+        "connector_count": 3,
+        "physical_lead_count": 3,
+        "rf_path_count": 3,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "vendor": "Mobile Mark",
+    "sku": "ECO12-5800-WHT",
+    "name": "12 dBi Omni 5.7-6.0 GHz, White",
+    "form": "Omni",
+    "indoor_outdoor": "Indoor/Outdoor",
+    "bands": [
+      "5"
+    ],
+    "frequency_range": "5.7-6.0 GHz",
+    "gain_dbi": {
+      "5": 12
+    },
+    "beamwidth": {
+      "horizontal": {
+        "5": "360°"
+      },
+      "vertical": {
+        "5": "7°"
+      }
+    },
+    "connector": "N Jack",
+    "radome": "Fiberglass",
+    "mount_type": "Pole or surface mount",
+    "wind_rating": "125+ mph (193 kph)",
+    "vswr": "2:1 max",
+    "operating_temp": "-40 to +85 °C",
+    "weight": "<0.75 lbs (< 0.340 kg)",
+    "ip_rating": "IPx5",
+    "dimensions": "18 in (45.7 cm) long, 0.63 in (1.6 cm) diameter, 0.9 in (2.3 cm) at the base",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark ECO series spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7448/eco5-2400-eco8-2400-eco6-5500-eco9-5500-eco12-5800-eco5-2400rn-eco8-2400rm-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark ECO series spec sheet",
+        "id": "eco5-2400-eco8-2400-eco6-5500-eco9-5500-eco12-5800-eco5-2400rn-eco8-2400rm-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7448/eco5-2400-eco8-2400-eco6-5500-eco9-5500-eco12-5800-eco5-2400rn-eco8-2400rm-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "field_notes": {
+      "source": "Shared ECO series spec sheet (lists ECO5-2400, ECO8-2400, ECO6-5500, ECO9-5500, ECO12-5800, ECO5-2400RN); dated (11/2017). Fields not on the sheet are left out."
+    },
+    "antenna_id": "mobile-mark:eco12-5800-wht",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "vendor": "Mobile Mark",
+    "sku": "ECO5-2400-WHT",
+    "name": "5 dBi Omni 2.4-2.5 GHz, White",
+    "form": "Omni",
+    "indoor_outdoor": "Indoor/Outdoor",
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2.4-2.5 GHz",
+    "gain_dbi": {
+      "2.4": 5
+    },
+    "beamwidth": {
+      "horizontal": {
+        "2.4": "360°"
+      },
+      "vertical": {
+        "2.4": "30°"
+      }
+    },
+    "connector": "N Jack",
+    "radome": "Fiberglass",
+    "mount_type": "Pole or surface mount",
+    "wind_rating": "125+ mph (193 kph)",
+    "vswr": "2:1 max",
+    "operating_temp": "-40 to +85 °C",
+    "weight": "<0.75 lbs (< 0.340 kg)",
+    "ip_rating": "IPx5",
+    "dimensions": "14 in (35.6 cm) long, 0.63 in (1.6 cm) diameter, 0.9 in (2.3 cm) at the base",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark ECO series spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7448/eco5-2400-eco8-2400-eco6-5500-eco9-5500-eco12-5800-eco5-2400rn-eco8-2400rm-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark ECO series spec sheet",
+        "id": "eco5-2400-eco8-2400-eco6-5500-eco9-5500-eco12-5800-eco5-2400rn-eco8-2400rm-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7448/eco5-2400-eco8-2400-eco6-5500-eco9-5500-eco12-5800-eco5-2400rn-eco8-2400rm-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "field_notes": {
+      "source": "Shared ECO series spec sheet (lists ECO5-2400, ECO8-2400, ECO6-5500, ECO9-5500, ECO12-5800, ECO5-2400RN); dated (11/2017). Fields not on the sheet are left out."
+    },
+    "antenna_id": "mobile-mark:eco5-2400-wht",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "vendor": "Mobile Mark",
+    "sku": "ECO6-5500-WHT",
+    "name": "6 dBi Omni 5.0-6.0 GHz, White",
+    "form": "Omni",
+    "indoor_outdoor": "Indoor/Outdoor",
+    "bands": [
+      "5"
+    ],
+    "frequency_range": "5.0-6.0 GHz",
+    "gain_dbi": {
+      "5": 6
+    },
+    "beamwidth": {
+      "horizontal": {
+        "5": "360°"
+      },
+      "vertical": {
+        "5": "25°"
+      }
+    },
+    "connector": "N Jack",
+    "radome": "Fiberglass",
+    "mount_type": "Pole or surface mount",
+    "wind_rating": "125+ mph (193 kph)",
+    "vswr": "2:1 max",
+    "operating_temp": "-40 to +85 °C",
+    "weight": "<0.75 lbs (< 0.340 kg)",
+    "ip_rating": "IPx5",
+    "dimensions": "10 in (25.4 cm) long, 0.63 in (1.6 cm) diameter, 0.9 in (2.3 cm) at the base",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark ECO series spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7448/eco5-2400-eco8-2400-eco6-5500-eco9-5500-eco12-5800-eco5-2400rn-eco8-2400rm-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark ECO series spec sheet",
+        "id": "eco5-2400-eco8-2400-eco6-5500-eco9-5500-eco12-5800-eco5-2400rn-eco8-2400rm-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7448/eco5-2400-eco8-2400-eco6-5500-eco9-5500-eco12-5800-eco5-2400rn-eco8-2400rm-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "field_notes": {
+      "source": "Shared ECO series spec sheet (lists ECO5-2400, ECO8-2400, ECO6-5500, ECO9-5500, ECO12-5800, ECO5-2400RN); dated (11/2017). Fields not on the sheet are left out."
+    },
+    "antenna_id": "mobile-mark:eco6-5500-wht",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "vendor": "Mobile Mark",
+    "sku": "ECO9-5500-WHT",
+    "name": "9 dBi Omni 5.0-6.0 GHz, White",
+    "form": "Omni",
+    "indoor_outdoor": "Indoor/Outdoor",
+    "bands": [
+      "5"
+    ],
+    "frequency_range": "5.0-6.0 GHz",
+    "gain_dbi": {
+      "5": 9
+    },
+    "beamwidth": {
+      "horizontal": {
+        "5": "360°"
+      },
+      "vertical": {
+        "5": "12°"
+      }
+    },
+    "connector": "N Jack",
+    "radome": "Fiberglass",
+    "mount_type": "Pole or surface mount",
+    "wind_rating": "125+ mph (193 kph)",
+    "vswr": "2:1 max",
+    "operating_temp": "-40 to +85 °C",
+    "weight": "<0.75 lbs (< 0.340 kg)",
+    "ip_rating": "IPx5",
+    "dimensions": "14 in (35.6 cm) long, 0.63 in (1.6 cm) diameter, 0.9 in (2.3 cm) at the base",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark ECO series spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7448/eco5-2400-eco8-2400-eco6-5500-eco9-5500-eco12-5800-eco5-2400rn-eco8-2400rm-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark ECO series spec sheet",
+        "id": "eco5-2400-eco8-2400-eco6-5500-eco9-5500-eco12-5800-eco5-2400rn-eco8-2400rm-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7448/eco5-2400-eco8-2400-eco6-5500-eco9-5500-eco12-5800-eco5-2400rn-eco8-2400rm-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "field_notes": {
+      "source": "Shared ECO series spec sheet (lists ECO5-2400, ECO8-2400, ECO6-5500, ECO9-5500, ECO12-5800, ECO5-2400RN); dated (11/2017). Fields not on the sheet are left out."
+    },
+    "antenna_id": "mobile-mark:eco9-5500-wht",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "vendor": "Mobile Mark",
+    "sku": "MOD12-2400-WHT",
+    "name": "12 dBi Marine 2.4 GHz Omni, White",
+    "form": "Omni",
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2400-2485 MHz",
+    "gain_dbi": {
+      "2.4": 12
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {
+        "2.4": "7 degrees"
+      }
+    },
+    "connector": "N female",
+    "dimensions": "41” (104 cm)",
+    "weight": "2.5 lbs (1.1 kg)",
+    "ip_rating": "IPx5",
+    "radome": "Fiberglass",
+    "mount_type": "Mast mount kit included",
+    "vswr": "2:1 max over band",
+    "operating_temp": "-40 to +85 °C",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark OD/MOD 2.4 GHz spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7453/od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark OD/MOD 2.4 GHz spec sheet",
+        "id": "od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7453/od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "field_notes": {
+      "source": "Multi-model OD-MOD2 / MOD spec sheet (9/2018). Gain, frequency and length/weight are from this SKU's rows; other values are sheet-wide. The sheet lists the MOD Marine series only as -WHT (material row: \"MOD Marine Series White Fiberglass radome\"); its \"WHT or BLK\" colour options apply to the OD-MOD2 series, not MOD."
+    },
+    "antenna_id": "mobile-mark:mod12-2400-wht",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "wind_rating": "120+mph (200+kph)",
+    "indoor_outdoor": null
+  },
+  {
+    "antenna_id": "mobile-mark:mod3-2400-wht",
+    "vendor": "Mobile Mark",
+    "sku": "MOD3-2400-WHT",
+    "name": "3 dBi Marine 2.4 GHz Omni, White",
+    "form": "Omni",
+    "indoor_outdoor": null,
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2400-2485 MHz",
+    "gain_dbi": {
+      "2.4": 3
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {
+        "2.4": "55 degrees"
+      }
+    },
+    "connector": "N female",
+    "dimensions": "14” (36 cm)",
+    "weight": "1.5 lbs (0.7 kg)",
+    "ip_rating": "IPx5",
+    "radome": "Fiberglass",
+    "mount_type": "Mast mount kit included",
+    "vswr": "2:1 max over band",
+    "operating_temp": "-40 to +85 °C",
+    "wind_rating": "120+mph (200+kph)",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark MOD3-2400-WHT spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7453/od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark MOD3-2400-WHT spec sheet",
+        "id": "od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7453/od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "field_notes": {
+      "source": "Multi-model OD-MOD2 / MOD spec sheet (9/2018). Gain, frequency and length/weight are from this SKU's rows; other values are sheet-wide. The sheet lists the MOD Marine series only as -WHT (material row: \"MOD Marine Series White Fiberglass radome\"); its \"WHT or BLK\" colour options apply to the OD-MOD2 series, not MOD."
+    },
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "vendor": "Mobile Mark",
+    "sku": "MOD6-2400-WHT",
+    "name": "6 dBi Marine 2.4 GHz Omni, White",
+    "form": "Omni",
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2400-2485 MHz",
+    "gain_dbi": {
+      "2.4": 6
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {
+        "2.4": "25 degrees"
+      }
+    },
+    "connector": "N female",
+    "dimensions": "17” (43 cm)",
+    "weight": "1.5 lbs (0.7 kg)",
+    "ip_rating": "IPx5",
+    "radome": "Fiberglass",
+    "mount_type": "Mast mount kit included",
+    "vswr": "2:1 max over band",
+    "operating_temp": "-40 to +85 °C",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark OD/MOD 2.4 GHz spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7453/od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark OD/MOD 2.4 GHz spec sheet",
+        "id": "od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7453/od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "field_notes": {
+      "source": "Multi-model OD-MOD2 / MOD spec sheet (9/2018). Gain, frequency and length/weight are from this SKU's rows; other values are sheet-wide. The sheet lists the MOD Marine series only as -WHT (material row: \"MOD Marine Series White Fiberglass radome\"); its \"WHT or BLK\" colour options apply to the OD-MOD2 series, not MOD."
+    },
+    "antenna_id": "mobile-mark:mod6-2400-wht",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "wind_rating": "120+mph (200+kph)",
+    "indoor_outdoor": null
+  },
+  {
+    "vendor": "Mobile Mark",
+    "sku": "MOD9-2400-WHT",
+    "name": "9 dBi Marine 2.4 GHz Omni, White",
+    "form": "Omni",
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2400-2485 MHz",
+    "gain_dbi": {
+      "2.4": 9
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {
+        "2.4": "14 degrees"
+      }
+    },
+    "connector": "N female",
+    "dimensions": "29” (74 cm)",
+    "weight": "2.0 lbs (0.9 kg)",
+    "ip_rating": "IPx5",
+    "radome": "Fiberglass",
+    "mount_type": "Mast mount kit included",
+    "vswr": "2:1 max over band",
+    "operating_temp": "-40 to +85 °C",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark OD/MOD 2.4 GHz spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7453/od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark OD/MOD 2.4 GHz spec sheet",
+        "id": "od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7453/od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "field_notes": {
+      "source": "Multi-model OD-MOD2 / MOD spec sheet (9/2018). Gain, frequency and length/weight are from this SKU's rows; other values are sheet-wide. The sheet lists the MOD Marine series only as -WHT (material row: \"MOD Marine Series White Fiberglass radome\"); its \"WHT or BLK\" colour options apply to the OD-MOD2 series, not MOD."
+    },
+    "antenna_id": "mobile-mark:mod9-2400-wht",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "wind_rating": "120+mph (200+kph)",
+    "indoor_outdoor": null
+  },
+  {
+    "antenna_id": "mobile-mark:od12-2400-blk",
+    "vendor": "Mobile Mark",
+    "sku": "OD12-2400-BLK",
+    "name": "12 dBi 2.4 GHz Omni-Directional Antenna, Black",
+    "form": "Omni",
+    "indoor_outdoor": null,
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2400-2485 MHz",
+    "gain_dbi": {
+      "2.4": 12
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {
+        "2.4": "7 degrees"
+      }
+    },
+    "connector": "N Jack (Female)",
+    "dimensions": "41” (104 cm)",
+    "weight": "2.5 lbs (1.1 kg)",
+    "ip_rating": "IPx5",
+    "radome": "Fiberglass",
+    "mount_type": "Mast mount kit included",
+    "vswr": "2:1 max over range",
+    "operating_temp": "-40 to +85 °C",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark OD Series spec sheet",
+        "url": "https://www.mobilemark.com/download/2031/accessories/7236/od3-2400-od6-2400-od9-2400-od12-2400-odr9-2400-odr9-2400t120k-odr9-2400t180k-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark OD Series spec sheet",
+        "id": "od3-2400-od6-2400-od9-2400-od12-2400-odr9-2400-odr9-2400t120k-odr9-2400t180k-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2031/accessories/7236/od3-2400-od6-2400-od9-2400-od12-2400-odr9-2400-odr9-2400t120k-odr9-2400t180k-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "field_notes": {
+      "source": "Multi-model OD Series spec sheet (OD3, OD6, OD9, OD12 and reflector kits, 9/2018). Gain, frequency and length/weight are from this SKU's rows; connector, VSWR, wind, temperature, IP and mounting are sheet-wide."
+    },
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "wind_rating": "120+ mph (193+kph)"
+  },
+  {
+    "antenna_id": "mobile-mark:od3-2400-blk",
+    "vendor": "Mobile Mark",
+    "sku": "OD3-2400-BLK",
+    "name": "3 dBi 2.4 GHz Omni-Directional Antenna, Black",
+    "form": "Omni",
+    "indoor_outdoor": null,
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2400-2485 MHz",
+    "gain_dbi": {
+      "2.4": 3
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {
+        "2.4": "55 degrees"
+      }
+    },
+    "connector": "N Jack (Female)",
+    "dimensions": "14” (36 cm)",
+    "weight": "1.5 lbs (0.7 kg)",
+    "ip_rating": "IPx5",
+    "radome": "Fiberglass",
+    "mount_type": "Mast mount kit included",
+    "vswr": "2:1 max over range",
+    "operating_temp": "-40 to +85 °C",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark OD Series spec sheet",
+        "url": "https://www.mobilemark.com/download/2031/accessories/7236/od3-2400-od6-2400-od9-2400-od12-2400-odr9-2400-odr9-2400t120k-odr9-2400t180k-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark OD Series spec sheet",
+        "id": "od3-2400-od6-2400-od9-2400-od12-2400-odr9-2400-odr9-2400t120k-odr9-2400t180k-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2031/accessories/7236/od3-2400-od6-2400-od9-2400-od12-2400-odr9-2400-odr9-2400t120k-odr9-2400t180k-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "field_notes": {
+      "source": "Multi-model OD Series spec sheet (OD3, OD6, OD9, OD12 and reflector kits, 9/2018). Gain, frequency and length/weight are from this SKU's rows; connector, VSWR, wind, temperature, IP and mounting are sheet-wide."
+    },
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "wind_rating": "120+ mph (193+kph)"
+  },
+  {
+    "antenna_id": "mobile-mark:od3-2400mod2-blk",
+    "vendor": "Mobile Mark",
+    "sku": "OD3-2400MOD2-BLK",
+    "name": "3 dBi High-Vibration 2.4 GHz Omni, Black",
+    "form": "Omni",
+    "indoor_outdoor": null,
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2400-2485 MHz",
+    "gain_dbi": {
+      "2.4": 3
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {
+        "2.4": "55 degrees"
+      }
+    },
+    "connector": "N female",
+    "dimensions": "14” (36 cm)",
+    "weight": "1.5 lbs (0.7 kg)",
+    "ip_rating": "IPx5",
+    "radome": "Fiberglass",
+    "mount_type": "Mast mount kit included",
+    "vswr": "2:1 max over band",
+    "operating_temp": "-40 to +85 °C",
+    "wind_rating": "120+mph (200+kph)",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark OD3-2400MOD2-BLK spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7453/od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark OD3-2400MOD2-BLK spec sheet",
+        "id": "od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7453/od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "field_notes": {
+      "source": "Multi-model OD-MOD2 / MOD spec sheet (9/2018). Gain, frequency and length/weight are from this SKU's rows; other values are sheet-wide. Sheet says colour options WHT or BLK; only the listed part number is added here."
+    },
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "antenna_id": "mobile-mark:od5-2400-5500mod2-blk",
+    "vendor": "Mobile Mark",
+    "sku": "OD5-2400/5500MOD2-BLK",
+    "name": "Dual-Band High-Vibration Wi-Fi Omni, Black",
+    "form": "Omni",
+    "indoor_outdoor": null,
+    "bands": [
+      "2.4",
+      "5"
+    ],
+    "frequency_range": "2400-2485 & 5150-5925 MHz",
+    "gain_dbi": {
+      "2.4": 5,
+      "5": 5
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {
+        "2.4": "22 degrees",
+        "5": "30 degrees"
+      }
+    },
+    "connector": "N female",
+    "dimensions": "13” (33 cm)",
+    "weight": "2.5 lbs (1.1 kg)",
+    "ip_rating": "IPx5",
+    "radome": "Fiberglass",
+    "mount_type": "Mast mount kit included",
+    "vswr": "2:1 max over band",
+    "operating_temp": "-40 to +85 °C",
+    "wind_rating": "120+mph (200+kph)",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark OD5-2400/5500MOD2-BLK spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7453/od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark OD5-2400/5500MOD2-BLK spec sheet",
+        "id": "od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7453/od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "field_notes": {
+      "source": "Multi-model OD-MOD2 / MOD spec sheet (9/2018). Gain, frequency and length/weight are from this SKU's rows; other values are sheet-wide. Sheet says colour options WHT or BLK; only the listed part number is added here.",
+      "gain_dbi": "Sheet gives a single 5 dBi figure for the dual-band row, applied to both bands."
+    },
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "antenna_id": "mobile-mark:od6-2400-blk",
+    "vendor": "Mobile Mark",
+    "sku": "OD6-2400-BLK",
+    "name": "6 dBi 2.4 GHz Omni-Directional Antenna, Black",
+    "form": "Omni",
+    "indoor_outdoor": null,
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2400-2485 MHz",
+    "gain_dbi": {
+      "2.4": 6
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {
+        "2.4": "25 degrees"
+      }
+    },
+    "connector": "N Jack (Female)",
+    "dimensions": "17” (43 cm)",
+    "weight": "1.5 lbs (0.7 kg)",
+    "ip_rating": "IPx5",
+    "radome": "Fiberglass",
+    "mount_type": "Mast mount kit included",
+    "vswr": "2:1 max over range",
+    "operating_temp": "-40 to +85 °C",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark OD Series spec sheet",
+        "url": "https://www.mobilemark.com/download/2031/accessories/7236/od3-2400-od6-2400-od9-2400-od12-2400-odr9-2400-odr9-2400t120k-odr9-2400t180k-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark OD Series spec sheet",
+        "id": "od3-2400-od6-2400-od9-2400-od12-2400-odr9-2400-odr9-2400t120k-odr9-2400t180k-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2031/accessories/7236/od3-2400-od6-2400-od9-2400-od12-2400-odr9-2400-odr9-2400t120k-odr9-2400t180k-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "field_notes": {
+      "source": "Multi-model OD Series spec sheet (OD3, OD6, OD9, OD12 and reflector kits, 9/2018). Gain, frequency and length/weight are from this SKU's rows; connector, VSWR, wind, temperature, IP and mounting are sheet-wide."
+    },
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "wind_rating": "120+ mph (193+kph)"
+  },
+  {
+    "antenna_id": "mobile-mark:od6-2400mod2-blk",
+    "vendor": "Mobile Mark",
+    "sku": "OD6-2400MOD2-BLK",
+    "name": "6 dBi High-Vibration 2.4 GHz Omni, Black",
+    "form": "Omni",
+    "indoor_outdoor": null,
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2400-2485 MHz",
+    "gain_dbi": {
+      "2.4": 6
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {
+        "2.4": "25 degrees"
+      }
+    },
+    "connector": "N female",
+    "dimensions": "17” (43 cm)",
+    "weight": "1.5 lbs (0.7 kg)",
+    "ip_rating": "IPx5",
+    "radome": "Fiberglass",
+    "mount_type": "Mast mount kit included",
+    "vswr": "2:1 max over band",
+    "operating_temp": "-40 to +85 °C",
+    "wind_rating": "120+mph (200+kph)",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark OD6-2400MOD2-BLK spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7453/od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark OD6-2400MOD2-BLK spec sheet",
+        "id": "od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7453/od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "field_notes": {
+      "source": "Multi-model OD-MOD2 / MOD spec sheet (9/2018). Gain, frequency and length/weight are from this SKU's rows; other values are sheet-wide. Sheet says colour options WHT or BLK; only the listed part number is added here."
+    },
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "antenna_id": "mobile-mark:od9-2400-blk",
+    "vendor": "Mobile Mark",
+    "sku": "OD9-2400-BLK",
+    "name": "9 dBi 2.4 GHz Omni-Directional Antenna, Black",
+    "form": "Omni",
+    "indoor_outdoor": null,
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2400-2485 MHz",
+    "gain_dbi": {
+      "2.4": 9
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {
+        "2.4": "14 degrees"
+      }
+    },
+    "connector": "N Jack (Female)",
+    "dimensions": "29” (74 cm)",
+    "weight": "2.0 lbs (0.9 kg)",
+    "ip_rating": "IPx5",
+    "radome": "Fiberglass",
+    "mount_type": "Mast mount kit included",
+    "vswr": "2:1 max over range",
+    "operating_temp": "-40 to +85 °C",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark OD Series spec sheet",
+        "url": "https://www.mobilemark.com/download/2031/accessories/7236/od3-2400-od6-2400-od9-2400-od12-2400-odr9-2400-odr9-2400t120k-odr9-2400t180k-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark OD Series spec sheet",
+        "id": "od3-2400-od6-2400-od9-2400-od12-2400-odr9-2400-odr9-2400t120k-odr9-2400t180k-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2031/accessories/7236/od3-2400-od6-2400-od9-2400-od12-2400-odr9-2400-odr9-2400t120k-odr9-2400t180k-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "field_notes": {
+      "source": "Multi-model OD Series spec sheet (OD3, OD6, OD9, OD12 and reflector kits, 9/2018). Gain, frequency and length/weight are from this SKU's rows; connector, VSWR, wind, temperature, IP and mounting are sheet-wide."
+    },
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "wind_rating": "120+ mph (193+kph)"
+  },
+  {
+    "antenna_id": "mobile-mark:od9-2400mod2-blk",
+    "vendor": "Mobile Mark",
+    "sku": "OD9-2400MOD2-BLK",
+    "name": "9 dBi High-Vibration 2.4 GHz Omni, Black",
+    "form": "Omni",
+    "indoor_outdoor": null,
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2400-2485 MHz",
+    "gain_dbi": {
+      "2.4": 9
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {
+        "2.4": "14 degrees"
+      }
+    },
+    "connector": "N female",
+    "dimensions": "29” (74 cm)",
+    "weight": "2.0 lbs (0.9 kg)",
+    "ip_rating": "IPx5",
+    "radome": "Fiberglass",
+    "mount_type": "Mast mount kit included",
+    "vswr": "2:1 max over band",
+    "operating_temp": "-40 to +85 °C",
+    "wind_rating": "120+mph (200+kph)",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark OD9-2400MOD2-BLK spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7453/od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark OD9-2400MOD2-BLK spec sheet",
+        "id": "od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7453/od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "field_notes": {
+      "source": "Multi-model OD-MOD2 / MOD spec sheet (9/2018). Gain, frequency and length/weight are from this SKU's rows; other values are sheet-wide. Sheet says colour options WHT or BLK; only the listed part number is added here."
+    },
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "vendor": "Mobile Mark",
+    "sku": "PND8-2400/5500-2-GRY",
+    "name": "2× MIMO Dual-Band Wi-Fi Panel, Gray",
+    "form": "Patch",
+    "bands": [
+      "2.4",
+      "5"
+    ],
+    "frequency_range": "2.4-2.5 GHz & 4.9-6.0 GHz",
+    "gain_dbi": {
+      "2.4": 8,
+      "5": 8
+    },
+    "beamwidth": {
+      "horizontal": {
+        "2.4": "90°",
+        "5": "120°"
+      },
+      "vertical": {
+        "2.4": "60°",
+        "5": "30°"
+      }
+    },
+    "connector": "SMA Jack (female)",
+    "lead_count": 2,
+    "dimensions": "12.5”H x 3”W x1.25” D",
+    "radome": "UV resistant polystyrene, Gray",
+    "mount_type": "Mounts to up to 2 1/2” OD pipe, U-bolt kit included",
+    "vswr": "2:1 max over range",
+    "isolation": ">20 dB between elements",
+    "operating_temp": "-40 to +85° C",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark PND8-2400/5500-2-GRY spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7460/pnd8-2400-5500-dod5-2400-5500-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark PND8-2400/5500-2-GRY spec sheet",
+        "id": "pnd8-2400-5500-dod5-2400-5500-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7460/pnd8-2400-5500-dod5-2400-5500-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "field_notes": {
+      "source": "Shared PND8/DOD5 spec sheet (9/2018) covering PND8 2- and 3-input and DOD5 2- and 3-input; PND8 rows used. Gain, frequency and beamwidth are given for the PND8 series, not per input count."
+    },
+    "antenna_id": "mobile-mark:pnd8-2400-5500-2-gry",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "sma",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": 2,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "indoor_outdoor": null
+  },
+  {
+    "vendor": "Mobile Mark",
+    "sku": "PND8-2400/5500-3-GRY",
+    "name": "3× MIMO Dual-Band Wi-Fi Panel, Gray",
+    "form": "Patch",
+    "bands": [
+      "2.4",
+      "5"
+    ],
+    "frequency_range": "2.4-2.5 GHz & 4.9-6.0 GHz",
+    "gain_dbi": {
+      "2.4": 8,
+      "5": 8
+    },
+    "beamwidth": {
+      "horizontal": {
+        "2.4": "90°",
+        "5": "120°"
+      },
+      "vertical": {
+        "2.4": "60°",
+        "5": "30°"
+      }
+    },
+    "connector": "SMA Jack (female)",
+    "lead_count": 3,
+    "dimensions": "12.5”H x 3”W x1.25” D",
+    "radome": "UV resistant polystyrene, Gray",
+    "mount_type": "Mounts to up to 2 1/2” OD pipe, U-bolt kit included",
+    "vswr": "2:1 max over range",
+    "isolation": ">20 dB between elements",
+    "operating_temp": "-40 to +85° C",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark PND8-2400/5500-3-GRY spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7460/pnd8-2400-5500-dod5-2400-5500-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark PND8-2400/5500-3-GRY spec sheet",
+        "id": "pnd8-2400-5500-dod5-2400-5500-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7460/pnd8-2400-5500-dod5-2400-5500-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "field_notes": {
+      "source": "Shared PND8/DOD5 spec sheet (9/2018) covering PND8 2- and 3-input and DOD5 2- and 3-input; PND8 rows used. Gain, frequency and beamwidth are given for the PND8 series, not per input count."
+    },
+    "antenna_id": "mobile-mark:pnd8-2400-5500-3-gry",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "sma",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": 3,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "indoor_outdoor": null
+  },
+  {
+    "antenna_id": "mobile-mark:ps10-5500-120-gry",
+    "vendor": "Mobile Mark",
+    "sku": "PS10-5500-120-GRY",
+    "name": "PS Series 10 dBi 120° Sector, Grey",
+    "form": "Patch",
+    "indoor_outdoor": "Indoor/Outdoor",
+    "bands": [
+      "5"
+    ],
+    "frequency_range": "5.0-6.0 GHz",
+    "gain_dbi": {
+      "5": 10
+    },
+    "beamwidth": {
+      "horizontal": {
+        "5": "120°"
+      },
+      "vertical": {
+        "5": "11°"
+      }
+    },
+    "connector": "N Female",
+    "dimensions": "12.5” H x 3” W (32 cm x 7.6 cm)",
+    "weight": "1 lb (0.45 kg)",
+    "radome": "Light Grey Polystyrene",
+    "mount_type": "L-bracket with U-bolts, up to 2 1/2” (6.3 cm) O.D. pipe",
+    "vswr": "2:1 max",
+    "operating_temp": "-40 to +85 °C",
+    "wind_rating": "125+ mph (193 kph)",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark PS10/PS11/PS12/PS14-5500 spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7458/ps10-5500-ps11-5500-ps12-5500-ps14-5500-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark PS10/PS11/PS12/PS14-5500 spec sheet",
+        "id": "ps10-5500-ps11-5500-ps12-5500-ps14-5500-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7458/ps10-5500-ps11-5500-ps12-5500-ps14-5500-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "field_notes": {
+      "radome": "Spec table: \"Material: Light Grey Polystyrene\". Body text: \"The antenna housing is a very attractive light grey ASA plastic.\" Spec table value used.",
+      "source": "Shared four-model datasheet (PS10/PS11/PS12/PS14-5500, 9/2018); only this model's gain and beamwidth rows used."
+    },
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "antenna_id": "mobile-mark:ps11-5500-90-gry",
+    "vendor": "Mobile Mark",
+    "sku": "PS11-5500-90-GRY",
+    "name": "PS Series 11 dBi 90° Sector, Grey",
+    "form": "Patch",
+    "indoor_outdoor": "Indoor/Outdoor",
+    "bands": [
+      "5"
+    ],
+    "frequency_range": "5.0-6.0 GHz",
+    "gain_dbi": {
+      "5": 11
+    },
+    "beamwidth": {
+      "horizontal": {
+        "5": "90°"
+      },
+      "vertical": {
+        "5": "12°"
+      }
+    },
+    "connector": "N Female",
+    "dimensions": "12.5” H x 3” W (32 cm x 7.6 cm)",
+    "weight": "1 lb (0.45 kg)",
+    "radome": "Light Grey Polystyrene",
+    "mount_type": "L-bracket with U-bolts, up to 2 1/2” (6.3 cm) O.D. pipe",
+    "vswr": "2:1 max",
+    "operating_temp": "-40 to +85 °C",
+    "wind_rating": "125+ mph (193 kph)",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark PS10/PS11/PS12/PS14-5500 spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7458/ps10-5500-ps11-5500-ps12-5500-ps14-5500-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark PS10/PS11/PS12/PS14-5500 spec sheet",
+        "id": "ps10-5500-ps11-5500-ps12-5500-ps14-5500-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7458/ps10-5500-ps11-5500-ps12-5500-ps14-5500-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "field_notes": {
+      "radome": "Spec table: \"Material: Light Grey Polystyrene\". Body text: \"The antenna housing is a very attractive light grey ASA plastic.\" Spec table value used.",
+      "source": "Shared four-model datasheet (PS10/PS11/PS12/PS14-5500, 9/2018); only this model's gain and beamwidth rows used."
+    },
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "antenna_id": "mobile-mark:ps12-5500-60-gry",
+    "vendor": "Mobile Mark",
+    "sku": "PS12-5500-60-GRY",
+    "name": "PS Series 12 dBi 60° Sector, Grey",
+    "form": "Patch",
+    "indoor_outdoor": "Indoor/Outdoor",
+    "bands": [
+      "5"
+    ],
+    "frequency_range": "5.0-6.0 GHz",
+    "gain_dbi": {
+      "5": 12
+    },
+    "beamwidth": {
+      "horizontal": {
+        "5": "60°"
+      },
+      "vertical": {
+        "5": "12°"
+      }
+    },
+    "connector": "N Female",
+    "dimensions": "12.5” H x 3” W (32 cm x 7.6 cm)",
+    "weight": "1 lb (0.45 kg)",
+    "radome": "Light Grey Polystyrene",
+    "mount_type": "L-bracket with U-bolts, up to 2 1/2” (6.3 cm) O.D. pipe",
+    "vswr": "2:1 max",
+    "operating_temp": "-40 to +85 °C",
+    "wind_rating": "125+ mph (193 kph)",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark PS10/PS11/PS12/PS14-5500 spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7458/ps10-5500-ps11-5500-ps12-5500-ps14-5500-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark PS10/PS11/PS12/PS14-5500 spec sheet",
+        "id": "ps10-5500-ps11-5500-ps12-5500-ps14-5500-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7458/ps10-5500-ps11-5500-ps12-5500-ps14-5500-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "field_notes": {
+      "radome": "Spec table: \"Material: Light Grey Polystyrene\". Body text: \"The antenna housing is a very attractive light grey ASA plastic.\" Spec table value used.",
+      "source": "Shared four-model datasheet (PS10/PS11/PS12/PS14-5500, 9/2018); only this model's gain and beamwidth rows used."
+    },
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "antenna_id": "mobile-mark:ps14-5500-45-gry",
+    "vendor": "Mobile Mark",
+    "sku": "PS14-5500-45-GRY",
+    "name": "PS Series 14 dBi 45° Sector, Grey",
+    "form": "Patch",
+    "indoor_outdoor": "Indoor/Outdoor",
+    "bands": [
+      "5"
+    ],
+    "frequency_range": "5.0-6.0 GHz",
+    "gain_dbi": {
+      "5": 14
+    },
+    "beamwidth": {
+      "horizontal": {
+        "5": "45°"
+      },
+      "vertical": {
+        "5": "11°"
+      }
+    },
+    "connector": "N Female",
+    "dimensions": "12.5” H x 3” W (32 cm x 7.6 cm)",
+    "weight": "1 lb (0.45 kg)",
+    "radome": "Light Grey Polystyrene",
+    "mount_type": "L-bracket with U-bolts, up to 2 1/2” (6.3 cm) O.D. pipe",
+    "vswr": "2:1 max",
+    "operating_temp": "-40 to +85 °C",
+    "wind_rating": "125+ mph (193 kph)",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark PS10/PS11/PS12/PS14-5500 spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7458/ps10-5500-ps11-5500-ps12-5500-ps14-5500-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark PS10/PS11/PS12/PS14-5500 spec sheet",
+        "id": "ps10-5500-ps11-5500-ps12-5500-ps14-5500-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7458/ps10-5500-ps11-5500-ps12-5500-ps14-5500-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "field_notes": {
+      "radome": "Spec table: \"Material: Light Grey Polystyrene\". Body text: \"The antenna housing is a very attractive light grey ASA plastic.\" Spec table value used.",
+      "source": "Shared four-model datasheet (PS10/PS11/PS12/PS14-5500, 9/2018); only this model's gain and beamwidth rows used."
+    },
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "vendor": "Mobile Mark",
+    "sku": "SCR-2400/5500-WHT",
+    "name": "Dual-Band 9/12 dBi Corner Reflector (White)",
+    "form": "Patch",
+    "bands": [
+      "2.4",
+      "5"
+    ],
+    "frequency_range": "2.4-2.5 GHz & 4.9-6.0 GHz",
+    "beamwidth": {
+      "horizontal": {
+        "2.4": "35°",
+        "5": "25°"
+      },
+      "vertical": {
+        "2.4": "45°",
+        "5": "35°"
+      }
+    },
+    "connector": "N Jack (Female)",
+    "dimensions": "Aperture 3” x 5.5” (76 mm x 140 mm)",
+    "weight": "1 lb (0.5 kg)",
+    "radome": "ASA plastic radome",
+    "mount_type": "Pole mounting, hardware included",
+    "vswr": "2:1 max over band",
+    "operating_temp": "-40° to +85° C",
+    "wind_rating": "125+ mph (193 kph)",
+    "antenna_id": "mobile-mark:scr-2400-5500-wht",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark SCR series spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7469/scr9-2400-scr12-2400-scr10-5250-scr12-5725-scr-2400-5500-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark SCR series spec sheet",
+        "id": "scr9-2400-scr12-2400-scr10-5250-scr12-5725-scr-2400-5500-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7469/scr9-2400-scr12-2400-scr10-5250-scr12-5725-scr-2400-5500-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "gain_dbi": {
+      "2.4": 9,
+      "5": 12
+    },
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "vendor": "Mobile Mark",
+    "sku": "SCR10-5250-WHT",
+    "name": "10 dBi 5 GHz Corner Reflector (White)",
+    "form": "Patch",
+    "bands": [
+      "5"
+    ],
+    "frequency_range": "5.15-5.35 GHz",
+    "indoor_outdoor": null,
+    "gain_dbi": {
+      "5": 10
+    },
+    "beamwidth": {
+      "horizontal": {
+        "5": "30°"
+      },
+      "vertical": {
+        "5": "57°"
+      }
+    },
+    "connector": "N Jack (Female)",
+    "dimensions": "Aperture 3” x 5.5” (76 mm x 140 mm)",
+    "weight": "1 lb (0.5 kg)",
+    "radome": "ASA plastic radome",
+    "mount_type": "Pole mounting, hardware included",
+    "vswr": "2:1 max over band",
+    "operating_temp": "-40° to +85° C",
+    "wind_rating": "125+ mph (193 kph)",
+    "antenna_id": "mobile-mark:scr10-5250-wht",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark SCR series spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7469/scr9-2400-scr12-2400-scr10-5250-scr12-5725-scr-2400-5500-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark SCR series spec sheet",
+        "id": "scr9-2400-scr12-2400-scr10-5250-scr12-5725-scr-2400-5500-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7469/scr9-2400-scr12-2400-scr10-5250-scr12-5725-scr-2400-5500-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "vendor": "Mobile Mark",
+    "sku": "SCR12-2400-WHT",
+    "name": "Large Corner Reflector (White)",
+    "form": "Patch",
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2300-2600 MHz",
+    "indoor_outdoor": null,
+    "gain_dbi": {
+      "2.4": 12
+    },
+    "beamwidth": {
+      "horizontal": {
+        "2.4": "36°"
+      },
+      "vertical": {
+        "2.4": "50°"
+      }
+    },
+    "dimensions": "Aperture 7” x 10.5”(178 mm x 266 mm)",
+    "weight": "2.2 lbs (1 kg)",
+    "radome": "ASA plastic radome",
+    "mount_type": "Pole mounting, hardware included",
+    "vswr": "2:1 max over band",
+    "operating_temp": "-40° to +85° C",
+    "wind_rating": "125+ mph (193 kph)",
+    "antenna_id": "mobile-mark:scr12-2400-wht",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark SCR series spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7469/scr9-2400-scr12-2400-scr10-5250-scr12-5725-scr-2400-5500-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark SCR series spec sheet",
+        "id": "scr9-2400-scr12-2400-scr10-5250-scr12-5725-scr-2400-5500-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7469/scr9-2400-scr12-2400-scr10-5250-scr12-5725-scr-2400-5500-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "connector": "N Jack (Female)",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "vendor": "Mobile Mark",
+    "sku": "SCR12-5725-WHT",
+    "name": "12 dBi 5 GHz Corner Reflector (White)",
+    "form": "Patch",
+    "bands": [
+      "5"
+    ],
+    "frequency_range": "5.72-5.93 GHz",
+    "indoor_outdoor": null,
+    "gain_dbi": {
+      "5": 12
+    },
+    "beamwidth": {
+      "horizontal": {
+        "5": "26°"
+      },
+      "vertical": {
+        "5": "75°"
+      }
+    },
+    "connector": "N Jack (Female)",
+    "dimensions": "Aperture 3” x 5.5” (76 mm x 140 mm)",
+    "weight": "1 lb (0.5 kg)",
+    "radome": "ASA plastic radome",
+    "mount_type": "Pole mounting, hardware included",
+    "vswr": "2:1 max over band",
+    "operating_temp": "-40° to +85° C",
+    "wind_rating": "125+ mph (193 kph)",
+    "antenna_id": "mobile-mark:scr12-5725-wht",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark SCR series spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7469/scr9-2400-scr12-2400-scr10-5250-scr12-5725-scr-2400-5500-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark SCR series spec sheet",
+        "id": "scr9-2400-scr12-2400-scr10-5250-scr12-5725-scr-2400-5500-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7469/scr9-2400-scr12-2400-scr10-5250-scr12-5725-scr-2400-5500-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "vendor": "Mobile Mark",
+    "sku": "SCR9-2400-WHT",
+    "name": "Mini Corner Reflector (White)",
+    "form": "Patch",
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2300-2600 MHz",
+    "indoor_outdoor": null,
+    "gain_dbi": {
+      "2.4": 9
+    },
+    "beamwidth": {
+      "horizontal": {
+        "2.4": "60°"
+      },
+      "vertical": {
+        "2.4": "78°"
+      }
+    },
+    "connector": "N Jack (Female)",
+    "dimensions": "Aperture 3” x 5.5” (76 mm x 140 mm)",
+    "weight": "1 lb (0.5 kg)",
+    "radome": "ASA plastic radome",
+    "mount_type": "Pole mounting, hardware included",
+    "vswr": "2:1 max over band",
+    "operating_temp": "-40° to +85° C",
+    "wind_rating": "125+ mph (193 kph)",
+    "antenna_id": "mobile-mark:scr9-2400-wht",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark SCR series spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7469/scr9-2400-scr12-2400-scr10-5250-scr12-5725-scr-2400-5500-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark SCR series spec sheet",
+        "id": "scr9-2400-scr12-2400-scr10-5250-scr12-5725-scr-2400-5500-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7469/scr9-2400-scr12-2400-scr10-5250-scr12-5725-scr-2400-5500-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "vendor": "Mobile Mark",
+    "sku": "XW-24I-OH7G",
+    "name": "CLEAR-WAV™ Advantage 2.4GHz Hemispherical Omni, Indoor, Grey",
+    "form": "Omni",
+    "indoor_outdoor": "Indoor",
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2400-2485 MHz",
+    "gain_dbi": {
+      "2.4": 7
+    },
+    "beamwidth": {
+      "horizontal": {
+        "2.4": "75 degrees (-3dB), 145 degrees (-6 dB)"
+      },
+      "vertical": {
+        "2.4": "360 Degrees (+/- 1 dB)"
+      }
+    },
+    "connector": "N Female",
+    "polarization": "Right Hand Circular",
+    "vswr": "< 1.5:1",
+    "dimensions": "W: 4.00” (101.6mm), L: 4.00” (101.6mm), H: 2.45” (62.23mm)",
+    "weight": "5.5 oz",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark XW-24O-OH7G and XW-24O-OH7W spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark XW-24O-OH7G and XW-24O-OH7W spec sheet",
+        "id": "xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "field_notes": {
+      "source": "Shared sheet for XW-24O-OH7G/W (outdoor) and XW-24I-OH7G/W (indoor); one spec table with no per-model columns.",
+      "weight": "Sheet prints \"Weight 5.5 oz (124.7 Kg)\"; 124.7 Kg is an obvious misprint for 5.5 oz, so only 5.5 oz is stored (omitted, not converted). Dan to confirm with vendor.",
+      "beamwidth": "Sheet prints \"Azimuth Beam Width 75 degrees (-3dB), 145 degrees (-6 dB)\" and \"Elevation Beam Width 360 Degrees (+/- 1 dB)\"; entered as printed. Existing XW-24O-OH7G entry shows 360 deg horizontal."
+    },
+    "antenna_id": "mobile-mark:xw-24i-oh7g",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "mount_type": "HDW-AM-ID indoor wall mount, included"
+  },
+  {
+    "vendor": "Mobile Mark",
+    "sku": "XW-24I-OH7W",
+    "name": "CLEAR-WAV™ Advantage 2.4GHz Hemispherical Omni, Indoor, White",
+    "form": "Omni",
+    "indoor_outdoor": "Indoor",
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2400-2485 MHz",
+    "gain_dbi": {
+      "2.4": 7
+    },
+    "beamwidth": {
+      "horizontal": {
+        "2.4": "75 degrees (-3dB), 145 degrees (-6 dB)"
+      },
+      "vertical": {
+        "2.4": "360 Degrees (+/- 1 dB)"
+      }
+    },
+    "connector": "N Female",
+    "polarization": "Right Hand Circular",
+    "vswr": "< 1.5:1",
+    "dimensions": "W: 4.00” (101.6mm), L: 4.00” (101.6mm), H: 2.45” (62.23mm)",
+    "weight": "5.5 oz",
+    "datasheet_urls": [
+      {
+        "label": "Mobile Mark XW-24O-OH7G and XW-24O-OH7W spec sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mobile Mark XW-24O-OH7G and XW-24O-OH7W spec sheet",
+        "id": "xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet",
+        "url": "https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "field_notes": {
+      "source": "Shared sheet for XW-24O-OH7G/W (outdoor) and XW-24I-OH7G/W (indoor); one spec table with no per-model columns.",
+      "weight": "Sheet prints \"Weight 5.5 oz (124.7 Kg)\"; 124.7 Kg is an obvious misprint for 5.5 oz, so only 5.5 oz is stored (omitted, not converted). Dan to confirm with vendor.",
+      "sku": "Table prints \"XW 24I-OH7W\" (space). The ship list prints \"XW-24I-OH7W\"; the hyphenated form is used.",
+      "beamwidth": "Sheet prints \"Azimuth Beam Width 75 degrees (-3dB), 145 degrees (-6 dB)\" and \"Elevation Beam Width 360 Degrees (+/- 1 dB)\"; entered as printed. Existing XW-24O-OH7G entry shows 360 deg horizontal."
+    },
+    "antenna_id": "mobile-mark:xw-24i-oh7w",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "mount_type": "HDW-AM-ID indoor wall mount, included"
+  },
+  {
     "vendor": "PCTEL",
     "included_parts": [],
     "images": [],
@@ -69517,6 +71928,1528 @@
           "type": null,
           "removable": null
         }
+      }
+    ]
+  },
+  {
+    "antenna_id": "te-connectivity:ant-w63-spnf1",
+    "vendor": "TE Connectivity",
+    "sku": "ANT-W63-SPNF1",
+    "name": "Tri-band Dipole Dome",
+    "form": "Omni",
+    "bands": [
+      "2.4",
+      "5",
+      "6"
+    ],
+    "frequency_range": "2400-2500/5150-5875/5950-7125 MHz",
+    "gain_dbi": {
+      "2.4": 4.5,
+      "5": 7.2,
+      "6": 7.6
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {}
+    },
+    "connector": "N Jack",
+    "polarization": "Linear",
+    "dimensions": "80.0xØ54.0mm",
+    "mount_type": "Panel mount",
+    "vswr": "1.4 (2400-2500 MHz), 2.0 (5150-5875 MHz), 1.9 (5950-7125 MHz) Max",
+    "operating_temp": "-40˚C to +85˚C",
+    "ip_rating": "IP67",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": null,
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4",
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "field_notes": {
+      "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
+      "beamwidth": "Not listed in the catalog.",
+      "bands": "Band labels 2.4, 5 and 6 are derived from the listed frequency ranges.",
+      "efficiency": "Efficiency (89/85/87 %) is listed but has no field on this site."
+    },
+    "sources": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "id": "te-connectivity-antenna-catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "datasheet_urls": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ]
+  },
+  {
+    "antenna_id": "te-connectivity:oc24005-fnm",
+    "vendor": "TE Connectivity",
+    "sku": "OC24005-FNM",
+    "name": "2.4GHz Single-band Outdoor Dipole Baton",
+    "form": "Omni",
+    "indoor_outdoor": "Outdoor",
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2400-2500 MHz",
+    "gain_dbi": {
+      "2.4": 5.0
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {}
+    },
+    "connector": "N-Type male",
+    "polarization": "Linear",
+    "dimensions": "297xØ32mm",
+    "mount_type": "Pole/Mast",
+    "vswr": "1.7 (Max)",
+    "operating_temp": "-30˚C to +70˚C",
+    "ip_rating": "IP67",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "male",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "field_notes": {
+      "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
+      "beamwidth": "Not listed in the catalog.",
+      "termination": "Catalog block lists both N-Type female and N-Type male under one spec table (OC24005-FNF / OC24005-FNM)."
+    },
+    "sources": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "id": "te-connectivity-antenna-catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "datasheet_urls": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ]
+  },
+  {
+    "antenna_id": "te-connectivity:oc24006-fnf",
+    "vendor": "TE Connectivity",
+    "sku": "OC24006-FNF",
+    "name": "2.4GHz Single-band Outdoor Dipole Baton",
+    "form": "Omni",
+    "indoor_outdoor": "Outdoor",
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2400-2500 MHz",
+    "gain_dbi": {
+      "2.4": 6.0
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {}
+    },
+    "connector": "N-Type female",
+    "polarization": "Linear",
+    "dimensions": "328xØ44.5mm",
+    "mount_type": "Pole/Mast",
+    "vswr": "2.0 (Max)",
+    "operating_temp": "-30˚C to +70˚C",
+    "ip_rating": "IP67",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "field_notes": {
+      "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
+      "beamwidth": "Not listed in the catalog.",
+      "termination": "Catalog block lists both N-Type female and N-Type male under one spec table (OC24006-FNF / OC24006-FNM)."
+    },
+    "sources": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "id": "te-connectivity-antenna-catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "datasheet_urls": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ]
+  },
+  {
+    "antenna_id": "te-connectivity:oc24006-fnm",
+    "vendor": "TE Connectivity",
+    "sku": "OC24006-FNM",
+    "name": "2.4GHz Single-band Outdoor Dipole Baton",
+    "form": "Omni",
+    "indoor_outdoor": "Outdoor",
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2400-2500 MHz",
+    "gain_dbi": {
+      "2.4": 6.0
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {}
+    },
+    "connector": "N-Type male",
+    "polarization": "Linear",
+    "dimensions": "328xØ44.5mm",
+    "mount_type": "Pole/Mast",
+    "vswr": "2.0 (Max)",
+    "operating_temp": "-30˚C to +70˚C",
+    "ip_rating": "IP67",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "male",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "field_notes": {
+      "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
+      "beamwidth": "Not listed in the catalog.",
+      "termination": "Catalog block lists both N-Type female and N-Type male under one spec table (OC24006-FNF / OC24006-FNM)."
+    },
+    "sources": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "id": "te-connectivity-antenna-catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "datasheet_urls": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ]
+  },
+  {
+    "antenna_id": "te-connectivity:oc51505-fnf",
+    "vendor": "TE Connectivity",
+    "sku": "OC51505-FNF",
+    "name": "5GHz Single-band Outdoor Dipole Baton",
+    "form": "Omni",
+    "indoor_outdoor": "Outdoor",
+    "bands": [
+      "5"
+    ],
+    "frequency_range": "5150-5875 MHz",
+    "gain_dbi": {
+      "5": 5.0
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {}
+    },
+    "connector": "N-Type female",
+    "polarization": "Linear",
+    "dimensions": "200xØ25.4mm",
+    "mount_type": "Pole/Mast",
+    "vswr": "2.0 (Max)",
+    "operating_temp": "-30˚C to +70˚C",
+    "ip_rating": "IP67",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "field_notes": {
+      "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
+      "beamwidth": "Not listed in the catalog."
+    },
+    "sources": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "id": "te-connectivity-antenna-catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "datasheet_urls": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ]
+  },
+  {
+    "antenna_id": "te-connectivity:od24-7d5",
+    "vendor": "TE Connectivity",
+    "sku": "OD24-7D5",
+    "name": "2.4GHz Single-band Outdoor Dipole Baton",
+    "form": "Omni",
+    "indoor_outdoor": "Outdoor",
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2400-2500 MHz",
+    "gain_dbi": {
+      "2.4": 7.0
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {}
+    },
+    "connector": "N-Type female",
+    "polarization": "Linear",
+    "dimensions": "540xØ15mm",
+    "mount_type": "Pole/Mast",
+    "vswr": "1.5 (Max)",
+    "operating_temp": "-30˚C to +70˚C",
+    "ip_rating": "IP67",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "field_notes": {
+      "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
+      "beamwidth": "Not listed in the catalog."
+    },
+    "sources": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "id": "te-connectivity-antenna-catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "datasheet_urls": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ]
+  },
+  {
+    "antenna_id": "te-connectivity:od24m-5",
+    "vendor": "TE Connectivity",
+    "sku": "OD24M-5",
+    "name": "2.4GHz Single-band Outdoor Dipole Baton",
+    "form": "Omni",
+    "indoor_outdoor": "Outdoor",
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2400-2500 MHz",
+    "gain_dbi": {
+      "2.4": 5.0
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {}
+    },
+    "connector": "N-Type female",
+    "polarization": "Linear",
+    "dimensions": "355xØ15mm",
+    "mount_type": "Pole/Mast",
+    "vswr": "2.0 (Max)",
+    "operating_temp": "-30˚C to +70˚C",
+    "ip_rating": "IP67",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "field_notes": {
+      "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
+      "beamwidth": "Not listed in the catalog."
+    },
+    "sources": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "id": "te-connectivity-antenna-catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "datasheet_urls": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ]
+  },
+  {
+    "antenna_id": "te-connectivity:tra24-49003",
+    "vendor": "TE Connectivity",
+    "sku": "TRA24-49003",
+    "name": "Dual Band Monopole Dome, NMO Base (White)",
+    "form": "Omni",
+    "bands": [
+      "2.4",
+      "5"
+    ],
+    "frequency_range": "2400-2500/4900-5850 MHz",
+    "gain_dbi": {
+      "2.4": 0.7,
+      "5": 0.9
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {}
+    },
+    "connector": "Push pin",
+    "polarization": "Linear",
+    "dimensions": "58.4xØ36.6mm",
+    "mount_type": "NMO Base",
+    "vswr": "2.1 (2400-2500 MHz), 3.1 (4900-5850 MHz) Max",
+    "operating_temp": "-40˚C to +85˚C",
+    "ip_rating": "IP67",
+    "field_notes": {
+      "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
+      "beamwidth": "Not listed in the catalog.",
+      "connector": "Catalog row label is 'Termination'; 'Push pin' is the mount termination for an NMO base, not an RF connector family, so no rf_interfaces were written.",
+      "bands": "Band labels 2.4 and 5 are derived from the listed frequency ranges 2400-2500 and 4900-5850 MHz.",
+      "spec block": "One spec block is shared by the white and black variants; each has its own part number."
+    },
+    "sources": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "id": "te-connectivity-antenna-catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "datasheet_urls": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ]
+  },
+  {
+    "antenna_id": "te-connectivity:tra24-49003p",
+    "vendor": "TE Connectivity",
+    "sku": "TRA24-49003P",
+    "name": "Dual Band Monopole Dome, Panel Mount (White)",
+    "form": "Omni",
+    "bands": [
+      "2.4",
+      "5"
+    ],
+    "frequency_range": "2400-2500/4900-5850 MHz",
+    "gain_dbi": {
+      "2.4": 0.7,
+      "5": 0.9
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {}
+    },
+    "connector": "N Type female",
+    "polarization": "Linear",
+    "dimensions": "69.8xØ36.6mm",
+    "mount_type": "Panel w. Screw",
+    "vswr": "2.1 (2400-2500 MHz), 3.1 (4900-5850 MHz) Max",
+    "operating_temp": "-40˚C to +85˚C",
+    "ip_rating": "IP67",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "field_notes": {
+      "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
+      "beamwidth": "Not listed in the catalog.",
+      "bands": "Band labels 2.4 and 5 are derived from the listed frequency ranges 2400-2500 and 4900-5850 MHz.",
+      "spec block": "One spec block is shared by the white and black variants; each has its own part number."
+    },
+    "sources": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "id": "te-connectivity-antenna-catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "datasheet_urls": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ]
+  },
+  {
+    "antenna_id": "te-connectivity:tra24003",
+    "vendor": "TE Connectivity",
+    "sku": "TRA24003",
+    "name": "2.4GHz Low-Profile Omni Antenna (White)",
+    "form": "Omni",
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2400-2500 MHz",
+    "gain_dbi": {
+      "2.4": 3.0
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {}
+    },
+    "connector": "Push Pin",
+    "polarization": "Linear",
+    "dimensions": "83.6xØ36.6mm",
+    "mount_type": "NMO Base",
+    "vswr": "2.1 (Max)",
+    "operating_temp": "-40˚C to +85˚C",
+    "ip_rating": "IP67",
+    "field_notes": {
+      "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
+      "beamwidth": "Not listed in the catalog.",
+      "connector": "Catalog row label is 'Termination'; 'Push Pin' is the mount termination for an NMO base, not an RF connector family, so no rf_interfaces were written.",
+      "spec block": "One spec block is shared by the white and black variants; each has its own part number."
+    },
+    "sources": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "id": "te-connectivity-antenna-catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "datasheet_urls": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ]
+  },
+  {
+    "antenna_id": "te-connectivity:tra24003np",
+    "vendor": "TE Connectivity",
+    "sku": "TRA24003NP",
+    "name": "2.4GHz Low-Profile Omni Antenna, Panel Mount, No Ground Plane (White)",
+    "form": "Omni",
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2400-2500 MHz",
+    "gain_dbi": {
+      "2.4": 3.0
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {}
+    },
+    "connector": "N Type female",
+    "polarization": "Linear",
+    "dimensions": "58.4xØ36.6mm",
+    "mount_type": "Panel w. Screw",
+    "vswr": "2.1 (Max)",
+    "operating_temp": "-40˚C to +85˚C",
+    "ip_rating": "IP67",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "field_notes": {
+      "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
+      "beamwidth": "Not listed in the catalog.",
+      "mount_type": "Catalog also says 'No Ground plane required' for the NP model.",
+      "spec block": "One spec block is shared by the white and black variants; each has its own part number."
+    },
+    "sources": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "id": "te-connectivity-antenna-catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "datasheet_urls": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ]
+  },
+  {
+    "antenna_id": "te-connectivity:tra24003p",
+    "vendor": "TE Connectivity",
+    "sku": "TRA24003P",
+    "name": "2.4GHz Low-Profile Omni Antenna, Panel Mount (White)",
+    "form": "Omni",
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2400-2500 MHz",
+    "gain_dbi": {
+      "2.4": 3.0
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {}
+    },
+    "connector": "N Type female",
+    "polarization": "Linear",
+    "dimensions": "58.4xØ36.6mm",
+    "mount_type": "Panel w. Screw",
+    "vswr": "2.1 (Max)",
+    "operating_temp": "-40˚C to +85˚C",
+    "ip_rating": "IP67",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "field_notes": {
+      "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
+      "beamwidth": "Not listed in the catalog.",
+      "spec block": "One spec block is shared by the white and black variants; each has its own part number."
+    },
+    "sources": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "id": "te-connectivity-antenna-catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "datasheet_urls": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ]
+  },
+  {
+    "antenna_id": "te-connectivity:tra58003",
+    "vendor": "TE Connectivity",
+    "sku": "TRA58003",
+    "name": "5GHz Monopole Dome, NMO Base (White)",
+    "form": "Omni",
+    "bands": [
+      "5"
+    ],
+    "frequency_range": "4900-6000 MHz",
+    "gain_dbi": {
+      "5": 5.0
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {}
+    },
+    "connector": "Push Pin",
+    "polarization": "Linear",
+    "dimensions": "69.9xØ36.6mm",
+    "mount_type": "NMO Base",
+    "vswr": "1.25 (Max)",
+    "operating_temp": "-40˚C to +85˚C",
+    "ip_rating": "IP67",
+    "field_notes": {
+      "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
+      "beamwidth": "Not listed in the catalog.",
+      "connector": "Catalog row label is 'Termination'; 'Push Pin' is the mount termination for an NMO base, not an RF connector family, so no rf_interfaces were written."
+    },
+    "sources": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "id": "te-connectivity-antenna-catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "datasheet_urls": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ]
+  },
+  {
+    "antenna_id": "te-connectivity:tra58003p",
+    "vendor": "TE Connectivity",
+    "sku": "TRA58003P",
+    "name": "5GHz Monopole Dome, Panel Mount (White)",
+    "form": "Omni",
+    "bands": [
+      "5"
+    ],
+    "frequency_range": "4900-6000 MHz",
+    "gain_dbi": {
+      "5": 5.0
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {}
+    },
+    "connector": "N Type female",
+    "polarization": "Linear",
+    "dimensions": "96.9xØ36.6mm",
+    "mount_type": "Panel w. Screw",
+    "vswr": "1.25 (Max)",
+    "operating_temp": "-40˚C to +85˚C",
+    "ip_rating": "IP67",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "field_notes": {
+      "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
+      "beamwidth": "Not listed in the catalog."
+    },
+    "sources": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "id": "te-connectivity-antenna-catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "datasheet_urls": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ]
+  },
+  {
+    "antenna_id": "te-connectivity:trab24-49003",
+    "vendor": "TE Connectivity",
+    "sku": "TRAB24-49003",
+    "name": "Dual Band Monopole Dome, NMO Base (Black)",
+    "form": "Omni",
+    "bands": [
+      "2.4",
+      "5"
+    ],
+    "frequency_range": "2400-2500/4900-5850 MHz",
+    "gain_dbi": {
+      "2.4": 0.7,
+      "5": 0.9
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {}
+    },
+    "connector": "Push pin",
+    "polarization": "Linear",
+    "dimensions": "58.4xØ36.6mm",
+    "mount_type": "NMO Base",
+    "vswr": "2.1 (2400-2500 MHz), 3.1 (4900-5850 MHz) Max",
+    "operating_temp": "-40˚C to +85˚C",
+    "ip_rating": "IP67",
+    "field_notes": {
+      "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
+      "beamwidth": "Not listed in the catalog.",
+      "connector": "Catalog row label is 'Termination'; 'Push pin' is the mount termination for an NMO base, not an RF connector family, so no rf_interfaces were written.",
+      "bands": "Band labels 2.4 and 5 are derived from the listed frequency ranges 2400-2500 and 4900-5850 MHz.",
+      "spec block": "One spec block is shared by the white and black variants; each has its own part number."
+    },
+    "sources": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "id": "te-connectivity-antenna-catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "datasheet_urls": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ]
+  },
+  {
+    "antenna_id": "te-connectivity:trab24-49003p",
+    "vendor": "TE Connectivity",
+    "sku": "TRAB24-49003P",
+    "name": "Dual Band Monopole Dome, Panel Mount (Black)",
+    "form": "Omni",
+    "bands": [
+      "2.4",
+      "5"
+    ],
+    "frequency_range": "2400-2500/4900-5850 MHz",
+    "gain_dbi": {
+      "2.4": 0.7,
+      "5": 0.9
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {}
+    },
+    "connector": "N Type female",
+    "polarization": "Linear",
+    "dimensions": "69.8xØ36.6mm",
+    "mount_type": "Panel w. Screw",
+    "vswr": "2.1 (2400-2500 MHz), 3.1 (4900-5850 MHz) Max",
+    "operating_temp": "-40˚C to +85˚C",
+    "ip_rating": "IP67",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "field_notes": {
+      "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
+      "beamwidth": "Not listed in the catalog.",
+      "bands": "Band labels 2.4 and 5 are derived from the listed frequency ranges 2400-2500 and 4900-5850 MHz.",
+      "spec block": "One spec block is shared by the white and black variants; each has its own part number."
+    },
+    "sources": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "id": "te-connectivity-antenna-catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "datasheet_urls": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ]
+  },
+  {
+    "antenna_id": "te-connectivity:trab24003",
+    "vendor": "TE Connectivity",
+    "sku": "TRAB24003",
+    "name": "2.4GHz Low-Profile Omni Antenna (Black)",
+    "form": "Omni",
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2400-2500 MHz",
+    "gain_dbi": {
+      "2.4": 3.0
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {}
+    },
+    "connector": "Push Pin",
+    "polarization": "Linear",
+    "dimensions": "83.6xØ36.6mm",
+    "mount_type": "NMO Base",
+    "vswr": "2.1 (Max)",
+    "operating_temp": "-40˚C to +85˚C",
+    "ip_rating": "IP67",
+    "field_notes": {
+      "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
+      "beamwidth": "Not listed in the catalog.",
+      "connector": "Catalog row label is 'Termination'; 'Push Pin' is the mount termination for an NMO base, not an RF connector family, so no rf_interfaces were written.",
+      "spec block": "One spec block is shared by the white and black variants; each has its own part number."
+    },
+    "sources": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "id": "te-connectivity-antenna-catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "datasheet_urls": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ]
+  },
+  {
+    "antenna_id": "te-connectivity:trab24003np",
+    "vendor": "TE Connectivity",
+    "sku": "TRAB24003NP",
+    "name": "2.4GHz Low-Profile Omni Antenna, Panel Mount, No Ground Plane (Black)",
+    "form": "Omni",
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2400-2500 MHz",
+    "gain_dbi": {
+      "2.4": 3.0
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {}
+    },
+    "connector": "N Type female",
+    "polarization": "Linear",
+    "dimensions": "58.4xØ36.6mm",
+    "mount_type": "Panel w. Screw",
+    "vswr": "2.1 (Max)",
+    "operating_temp": "-40˚C to +85˚C",
+    "ip_rating": "IP67",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "field_notes": {
+      "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
+      "beamwidth": "Not listed in the catalog.",
+      "mount_type": "Catalog also says 'No Ground plane required' for the NP model.",
+      "spec block": "One spec block is shared by the white and black variants; each has its own part number."
+    },
+    "sources": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "id": "te-connectivity-antenna-catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "datasheet_urls": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ]
+  },
+  {
+    "antenna_id": "te-connectivity:trab24003p",
+    "vendor": "TE Connectivity",
+    "sku": "TRAB24003P",
+    "name": "2.4GHz Low-Profile Omni Antenna, Panel Mount (Black)",
+    "form": "Omni",
+    "bands": [
+      "2.4"
+    ],
+    "frequency_range": "2400-2500 MHz",
+    "gain_dbi": {
+      "2.4": 3.0
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {}
+    },
+    "connector": "N Type female",
+    "polarization": "Linear",
+    "dimensions": "58.4xØ36.6mm",
+    "mount_type": "Panel w. Screw",
+    "vswr": "2.1 (Max)",
+    "operating_temp": "-40˚C to +85˚C",
+    "ip_rating": "IP67",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "female",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "field_notes": {
+      "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
+      "beamwidth": "Not listed in the catalog.",
+      "spec block": "One spec block is shared by the white and black variants; each has its own part number."
+    },
+    "sources": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "id": "te-connectivity-antenna-catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "datasheet_urls": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ]
+  },
+  {
+    "antenna_id": "te-connectivity:trab58003",
+    "vendor": "TE Connectivity",
+    "sku": "TRAB58003",
+    "name": "5GHz Monopole Dome, NMO Base (Black)",
+    "form": "Omni",
+    "bands": [
+      "5"
+    ],
+    "frequency_range": "4900-6000 MHz",
+    "gain_dbi": {
+      "5": 5.0
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {}
+    },
+    "connector": "Push Pin",
+    "polarization": "Linear",
+    "dimensions": "69.9xØ36.6mm",
+    "mount_type": "NMO Base",
+    "vswr": "1.25 (Max)",
+    "operating_temp": "-40˚C to +85˚C",
+    "ip_rating": "IP67",
+    "field_notes": {
+      "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
+      "beamwidth": "Not listed in the catalog.",
+      "connector": "Catalog row label is 'Termination'; 'Push Pin' is the mount termination for an NMO base, not an RF connector family, so no rf_interfaces were written."
+    },
+    "sources": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "id": "te-connectivity-antenna-catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "datasheet_urls": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ]
+  },
+  {
+    "antenna_id": "te-connectivity:vlq24593bn4n-300f",
+    "vendor": "TE Connectivity",
+    "sku": "VLQ24593BN4N-300F",
+    "name": "Dual Band 4-port MiMO Monopole Dome",
+    "form": "Omni",
+    "bands": [
+      "2.4",
+      "5"
+    ],
+    "frequency_range": "2400-2500/4900-5850 MHz",
+    "gain_dbi": {
+      "2.4": 2.2,
+      "5": 2.5
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {}
+    },
+    "connector": "N-Type Male",
+    "polarization": "Linear",
+    "dimensions": "38.5xØ127mm",
+    "mount_type": "Panel w. Screw",
+    "vswr": "2.0 (Max)",
+    "operating_temp": "-35˚C to +75˚C",
+    "ip_rating": "IP67",
+    "cable_type": "RG-58",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "male",
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "field_notes": {
+      "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
+      "beamwidth": "Not listed in the catalog.",
+      "bands": "Band labels 2.4 and 5 are derived from the listed frequency ranges 2400-2500 and 4900-5850 MHz.",
+      "cable_length": "Catalog lists 'Cable Length* 5180mm 3000mm' for the shared block with no per-part mapping, so cable length is not stated here.",
+      "spec block": "One spec block is shared by VLQ24593BN4N-300F (N-Type male), VLQ24593BN4N-518B (black, RP-SMA) and VLQ24593WN4N-518BA (white, RP-SMA); each has its own part number."
+    },
+    "sources": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "id": "te-connectivity-antenna-catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "datasheet_urls": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ]
+  },
+  {
+    "antenna_id": "te-connectivity:vlq24593bn4n-518b",
+    "vendor": "TE Connectivity",
+    "sku": "VLQ24593BN4N-518B",
+    "name": "Dual Band 4-port MiMO Monopole Dome",
+    "form": "Omni",
+    "bands": [
+      "2.4",
+      "5"
+    ],
+    "frequency_range": "2400-2500/4900-5850 MHz",
+    "gain_dbi": {
+      "2.4": 2.2,
+      "5": 2.5
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {}
+    },
+    "connector": "RP-SMA plug",
+    "polarization": "Linear",
+    "dimensions": "38.5xØ127mm",
+    "mount_type": "Panel w. Screw",
+    "vswr": "2.0 (Max)",
+    "operating_temp": "-35˚C to +75˚C",
+    "ip_rating": "IP67",
+    "cable_type": "RG-58",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "rp-sma",
+        "connector_variant": null,
+        "gender": null,
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "field_notes": {
+      "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
+      "beamwidth": "Not listed in the catalog.",
+      "bands": "Band labels 2.4 and 5 are derived from the listed frequency ranges 2400-2500 and 4900-5850 MHz.",
+      "cable_length": "Catalog lists 'Cable Length* 5180mm 3000mm' for the shared block with no per-part mapping, so cable length is not stated here.",
+      "spec block": "One spec block is shared by VLQ24593BN4N-300F (N-Type male), VLQ24593BN4N-518B (black, RP-SMA) and VLQ24593WN4N-518BA (white, RP-SMA); each has its own part number."
+    },
+    "sources": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "id": "te-connectivity-antenna-catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "datasheet_urls": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ]
+  },
+  {
+    "antenna_id": "te-connectivity:vlq24593wn4n-518ba",
+    "vendor": "TE Connectivity",
+    "sku": "VLQ24593WN4N-518BA",
+    "name": "Dual Band 4-port MiMO Monopole Dome",
+    "form": "Omni",
+    "bands": [
+      "2.4",
+      "5"
+    ],
+    "frequency_range": "2400-2500/4900-5850 MHz",
+    "gain_dbi": {
+      "2.4": 2.2,
+      "5": 2.5
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {}
+    },
+    "connector": "RP-SMA plug",
+    "polarization": "Linear",
+    "dimensions": "38.5xØ127mm",
+    "mount_type": "Panel w. Screw",
+    "vswr": "2.0 (Max)",
+    "operating_temp": "-35˚C to +75˚C",
+    "ip_rating": "IP67",
+    "cable_type": "RG-58",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "rp-sma",
+        "connector_variant": null,
+        "gender": null,
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "field_notes": {
+      "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
+      "beamwidth": "Not listed in the catalog.",
+      "bands": "Band labels 2.4 and 5 are derived from the listed frequency ranges 2400-2500 and 4900-5850 MHz.",
+      "cable_length": "Catalog lists 'Cable Length* 5180mm 3000mm' for the shared block with no per-part mapping, so cable length is not stated here.",
+      "spec block": "One spec block is shared by VLQ24593BN4N-300F (N-Type male), VLQ24593BN4N-518B (black, RP-SMA) and VLQ24593WN4N-518BA (white, RP-SMA); each has its own part number."
+    },
+    "sources": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "id": "te-connectivity-antenna-catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "datasheet_urls": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ]
+  },
+  {
+    "antenna_id": "te-connectivity:vmd24493rsm-366",
+    "vendor": "TE Connectivity",
+    "sku": "VMD24493RSM-366",
+    "name": "Dual Band 2-port MIMO Monopole Dome",
+    "form": "Omni",
+    "bands": [
+      "2.4",
+      "5"
+    ],
+    "frequency_range": "2400-2500/4900-5850 MHz",
+    "gain_dbi": {
+      "2.4": 4.0,
+      "5": 4.0
+    },
+    "beamwidth": {
+      "horizontal": {},
+      "vertical": {}
+    },
+    "connector": "RP-SMA plug",
+    "polarization": "Linear",
+    "dimensions": "31.7xØ127mm",
+    "mount_type": "Panel w. Screw",
+    "vswr": "2.0 (Max)",
+    "operating_temp": "-35˚C to +75˚C",
+    "ip_rating": "IP67",
+    "cable_length": "3660mm",
+    "cable_type": "RG-58",
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "rp-sma",
+        "connector_variant": null,
+        "gender": null,
+        "orientation": null,
+        "connector_count": null,
+        "physical_lead_count": null,
+        "rf_path_count": null,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 3660,
+          "type": "RG-58",
+          "removable": null
+        }
+      }
+    ],
+    "field_notes": {
+      "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
+      "beamwidth": "Not listed in the catalog.",
+      "bands": "Band labels 2.4 and 5 are derived from the listed frequency ranges 2400-2500 and 4900-5850 MHz."
+    },
+    "sources": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "id": "te-connectivity-antenna-catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
+        "last_checked": "2026-12-11"
+      }
+    ],
+    "datasheet_urls": [
+      {
+        "label": "TE Connectivity Antenna Catalog",
+        "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
       }
     ]
   }
