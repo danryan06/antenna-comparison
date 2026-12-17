@@ -89,6 +89,14 @@ Every image is downloaded by visitors and kept in git history forever, so add im
 - Under 1 MB each. `validate-data.js` fails CI above that.
 - Don't re-save existing images to shrink them. A rewritten file adds a second copy to the repository history and saves only a few percent.
 
+## Public notes
+
+- `notes` (optional string) is a short public note from the vendor that a reader should see before buying or installing, for example "RP-SMA connectors must be weatherized before outdoor use (Extreme)." Quote or closely paraphrase the vendor and name the vendor in parentheses.
+- It shows as a Notes row on the antenna page and in the comparison view. Omit the field when there is no note; the row then doesn't appear.
+- One line of plain text, under 300 characters, no HTML. `validate-data.js` rejects an empty string.
+- Maintainer-curated, like `applications`: the edit form does not show it and edits keep the existing value.
+- Conflicts between sources and other maintainer remarks still go in `field_notes`, which is never shown.
+
 ## Internal only
 
 Put vendor-listed compatible APs under `internal_notes.compatible_aps`. Never render `field_notes` or `internal_notes` in the UI. These maintainer-only keys stay in `antenna_data.json` and are excluded from the generated public Pages catalog (`antenna_catalog.json`).

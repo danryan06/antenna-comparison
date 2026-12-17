@@ -27,12 +27,12 @@
     'weight', 'ip_rating', 'radome', 'mount_type', 'included_parts',
     'wind_rating', 'vswr', 'isolation', 'operating_temp', 'image_url',
     'images', 'pattern_images', 'dimension_image_url', 'dimension_image_kind',
-    'datasheet_urls', 'sources', 'rf_interfaces', 'compatibility_claims'
+    'datasheet_urls', 'sources', 'rf_interfaces', 'compatibility_claims', 'notes'
   ];
   // Structured compatibility fields are public in the catalog but not editable via
   // the GitHub issue form. Preserve them on edit merges so submissions cannot wipe them.
   // applications (e.g. "Warehouse") is a maintainer-curated tag, also kept on edit.
-  const PRESERVE_FROM_BASE = ['antenna_id', 'applications', 'rf_interfaces', 'compatibility_claims'];
+  const PRESERVE_FROM_BASE = ['antenna_id', 'applications', 'rf_interfaces', 'compatibility_claims', 'notes'];
 
   function trim(value) {
     return String(value == null ? '' : value).trim();
