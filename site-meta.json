@@ -615,6 +615,11 @@
  "changes": [
   {
    "date": "2026-12-16",
+   "pr": 77,
+   "title": "Bump eslint from 10.15.0 to 10.16.0 in the dev-dependencies group"
+  },
+  {
+   "date": "2026-12-16",
    "pr": 80,
    "title": "Public notes field; Extreme AIO RP-SMA antennas with weatherizing note"
   },
@@ -757,11 +762,6 @@
    "date": "2026-11-22",
    "pr": 46,
    "title": "Add Mobile Mark enterprise Wi-Fi antennas (85 SKUs)"
-  },
-  {
-   "date": "2026-11-22",
-   "pr": 44,
-   "title": "Add Meraki OEM external Wi-Fi antennas (24 SKUs)"
   }
  ]
 }
