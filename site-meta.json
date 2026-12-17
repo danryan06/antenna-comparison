@@ -367,8 +367,8 @@
   "extreme-ws-ao-dq04360n": "2026-11-23",
   "extreme-ah-acc-ant-ax-kt": "2026-11-23",
   "extreme-ai-ds0305360-rpsma": "2026-11-23",
-  "extreme-ai0-dd75060-rpsma": "2026-11-23",
-  "extreme-ai0-dd05120-rpsma": "2026-11-23",
+  "extreme-aio-dd75060-rpsma": "2026-12-17",
+  "extreme-aio-dd05120-rpsma": "2026-12-17",
   "extreme-aio-dd15020-rpsma": "2026-12-16",
   "extreme-aio-dq15021-rpsma": "2026-12-16",
   "extreme-aio-hq17020": "2026-12-16",
@@ -684,6 +684,11 @@
  "changes": [
   {
    "date": "2026-12-17",
+   "pr": 82,
+   "title": "Rename Extreme AI0 antennas to AIO"
+  },
+  {
+   "date": "2026-12-17",
    "pr": 81,
    "title": "vendor-watch 2026-12-16: 12 Extreme Wi-Fi 7 antennas"
   },
@@ -826,11 +831,6 @@
    "date": "2026-11-22",
    "pr": 47,
    "title": "Add TE Connectivity (Laird External) enterprise Wi-Fi antennas"
-  },
-  {
-   "date": "2026-11-22",
-   "pr": 50,
-   "title": "Backfill PCTEL radiation patterns from alternate pattern PDFs"
   }
  ]
 }
