@@ -1,7 +1,7 @@
 {
   "schema_name": "antennacomparison.ap-antenna-index",
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-17T01:25:50.918Z",
+  "generated_at": "2026-12-17T11:46:50.452Z",
   "ap_export": {
     "schema_name": "apcomparison.external-antenna-profiles",
     "schema_version": "1.0.0",
@@ -21,14 +21,14 @@
       "note": "Snapshot of the APComparison v1 export from ap-comparison main. Refresh by copying exports/antenna-compatibility/v1/ap-profiles.json and updating this file."
     }
   },
-  "antenna_count": 667,
+  "antenna_count": 679,
   "status_counts": {
     "direct_fit": 314,
     "requires_cable": 0,
     "requires_adapter": 0,
     "vendor_listed_unverified": 0,
-    "review_required": 4686,
-    "incompatible": 27016
+    "review_required": 4800,
+    "incompatible": 27478
   },
   "disclaimer": "Compatibility results are best-effort informational guidance, not a manufacturer approval, warranty, installation instruction, regulatory determination, or guarantee of performance. Verify all part numbers, accessories, restrictions, and regional requirements with the manufacturers before purchase or installation.",
   "by_ap": {
@@ -41,15 +41,15 @@
       },
       "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1570-datasheet-en.pdf",
       "result_count": 30,
-      "excluded_count": 637,
+      "excluded_count": 649,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 328,
+        "CONNECTOR_FAMILY_MISMATCH": 335,
         "CONNECTOR_EXACT": 110,
-        "BAND_MISSING": 127,
+        "BAND_MISSING": 128,
         "CONNECTOR_GENDER_MISMATCH": 159,
         "PATHS_EXTRA": 25,
-        "CONNECTOR_GENDER_UNKNOWN": 24,
-        "PATHS_INSUFFICIENT": 29
+        "CONNECTOR_GENDER_UNKNOWN": 29,
+        "PATHS_INSUFFICIENT": 33
       },
       "results": [
         {
@@ -509,14 +509,14 @@
       },
       "datasheet_url": "https://www.alliedtelesis.com/sites/default/files/file/2023-09/ati-tq6702e-gen2-ds.pdf",
       "result_count": 67,
-      "excluded_count": 600,
+      "excluded_count": 612,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 600,
-        "CONNECTOR_FAMILY_MISMATCH": 328,
-        "CONNECTOR_GENDER_UNKNOWN": 258,
-        "PATHS_INSUFFICIENT": 141,
+        "AP_PROFILE_INCOMPLETE": 612,
+        "CONNECTOR_FAMILY_MISMATCH": 335,
+        "CONNECTOR_GENDER_UNKNOWN": 263,
+        "PATHS_INSUFFICIENT": 145,
         "PATHS_EXTRA": 15,
-        "BAND_MISSING": 175
+        "BAND_MISSING": 176
       },
       "results": [
         {
@@ -1534,15 +1534,15 @@
         ]
       },
       "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-C-460E-Datasheet.pdf",
-      "result_count": 43,
-      "excluded_count": 624,
+      "result_count": 47,
+      "excluded_count": 632,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 624,
-        "CONNECTOR_GENDER_UNKNOWN": 141,
+        "AP_PROFILE_INCOMPLETE": 632,
+        "CONNECTOR_GENDER_UNKNOWN": 144,
         "BAND_MISSING": 106,
-        "CONNECTOR_FAMILY_MISMATCH": 467,
+        "CONNECTOR_FAMILY_MISMATCH": 472,
         "PATHS_EXTRA": 33,
-        "PATHS_INSUFFICIENT": 22
+        "PATHS_INSUFFICIENT": 25
       },
       "results": [
         {
@@ -1865,6 +1865,82 @@
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-th06120",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-th08055",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-th14035",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-ts06360",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 6,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         },
@@ -2272,13 +2348,13 @@
         ]
       },
       "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-O-405E-Datasheet.pdf",
-      "result_count": 93,
-      "excluded_count": 574,
+      "result_count": 97,
+      "excluded_count": 582,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 574,
-        "CONNECTOR_FAMILY_MISMATCH": 328,
-        "CONNECTOR_GENDER_UNKNOWN": 230,
-        "BAND_MISSING": 309,
+        "AP_PROFILE_INCOMPLETE": 582,
+        "CONNECTOR_FAMILY_MISMATCH": 335,
+        "CONNECTOR_GENDER_UNKNOWN": 231,
+        "BAND_MISSING": 310,
         "PATHS_EXTRA": 49
       },
       "results": [
@@ -2474,6 +2550,82 @@
         },
         {
           "antenna_id": "cisco:cw-ant-t-d3-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq06120-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq08055-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq14035-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-ts06360-n",
           "status": "review_required",
           "confidence": "low",
           "units_required": 4,
@@ -3803,15 +3955,15 @@
         ]
       },
       "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-O-435E-Datasheet.pdf",
-      "result_count": 81,
-      "excluded_count": 586,
+      "result_count": 82,
+      "excluded_count": 597,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 586,
-        "CONNECTOR_FAMILY_MISMATCH": 328,
-        "CONNECTOR_GENDER_UNKNOWN": 242,
-        "BAND_MISSING": 324,
+        "AP_PROFILE_INCOMPLETE": 597,
+        "CONNECTOR_FAMILY_MISMATCH": 335,
+        "CONNECTOR_GENDER_UNKNOWN": 246,
+        "BAND_MISSING": 325,
         "PATHS_EXTRA": 25,
-        "PATHS_INSUFFICIENT": 21
+        "PATHS_INSUFFICIENT": 24
       },
       "results": [
         {
@@ -4044,6 +4196,25 @@
         },
         {
           "antenna_id": "cisco:cw-ant-t-d3-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 6,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-ts06360-n",
           "status": "review_required",
           "confidence": "low",
           "units_required": 6,
@@ -5105,13 +5276,13 @@
         "missing": []
       },
       "datasheet_url": "https://www.arubanetworks.com/assets/ds/DS_AP500Series.pdf",
-      "result_count": 61,
-      "excluded_count": 606,
+      "result_count": 62,
+      "excluded_count": 617,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 467,
+        "CONNECTOR_FAMILY_MISMATCH": 472,
         "CONNECTOR_EXACT": 94,
-        "PATHS_EXTRA": 138,
-        "CONNECTOR_GENDER_UNKNOWN": 27,
+        "PATHS_EXTRA": 144,
+        "CONNECTOR_GENDER_UNKNOWN": 33,
         "BAND_MISSING": 1
       },
       "results": [
@@ -5666,6 +5837,24 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:ai-ts06360",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "extreme:ai0-dd05120-rpsma",
           "status": "review_required",
           "confidence": "low",
@@ -6167,13 +6356,13 @@
         "missing": []
       },
       "datasheet_url": "https://www.arubanetworks.com/assets/ds/DS_AP510Series.pdf",
-      "result_count": 121,
-      "excluded_count": 546,
+      "result_count": 124,
+      "excluded_count": 555,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 467,
+        "CONNECTOR_FAMILY_MISMATCH": 472,
         "CONNECTOR_EXACT": 48,
-        "PATHS_EXTRA": 65,
-        "CONNECTOR_GENDER_UNKNOWN": 15,
+        "PATHS_EXTRA": 69,
+        "CONNECTOR_GENDER_UNKNOWN": 19,
         "PATHS_INSUFFICIENT": 9,
         "BAND_MISSING": 5
       },
@@ -7619,6 +7808,60 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:ai-tq06120",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq08055",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-ts06360",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "extreme:ai0-dd05120-rpsma",
           "status": "review_required",
           "confidence": "low",
@@ -8344,14 +8587,14 @@
         "missing": []
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00096371enw",
-      "result_count": 47,
-      "excluded_count": 620,
+      "result_count": 50,
+      "excluded_count": 629,
       "exclusion_reason_counts": {
         "CONNECTOR_EXACT": 102,
-        "PATHS_INSUFFICIENT": 115,
-        "CONNECTOR_FAMILY_MISMATCH": 467,
+        "PATHS_INSUFFICIENT": 119,
+        "CONNECTOR_FAMILY_MISMATCH": 472,
         "PATHS_EXTRA": 33,
-        "CONNECTOR_GENDER_UNKNOWN": 35,
+        "CONNECTOR_GENDER_UNKNOWN": 39,
         "BAND_MISSING": 5
       },
       "results": [
@@ -8904,6 +9147,60 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:ai-th06120",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-th08055",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-th14035",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "mobile-mark:a10245b",
           "status": "review_required",
           "confidence": "low",
@@ -9136,15 +9433,15 @@
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00096370enw",
       "result_count": 42,
-      "excluded_count": 625,
+      "excluded_count": 637,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 328,
+        "CONNECTOR_FAMILY_MISMATCH": 335,
         "CONNECTOR_EXACT": 99,
-        "PATHS_INSUFFICIENT": 80,
+        "PATHS_INSUFFICIENT": 84,
         "CONNECTOR_GENDER_MISMATCH": 159,
         "PATHS_EXTRA": 25,
-        "CONNECTOR_GENDER_UNKNOWN": 23,
-        "BAND_MISSING": 33
+        "CONNECTOR_GENDER_UNKNOWN": 28,
+        "BAND_MISSING": 34
       },
       "results": [
         {
@@ -9828,15 +10125,15 @@
         "missing": []
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00121675enw",
-      "result_count": 101,
-      "excluded_count": 566,
+      "result_count": 105,
+      "excluded_count": 574,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 328,
+        "CONNECTOR_FAMILY_MISMATCH": 335,
         "CONNECTOR_GENDER_MISMATCH": 159,
         "CONNECTOR_EXACT": 51,
         "PATHS_EXTRA": 46,
-        "CONNECTOR_GENDER_UNKNOWN": 12,
-        "BAND_MISSING": 33
+        "CONNECTOR_GENDER_UNKNOWN": 13,
+        "BAND_MISSING": 34
       },
       "results": [
         {
@@ -10763,6 +11060,78 @@
           ],
           "reason_codes": [
             "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq06120-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq08055-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq14035-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-ts06360-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -11630,15 +11999,15 @@
         "missing": []
       },
       "datasheet_url": "https://www.arubanetworks.com/assets/ds/DS_AP730Series.pdf",
-      "result_count": 40,
-      "excluded_count": 627,
+      "result_count": 42,
+      "excluded_count": 637,
       "exclusion_reason_counts": {
         "CONNECTOR_EXACT": 111,
         "BAND_MISSING": 86,
-        "CONNECTOR_FAMILY_MISMATCH": 467,
-        "PATHS_EXTRA": 65,
-        "CONNECTOR_GENDER_UNKNOWN": 33,
-        "PATHS_INSUFFICIENT": 13
+        "CONNECTOR_FAMILY_MISMATCH": 472,
+        "PATHS_EXTRA": 69,
+        "CONNECTOR_GENDER_UNKNOWN": 38,
+        "PATHS_INSUFFICIENT": 14
       },
       "results": [
         {
@@ -11957,6 +12326,42 @@
           ],
           "reason_codes": [
             "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq06120",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq08055",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -12287,14 +12692,14 @@
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00140933enw.pdf",
       "result_count": 30,
-      "excluded_count": 637,
+      "excluded_count": 649,
       "exclusion_reason_counts": {
         "CONNECTOR_EXACT": 121,
         "BAND_MISSING": 112,
-        "CONNECTOR_FAMILY_MISMATCH": 467,
-        "PATHS_INSUFFICIENT": 47,
+        "CONNECTOR_FAMILY_MISMATCH": 472,
+        "PATHS_INSUFFICIENT": 54,
         "PATHS_EXTRA": 15,
-        "CONNECTOR_GENDER_UNKNOWN": 35
+        "CONNECTOR_GENDER_UNKNOWN": 42
       },
       "results": [
         {
@@ -12743,16 +13148,16 @@
         ]
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00147705enw",
-      "result_count": 40,
-      "excluded_count": 627,
+      "result_count": 42,
+      "excluded_count": 637,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 627,
+        "AP_PROFILE_INCOMPLETE": 637,
         "CONNECTOR_EXACT": 111,
         "BAND_MISSING": 86,
-        "CONNECTOR_FAMILY_MISMATCH": 467,
-        "PATHS_EXTRA": 65,
-        "CONNECTOR_GENDER_UNKNOWN": 33,
-        "PATHS_INSUFFICIENT": 13
+        "CONNECTOR_FAMILY_MISMATCH": 472,
+        "PATHS_EXTRA": 69,
+        "CONNECTOR_GENDER_UNKNOWN": 38,
+        "PATHS_INSUFFICIENT": 14
       },
       "results": [
         {
@@ -12951,6 +13356,44 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq06120",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq08055",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         },
@@ -13443,16 +13886,16 @@
       },
       "datasheet_url": "https://brandcentral.cambiumnetworks.com/m/1605ffefa3814519/original/XE3-4TN-Wi-Fi-6-Outdoor-Access-Point-Data-Sheet.pdf",
       "result_count": 30,
-      "excluded_count": 637,
+      "excluded_count": 649,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 637,
-        "CONNECTOR_FAMILY_MISMATCH": 328,
+        "AP_PROFILE_INCOMPLETE": 649,
+        "CONNECTOR_FAMILY_MISMATCH": 335,
         "CONNECTOR_EXACT": 110,
-        "BAND_MISSING": 139,
+        "BAND_MISSING": 140,
         "CONNECTOR_GENDER_MISMATCH": 159,
         "PATHS_EXTRA": 25,
-        "CONNECTOR_GENDER_UNKNOWN": 24,
-        "PATHS_INSUFFICIENT": 29
+        "CONNECTOR_GENDER_UNKNOWN": 29,
+        "PATHS_INSUFFICIENT": 33
       },
       "results": [
         {
@@ -13939,16 +14382,16 @@
         "missing": []
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9163-series-access-points/catalyst-9163e-ds.html",
-      "result_count": 38,
-      "excluded_count": 629,
+      "result_count": 41,
+      "excluded_count": 638,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 328,
+        "CONNECTOR_FAMILY_MISMATCH": 335,
         "CONNECTOR_EXACT": 102,
-        "BAND_MISSING": 115,
+        "BAND_MISSING": 116,
         "CONNECTOR_GENDER_MISMATCH": 159,
         "PATHS_EXTRA": 46,
-        "CONNECTOR_GENDER_UNKNOWN": 24,
-        "PATHS_INSUFFICIENT": 12
+        "CONNECTOR_GENDER_UNKNOWN": 26,
+        "PATHS_INSUFFICIENT": 13
       },
       "results": [
         {
@@ -14230,6 +14673,60 @@
           ],
           "reason_codes": [
             "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq06120-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq08055-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq14035-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -14560,10 +15057,10 @@
       },
       "datasheet_url": "https://www.cisco.com/site/us/en/products/collateral/networking/wireless/access-points/wireless-9174-series-access-points-ds.html",
       "result_count": 40,
-      "excluded_count": 627,
+      "excluded_count": 639,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 627,
-        "CONNECTOR_FAMILY_MISMATCH": 608,
+        "AP_PROFILE_INCOMPLETE": 639,
+        "CONNECTOR_FAMILY_MISMATCH": 620,
         "PATHS_EXTRA": 14,
         "CONNECTOR_VARIANT_MISMATCH": 5
       },
@@ -15187,15 +15684,15 @@
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/networking/wireless/access-points/wireless-9177-series-access-points-ds.html",
       "result_count": 31,
-      "excluded_count": 636,
+      "excluded_count": 648,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 328,
+        "CONNECTOR_FAMILY_MISMATCH": 335,
         "CONNECTOR_EXACT": 113,
-        "BAND_MISSING": 127,
+        "BAND_MISSING": 128,
         "CONNECTOR_GENDER_MISMATCH": 159,
         "PATHS_EXTRA": 15,
-        "CONNECTOR_GENDER_UNKNOWN": 22,
-        "PATHS_INSUFFICIENT": 38
+        "CONNECTOR_GENDER_UNKNOWN": 27,
+        "PATHS_INSUFFICIENT": 42
       },
       "results": [
         {
@@ -15655,15 +16152,15 @@
         "missing": []
       },
       "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/CW9179F_Datasheet",
-      "result_count": 101,
-      "excluded_count": 566,
+      "result_count": 105,
+      "excluded_count": 574,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 328,
+        "CONNECTOR_FAMILY_MISMATCH": 335,
         "CONNECTOR_GENDER_MISMATCH": 159,
         "CONNECTOR_EXACT": 51,
         "PATHS_EXTRA": 46,
-        "CONNECTOR_GENDER_UNKNOWN": 12,
-        "BAND_MISSING": 33
+        "CONNECTOR_GENDER_UNKNOWN": 13,
+        "BAND_MISSING": 34
       },
       "results": [
         {
@@ -16590,6 +17087,78 @@
           ],
           "reason_codes": [
             "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq06120-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq08055-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq14035-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-ts06360-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -17461,10 +18030,10 @@
       },
       "datasheet_url": "https://documentation.meraki.com/MR/MR_Datasheets/MR46E_Datasheet",
       "result_count": 98,
-      "excluded_count": 569,
+      "excluded_count": 581,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 569,
-        "CONNECTOR_FAMILY_MISMATCH": 546,
+        "AP_PROFILE_INCOMPLETE": 581,
+        "CONNECTOR_FAMILY_MISMATCH": 558,
         "PATHS_EXTRA": 23,
         "CONNECTOR_GENDER_UNKNOWN": 7
       },
@@ -18988,15 +19557,15 @@
         "missing": []
       },
       "datasheet_url": "https://documentation.meraki.com/MR/MR_Datasheets/MR76_Datasheet",
-      "result_count": 101,
-      "excluded_count": 566,
+      "result_count": 105,
+      "excluded_count": 574,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 328,
+        "CONNECTOR_FAMILY_MISMATCH": 335,
         "CONNECTOR_GENDER_MISMATCH": 159,
         "CONNECTOR_EXACT": 51,
         "PATHS_EXTRA": 46,
-        "CONNECTOR_GENDER_UNKNOWN": 12,
-        "BAND_MISSING": 33
+        "CONNECTOR_GENDER_UNKNOWN": 13,
+        "BAND_MISSING": 34
       },
       "results": [
         {
@@ -19930,6 +20499,78 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:aio-tq06120-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq08055-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq14035-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-ts06360-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "extreme:ml-2452-hpa6-01",
           "status": "review_required",
           "confidence": "low",
@@ -20793,10 +21434,10 @@
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/datasheet-c78-741988.html",
       "result_count": 64,
-      "excluded_count": 603,
+      "excluded_count": 615,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 603,
-        "CONNECTOR_FAMILY_MISMATCH": 546,
+        "AP_PROFILE_INCOMPLETE": 615,
+        "CONNECTOR_FAMILY_MISMATCH": 558,
         "CONNECTOR_GENDER_UNKNOWN": 41,
         "PATHS_EXTRA": 43,
         "BAND_MISSING": 14
@@ -21942,10 +22583,10 @@
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9120ax-series-access-points/datasheet-c78-742115.html",
       "result_count": 64,
-      "excluded_count": 603,
+      "excluded_count": 615,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 603,
-        "CONNECTOR_FAMILY_MISMATCH": 546,
+        "AP_PROFILE_INCOMPLETE": 615,
+        "CONNECTOR_FAMILY_MISMATCH": 558,
         "CONNECTOR_GENDER_UNKNOWN": 41,
         "PATHS_EXTRA": 43,
         "BAND_MISSING": 14
@@ -23090,10 +23731,10 @@
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat-9130-ser-ap-ds-cte-en.html",
       "result_count": 40,
-      "excluded_count": 627,
+      "excluded_count": 639,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 627,
-        "CONNECTOR_FAMILY_MISMATCH": 608,
+        "AP_PROFILE_INCOMPLETE": 639,
+        "CONNECTOR_FAMILY_MISMATCH": 620,
         "PATHS_EXTRA": 14,
         "CONNECTOR_VARIANT_MISMATCH": 5
       },
@@ -23716,16 +24357,16 @@
         "missing": []
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9163-series-access-points/catalyst-9163e-ds.html",
-      "result_count": 38,
-      "excluded_count": 629,
+      "result_count": 41,
+      "excluded_count": 638,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 328,
+        "CONNECTOR_FAMILY_MISMATCH": 335,
         "CONNECTOR_EXACT": 102,
-        "BAND_MISSING": 115,
+        "BAND_MISSING": 116,
         "CONNECTOR_GENDER_MISMATCH": 159,
         "PATHS_EXTRA": 46,
-        "CONNECTOR_GENDER_UNKNOWN": 24,
-        "PATHS_INSUFFICIENT": 12
+        "CONNECTOR_GENDER_UNKNOWN": 26,
+        "PATHS_INSUFFICIENT": 13
       },
       "results": [
         {
@@ -24007,6 +24648,60 @@
           ],
           "reason_codes": [
             "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq06120-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq08055-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq14035-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -24337,10 +25032,10 @@
       },
       "datasheet_url": "https://www.cisco.com/site/us/en/products/collateral/networking/wireless/access-points/wireless-9174-series-access-points-ds.html",
       "result_count": 40,
-      "excluded_count": 627,
+      "excluded_count": 639,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 627,
-        "CONNECTOR_FAMILY_MISMATCH": 608,
+        "AP_PROFILE_INCOMPLETE": 639,
+        "CONNECTOR_FAMILY_MISMATCH": 620,
         "PATHS_EXTRA": 14,
         "CONNECTOR_VARIANT_MISMATCH": 5
       },
@@ -24964,15 +25659,15 @@
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/networking/wireless/access-points/wireless-9177-series-access-points-ds.html",
       "result_count": 31,
-      "excluded_count": 636,
+      "excluded_count": 648,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 328,
+        "CONNECTOR_FAMILY_MISMATCH": 335,
         "CONNECTOR_EXACT": 113,
-        "BAND_MISSING": 127,
+        "BAND_MISSING": 128,
         "CONNECTOR_GENDER_MISMATCH": 159,
         "PATHS_EXTRA": 15,
-        "CONNECTOR_GENDER_UNKNOWN": 22,
-        "PATHS_INSUFFICIENT": 38
+        "CONNECTOR_GENDER_UNKNOWN": 27,
+        "PATHS_INSUFFICIENT": 42
       },
       "results": [
         {
@@ -25432,15 +26127,15 @@
         "missing": []
       },
       "datasheet_url": "https://www.cisco.com/c/dam/en/us/products/collateral/wireless/access-points/wireless-9179-series-access-points/wireless-9179f-access-point-ds.pdf",
-      "result_count": 101,
-      "excluded_count": 566,
+      "result_count": 105,
+      "excluded_count": 574,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 328,
+        "CONNECTOR_FAMILY_MISMATCH": 335,
         "CONNECTOR_GENDER_MISMATCH": 159,
         "CONNECTOR_EXACT": 51,
         "PATHS_EXTRA": 46,
-        "CONNECTOR_GENDER_UNKNOWN": 12,
-        "BAND_MISSING": 33
+        "CONNECTOR_GENDER_UNKNOWN": 13,
+        "BAND_MISSING": 34
       },
       "results": [
         {
@@ -26374,6 +27069,78 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:aio-tq06120-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq08055-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq14035-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-ts06360-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "extreme:ml-2452-hpa6-01",
           "status": "review_required",
           "confidence": "low",
@@ -27238,11 +28005,11 @@
         ]
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-iw9167-series/cat-iw9167e-heavy-duty-ap-ds.html",
-      "result_count": 324,
-      "excluded_count": 343,
+      "result_count": 329,
+      "excluded_count": 350,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 343,
-        "CONNECTOR_FAMILY_MISMATCH": 328,
+        "AP_PROFILE_INCOMPLETE": 350,
+        "CONNECTOR_FAMILY_MISMATCH": 335,
         "PATHS_EXTRA": 15,
         "CONNECTOR_GENDER_UNKNOWN": 1
       },
@@ -28537,6 +29304,86 @@
         },
         {
           "antenna_id": "cisco:cw-ant-t-d3-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATH_GROUPS_UNKNOWN",
+            "PATHS_INSUFFICIENT",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-hq17020-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATH_GROUPS_UNKNOWN",
+            "PATHS_INSUFFICIENT",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq06120-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATH_GROUPS_UNKNOWN",
+            "PATHS_INSUFFICIENT",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq08055-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATH_GROUPS_UNKNOWN",
+            "PATHS_INSUFFICIENT",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq14035-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATH_GROUPS_UNKNOWN",
+            "PATHS_INSUFFICIENT",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-ts06360-n",
           "status": "review_required",
           "confidence": "low",
           "units_required": null,
@@ -32342,13 +33189,13 @@
         ]
       },
       "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/683d99cb0cda4cb0b1c7f35275426fb6?v=f22e6320",
-      "result_count": 61,
-      "excluded_count": 606,
+      "result_count": 62,
+      "excluded_count": 617,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 606,
-        "CONNECTOR_FAMILY_MISMATCH": 467,
-        "CONNECTOR_GENDER_UNKNOWN": 121,
-        "PATHS_EXTRA": 138,
+        "AP_PROFILE_INCOMPLETE": 617,
+        "CONNECTOR_FAMILY_MISMATCH": 472,
+        "CONNECTOR_GENDER_UNKNOWN": 127,
+        "PATHS_EXTRA": 144,
         "BAND_MISSING": 1
       },
       "results": [
@@ -32753,6 +33600,25 @@
         },
         {
           "antenna_id": "extreme:ai-ds0305360-rpsma",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-ts06360",
           "status": "review_required",
           "confidence": "low",
           "units_required": 2,
@@ -33433,15 +34299,15 @@
         ]
       },
       "datasheet_url": "https://documentation.extremenetworks.com/AP4020FX%20Installation%20Guide/Wireless/Wireless_Hardware/ap4020fx_access_point_installation_guide/overview.shtml",
-      "result_count": 30,
-      "excluded_count": 637,
+      "result_count": 33,
+      "excluded_count": 646,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 637,
-        "CONNECTOR_GENDER_UNKNOWN": 154,
+        "AP_PROFILE_INCOMPLETE": 646,
+        "CONNECTOR_GENDER_UNKNOWN": 158,
         "BAND_MISSING": 113,
-        "CONNECTOR_FAMILY_MISMATCH": 467,
+        "CONNECTOR_FAMILY_MISMATCH": 472,
         "PATHS_EXTRA": 33,
-        "PATHS_INSUFFICIENT": 35
+        "PATHS_INSUFFICIENT": 39
       },
       "results": [
         {
@@ -33612,6 +34478,63 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-th06120",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-th08055",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-th14035",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         },
@@ -33924,14 +34847,14 @@
         ]
       },
       "datasheet_url": "https://documentation.extremenetworks.com/AP4020X%20Installation%20Guide/Wireless/Wireless_Hardware/AP4020X/overview.shtml",
-      "result_count": 76,
-      "excluded_count": 591,
+      "result_count": 78,
+      "excluded_count": 601,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 591,
-        "CONNECTOR_GENDER_UNKNOWN": 108,
-        "PATHS_INSUFFICIENT": 54,
-        "CONNECTOR_FAMILY_MISMATCH": 467,
-        "PATHS_EXTRA": 65,
+        "AP_PROFILE_INCOMPLETE": 601,
+        "CONNECTOR_GENDER_UNKNOWN": 113,
+        "PATHS_INSUFFICIENT": 55,
+        "CONNECTOR_FAMILY_MISMATCH": 472,
+        "PATHS_EXTRA": 69,
         "BAND_MISSING": 12
       },
       "results": [
@@ -34350,6 +35273,44 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq06120",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq08055",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         },
@@ -35290,15 +36251,15 @@
         ]
       },
       "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/7d50fe82f75041e1a2876b1c9862b02f?v=b19b8e5b",
-      "result_count": 78,
-      "excluded_count": 589,
+      "result_count": 81,
+      "excluded_count": 598,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 589,
-        "CONNECTOR_FAMILY_MISMATCH": 328,
-        "CONNECTOR_GENDER_UNKNOWN": 245,
-        "BAND_MISSING": 366,
+        "AP_PROFILE_INCOMPLETE": 598,
+        "CONNECTOR_FAMILY_MISMATCH": 335,
+        "CONNECTOR_GENDER_UNKNOWN": 247,
+        "BAND_MISSING": 367,
         "PATHS_EXTRA": 49,
-        "PATHS_INSUFFICIENT": 15
+        "PATHS_INSUFFICIENT": 16
       },
       "results": [
         {
@@ -35431,6 +36392,63 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq06120-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq08055-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq14035-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         },
@@ -36539,11 +37557,11 @@
         ]
       },
       "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/8575c683463142ea8e0b9685b38e9a28?v=531b8602",
-      "result_count": 167,
-      "excluded_count": 500,
+      "result_count": 174,
+      "excluded_count": 505,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 500,
-        "CONNECTOR_FAMILY_MISMATCH": 467,
+        "AP_PROFILE_INCOMPLETE": 505,
+        "CONNECTOR_FAMILY_MISMATCH": 472,
         "CONNECTOR_GENDER_UNKNOWN": 17,
         "PATHS_EXTRA": 33
       },
@@ -37589,6 +38607,115 @@
         },
         {
           "antenna_id": "extreme:ai-ds0305360-rpsma",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATH_GROUPS_UNKNOWN",
+            "PATHS_INSUFFICIENT",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-th06120",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATH_GROUPS_UNKNOWN",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-th08055",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATH_GROUPS_UNKNOWN",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-th14035",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATH_GROUPS_UNKNOWN",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tp05360",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATH_GROUPS_UNKNOWN",
+            "PATHS_INSUFFICIENT",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq06120",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATH_GROUPS_UNKNOWN",
+            "PATHS_INSUFFICIENT",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq08055",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATH_GROUPS_UNKNOWN",
+            "PATHS_INSUFFICIENT",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-ts06360",
           "status": "review_required",
           "confidence": "low",
           "units_required": null,
@@ -39156,10 +40283,10 @@
       },
       "datasheet_url": "https://www.extremenetworks.com/products/wi-fi-access-points/universal-aps-indoor/ap5022",
       "result_count": 18,
-      "excluded_count": 649,
+      "excluded_count": 661,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 649,
-        "CONNECTOR_FAMILY_MISMATCH": 644,
+        "AP_PROFILE_INCOMPLETE": 661,
+        "CONNECTOR_FAMILY_MISMATCH": 656,
         "PATHS_EXTRA": 5
       },
       "results": [
@@ -39412,13 +40539,13 @@
         ]
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf",
-      "result_count": 107,
-      "excluded_count": 560,
+      "result_count": 108,
+      "excluded_count": 571,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 560,
-        "CONNECTOR_FAMILY_MISMATCH": 328,
-        "CONNECTOR_GENDER_UNKNOWN": 214,
-        "PATHS_EXTRA": 127,
+        "AP_PROFILE_INCOMPLETE": 571,
+        "CONNECTOR_FAMILY_MISMATCH": 335,
+        "CONNECTOR_GENDER_UNKNOWN": 218,
+        "PATHS_EXTRA": 131,
         "BAND_MISSING": 107
       },
       "results": [
@@ -39671,6 +40798,25 @@
         },
         {
           "antenna_id": "cisco:cw-ant-t-d3-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-ts06360-n",
           "status": "review_required",
           "confidence": "low",
           "units_required": 2,
@@ -41222,15 +42368,15 @@
         ]
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortiap-series.pdf",
-      "result_count": 40,
-      "excluded_count": 627,
+      "result_count": 42,
+      "excluded_count": 637,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 627,
-        "CONNECTOR_GENDER_UNKNOWN": 144,
+        "AP_PROFILE_INCOMPLETE": 637,
+        "CONNECTOR_GENDER_UNKNOWN": 149,
         "BAND_MISSING": 86,
-        "CONNECTOR_FAMILY_MISMATCH": 467,
-        "PATHS_EXTRA": 65,
-        "PATHS_INSUFFICIENT": 13
+        "CONNECTOR_FAMILY_MISMATCH": 472,
+        "PATHS_EXTRA": 69,
+        "PATHS_INSUFFICIENT": 14
       },
       "results": [
         {
@@ -41438,6 +42584,48 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:ai-tq06120",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:ai-tq08055",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
           ],
           "warning_codes": [
             "MULTI_INTERFACE"
@@ -41985,14 +43173,14 @@
         ]
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortiap-series.pdf",
-      "result_count": 170,
-      "excluded_count": 497,
+      "result_count": 174,
+      "excluded_count": 505,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 497,
-        "CONNECTOR_FAMILY_MISMATCH": 328,
-        "CONNECTOR_GENDER_UNKNOWN": 153,
+        "AP_PROFILE_INCOMPLETE": 505,
+        "CONNECTOR_FAMILY_MISMATCH": 335,
+        "CONNECTOR_GENDER_UNKNOWN": 154,
         "PATHS_EXTRA": 49,
-        "BAND_MISSING": 118,
+        "BAND_MISSING": 119,
         "PATHS_INSUFFICIENT": 4
       },
       "results": [
@@ -42712,6 +43900,90 @@
         },
         {
           "antenna_id": "cisco:cw-ant-t-d3-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:aio-tq06120-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:aio-tq08055-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:aio-tq14035-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:aio-ts06360-n",
           "status": "review_required",
           "confidence": "low",
           "units_required": 4,
@@ -45320,13 +46592,13 @@
         ]
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortiap-series.pdf",
-      "result_count": 121,
-      "excluded_count": 546,
+      "result_count": 124,
+      "excluded_count": 555,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 546,
-        "CONNECTOR_FAMILY_MISMATCH": 467,
-        "CONNECTOR_GENDER_UNKNOWN": 63,
-        "PATHS_EXTRA": 65,
+        "AP_PROFILE_INCOMPLETE": 555,
+        "CONNECTOR_FAMILY_MISMATCH": 472,
+        "CONNECTOR_GENDER_UNKNOWN": 67,
+        "PATHS_EXTRA": 69,
         "PATHS_INSUFFICIENT": 9,
         "BAND_MISSING": 5
       },
@@ -46150,6 +47422,63 @@
         },
         {
           "antenna_id": "extreme:ai-ds0305360-rpsma",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq06120",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq08055",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-ts06360",
           "status": "review_required",
           "confidence": "low",
           "units_required": 4,
@@ -47542,13 +48871,13 @@
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortiap-series.pdf",
       "result_count": 30,
-      "excluded_count": 637,
+      "excluded_count": 649,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 637,
-        "CONNECTOR_GENDER_UNKNOWN": 156,
+        "AP_PROFILE_INCOMPLETE": 649,
+        "CONNECTOR_GENDER_UNKNOWN": 163,
         "BAND_MISSING": 112,
-        "CONNECTOR_FAMILY_MISMATCH": 467,
-        "PATHS_INSUFFICIENT": 47,
+        "CONNECTOR_FAMILY_MISMATCH": 472,
+        "PATHS_INSUFFICIENT": 54,
         "PATHS_EXTRA": 15
       },
       "results": [
@@ -48080,15 +49409,15 @@
         ]
       },
       "datasheet_url": "https://h20195.www2.hpe.com/v2/getpdf.aspx/a00156795enw.pdf",
-      "result_count": 40,
-      "excluded_count": 627,
+      "result_count": 42,
+      "excluded_count": 637,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 627,
-        "CONNECTOR_GENDER_UNKNOWN": 144,
+        "AP_PROFILE_INCOMPLETE": 637,
+        "CONNECTOR_GENDER_UNKNOWN": 149,
         "BAND_MISSING": 86,
-        "CONNECTOR_FAMILY_MISMATCH": 467,
-        "PATHS_EXTRA": 65,
-        "PATHS_INSUFFICIENT": 13
+        "CONNECTOR_FAMILY_MISMATCH": 472,
+        "PATHS_EXTRA": 69,
+        "PATHS_INSUFFICIENT": 14
       },
       "results": [
         {
@@ -48278,6 +49607,44 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq06120",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq08055",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         },
@@ -48759,13 +50126,13 @@
         "missing": []
       },
       "datasheet_url": "https://www.juniper.net/content/dam/www/assets/datasheets/us/en/access-points/ap32.pdf",
-      "result_count": 41,
-      "excluded_count": 626,
+      "result_count": 44,
+      "excluded_count": 635,
       "exclusion_reason_counts": {
         "CONNECTOR_GENDER_MISMATCH": 128,
-        "CONNECTOR_FAMILY_MISMATCH": 467,
-        "PATHS_EXTRA": 25,
-        "CONNECTOR_GENDER_UNKNOWN": 15,
+        "CONNECTOR_FAMILY_MISMATCH": 472,
+        "PATHS_EXTRA": 29,
+        "CONNECTOR_GENDER_UNKNOWN": 19,
         "BAND_MISSING": 4,
         "PATHS_INSUFFICIENT": 2
       },
@@ -48832,6 +50199,66 @@
         },
         {
           "antenna_id": "extreme:ai-ds0305360-rpsma",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:ai-tq06120",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:ai-tq08055",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:ai-ts06360",
           "status": "review_required",
           "confidence": "low",
           "units_required": 4,
@@ -49501,7 +50928,7 @@
         ]
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a50014091enw",
-      "result_count": 667,
+      "result_count": 679,
       "excluded_count": 0,
       "exclusion_reason_counts": {},
       "results": [
@@ -52398,6 +53825,90 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:ai-th06120",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-th08055",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-th14035",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tp05360",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq06120",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq08055",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-ts06360",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "extreme:ai0-dd05120-rpsma",
           "status": "review_required",
           "confidence": "low",
@@ -52447,6 +53958,66 @@
         },
         {
           "antenna_id": "extreme:aio-hq17020",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-hq17020-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq06120-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq08055-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq14035-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-ts06360-n",
           "status": "review_required",
           "confidence": "low",
           "units_required": null,
@@ -57522,10 +59093,10 @@
       },
       "datasheet_url": "https://www.juniper.net/content/dam/www/assets/datasheets/us/en/access-points/ap45-datasheet.pdf",
       "result_count": 15,
-      "excluded_count": 652,
+      "excluded_count": 664,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 652,
-        "CONNECTOR_FAMILY_MISMATCH": 636,
+        "AP_PROFILE_INCOMPLETE": 664,
+        "CONNECTOR_FAMILY_MISMATCH": 648,
         "PATHS_EXTRA": 16
       },
       "results": [
@@ -57768,10 +59339,10 @@
       },
       "datasheet_url": "https://www.juniper.net/content/dam/www/assets/datasheets/us/en/access-points/ap47-access-point-datasheet.pdf",
       "result_count": 15,
-      "excluded_count": 652,
+      "excluded_count": 664,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 652,
-        "CONNECTOR_FAMILY_MISMATCH": 636,
+        "AP_PROFILE_INCOMPLETE": 664,
+        "CONNECTOR_FAMILY_MISMATCH": 648,
         "PATHS_EXTRA": 16
       },
       "results": [
@@ -58013,10 +59584,10 @@
       },
       "datasheet_url": "https://downloads.linksys.com/downloads/datasheet/WRT54GL_V11_DS_NC-WEB,0.pdf",
       "result_count": 38,
-      "excluded_count": 629,
+      "excluded_count": 641,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 629,
-        "CONNECTOR_FAMILY_MISMATCH": 546,
+        "AP_PROFILE_INCOMPLETE": 641,
+        "CONNECTOR_FAMILY_MISMATCH": 558,
         "CONNECTOR_GENDER_UNKNOWN": 65,
         "PATHS_EXTRA": 83
       },
@@ -58678,10 +60249,10 @@
       },
       "datasheet_url": "https://docs.meter.com/hardware/access-points/mw09",
       "result_count": 15,
-      "excluded_count": 652,
+      "excluded_count": 664,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 652,
-        "CONNECTOR_FAMILY_MISMATCH": 636,
+        "AP_PROFILE_INCOMPLETE": 664,
+        "CONNECTOR_FAMILY_MISMATCH": 648,
         "PATHS_EXTRA": 16
       },
       "results": [
@@ -58890,7 +60461,7 @@
         "missing": []
       },
       "datasheet_url": "https://webresources.ruckuswireless.com/datasheets/t350/ds-ruckus-t350.pdf",
-      "result_count": 667,
+      "result_count": 679,
       "excluded_count": 0,
       "exclusion_reason_counts": {},
       "results": [
@@ -61787,6 +63358,90 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:ai-th06120",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-th08055",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-th14035",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tp05360",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq06120",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq08055",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-ts06360",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "extreme:ai0-dd05120-rpsma",
           "status": "review_required",
           "confidence": "low",
@@ -61836,6 +63491,66 @@
         },
         {
           "antenna_id": "extreme:aio-hq17020",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-hq17020-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq06120-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq08055-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq14035-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-ts06360-n",
           "status": "review_required",
           "confidence": "low",
           "units_required": null,
@@ -66908,7 +68623,7 @@
         "missing": []
       },
       "datasheet_url": "https://webresources.commscope.com/download/assets/RUCKUS+T750+Data+Sheet/b363d8c63bd511f0b896d2e4a07eb9db",
-      "result_count": 667,
+      "result_count": 679,
       "excluded_count": 0,
       "exclusion_reason_counts": {},
       "results": [
@@ -69805,6 +71520,90 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:ai-th06120",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-th08055",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-th14035",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tp05360",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq06120",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq08055",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-ts06360",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "extreme:ai0-dd05120-rpsma",
           "status": "review_required",
           "confidence": "low",
@@ -69854,6 +71653,66 @@
         },
         {
           "antenna_id": "extreme:aio-hq17020",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-hq17020-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq06120-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq08055-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-tq14035-n",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_NO_WIFI_INTERFACE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-ts06360-n",
           "status": "review_required",
           "confidence": "low",
           "units_required": null,
