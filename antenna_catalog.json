@@ -40924,6 +40924,876 @@
     "notes": "RP-SMA connectors must be weatherized before outdoor use (Extreme)."
   },
   {
+    "antenna_id": "extreme:ai-th06120",
+    "vendor": "Extreme",
+    "sku": "AI-TH06120",
+    "name": "Tri-band indoor panel, RP-SMA",
+    "form": "Patch",
+    "indoor_outdoor": "Indoor",
+    "bands": [
+      "2.4",
+      "5",
+      "6"
+    ],
+    "gain_dbi": {
+      "2.4": 6,
+      "5": 6,
+      "6": 6
+    },
+    "beamwidth": {
+      "horizontal": {
+        "2.4": "120\u00b0",
+        "5": "120\u00b0",
+        "6": "120\u00b0"
+      }
+    },
+    "connector": "RP-SMA",
+    "lead_count": 6,
+    "dimensions": "250 mm x 250 mm x 25 mm (9.84 inches x 9.84 inches x .98 inches)",
+    "weight": "1.05 kg (2.31 lbs)",
+    "mount_type": "Mounting bracket to wall or pole",
+    "datasheet_urls": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide (9039550-00 Rev AC, October 01, 2026)",
+        "id": "9039550-00-Rev-AC",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
+        "id": "antenna-part-numbers-explained",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "rp-sma",
+        "connector_variant": null,
+        "gender": null,
+        "orientation": null,
+        "connector_count": 6,
+        "physical_lead_count": 6,
+        "rf_path_count": 6,
+        "bands": [
+          "2.4",
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "antenna_id": "extreme:ai-th08055",
+    "vendor": "Extreme",
+    "sku": "AI-TH08055",
+    "name": "Tri-band indoor panel, RP-SMA",
+    "form": "Patch",
+    "indoor_outdoor": "Indoor",
+    "bands": [
+      "2.4",
+      "5",
+      "6"
+    ],
+    "gain_dbi": {
+      "2.4": 7,
+      "5": 6,
+      "6": 6
+    },
+    "beamwidth": {
+      "horizontal": {
+        "2.4": "55\u00b0",
+        "5": "55\u00b0",
+        "6": "55\u00b0"
+      }
+    },
+    "connector": "RP-SMA",
+    "lead_count": 6,
+    "dimensions": "250mm x 250mm x 25mm (9.84in x 9.84in. x 0.98in)",
+    "weight": "1.0 kg (2.2 lbs)",
+    "mount_type": "Mounting bracket to wall or pole",
+    "datasheet_urls": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide (9039550-00 Rev AC, October 01, 2026)",
+        "id": "9039550-00-Rev-AC",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
+        "id": "antenna-part-numbers-explained",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "rp-sma",
+        "connector_variant": null,
+        "gender": null,
+        "orientation": null,
+        "connector_count": 6,
+        "physical_lead_count": 6,
+        "rf_path_count": 6,
+        "bands": [
+          "2.4",
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "antenna_id": "extreme:ai-th14035",
+    "vendor": "Extreme",
+    "sku": "AI-TH14035",
+    "name": "Tri-band indoor panel, RP-SMA",
+    "form": "Patch",
+    "indoor_outdoor": "Indoor",
+    "bands": [
+      "2.4",
+      "5",
+      "6"
+    ],
+    "gain_dbi": {
+      "2.4": 12,
+      "5": 11.5,
+      "6": 11.5
+    },
+    "beamwidth": {
+      "horizontal": {
+        "2.4": "35\u00b0",
+        "5": "35\u00b0",
+        "6": "35\u00b0"
+      }
+    },
+    "connector": "RP-SMA",
+    "lead_count": 6,
+    "dimensions": "370mm x 370mm x 25mm (14.56in x 14.56in. x 0.98in)",
+    "weight": "2.34 kg (5.16 lbs)",
+    "mount_type": "Mounting bracket to wall or pole",
+    "datasheet_urls": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide (9039550-00 Rev AC, October 01, 2026)",
+        "id": "9039550-00-Rev-AC",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
+        "id": "antenna-part-numbers-explained",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "rp-sma",
+        "connector_variant": null,
+        "gender": null,
+        "orientation": null,
+        "connector_count": 6,
+        "physical_lead_count": 6,
+        "rf_path_count": 6,
+        "bands": [
+          "2.4",
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "antenna_id": "extreme:ai-tp05360",
+    "vendor": "Extreme",
+    "sku": "AI-TP05360",
+    "name": "Tri-band indoor omni, RP-SMA",
+    "form": "Omni",
+    "indoor_outdoor": "Indoor",
+    "bands": [
+      "2.4",
+      "5",
+      "6"
+    ],
+    "gain_dbi": {
+      "2.4": 4.4,
+      "5": 5.2,
+      "6": 4.7
+    },
+    "beamwidth": {
+      "horizontal": {
+        "2.4": "360\u00b0",
+        "5": "360\u00b0",
+        "6": "360\u00b0"
+      }
+    },
+    "connector": "RP-SMA",
+    "lead_count": 5,
+    "dimensions": "220 mm x 69.9 mm (8.66 inches x 2.75 inches)",
+    "weight": "1.7kg (3.75 lbs)",
+    "datasheet_urls": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide (9039550-00 Rev AC, October 01, 2026)",
+        "id": "9039550-00-Rev-AC",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
+        "id": "antenna-part-numbers-explained",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "rp-sma",
+        "connector_variant": null,
+        "gender": null,
+        "orientation": null,
+        "connector_count": 5,
+        "physical_lead_count": 5,
+        "rf_path_count": 5,
+        "bands": [
+          "2.4",
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "antenna_id": "extreme:ai-tq06120",
+    "vendor": "Extreme",
+    "sku": "AI-TQ06120",
+    "name": "Tri-band indoor panel, RP-SMA",
+    "form": "Patch",
+    "indoor_outdoor": "Indoor",
+    "bands": [
+      "2.4",
+      "5",
+      "6"
+    ],
+    "gain_dbi": {
+      "2.4": 6,
+      "5": 6,
+      "6": 6
+    },
+    "beamwidth": {
+      "horizontal": {
+        "2.4": "120\u00b0",
+        "5": "120\u00b0",
+        "6": "120\u00b0"
+      }
+    },
+    "connector": "RP-SMA",
+    "lead_count": 4,
+    "dimensions": "250mm x 250mm x 25mm (9.84in x 9.84in. x 0.98in)",
+    "weight": "0.72 kg (1.59 lbs)",
+    "mount_type": "Mounting bracket to wall or pole",
+    "datasheet_urls": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide (9039550-00 Rev AC, October 01, 2026)",
+        "id": "9039550-00-Rev-AC",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
+        "id": "antenna-part-numbers-explained",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "rp-sma",
+        "connector_variant": null,
+        "gender": null,
+        "orientation": null,
+        "connector_count": 4,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "2.4",
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "antenna_id": "extreme:ai-tq08055",
+    "vendor": "Extreme",
+    "sku": "AI-TQ08055",
+    "name": "Tri-band indoor panel, RP-SMA",
+    "form": "Patch",
+    "indoor_outdoor": "Indoor",
+    "bands": [
+      "2.4",
+      "5",
+      "6"
+    ],
+    "gain_dbi": {
+      "2.4": 7,
+      "5": 6,
+      "6": 6
+    },
+    "beamwidth": {
+      "horizontal": {
+        "2.4": "55\u00b0",
+        "5": "55\u00b0",
+        "6": "55\u00b0"
+      }
+    },
+    "connector": "RP-SMA",
+    "lead_count": 4,
+    "dimensions": "250mm x 250mm x 25mm (9.84in x 9.84in. x 0.98in)",
+    "weight": "0.86 kg (1.9 lbs)",
+    "mount_type": "Mounting bracket to wall or pole",
+    "datasheet_urls": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide (9039550-00 Rev AC, October 01, 2026)",
+        "id": "9039550-00-Rev-AC",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
+        "id": "antenna-part-numbers-explained",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "rp-sma",
+        "connector_variant": null,
+        "gender": null,
+        "orientation": null,
+        "connector_count": 4,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "2.4",
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "antenna_id": "extreme:ai-ts06360",
+    "vendor": "Extreme",
+    "sku": "AI-TS06360",
+    "name": "Tri-band indoor dipole, RP-SMA",
+    "form": "Omni",
+    "indoor_outdoor": "Indoor",
+    "bands": [
+      "2.4",
+      "5",
+      "6"
+    ],
+    "gain_dbi": {
+      "2.4": 3,
+      "5": 5,
+      "6": 5
+    },
+    "beamwidth": {
+      "horizontal": {
+        "2.4": "360\u00b0",
+        "5": "360\u00b0",
+        "6": "360\u00b0"
+      }
+    },
+    "connector": "RP-SMA",
+    "lead_count": 1,
+    "dimensions": "158 mm x 17.7 mm x 6 mm (6.22 inches x 0.69 inches x 0.23 inches)",
+    "weight": "14.76 g (0.032 lbs)",
+    "datasheet_urls": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide (9039550-00 Rev AC, October 01, 2026)",
+        "id": "9039550-00-Rev-AC",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
+        "id": "antenna-part-numbers-explained",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "rp-sma",
+        "connector_variant": null,
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "2.4",
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "antenna_id": "extreme:aio-hq17020-n",
+    "vendor": "Extreme",
+    "sku": "AIO-HQ17020-N",
+    "name": "Dual-band (5/6 GHz) indoor/outdoor panel, N-type",
+    "form": "Patch",
+    "indoor_outdoor": "Indoor/Outdoor",
+    "bands": [
+      "5",
+      "6"
+    ],
+    "gain_dbi": {
+      "5": 16.4,
+      "6": 17
+    },
+    "beamwidth": {
+      "horizontal": {
+        "5": "20\u00b0",
+        "6": "20\u00b0"
+      }
+    },
+    "connector": "N-type",
+    "lead_count": 4,
+    "polarization": "Dual polarized",
+    "dimensions": "290mm x 185mm x 50 mm (11.41 inches x 7.28 inches x 1.96 inches)",
+    "mount_type": "Mounting bracket to wall or pole",
+    "datasheet_urls": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide (9039550-00 Rev AC, October 01, 2026)",
+        "id": "9039550-00-Rev-AC",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
+        "id": "antenna-part-numbers-explained",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": null,
+        "orientation": null,
+        "connector_count": 4,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "antenna_id": "extreme:aio-tq06120-n",
+    "vendor": "Extreme",
+    "sku": "AIO-TQ06120-N",
+    "name": "Tri-band indoor/outdoor panel, N-type",
+    "form": "Patch",
+    "indoor_outdoor": "Indoor/Outdoor",
+    "bands": [
+      "2.4",
+      "5",
+      "6"
+    ],
+    "gain_dbi": {
+      "2.4": 6,
+      "5": 6,
+      "6": 6
+    },
+    "beamwidth": {
+      "horizontal": {
+        "2.4": "120\u00b0",
+        "5": "120\u00b0",
+        "6": "120\u00b0"
+      }
+    },
+    "connector": "N-type",
+    "lead_count": 4,
+    "dimensions": "250 mm x 250 mm x 25 mm (9.84 inches x 9.84 inches x .98 inches)",
+    "weight": "0.8 kg (1.76 lbs)",
+    "mount_type": "Mounting bracket to wall or pole",
+    "datasheet_urls": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide (9039550-00 Rev AC, October 01, 2026)",
+        "id": "9039550-00-Rev-AC",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
+        "id": "antenna-part-numbers-explained",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": null,
+        "orientation": null,
+        "connector_count": 4,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "2.4",
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "antenna_id": "extreme:aio-tq08055-n",
+    "vendor": "Extreme",
+    "sku": "AIO-TQ08055-N",
+    "name": "Tri-band indoor/outdoor panel, N-type",
+    "form": "Patch",
+    "indoor_outdoor": "Indoor/Outdoor",
+    "bands": [
+      "2.4",
+      "5",
+      "6"
+    ],
+    "gain_dbi": {
+      "2.4": 7,
+      "5": 6,
+      "6": 6
+    },
+    "beamwidth": {
+      "horizontal": {
+        "2.4": "55\u00b0",
+        "5": "55\u00b0",
+        "6": "55\u00b0"
+      }
+    },
+    "connector": "N-type",
+    "lead_count": 4,
+    "polarization": "Dual polarized",
+    "dimensions": "250 mm x 250 mm x 25 mm (9.84 inches x 9.84 inches x .98 inches)",
+    "mount_type": "Mounting bracket to wall or pole",
+    "datasheet_urls": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide (9039550-00 Rev AC, October 01, 2026)",
+        "id": "9039550-00-Rev-AC",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
+        "id": "antenna-part-numbers-explained",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": null,
+        "orientation": null,
+        "connector_count": 4,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "2.4",
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "antenna_id": "extreme:aio-tq14035-n",
+    "vendor": "Extreme",
+    "sku": "AIO-TQ14035-N",
+    "name": "Tri-band indoor/outdoor panel, N-type",
+    "form": "Patch",
+    "indoor_outdoor": "Indoor/Outdoor",
+    "bands": [
+      "2.4",
+      "5",
+      "6"
+    ],
+    "gain_dbi": {
+      "2.4": 12,
+      "5": 11.5,
+      "6": 11.5
+    },
+    "beamwidth": {
+      "horizontal": {
+        "2.4": "35\u00b0",
+        "5": "35\u00b0",
+        "6": "35\u00b0"
+      }
+    },
+    "connector": "N-type",
+    "lead_count": 4,
+    "polarization": "Dual polarized",
+    "dimensions": "305 mm x 305 mm x 25 mm (12.00 inches x 12.00 inches x 0.98 inches)",
+    "weight": "2.3 kg (5.07 lbs)",
+    "mount_type": "Mounting bracket to wall or pole",
+    "datasheet_urls": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide (9039550-00 Rev AC, October 01, 2026)",
+        "id": "9039550-00-Rev-AC",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
+        "id": "antenna-part-numbers-explained",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": null,
+        "orientation": null,
+        "connector_count": 4,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "2.4",
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
+    "antenna_id": "extreme:aio-ts06360-n",
+    "vendor": "Extreme",
+    "sku": "AIO-TS06360-N",
+    "name": "Tri-band indoor/outdoor dipole, N-type",
+    "form": "Omni",
+    "indoor_outdoor": "Indoor/Outdoor",
+    "bands": [
+      "2.4",
+      "5",
+      "6"
+    ],
+    "gain_dbi": {
+      "2.4": 5,
+      "5": 5.5,
+      "6": 5.5
+    },
+    "beamwidth": {
+      "horizontal": {
+        "2.4": "360\u00b0",
+        "5": "360\u00b0",
+        "6": "360\u00b0"
+      }
+    },
+    "connector": "N-type",
+    "lead_count": 1,
+    "dimensions": "20 mm x 350 mm (0.78 inches x 13.77 inches)",
+    "weight": "0.14kg (0.309 lbs)",
+    "datasheet_urls": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide (9039550-00 Rev AC, October 01, 2026)",
+        "id": "9039550-00-Rev-AC",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
+        "id": "antenna-part-numbers-explained",
+        "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": null,
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "2.4",
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": null,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
+  },
+  {
     "antenna_id": "fortinet:fant-04abgn-2504-o-r",
     "vendor": "Fortinet",
     "sku": "FANT-04ABGN-2504-O-R",

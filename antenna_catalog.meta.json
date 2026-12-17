@@ -3,9 +3,9 @@
   "schema_version": "1.0.0",
   "generated_from": "antenna_data.json",
   "public_artifact": "antenna_catalog.json",
-  "entry_count": 667,
-  "source_revision": "726b9d73d4b490c5b6c6366b71128a5a01c9c73b",
-  "generated_at": "2026-12-17T01:25:50.682Z",
+  "entry_count": 679,
+  "source_revision": "a9e1a607911d41708fd927d45121141bb5656669",
+  "generated_at": "2026-12-17T11:46:50.140Z",
   "public_keys": [
     "antenna_id",
     "vendor",
