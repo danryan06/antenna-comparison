@@ -1,7 +1,7 @@
 {
   "schema_name": "antennacomparison.ap-antenna-index",
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-17T11:46:50.452Z",
+  "generated_at": "2026-12-17T19:48:56.410Z",
   "ap_export": {
     "schema_name": "apcomparison.external-antenna-profiles",
     "schema_version": "1.0.0",
@@ -5873,7 +5873,7 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai0-dd75060-rpsma",
+          "antenna_id": "extreme:aio-dd15020-rpsma",
           "status": "review_required",
           "confidence": "low",
           "units_required": 1,
@@ -5891,7 +5891,7 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:aio-dd15020-rpsma",
+          "antenna_id": "extreme:ai0-dd75060-rpsma",
           "status": "review_required",
           "confidence": "low",
           "units_required": 1,
@@ -7880,7 +7880,7 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai0-dd75060-rpsma",
+          "antenna_id": "extreme:aio-dd15020-rpsma",
           "status": "review_required",
           "confidence": "low",
           "units_required": 2,
@@ -7898,7 +7898,7 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:aio-dd15020-rpsma",
+          "antenna_id": "extreme:ai0-dd75060-rpsma",
           "status": "review_required",
           "confidence": "low",
           "units_required": 2,
@@ -33656,7 +33656,7 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai0-dd75060-rpsma",
+          "antenna_id": "extreme:aio-dd15020-rpsma",
           "status": "review_required",
           "confidence": "low",
           "units_required": 1,
@@ -33675,7 +33675,7 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:aio-dd15020-rpsma",
+          "antenna_id": "extreme:ai0-dd75060-rpsma",
           "status": "review_required",
           "confidence": "low",
           "units_required": 1,
@@ -38747,7 +38747,7 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai0-dd75060-rpsma",
+          "antenna_id": "extreme:aio-dd15020-rpsma",
           "status": "review_required",
           "confidence": "low",
           "units_required": null,
@@ -38763,7 +38763,7 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:aio-dd15020-rpsma",
+          "antenna_id": "extreme:ai0-dd75060-rpsma",
           "status": "review_required",
           "confidence": "low",
           "units_required": null,
@@ -47516,7 +47516,7 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai0-dd75060-rpsma",
+          "antenna_id": "extreme:aio-dd15020-rpsma",
           "status": "review_required",
           "confidence": "low",
           "units_required": 2,
@@ -47535,7 +47535,7 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:aio-dd15020-rpsma",
+          "antenna_id": "extreme:ai0-dd75060-rpsma",
           "status": "review_required",
           "confidence": "low",
           "units_required": 2,
@@ -50298,7 +50298,7 @@
           ]
         },
         {
-          "antenna_id": "extreme:ai0-dd75060-rpsma",
+          "antenna_id": "extreme:aio-dd15020-rpsma",
           "status": "review_required",
           "confidence": "low",
           "units_required": 2,
@@ -50318,7 +50318,7 @@
           ]
         },
         {
-          "antenna_id": "extreme:aio-dd15020-rpsma",
+          "antenna_id": "extreme:ai0-dd75060-rpsma",
           "status": "review_required",
           "confidence": "low",
           "units_required": 2,
@@ -53921,7 +53921,7 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai0-dd75060-rpsma",
+          "antenna_id": "extreme:aio-dd15020-rpsma",
           "status": "review_required",
           "confidence": "low",
           "units_required": null,
@@ -53933,7 +53933,7 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:aio-dd15020-rpsma",
+          "antenna_id": "extreme:ai0-dd75060-rpsma",
           "status": "review_required",
           "confidence": "low",
           "units_required": null,
@@ -63454,7 +63454,7 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai0-dd75060-rpsma",
+          "antenna_id": "extreme:aio-dd15020-rpsma",
           "status": "review_required",
           "confidence": "low",
           "units_required": null,
@@ -63466,7 +63466,7 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:aio-dd15020-rpsma",
+          "antenna_id": "extreme:ai0-dd75060-rpsma",
           "status": "review_required",
           "confidence": "low",
           "units_required": null,
@@ -71616,7 +71616,7 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai0-dd75060-rpsma",
+          "antenna_id": "extreme:aio-dd15020-rpsma",
           "status": "review_required",
           "confidence": "low",
           "units_required": null,
@@ -71628,7 +71628,7 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:aio-dd15020-rpsma",
+          "antenna_id": "extreme:ai0-dd75060-rpsma",
           "status": "review_required",
           "confidence": "low",
           "units_required": null,
