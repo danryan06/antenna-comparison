@@ -45659,7 +45659,7 @@
   },
   {
     "vendor": "Extreme",
-    "legacy_sku": "AIO-DD75060-RPSMA",
+    "legacy_sku": "AI0-DD75060-RPSMA",
     "cable_length": null,
     "cable_type": null,
     "dimensions": "200 × 200 × 33 mm (7.9 × 7.9 × 1.25 in)",
@@ -45696,11 +45696,12 @@
     ],
     "field_notes": {
       "form": "Sector; cataloged as Patch.",
-      "sku": "Specification section titles use AI0-DD75060-RPSMA (digit zero). Compatibility matrix prints AIO-DD75060-RPSMA — stored as legacy_sku alias.",
+      "sku": "Extreme's guide prints both AI0-DD75060-RPSMA (digit zero, in section titles) and AIO-DD75060-RPSMA (letter O, in the compatibility matrix). Stored as AIO-DD75060-RPSMA: the decode page defines AIO as indoor and outdoor, and AI0 isn't a valid prefix. AI0-DD75060-RPSMA kept as legacy_sku.",
       "beamwidth": "Electrical table omits 3 dB beamwidth. Stored 75° H / 60° V from the DD75060 SKU token, by analogy to sibling AI0-DD05120-RPSMA which documents 120° / 70° matching its 05120 token. Confirm against patterns before treating as certified.",
       "weight": "Guide lists 25.91 g (0.057 lb) for a 200×200 mm panel — likely a datasheet typo; recorded as printed.",
       "pattern_images": "Guide includes a 2.4 GHz pattern figure only (no separate 5 GHz figure in this section).",
-      "gain_dbi": "GAIN, typ. 2 × 5 dBi (two ports)."
+      "gain_dbi": "GAIN, typ. 2 × 5 dBi (two ports).",
+      "indoor_outdoor": "Set from the AIO part-number prefix (decode page: AIO = indoor and outdoor), per Dan, 2026-12-16, with the weatherizing note, as for AIO-DD15020-RPSMA. The spec table lists this model as Indoor."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -45708,10 +45709,10 @@
       ],
       "source_pages": "116–117"
     },
-    "sku": "AI0-DD75060-RPSMA",
+    "sku": "AIO-DD75060-RPSMA",
     "name": "2-port dual-band sector, RP-SMA",
     "form": "Patch",
-    "indoor_outdoor": "Indoor",
+    "indoor_outdoor": "Indoor/Outdoor",
     "bands": [
       "2.4",
       "5"
@@ -45758,11 +45759,12 @@
           "removable": null
         }
       }
-    ]
+    ],
+    "notes": "RP-SMA connectors must be weatherized before outdoor use (Extreme)."
   },
   {
     "vendor": "Extreme",
-    "legacy_sku": "AIO-DD05120-RPSMA",
+    "legacy_sku": "AI0-DD05120-RPSMA",
     "cable_length": null,
     "cable_type": null,
     "dimensions": "200 × 200 × 33 mm (7.9 × 7.9 × 1.25 in)",
@@ -45803,9 +45805,10 @@
     ],
     "field_notes": {
       "form": "Sector; cataloged as Patch.",
-      "sku": "Section title AI0-DD05120-RPSMA; matrix AIO-…; figure captions once say AI0-DD05129-RPSMA (typo).",
+      "sku": "Extreme's guide prints both AI0-DD05120-RPSMA (digit zero, in section titles) and AIO-DD05120-RPSMA (letter O, in the compatibility matrix). Stored as AIO-DD05120-RPSMA: the decode page defines AIO as indoor and outdoor, and AI0 isn't a valid prefix. AI0-DD05120-RPSMA kept as legacy_sku.",
       "weight": "Same 25.91 g figure as AI0-DD75060 — recorded as printed; likely typo.",
-      "gain_dbi": "GAIN, typ. 2 × 5 dBi."
+      "gain_dbi": "GAIN, typ. 2 × 5 dBi.",
+      "indoor_outdoor": "Set from the AIO part-number prefix (decode page: AIO = indoor and outdoor), per Dan, 2026-12-16, with the weatherizing note, as for AIO-DD15020-RPSMA. The spec table lists this model as Indoor."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -45813,10 +45816,10 @@
       ],
       "source_pages": "118–120"
     },
-    "sku": "AI0-DD05120-RPSMA",
+    "sku": "AIO-DD05120-RPSMA",
     "name": "2-port dual-band 120° sector, RP-SMA",
     "form": "Patch",
-    "indoor_outdoor": "Indoor",
+    "indoor_outdoor": "Indoor/Outdoor",
     "bands": [
       "2.4",
       "5"
@@ -45863,7 +45866,8 @@
           "removable": null
         }
       }
-    ]
+    ],
+    "notes": "RP-SMA connectors must be weatherized before outdoor use (Extreme)."
   },
   {
     "vendor": "Extreme",

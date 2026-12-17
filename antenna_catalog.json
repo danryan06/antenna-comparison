@@ -40534,11 +40534,11 @@
   {
     "antenna_id": "extreme:ai0-dd75060-rpsma",
     "vendor": "Extreme",
-    "sku": "AI0-DD75060-RPSMA",
-    "legacy_sku": "AIO-DD75060-RPSMA",
+    "sku": "AIO-DD75060-RPSMA",
+    "legacy_sku": "AI0-DD75060-RPSMA",
     "name": "2-port dual-band sector, RP-SMA",
     "form": "Patch",
-    "indoor_outdoor": "Indoor",
+    "indoor_outdoor": "Indoor/Outdoor",
     "bands": [
       "2.4",
       "5"
@@ -40618,16 +40618,17 @@
           "removable": null
         }
       }
-    ]
+    ],
+    "notes": "RP-SMA connectors must be weatherized before outdoor use (Extreme)."
   },
   {
     "antenna_id": "extreme:ai0-dd05120-rpsma",
     "vendor": "Extreme",
-    "sku": "AI0-DD05120-RPSMA",
-    "legacy_sku": "AIO-DD05120-RPSMA",
+    "sku": "AIO-DD05120-RPSMA",
+    "legacy_sku": "AI0-DD05120-RPSMA",
     "name": "2-port dual-band 120\u00b0 sector, RP-SMA",
     "form": "Patch",
-    "indoor_outdoor": "Indoor",
+    "indoor_outdoor": "Indoor/Outdoor",
     "bands": [
       "2.4",
       "5"
@@ -40711,7 +40712,8 @@
           "removable": null
         }
       }
-    ]
+    ],
+    "notes": "RP-SMA connectors must be weatherized before outdoor use (Extreme)."
   },
   {
     "antenna_id": "extreme:aio-dd15020-rpsma",
