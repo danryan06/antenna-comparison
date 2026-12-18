@@ -20,6 +20,14 @@ const MATINGS = new Set(['plug', 'jack']);
 const ATTACHMENTS = new Set(['pigtail', 'direct', 'bulkhead', 'proprietary_multiport', 'breakout']);
 const CLAIMS = new Set(['vendor_listed', 'inferred']);
 
+// A dipole or whip that screws onto an AP is a plug. One recorded as a jack is usually a data
+// error, so it must be checked against the datasheet and listed in jack-antenna-reviews.json.
+const DIRECT_ATTACH_NAME = /\b(dipole|whip|articulat\w*|rubber duck|stub)\b/i;
+const jackReviewsPath = path.join(__dirname, '../../data/compatibility/jack-antenna-reviews.json');
+const JACK_REVIEWED = fs.existsSync(jackReviewsPath)
+  ? new Set(Object.keys(JSON.parse(fs.readFileSync(jackReviewsPath, 'utf8')).reviewed || {}))
+  : new Set();
+
 let exitCode = 0;
 function fail(msg) {
   console.error(msg);
@@ -101,6 +109,12 @@ data.forEach((entry, index) => {
     }
     if (iface.mating != null && !MATINGS.has(iface.mating)) {
       fail(where + ': invalid mating (plug or jack)');
+    }
+    if (iface.mating === 'jack' && DIRECT_ATTACH_NAME.test(String(entry.name || '')) &&
+        !JACK_REVIEWED.has(entry.antenna_id)) {
+      fail(where + ': "' + entry.name + '" is recorded as a jack, but dipoles and whips that attach ' +
+        'directly are plugs. Check the datasheet; if it really is a jack, add ' + entry.antenna_id +
+        ' with its source to data/compatibility/jack-antenna-reviews.json');
     }
     if ('gender' in iface) {
       fail(where + ': gender is replaced by mating (plug/jack) and connector_label (the datasheet wording)');

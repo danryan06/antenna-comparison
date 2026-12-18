@@ -1,0 +1,10 @@
+{
+  "_about": "Antennas whose name suggests a direct-attach dipole or whip but whose datasheet says the connector is a jack (female). A jack antenna cannot screw onto a jack AP port, so the Finder shows these as Requires cable. Each was checked against the vendor document below; validate-compatibility fails on any new one until it is checked and listed here.",
+  "reviewed": {
+    "te-connectivity:ant-w63-spnf1": "TE Connectivity Antenna Catalog: Termination N Jack; Mounting Type Panel mount",
+    "te-connectivity:oc24006-fnf": "TE Connectivity Antenna Catalog: OC24006-FNF - N-Type (f) (the -FNM sibling is the male); Pole/Mast Mount",
+    "te-connectivity:oc51505-fnf": "TE Connectivity Antenna Catalog: Termination N-Type female; Pole/Mast Mount",
+    "te-connectivity:od24-7d5": "TE Connectivity Antenna Catalog: Termination N-Type female; Pole/Mast Mount",
+    "te-connectivity:od24m-5": "TE Connectivity Antenna Catalog: Termination N-Type female; Pole/Mast Mount"
+  }
+}
