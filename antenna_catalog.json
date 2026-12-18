@@ -24511,9 +24511,9 @@
         "connector_variant": null,
         "gender": "male",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4",
           "5",
@@ -25874,9 +25874,9 @@
         "connector_variant": null,
         "gender": "male",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4",
           "5",
@@ -56402,9 +56402,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "5"
         ],
@@ -56471,9 +56471,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -56540,9 +56540,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "5"
         ],
@@ -56609,9 +56609,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "5"
         ],
@@ -56676,9 +56676,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -56743,9 +56743,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -56810,9 +56810,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -56877,9 +56877,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -56944,9 +56944,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -57011,9 +57011,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -57078,9 +57078,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -57148,9 +57148,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4",
           "5"
@@ -57216,9 +57216,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -57283,9 +57283,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -57350,9 +57350,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -57417,9 +57417,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -57490,8 +57490,8 @@
         "gender": "female",
         "orientation": null,
         "connector_count": 2,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "physical_lead_count": 2,
+        "rf_path_count": 2,
         "bands": [
           "2.4",
           "5"
@@ -57563,8 +57563,8 @@
         "gender": "female",
         "orientation": null,
         "connector_count": 3,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "physical_lead_count": 3,
+        "rf_path_count": 3,
         "bands": [
           "2.4",
           "5"
@@ -57631,9 +57631,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "5"
         ],
@@ -57699,9 +57699,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "5"
         ],
@@ -57767,9 +57767,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "5"
         ],
@@ -57835,9 +57835,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "5"
         ],
@@ -57906,9 +57906,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4",
           "5"
@@ -57975,9 +57975,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "5"
         ],
@@ -58043,9 +58043,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -58111,9 +58111,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "5"
         ],
@@ -58179,9 +58179,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -58246,8 +58246,8 @@
         "gender": "female",
         "orientation": null,
         "connector_count": 1,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -58312,8 +58312,8 @@
         "gender": "female",
         "orientation": null,
         "connector_count": 1,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -68134,9 +68134,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4",
           "5",
@@ -68199,9 +68199,9 @@
         "connector_variant": null,
         "gender": "male",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -68262,9 +68262,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -68325,9 +68325,9 @@
         "connector_variant": null,
         "gender": "male",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -68388,9 +68388,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "5"
         ],
@@ -68451,9 +68451,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -68514,9 +68514,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -68619,9 +68619,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4",
           "5"
@@ -68721,9 +68721,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -68783,9 +68783,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -68884,9 +68884,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "5"
         ],
@@ -68989,9 +68989,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4",
           "5"
@@ -69091,9 +69091,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -69153,9 +69153,9 @@
         "connector_variant": null,
         "gender": "female",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -69257,9 +69257,9 @@
         "connector_variant": null,
         "gender": "male",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 4,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
         "bands": [
           "2.4",
           "5"
@@ -69323,9 +69323,9 @@
         "connector_variant": null,
         "gender": "male",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 4,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
         "bands": [
           "2.4",
           "5"
@@ -69389,9 +69389,9 @@
         "connector_variant": null,
         "gender": "male",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 4,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
         "bands": [
           "2.4",
           "5"
@@ -69456,9 +69456,9 @@
         "connector_variant": null,
         "gender": "male",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 2,
+        "physical_lead_count": 2,
+        "rf_path_count": 2,
         "bands": [
           "2.4",
           "5"
