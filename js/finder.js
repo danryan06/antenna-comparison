@@ -523,7 +523,7 @@ function formatApInterfaceSummary(profile) {
         ? c.connector_label
         : [c.variant ? `${family} (${c.variant})` : family, c.mating === 'jack' ? 'Jack' : c.mating === 'plug' ? 'Plug' : null].filter(Boolean).join(' ');
     const note = connectorLabelNote(c);
-    if (note) notes.push(note);
+    if (note && !notes.includes(note)) notes.push(note);
     const parts = [
       connectorLabel,
       dartPorts && count === 1 ? null : countLabel

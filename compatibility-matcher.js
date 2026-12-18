@@ -337,7 +337,7 @@
       var fam = formatFamilyName(apConn.family);
       reasons.push(reason(
         'CONNECTOR_JUMPER_REQUIRED',
-        'AP "jack" and antenna "jack" (' + fam + '): a ' + fam + ' plug-to-plug jumper cable is needed.'
+        'AP "jack" and antenna "jack" (' + fam + '): needs a ' + fam + ' plug-to-plug jumper cable.'
       ));
       return { status: 'cable', code: 'CONNECTOR_JUMPER_REQUIRED' };
     }
@@ -962,12 +962,12 @@
       };
     },
     CONNECTOR_JUMPER_REQUIRED: function (msg) {
-      var m = /a (.+?) plug-to-plug jumper/.exec(String(msg || ''));
+      var m = /needs a (.+?) plug-to-plug jumper/.exec(String(msg || ''));
       var fam = m ? m[1] : '';
       return {
-        tone: 'check',
-        text: 'Both the AP port and this antenna are jacks (female), so they connect with a ' +
-          (fam ? fam + ' male-to-male' : 'male-to-male') + ' jumper cable, sold separately.'
+        tone: 'match',
+        text: 'Both the AP port and this antenna are ' + (fam ? fam + ' ' : '') +
+          'jacks (female), so they connect with a male-to-male jumper cable, sold separately.'
       };
     },
     CONNECTOR_GENDER_MISMATCH: function (msg) {
