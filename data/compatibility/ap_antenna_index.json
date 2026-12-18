@@ -1,7 +1,7 @@
 {
   "schema_name": "antennacomparison.ap-antenna-index",
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-18T17:13:46.889Z",
+  "generated_at": "2026-12-18T18:36:00.632Z",
   "ap_export": {
     "schema_name": "apcomparison.external-antenna-profiles",
     "schema_version": "1.0.0",
@@ -23,12 +23,12 @@
   },
   "antenna_count": 679,
   "status_counts": {
-    "direct_fit": 676,
+    "direct_fit": 719,
     "requires_cable": 0,
     "requires_adapter": 0,
     "vendor_listed_unverified": 0,
-    "review_required": 6203,
-    "incompatible": 52873
+    "review_required": 6127,
+    "incompatible": 52906
   },
   "disclaimer": "Compatibility results are best-effort informational guidance, not a manufacturer approval, warranty, installation instruction, regulatory determination, or guarantee of performance. Verify all part numbers, accessories, restrictions, and regional requirements with the manufacturers before purchase or installation.",
   "by_ap": {
@@ -40,14 +40,14 @@
         "missing": []
       },
       "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1320-datasheet-en.pdf",
-      "result_count": 78,
-      "excluded_count": 601,
+      "result_count": 79,
+      "excluded_count": 600,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 84,
+        "CONNECTOR_EXACT": 97,
         "PATHS_INSUFFICIENT": 55,
         "CONNECTOR_FAMILY_MISMATCH": 487,
-        "PATHS_EXTRA": 54,
-        "CONNECTOR_GENDER_UNKNOWN": 29,
+        "PATHS_EXTRA": 53,
+        "CONNECTOR_GENDER_UNKNOWN": 16,
         "BAND_MISSING": 7
       },
       "results": [
@@ -395,6 +395,82 @@
         },
         {
           "antenna_id": "aruba:ap-ant-48",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-dq04360s",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ml-2452-pta4m4-036",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ml-2452-sec6m4-036",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ws-ai-dq05120",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -945,6 +1021,24 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "acceltex-hubbell:ats-01082",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "acceltex-hubbell:ats-03561",
           "status": "review_required",
           "confidence": "low",
@@ -979,24 +1073,6 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai-dq04360s",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -1051,60 +1127,6 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ml-2452-pta4m4-036",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ml-2452-sec6m4-036",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ws-ai-dq05120",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -1306,9 +1328,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_UNKNOWN"
           ],
@@ -1320,9 +1344,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_UNKNOWN"
           ],
@@ -1334,9 +1360,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_INCLUDED"
           ],
@@ -1426,15 +1454,15 @@
         "missing": []
       },
       "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1360-datasheet-en.pdf",
-      "result_count": 40,
-      "excluded_count": 639,
+      "result_count": 39,
+      "excluded_count": 640,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 350,
-        "CONNECTOR_EXACT": 101,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
+        "CONNECTOR_EXACT": 109,
         "PATHS_INSUFFICIENT": 86,
-        "CONNECTOR_GENDER_MISMATCH": 159,
-        "PATHS_EXTRA": 10,
-        "CONNECTOR_GENDER_UNKNOWN": 28,
+        "CONNECTOR_GENDER_MISMATCH": 160,
+        "PATHS_EXTRA": 9,
+        "CONNECTOR_GENDER_UNKNOWN": 20,
         "BAND_MISSING": 34
       },
       "results": [
@@ -1705,6 +1733,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "acceltex-hubbell:ats-03283",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "acceltex-hubbell:ats-03412",
           "status": "direct_fit",
           "confidence": "medium",
@@ -1819,24 +1866,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "acceltex-hubbell:ats-03283",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "mobile-mark:a10245b",
           "status": "review_required",
           "confidence": "low",
@@ -1917,20 +1946,6 @@
           "evidence": [],
           "reason_codes": [
             "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "te-connectivity:ant-w63-spnf1",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_UNKNOWN",
-            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         },
@@ -2099,12 +2114,12 @@
       "result_count": 26,
       "excluded_count": 653,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 128,
-        "BAND_MISSING": 114,
+        "CONNECTOR_EXACT": 145,
+        "BAND_MISSING": 115,
         "CONNECTOR_FAMILY_MISMATCH": 487,
         "PATHS_INSUFFICIENT": 56,
-        "PATHS_EXTRA": 2,
-        "CONNECTOR_GENDER_UNKNOWN": 37
+        "CONNECTOR_GENDER_UNKNOWN": 21,
+        "PATHS_EXTRA": 1
       },
       "results": [
         {
@@ -2456,9 +2471,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_UNKNOWN"
           ],
@@ -2470,9 +2487,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_UNKNOWN"
           ],
@@ -2484,9 +2503,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_INCLUDED"
           ],
@@ -2502,16 +2523,16 @@
         "missing": []
       },
       "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1570-datasheet-en.pdf",
-      "result_count": 28,
-      "excluded_count": 651,
+      "result_count": 27,
+      "excluded_count": 652,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 350,
-        "CONNECTOR_EXACT": 113,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
+        "CONNECTOR_EXACT": 121,
         "BAND_MISSING": 128,
-        "CONNECTOR_GENDER_MISMATCH": 159,
-        "PATHS_EXTRA": 10,
+        "CONNECTOR_GENDER_MISMATCH": 160,
         "PATHS_INSUFFICIENT": 35,
-        "CONNECTOR_GENDER_UNKNOWN": 28
+        "PATHS_EXTRA": 9,
+        "CONNECTOR_GENDER_UNKNOWN": 20
       },
       "results": [
         {
@@ -2629,6 +2650,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "acceltex-hubbell:ats-03283",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "acceltex-hubbell:ats-03412",
           "status": "direct_fit",
           "confidence": "medium",
@@ -2660,24 +2700,6 @@
           ],
           "reason_codes": [
             "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "acceltex-hubbell:ats-03283",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
@@ -2765,20 +2787,6 @@
           "evidence": [],
           "reason_codes": [
             "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "te-connectivity:ant-w63-spnf1",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_UNKNOWN",
-            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         },
@@ -2944,18 +2952,37 @@
         "missing": []
       },
       "datasheet_url": "https://www.alliedtelesis.com/sites/default/files/file/2023-09/ati-tq6702e-gen2-ds.pdf",
-      "result_count": 27,
-      "excluded_count": 652,
+      "result_count": 26,
+      "excluded_count": 653,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 350,
-        "CONNECTOR_EXACT": 116,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
+        "CONNECTOR_EXACT": 124,
         "PATHS_INSUFFICIENT": 107,
-        "CONNECTOR_GENDER_MISMATCH": 159,
-        "PATHS_EXTRA": 2,
-        "CONNECTOR_GENDER_UNKNOWN": 26,
-        "BAND_MISSING": 46
+        "CONNECTOR_GENDER_MISMATCH": 160,
+        "BAND_MISSING": 46,
+        "CONNECTOR_GENDER_UNKNOWN": 18,
+        "PATHS_EXTRA": 1
       },
       "results": [
+        {
+          "antenna_id": "acceltex-hubbell:ats-03113",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
         {
           "antenna_id": "acceltex-hubbell:ats-03117",
           "status": "direct_fit",
@@ -3045,24 +3072,6 @@
           ],
           "reason_codes": [
             "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "acceltex-hubbell:ats-03113",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
@@ -3186,20 +3195,6 @@
           "evidence": [],
           "reason_codes": [
             "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "te-connectivity:ant-w63-spnf1",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_UNKNOWN",
-            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         },
@@ -3372,8 +3367,7 @@
       "excluded_count": 666,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 666,
-        "CONNECTOR_FAMILY_MISMATCH": 665,
-        "PATHS_EXTRA": 1
+        "CONNECTOR_FAMILY_MISMATCH": 666
       },
       "results": [
         {
@@ -3558,13 +3552,13 @@
         ]
       },
       "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-C-230E-Datasheet.pdf",
-      "result_count": 174,
-      "excluded_count": 505,
+      "result_count": 175,
+      "excluded_count": 504,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 505,
+        "AP_PROFILE_INCOMPLETE": 504,
         "CONNECTOR_FAMILY_MISMATCH": 487,
         "CONNECTOR_GENDER_UNKNOWN": 17,
-        "PATHS_EXTRA": 18
+        "PATHS_EXTRA": 17
       },
       "results": [
         {
@@ -3688,6 +3682,22 @@
             "AP_PROFILE_INCOMPLETE",
             "CONNECTOR_GENDER_UNKNOWN",
             "PATH_GROUPS_UNKNOWN",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-01082",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATH_GROUPS_UNKNOWN",
+            "PATHS_INSUFFICIENT",
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
@@ -6293,10 +6303,10 @@
       "excluded_count": 634,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 634,
-        "CONNECTOR_GENDER_UNKNOWN": 146,
-        "BAND_MISSING": 106,
+        "CONNECTOR_GENDER_UNKNOWN": 147,
+        "BAND_MISSING": 107,
         "CONNECTOR_FAMILY_MISMATCH": 487,
-        "PATHS_EXTRA": 18,
+        "PATHS_EXTRA": 17,
         "PATHS_INSUFFICIENT": 27
       },
       "results": [
@@ -7082,9 +7092,9 @@
       "excluded_count": 360,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 360,
-        "CONNECTOR_FAMILY_MISMATCH": 350,
-        "PATHS_EXTRA": 10,
-        "CONNECTOR_GENDER_UNKNOWN": 9
+        "CONNECTOR_FAMILY_MISMATCH": 351,
+        "CONNECTOR_GENDER_UNKNOWN": 9,
+        "PATHS_EXTRA": 9
       },
       "results": [
         {
@@ -12102,10 +12112,10 @@
       "excluded_count": 582,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 582,
-        "CONNECTOR_FAMILY_MISMATCH": 350,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
         "CONNECTOR_GENDER_UNKNOWN": 231,
         "BAND_MISSING": 310,
-        "PATHS_EXTRA": 34
+        "PATHS_EXTRA": 33
       },
       "results": [
         {
@@ -13721,11 +13731,11 @@
       "excluded_count": 599,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 599,
-        "CONNECTOR_FAMILY_MISMATCH": 350,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
         "CONNECTOR_GENDER_UNKNOWN": 248,
         "BAND_MISSING": 325,
-        "PATHS_EXTRA": 10,
-        "PATHS_INSUFFICIENT": 26
+        "PATHS_INSUFFICIENT": 26,
+        "PATHS_EXTRA": 9
       },
       "results": [
         {
@@ -15016,9 +15026,9 @@
       "excluded_count": 617,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 487,
-        "CONNECTOR_EXACT": 101,
+        "CONNECTOR_EXACT": 112,
         "PATHS_EXTRA": 129,
-        "CONNECTOR_GENDER_UNKNOWN": 28,
+        "CONNECTOR_GENDER_UNKNOWN": 18,
         "BAND_MISSING": 1
       },
       "results": [
@@ -15131,6 +15141,25 @@
           "reason_codes": [
             "CONNECTOR_EXACT",
             "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ml-2452-hpa5-036",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
           ],
@@ -15561,11 +15590,12 @@
           "units_required": 2,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -15651,11 +15681,12 @@
           "units_required": 2,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -15669,32 +15700,15 @@
           "units_required": 2,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ml-2452-hpa5-036",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -15705,11 +15719,12 @@
           "units_required": 1,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -15826,11 +15841,12 @@
           "units_required": 2,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -15989,9 +16005,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_UNKNOWN"
           ],
@@ -16003,9 +16021,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_UNKNOWN"
           ],
@@ -16017,9 +16037,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_INCLUDED"
           ],
@@ -16092,13 +16114,13 @@
         "missing": []
       },
       "datasheet_url": "https://www.arubanetworks.com/assets/ds/DS_AP510Series.pdf",
-      "result_count": 124,
-      "excluded_count": 555,
+      "result_count": 125,
+      "excluded_count": 554,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 487,
-        "CONNECTOR_EXACT": 50,
-        "PATHS_EXTRA": 54,
-        "CONNECTOR_GENDER_UNKNOWN": 17,
+        "CONNECTOR_EXACT": 57,
+        "PATHS_EXTRA": 53,
+        "CONNECTOR_GENDER_UNKNOWN": 10,
         "PATHS_INSUFFICIENT": 9,
         "BAND_MISSING": 5
       },
@@ -16561,6 +16583,101 @@
         },
         {
           "antenna_id": "aruba:ap-ant-48",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-dq04360s",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ml-2452-hpa5-036",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ml-2452-pta4m4-036",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ml-2452-sec6m4-036",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ws-ai-dq05120",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -17320,6 +17437,24 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "acceltex-hubbell:ats-01082",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "acceltex-hubbell:ats-02627",
           "status": "review_required",
           "confidence": "low",
@@ -17567,35 +17702,18 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai-dq04360s",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:ai-ds0305360-rpsma",
           "status": "review_required",
           "confidence": "low",
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -17735,11 +17853,12 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -17753,32 +17872,15 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ml-2452-hpa5-036",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -17789,68 +17891,15 @@
           "units_required": 2,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ml-2452-pta4m4-036",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ml-2452-sec6m4-036",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ws-ai-dq05120",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -17964,11 +18013,12 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -18163,9 +18213,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_UNKNOWN"
           ],
@@ -18177,9 +18229,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_UNKNOWN"
           ],
@@ -18191,9 +18245,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_INCLUDED"
           ],
@@ -18343,11 +18399,11 @@
       "result_count": 48,
       "excluded_count": 631,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 107,
-        "PATHS_INSUFFICIENT": 121,
+        "CONNECTOR_EXACT": 123,
+        "PATHS_INSUFFICIENT": 122,
         "CONNECTOR_FAMILY_MISMATCH": 487,
-        "PATHS_EXTRA": 18,
-        "CONNECTOR_GENDER_UNKNOWN": 36,
+        "PATHS_EXTRA": 17,
+        "CONNECTOR_GENDER_UNKNOWN": 21,
         "BAND_MISSING": 5
       },
       "results": [
@@ -18600,6 +18656,25 @@
         },
         {
           "antenna_id": "acceltex-hubbell:ats-03288",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-03289",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -18884,24 +18959,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "acceltex-hubbell:ats-03289",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:ai-th06120",
           "status": "review_required",
           "confidence": "low",
@@ -19117,9 +19174,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_UNKNOWN"
           ],
@@ -19131,9 +19190,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_UNKNOWN"
           ],
@@ -19145,9 +19206,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_INCLUDED"
           ],
@@ -19163,13 +19226,13 @@
         "missing": []
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00064816enw",
-      "result_count": 124,
-      "excluded_count": 555,
+      "result_count": 125,
+      "excluded_count": 554,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 487,
-        "CONNECTOR_EXACT": 50,
-        "PATHS_EXTRA": 54,
-        "CONNECTOR_GENDER_UNKNOWN": 17,
+        "CONNECTOR_EXACT": 57,
+        "PATHS_EXTRA": 53,
+        "CONNECTOR_GENDER_UNKNOWN": 10,
         "PATHS_INSUFFICIENT": 9,
         "BAND_MISSING": 5
       },
@@ -19632,6 +19695,101 @@
         },
         {
           "antenna_id": "aruba:ap-ant-48",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-dq04360s",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ml-2452-hpa5-036",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ml-2452-pta4m4-036",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ml-2452-sec6m4-036",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ws-ai-dq05120",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -20391,6 +20549,24 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "acceltex-hubbell:ats-01082",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "acceltex-hubbell:ats-02627",
           "status": "review_required",
           "confidence": "low",
@@ -20638,35 +20814,18 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai-dq04360s",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:ai-ds0305360-rpsma",
           "status": "review_required",
           "confidence": "low",
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -20806,11 +20965,12 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -20824,32 +20984,15 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ml-2452-hpa5-036",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -20860,68 +21003,15 @@
           "units_required": 2,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ml-2452-pta4m4-036",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ml-2452-sec6m4-036",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ws-ai-dq05120",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -21035,11 +21125,12 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -21234,9 +21325,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_UNKNOWN"
           ],
@@ -21248,9 +21341,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_UNKNOWN"
           ],
@@ -21262,9 +21357,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_INCLUDED"
           ],
@@ -21411,15 +21508,15 @@
         "missing": []
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00096370enw",
-      "result_count": 40,
-      "excluded_count": 639,
+      "result_count": 39,
+      "excluded_count": 640,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 350,
-        "CONNECTOR_EXACT": 101,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
+        "CONNECTOR_EXACT": 109,
         "PATHS_INSUFFICIENT": 86,
-        "CONNECTOR_GENDER_MISMATCH": 159,
-        "PATHS_EXTRA": 10,
-        "CONNECTOR_GENDER_UNKNOWN": 28,
+        "CONNECTOR_GENDER_MISMATCH": 160,
+        "PATHS_EXTRA": 9,
+        "CONNECTOR_GENDER_UNKNOWN": 20,
         "BAND_MISSING": 34
       },
       "results": [
@@ -21690,6 +21787,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "acceltex-hubbell:ats-03283",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "acceltex-hubbell:ats-03412",
           "status": "direct_fit",
           "confidence": "medium",
@@ -21804,24 +21920,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "acceltex-hubbell:ats-03283",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "mobile-mark:a10245b",
           "status": "review_required",
           "confidence": "low",
@@ -21902,20 +22000,6 @@
           "evidence": [],
           "reason_codes": [
             "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "te-connectivity:ant-w63-spnf1",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_UNKNOWN",
-            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         },
@@ -22081,14 +22165,14 @@
         "missing": []
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00121675enw",
-      "result_count": 105,
-      "excluded_count": 574,
+      "result_count": 104,
+      "excluded_count": 575,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 350,
-        "CONNECTOR_GENDER_MISMATCH": 159,
-        "CONNECTOR_EXACT": 52,
-        "PATHS_EXTRA": 31,
-        "CONNECTOR_GENDER_UNKNOWN": 12,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
+        "CONNECTOR_GENDER_MISMATCH": 160,
+        "CONNECTOR_EXACT": 55,
+        "PATHS_EXTRA": 30,
+        "CONNECTOR_GENDER_UNKNOWN": 9,
         "BAND_MISSING": 34
       },
       "results": [
@@ -22322,6 +22406,63 @@
         },
         {
           "antenna_id": "acceltex-hubbell:ats-04153",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ml-2452-pna5-01r",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ml-2452-pna7-01r",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ws-ao-dq04360n",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -23139,11 +23280,12 @@
           "units_required": 1,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -23157,11 +23299,12 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -23175,68 +23318,15 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ml-2452-pna5-01r",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ml-2452-pna7-01r",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ws-ao-dq04360n",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -23642,20 +23732,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:ant-w63-spnf1",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_UNKNOWN",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "te-connectivity:oc24005-fnm",
           "status": "review_required",
           "confidence": "low",
@@ -23972,11 +24048,11 @@
       "result_count": 42,
       "excluded_count": 637,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 115,
-        "BAND_MISSING": 86,
+        "CONNECTOR_EXACT": 132,
+        "BAND_MISSING": 87,
         "CONNECTOR_FAMILY_MISMATCH": 487,
-        "PATHS_EXTRA": 54,
-        "CONNECTOR_GENDER_UNKNOWN": 34,
+        "PATHS_EXTRA": 53,
+        "CONNECTOR_GENDER_UNKNOWN": 18,
         "PATHS_INSUFFICIENT": 14
       },
       "results": [
@@ -24575,9 +24651,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_UNKNOWN"
           ],
@@ -24589,9 +24667,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_UNKNOWN"
           ],
@@ -24603,9 +24683,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_INCLUDED"
           ],
@@ -24679,12 +24761,12 @@
       "result_count": 26,
       "excluded_count": 653,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 128,
-        "BAND_MISSING": 112,
+        "CONNECTOR_EXACT": 145,
+        "BAND_MISSING": 113,
         "CONNECTOR_FAMILY_MISMATCH": 487,
         "PATHS_INSUFFICIENT": 56,
-        "PATHS_EXTRA": 2,
-        "CONNECTOR_GENDER_UNKNOWN": 37
+        "CONNECTOR_GENDER_UNKNOWN": 21,
+        "PATHS_EXTRA": 1
       },
       "results": [
         {
@@ -25036,9 +25118,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_UNKNOWN"
           ],
@@ -25050,9 +25134,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_UNKNOWN"
           ],
@@ -25064,9 +25150,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_INCLUDED"
           ],
@@ -25082,15 +25170,15 @@
         "missing": []
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00136588enw",
-      "result_count": 41,
-      "excluded_count": 638,
+      "result_count": 40,
+      "excluded_count": 639,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 350,
-        "CONNECTOR_EXACT": 103,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
+        "CONNECTOR_EXACT": 112,
         "BAND_MISSING": 116,
-        "CONNECTOR_GENDER_MISMATCH": 159,
-        "PATHS_EXTRA": 31,
-        "CONNECTOR_GENDER_UNKNOWN": 25,
+        "CONNECTOR_GENDER_MISMATCH": 160,
+        "PATHS_EXTRA": 30,
+        "CONNECTOR_GENDER_UNKNOWN": 16,
         "PATHS_INSUFFICIENT": 13
       },
       "results": [
@@ -25574,20 +25662,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:ant-w63-spnf1",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_UNKNOWN",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "te-connectivity:oc24005-fnm",
           "status": "review_required",
           "confidence": "low",
@@ -25771,11 +25845,11 @@
       "result_count": 42,
       "excluded_count": 637,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 115,
-        "BAND_MISSING": 86,
+        "CONNECTOR_EXACT": 132,
+        "BAND_MISSING": 87,
         "CONNECTOR_FAMILY_MISMATCH": 487,
-        "PATHS_EXTRA": 54,
-        "CONNECTOR_GENDER_UNKNOWN": 34,
+        "PATHS_EXTRA": 53,
+        "CONNECTOR_GENDER_UNKNOWN": 18,
         "PATHS_INSUFFICIENT": 14
       },
       "results": [
@@ -26374,9 +26448,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_UNKNOWN"
           ],
@@ -26388,9 +26464,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_UNKNOWN"
           ],
@@ -26402,9 +26480,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_INCLUDED"
           ],
@@ -26478,12 +26558,12 @@
       "result_count": 26,
       "excluded_count": 653,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 128,
-        "BAND_MISSING": 112,
+        "CONNECTOR_EXACT": 145,
+        "BAND_MISSING": 113,
         "CONNECTOR_FAMILY_MISMATCH": 487,
         "PATHS_INSUFFICIENT": 56,
-        "PATHS_EXTRA": 2,
-        "CONNECTOR_GENDER_UNKNOWN": 37
+        "CONNECTOR_GENDER_UNKNOWN": 21,
+        "PATHS_EXTRA": 1
       },
       "results": [
         {
@@ -26835,9 +26915,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_UNKNOWN"
           ],
@@ -26849,9 +26931,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_UNKNOWN"
           ],
@@ -26863,9 +26947,11 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_INCLUDED"
           ],
@@ -26888,11 +26974,11 @@
       "excluded_count": 637,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 637,
-        "CONNECTOR_EXACT": 115,
-        "BAND_MISSING": 86,
+        "CONNECTOR_EXACT": 132,
+        "BAND_MISSING": 87,
         "CONNECTOR_FAMILY_MISMATCH": 487,
-        "PATHS_EXTRA": 54,
-        "CONNECTOR_GENDER_UNKNOWN": 34,
+        "PATHS_EXTRA": 53,
+        "CONNECTOR_GENDER_UNKNOWN": 18,
         "PATHS_INSUFFICIENT": 14
       },
       "results": [
@@ -27367,10 +27453,12 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
             "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_UNKNOWN"
           ],
@@ -27382,10 +27470,12 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
             "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_UNKNOWN"
           ],
@@ -27397,10 +27487,12 @@
           "confidence": "low",
           "units_required": null,
           "vendor_listed": false,
-          "evidence": [],
+          "evidence": [
+            "connector"
+          ],
           "reason_codes": [
             "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_UNKNOWN",
             "CABLE_INCLUDED"
           ],
@@ -27636,17 +27728,17 @@
         ]
       },
       "datasheet_url": "https://brandcentral.cambiumnetworks.com/m/1605ffefa3814519/original/XE3-4TN-Wi-Fi-6-Outdoor-Access-Point-Data-Sheet.pdf",
-      "result_count": 28,
-      "excluded_count": 651,
+      "result_count": 27,
+      "excluded_count": 652,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 651,
-        "CONNECTOR_FAMILY_MISMATCH": 350,
-        "CONNECTOR_EXACT": 113,
+        "AP_PROFILE_INCOMPLETE": 652,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
+        "CONNECTOR_EXACT": 121,
         "BAND_MISSING": 140,
-        "CONNECTOR_GENDER_MISMATCH": 159,
-        "PATHS_EXTRA": 10,
+        "CONNECTOR_GENDER_MISMATCH": 160,
         "PATHS_INSUFFICIENT": 35,
-        "CONNECTOR_GENDER_UNKNOWN": 28
+        "PATHS_EXTRA": 9,
+        "CONNECTOR_GENDER_UNKNOWN": 20
       },
       "results": [
         {
@@ -27776,12 +27868,13 @@
           "units_required": 1,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
             "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
@@ -27916,21 +28009,6 @@
           "reason_codes": [
             "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "te-connectivity:ant-w63-spnf1",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_UNKNOWN",
-            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         },
@@ -28107,15 +28185,15 @@
         "missing": []
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9163e-access-point/nb-06-cat-9163e-series-access-ds-cte-en.html",
-      "result_count": 41,
-      "excluded_count": 638,
+      "result_count": 40,
+      "excluded_count": 639,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 350,
-        "CONNECTOR_EXACT": 103,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
+        "CONNECTOR_EXACT": 112,
         "BAND_MISSING": 116,
-        "CONNECTOR_GENDER_MISMATCH": 159,
-        "PATHS_EXTRA": 31,
-        "CONNECTOR_GENDER_UNKNOWN": 25,
+        "CONNECTOR_GENDER_MISMATCH": 160,
+        "PATHS_EXTRA": 30,
+        "CONNECTOR_GENDER_UNKNOWN": 16,
         "PATHS_INSUFFICIENT": 13
       },
       "results": [
@@ -28599,20 +28677,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:ant-w63-spnf1",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_UNKNOWN",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "te-connectivity:oc24005-fnm",
           "status": "review_required",
           "confidence": "low",
@@ -28796,8 +28860,7 @@
       "result_count": 34,
       "excluded_count": 645,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 635,
-        "PATHS_EXTRA": 1,
+        "CONNECTOR_FAMILY_MISMATCH": 636,
         "CONNECTOR_VARIANT_MISMATCH": 5,
         "CONNECTOR_EXACT": 4,
         "BAND_MISSING": 4
@@ -29368,18 +29431,37 @@
         "missing": []
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/networking/wireless/access-points/wireless-9177-series-access-points-ds.html",
-      "result_count": 27,
-      "excluded_count": 652,
+      "result_count": 26,
+      "excluded_count": 653,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 350,
-        "CONNECTOR_EXACT": 116,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
+        "CONNECTOR_EXACT": 124,
         "BAND_MISSING": 128,
-        "CONNECTOR_GENDER_MISMATCH": 159,
-        "PATHS_EXTRA": 2,
+        "CONNECTOR_GENDER_MISMATCH": 160,
         "PATHS_INSUFFICIENT": 44,
-        "CONNECTOR_GENDER_UNKNOWN": 26
+        "CONNECTOR_GENDER_UNKNOWN": 18,
+        "PATHS_EXTRA": 1
       },
       "results": [
+        {
+          "antenna_id": "acceltex-hubbell:ats-03113",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
         {
           "antenna_id": "acceltex-hubbell:ats-03117",
           "status": "direct_fit",
@@ -29469,24 +29551,6 @@
           ],
           "reason_codes": [
             "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "acceltex-hubbell:ats-03113",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
@@ -29610,20 +29674,6 @@
           "evidence": [],
           "reason_codes": [
             "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "te-connectivity:ant-w63-spnf1",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_UNKNOWN",
-            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         },
@@ -29789,14 +29839,14 @@
         "missing": []
       },
       "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/CW9179F_Datasheet",
-      "result_count": 105,
-      "excluded_count": 574,
+      "result_count": 104,
+      "excluded_count": 575,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 350,
-        "CONNECTOR_GENDER_MISMATCH": 159,
-        "CONNECTOR_EXACT": 52,
-        "PATHS_EXTRA": 31,
-        "CONNECTOR_GENDER_UNKNOWN": 12,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
+        "CONNECTOR_GENDER_MISMATCH": 160,
+        "CONNECTOR_EXACT": 55,
+        "PATHS_EXTRA": 30,
+        "CONNECTOR_GENDER_UNKNOWN": 9,
         "BAND_MISSING": 34
       },
       "results": [
@@ -30030,6 +30080,63 @@
         },
         {
           "antenna_id": "acceltex-hubbell:ats-04153",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ml-2452-pna5-01r",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ml-2452-pna7-01r",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ws-ao-dq04360n",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -30847,11 +30954,12 @@
           "units_required": 1,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -30865,11 +30973,12 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -30883,68 +30992,15 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ml-2452-pna5-01r",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ml-2452-pna7-01r",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ws-ao-dq04360n",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -31350,20 +31406,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:ant-w63-spnf1",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_UNKNOWN",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "te-connectivity:oc24005-fnm",
           "status": "review_required",
           "confidence": "low",
@@ -31684,10 +31726,10 @@
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 652,
         "CONNECTOR_FAMILY_MISMATCH": 575,
-        "CONNECTOR_GENDER_UNKNOWN": 76,
+        "CONNECTOR_GENDER_UNKNOWN": 77,
         "PATHS_INSUFFICIENT": 55,
-        "PATHS_EXTRA": 8,
-        "BAND_MISSING": 31
+        "BAND_MISSING": 33,
+        "PATHS_EXTRA": 7
       },
       "results": [
         {
@@ -32135,14 +32177,14 @@
         "missing": []
       },
       "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR76_Datasheet",
-      "result_count": 105,
-      "excluded_count": 574,
+      "result_count": 104,
+      "excluded_count": 575,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 350,
-        "CONNECTOR_GENDER_MISMATCH": 159,
-        "CONNECTOR_EXACT": 52,
-        "PATHS_EXTRA": 31,
-        "CONNECTOR_GENDER_UNKNOWN": 12,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
+        "CONNECTOR_GENDER_MISMATCH": 160,
+        "CONNECTOR_EXACT": 55,
+        "PATHS_EXTRA": 30,
+        "CONNECTOR_GENDER_UNKNOWN": 9,
         "BAND_MISSING": 34
       },
       "results": [
@@ -32376,6 +32418,63 @@
         },
         {
           "antenna_id": "acceltex-hubbell:ats-04153",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ml-2452-pna5-01r",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ml-2452-pna7-01r",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ws-ao-dq04360n",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -33193,11 +33292,12 @@
           "units_required": 1,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -33211,11 +33311,12 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -33229,68 +33330,15 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ml-2452-pna5-01r",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ml-2452-pna7-01r",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ws-ao-dq04360n",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -33696,20 +33744,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:ant-w63-spnf1",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_UNKNOWN",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "te-connectivity:oc24005-fnm",
           "status": "review_required",
           "confidence": "low",
@@ -34030,8 +34064,7 @@
       "excluded_count": 666,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 666,
-        "CONNECTOR_FAMILY_MISMATCH": 665,
-        "PATHS_EXTRA": 1
+        "CONNECTOR_FAMILY_MISMATCH": 666
       },
       "results": [
         {
@@ -34220,9 +34253,9 @@
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 617,
         "CONNECTOR_FAMILY_MISMATCH": 575,
-        "CONNECTOR_GENDER_UNKNOWN": 41,
-        "PATHS_EXTRA": 28,
-        "BAND_MISSING": 14
+        "CONNECTOR_GENDER_UNKNOWN": 42,
+        "PATHS_EXTRA": 27,
+        "BAND_MISSING": 15
       },
       "results": [
         {
@@ -35342,9 +35375,9 @@
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 617,
         "CONNECTOR_FAMILY_MISMATCH": 575,
-        "CONNECTOR_GENDER_UNKNOWN": 41,
-        "PATHS_EXTRA": 28,
-        "BAND_MISSING": 14
+        "CONNECTOR_GENDER_UNKNOWN": 42,
+        "PATHS_EXTRA": 27,
+        "BAND_MISSING": 15
       },
       "results": [
         {
@@ -36461,13 +36494,13 @@
         ]
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9120ax-series-access-points/datasheet-c78-742115.html",
-      "result_count": 37,
-      "excluded_count": 642,
+      "result_count": 38,
+      "excluded_count": 641,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 642,
+        "AP_PROFILE_INCOMPLETE": 641,
         "CONNECTOR_FAMILY_MISMATCH": 575,
         "CONNECTOR_GENDER_UNKNOWN": 66,
-        "PATHS_EXTRA": 67
+        "PATHS_EXTRA": 66
       },
       "results": [
         {
@@ -36806,6 +36839,21 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "mobile-mark:psn3-2400rt",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATH_GROUPS_UNKNOWN",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "mobile-mark:pstg0-2400",
           "status": "review_required",
           "confidence": "low",
@@ -37016,8 +37064,7 @@
       "excluded_count": 666,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 666,
-        "CONNECTOR_FAMILY_MISMATCH": 665,
-        "PATHS_EXTRA": 1
+        "CONNECTOR_FAMILY_MISMATCH": 666
       },
       "results": [
         {
@@ -37202,8 +37249,7 @@
       "result_count": 38,
       "excluded_count": 641,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 635,
-        "PATHS_EXTRA": 1,
+        "CONNECTOR_FAMILY_MISMATCH": 636,
         "CONNECTOR_VARIANT_MISMATCH": 5
       },
       "results": [
@@ -37848,15 +37894,15 @@
         "missing": []
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9163e-access-point/nb-06-cat-9163e-series-access-ds-cte-en.html",
-      "result_count": 41,
-      "excluded_count": 638,
+      "result_count": 40,
+      "excluded_count": 639,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 350,
-        "CONNECTOR_EXACT": 103,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
+        "CONNECTOR_EXACT": 112,
         "BAND_MISSING": 116,
-        "CONNECTOR_GENDER_MISMATCH": 159,
-        "PATHS_EXTRA": 31,
-        "CONNECTOR_GENDER_UNKNOWN": 25,
+        "CONNECTOR_GENDER_MISMATCH": 160,
+        "PATHS_EXTRA": 30,
+        "CONNECTOR_GENDER_UNKNOWN": 16,
         "PATHS_INSUFFICIENT": 13
       },
       "results": [
@@ -38340,20 +38386,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:ant-w63-spnf1",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_UNKNOWN",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "te-connectivity:oc24005-fnm",
           "status": "review_required",
           "confidence": "low",
@@ -38537,8 +38569,7 @@
       "result_count": 34,
       "excluded_count": 645,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 635,
-        "PATHS_EXTRA": 1,
+        "CONNECTOR_FAMILY_MISMATCH": 636,
         "CONNECTOR_VARIANT_MISMATCH": 5,
         "CONNECTOR_EXACT": 4,
         "BAND_MISSING": 4
@@ -39109,18 +39140,37 @@
         "missing": []
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/networking/wireless/access-points/wireless-9177-series-access-points-ds.html",
-      "result_count": 27,
-      "excluded_count": 652,
+      "result_count": 26,
+      "excluded_count": 653,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 350,
-        "CONNECTOR_EXACT": 116,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
+        "CONNECTOR_EXACT": 124,
         "BAND_MISSING": 128,
-        "CONNECTOR_GENDER_MISMATCH": 159,
-        "PATHS_EXTRA": 2,
+        "CONNECTOR_GENDER_MISMATCH": 160,
         "PATHS_INSUFFICIENT": 44,
-        "CONNECTOR_GENDER_UNKNOWN": 26
+        "CONNECTOR_GENDER_UNKNOWN": 18,
+        "PATHS_EXTRA": 1
       },
       "results": [
+        {
+          "antenna_id": "acceltex-hubbell:ats-03113",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
         {
           "antenna_id": "acceltex-hubbell:ats-03117",
           "status": "direct_fit",
@@ -39210,24 +39260,6 @@
           ],
           "reason_codes": [
             "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "acceltex-hubbell:ats-03113",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
@@ -39351,20 +39383,6 @@
           "evidence": [],
           "reason_codes": [
             "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "te-connectivity:ant-w63-spnf1",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_UNKNOWN",
-            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         },
@@ -39530,14 +39548,14 @@
         "missing": []
       },
       "datasheet_url": "https://www.cisco.com/c/dam/en/us/products/collateral/wireless/access-points/wireless-9179-series-access-points/wireless-9179f-access-point-ds.pdf",
-      "result_count": 105,
-      "excluded_count": 574,
+      "result_count": 104,
+      "excluded_count": 575,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 350,
-        "CONNECTOR_GENDER_MISMATCH": 159,
-        "CONNECTOR_EXACT": 52,
-        "PATHS_EXTRA": 31,
-        "CONNECTOR_GENDER_UNKNOWN": 12,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
+        "CONNECTOR_GENDER_MISMATCH": 160,
+        "CONNECTOR_EXACT": 55,
+        "PATHS_EXTRA": 30,
+        "CONNECTOR_GENDER_UNKNOWN": 9,
         "BAND_MISSING": 34
       },
       "results": [
@@ -39771,6 +39789,63 @@
         },
         {
           "antenna_id": "acceltex-hubbell:ats-04153",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ml-2452-pna5-01r",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ml-2452-pna7-01r",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ws-ao-dq04360n",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -40588,11 +40663,12 @@
           "units_required": 1,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -40606,11 +40682,12 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -40624,68 +40701,15 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ml-2452-pna5-01r",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ml-2452-pna7-01r",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ws-ao-dq04360n",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -41091,20 +41115,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:ant-w63-spnf1",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_UNKNOWN",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "te-connectivity:oc24005-fnm",
           "status": "review_required",
           "confidence": "low",
@@ -41426,9 +41436,9 @@
       "excluded_count": 466,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 466,
-        "CONNECTOR_FAMILY_MISMATCH": 350,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
         "CONNECTOR_GENDER_UNKNOWN": 115,
-        "PATHS_EXTRA": 116
+        "PATHS_EXTRA": 115
       },
       "results": [
         {
@@ -44747,13 +44757,13 @@
         ]
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/networking/industrial-wireless/catalyst-iw9165-series-ds.html",
-      "result_count": 138,
-      "excluded_count": 541,
+      "result_count": 139,
+      "excluded_count": 540,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 541,
+        "AP_PROFILE_INCOMPLETE": 540,
         "CONNECTOR_FAMILY_MISMATCH": 487,
         "CONNECTOR_GENDER_UNKNOWN": 53,
-        "PATHS_EXTRA": 54
+        "PATHS_EXTRA": 53
       },
       "results": [
         {
@@ -44822,6 +44832,21 @@
         },
         {
           "antenna_id": "acceltex-hubbell:ats-01047",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATH_GROUPS_UNKNOWN",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-01082",
           "status": "review_required",
           "confidence": "low",
           "units_required": 1,
@@ -46866,18 +46891,37 @@
         "missing": []
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-iw9167-series/cat-iw9167e-heavy-duty-ap-ds.html",
-      "result_count": 27,
-      "excluded_count": 652,
+      "result_count": 26,
+      "excluded_count": 653,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 350,
-        "CONNECTOR_EXACT": 116,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
+        "CONNECTOR_EXACT": 124,
         "BAND_MISSING": 140,
-        "CONNECTOR_GENDER_MISMATCH": 159,
-        "PATHS_EXTRA": 2,
+        "CONNECTOR_GENDER_MISMATCH": 160,
         "PATHS_INSUFFICIENT": 44,
-        "CONNECTOR_GENDER_UNKNOWN": 26
+        "CONNECTOR_GENDER_UNKNOWN": 18,
+        "PATHS_EXTRA": 1
       },
       "results": [
+        {
+          "antenna_id": "acceltex-hubbell:ats-03113",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
         {
           "antenna_id": "acceltex-hubbell:ats-03117",
           "status": "direct_fit",
@@ -46967,24 +47011,6 @@
           ],
           "reason_codes": [
             "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "acceltex-hubbell:ats-03113",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
@@ -47108,20 +47134,6 @@
           "evidence": [],
           "reason_codes": [
             "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "te-connectivity:ant-w63-spnf1",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_UNKNOWN",
-            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         },
@@ -47295,9 +47307,9 @@
       "excluded_count": 352,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 352,
-        "CONNECTOR_FAMILY_MISMATCH": 350,
-        "PATHS_EXTRA": 2,
-        "CONNECTOR_GENDER_UNKNOWN": 1
+        "CONNECTOR_FAMILY_MISMATCH": 351,
+        "CONNECTOR_GENDER_UNKNOWN": 1,
+        "PATHS_EXTRA": 1
       },
       "results": [
         {
@@ -52460,7 +52472,7 @@
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 617,
         "CONNECTOR_FAMILY_MISMATCH": 487,
-        "CONNECTOR_GENDER_UNKNOWN": 129,
+        "CONNECTOR_GENDER_UNKNOWN": 130,
         "PATHS_EXTRA": 129,
         "BAND_MISSING": 1
       },
@@ -53570,7 +53582,7 @@
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 617,
         "CONNECTOR_FAMILY_MISMATCH": 487,
-        "CONNECTOR_GENDER_UNKNOWN": 129,
+        "CONNECTOR_GENDER_UNKNOWN": 130,
         "PATHS_EXTRA": 129,
         "BAND_MISSING": 1
       },
@@ -54675,13 +54687,13 @@
         ]
       },
       "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/4673ef4f4e5142c2831c55f19feef077?v=7295689d",
-      "result_count": 124,
-      "excluded_count": 555,
+      "result_count": 125,
+      "excluded_count": 554,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 555,
+        "AP_PROFILE_INCOMPLETE": 554,
         "CONNECTOR_FAMILY_MISMATCH": 487,
         "CONNECTOR_GENDER_UNKNOWN": 67,
-        "PATHS_EXTRA": 54,
+        "PATHS_EXTRA": 53,
         "PATHS_INSUFFICIENT": 9,
         "BAND_MISSING": 5
       },
@@ -54764,6 +54776,25 @@
         },
         {
           "antenna_id": "acceltex-hubbell:ats-01047",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-01082",
           "status": "review_required",
           "confidence": "low",
           "units_required": 1,
@@ -56966,13 +56997,13 @@
         ]
       },
       "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/fec04e4f4a9f439c805ae7e8b4e34a4f?v=6f5752c5",
-      "result_count": 138,
-      "excluded_count": 541,
+      "result_count": 139,
+      "excluded_count": 540,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 541,
+        "AP_PROFILE_INCOMPLETE": 540,
         "CONNECTOR_FAMILY_MISMATCH": 487,
         "CONNECTOR_GENDER_UNKNOWN": 53,
-        "PATHS_EXTRA": 54
+        "PATHS_EXTRA": 53
       },
       "results": [
         {
@@ -57041,6 +57072,21 @@
         },
         {
           "antenna_id": "acceltex-hubbell:ats-01047",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATH_GROUPS_UNKNOWN",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-01082",
           "status": "review_required",
           "confidence": "low",
           "units_required": 1,
@@ -59092,9 +59138,9 @@
       "excluded_count": 384,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 384,
-        "CONNECTOR_FAMILY_MISMATCH": 350,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
         "CONNECTOR_GENDER_UNKNOWN": 33,
-        "PATHS_EXTRA": 34
+        "PATHS_EXTRA": 33
       },
       "results": [
         {
@@ -63752,10 +63798,10 @@
       "excluded_count": 648,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 648,
-        "CONNECTOR_GENDER_UNKNOWN": 160,
-        "BAND_MISSING": 113,
+        "CONNECTOR_GENDER_UNKNOWN": 161,
+        "BAND_MISSING": 114,
         "CONNECTOR_FAMILY_MISMATCH": 487,
-        "PATHS_EXTRA": 18,
+        "PATHS_EXTRA": 17,
         "PATHS_INSUFFICIENT": 41
       },
       "results": [
@@ -64270,19 +64316,38 @@
         ]
       },
       "datasheet_url": "https://documentation.extremenetworks.com/AP4020X%20Installation%20Guide/Wireless/Wireless_Hardware/AP4020X/overview.shtml",
-      "result_count": 78,
-      "excluded_count": 601,
+      "result_count": 79,
+      "excluded_count": 600,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 601,
+        "AP_PROFILE_INCOMPLETE": 600,
         "CONNECTOR_GENDER_UNKNOWN": 113,
         "PATHS_INSUFFICIENT": 55,
         "CONNECTOR_FAMILY_MISMATCH": 487,
-        "PATHS_EXTRA": 54,
+        "PATHS_EXTRA": 53,
         "BAND_MISSING": 12
       },
       "results": [
         {
           "antenna_id": "acceltex-hubbell:ats-01047",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-01082",
           "status": "review_required",
           "confidence": "low",
           "units_required": 1,
@@ -65690,10 +65755,10 @@
       "excluded_count": 598,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 598,
-        "CONNECTOR_FAMILY_MISMATCH": 350,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
         "CONNECTOR_GENDER_UNKNOWN": 247,
         "BAND_MISSING": 367,
-        "PATHS_EXTRA": 34,
+        "PATHS_EXTRA": 33,
         "PATHS_INSUFFICIENT": 16
       },
       "results": [
@@ -67007,10 +67072,10 @@
       "excluded_count": 631,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 631,
-        "CONNECTOR_GENDER_UNKNOWN": 143,
-        "PATHS_INSUFFICIENT": 121,
+        "CONNECTOR_GENDER_UNKNOWN": 144,
+        "PATHS_INSUFFICIENT": 122,
         "CONNECTOR_FAMILY_MISMATCH": 487,
-        "PATHS_EXTRA": 18,
+        "PATHS_EXTRA": 17,
         "BAND_MISSING": 7
       },
       "results": [
@@ -67854,9 +67919,9 @@
       "excluded_count": 352,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 352,
-        "CONNECTOR_FAMILY_MISMATCH": 350,
-        "PATHS_EXTRA": 2,
-        "CONNECTOR_GENDER_UNKNOWN": 1
+        "CONNECTOR_FAMILY_MISMATCH": 351,
+        "CONNECTOR_GENDER_UNKNOWN": 1,
+        "PATHS_EXTRA": 1
       },
       "results": [
         {
@@ -73014,26 +73079,13 @@
         ]
       },
       "datasheet_url": "https://www.extremenetworks.com/products/wi-fi-access-points/universal-aps-indoor/ap5022",
-      "result_count": 14,
-      "excluded_count": 665,
+      "result_count": 13,
+      "excluded_count": 666,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 665,
-        "CONNECTOR_FAMILY_MISMATCH": 665
+        "AP_PROFILE_INCOMPLETE": 666,
+        "CONNECTOR_FAMILY_MISMATCH": 666
       },
       "results": [
-        {
-          "antenna_id": "acceltex-hubbell:ats-01082",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
-        },
         {
           "antenna_id": "mobile-mark:a10245b",
           "status": "review_required",
@@ -73219,11 +73271,11 @@
       "excluded_count": 647,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 647,
-        "CONNECTOR_GENDER_UNKNOWN": 159,
-        "PATHS_INSUFFICIENT": 153,
+        "CONNECTOR_GENDER_UNKNOWN": 160,
+        "PATHS_INSUFFICIENT": 154,
         "CONNECTOR_FAMILY_MISMATCH": 487,
-        "PATHS_EXTRA": 2,
-        "BAND_MISSING": 7
+        "BAND_MISSING": 7,
+        "PATHS_EXTRA": 1
       },
       "results": [
         {
@@ -73758,13 +73810,13 @@
         ]
       },
       "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/cbf82ff0e05c4b29a7dcc8d4fff20f9e?v=665d63d1",
-      "result_count": 190,
-      "excluded_count": 489,
+      "result_count": 191,
+      "excluded_count": 488,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 489,
+        "AP_PROFILE_INCOMPLETE": 488,
         "CONNECTOR_FAMILY_MISMATCH": 487,
-        "PATHS_EXTRA": 2,
-        "CONNECTOR_GENDER_UNKNOWN": 1
+        "CONNECTOR_GENDER_UNKNOWN": 1,
+        "PATHS_EXTRA": 1
       },
       "results": [
         {
@@ -73921,6 +73973,22 @@
             "AP_PROFILE_INCOMPLETE",
             "CONNECTOR_GENDER_UNKNOWN",
             "PATH_GROUPS_UNKNOWN",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-01082",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": null,
+          "vendor_listed": false,
+          "evidence": [],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATH_GROUPS_UNKNOWN",
+            "PATHS_INSUFFICIENT",
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
@@ -76768,9 +76836,9 @@
       "excluded_count": 571,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 571,
-        "CONNECTOR_FAMILY_MISMATCH": 350,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
         "CONNECTOR_GENDER_UNKNOWN": 220,
-        "PATHS_EXTRA": 116,
+        "PATHS_EXTRA": 115,
         "BAND_MISSING": 107
       },
       "results": [
@@ -78597,8 +78665,8 @@
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 653,
         "CONNECTOR_FAMILY_MISMATCH": 631,
+        "CONNECTOR_GENDER_UNKNOWN": 22,
         "PATHS_EXTRA": 13,
-        "CONNECTOR_GENDER_UNKNOWN": 21,
         "BAND_MISSING": 10
       },
       "results": [
@@ -79035,10 +79103,10 @@
       "excluded_count": 637,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 637,
-        "CONNECTOR_GENDER_UNKNOWN": 149,
-        "BAND_MISSING": 86,
+        "CONNECTOR_GENDER_UNKNOWN": 150,
+        "BAND_MISSING": 87,
         "CONNECTOR_FAMILY_MISMATCH": 487,
-        "PATHS_EXTRA": 54,
+        "PATHS_EXTRA": 53,
         "PATHS_INSUFFICIENT": 14
       },
       "results": [
@@ -79851,9 +79919,9 @@
       "excluded_count": 360,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 360,
-        "CONNECTOR_FAMILY_MISMATCH": 350,
-        "PATHS_EXTRA": 10,
-        "CONNECTOR_GENDER_UNKNOWN": 9
+        "CONNECTOR_FAMILY_MISMATCH": 351,
+        "CONNECTOR_GENDER_UNKNOWN": 9,
+        "PATHS_EXTRA": 9
       },
       "results": [
         {
@@ -84872,10 +84940,10 @@
       "excluded_count": 577,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 577,
-        "CONNECTOR_FAMILY_MISMATCH": 350,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
         "CONNECTOR_GENDER_UNKNOWN": 226,
         "PATHS_INSUFFICIENT": 76,
-        "PATHS_EXTRA": 34,
+        "PATHS_EXTRA": 33,
         "BAND_MISSING": 119
       },
       "results": [
@@ -86589,9 +86657,9 @@
       "excluded_count": 505,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 505,
-        "CONNECTOR_FAMILY_MISMATCH": 350,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
         "CONNECTOR_GENDER_UNKNOWN": 154,
-        "PATHS_EXTRA": 34,
+        "PATHS_EXTRA": 33,
         "BAND_MISSING": 119,
         "PATHS_INSUFFICIENT": 4
       },
@@ -90022,8 +90090,8 @@
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 648,
         "CONNECTOR_FAMILY_MISMATCH": 631,
-        "PATHS_EXTRA": 17,
-        "CONNECTOR_GENDER_UNKNOWN": 16
+        "CONNECTOR_GENDER_UNKNOWN": 17,
+        "PATHS_EXTRA": 17
       },
       "results": [
         {
@@ -90477,13 +90545,13 @@
         ]
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortiap-series.pdf",
-      "result_count": 124,
-      "excluded_count": 555,
+      "result_count": 125,
+      "excluded_count": 554,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 555,
+        "AP_PROFILE_INCOMPLETE": 554,
         "CONNECTOR_FAMILY_MISMATCH": 487,
         "CONNECTOR_GENDER_UNKNOWN": 67,
-        "PATHS_EXTRA": 54,
+        "PATHS_EXTRA": 53,
         "PATHS_INSUFFICIENT": 9,
         "BAND_MISSING": 5
       },
@@ -90566,6 +90634,25 @@
         },
         {
           "antenna_id": "acceltex-hubbell:ats-01047",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-01082",
           "status": "review_required",
           "confidence": "low",
           "units_required": 1,
@@ -92771,11 +92858,11 @@
       "excluded_count": 653,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 653,
-        "CONNECTOR_GENDER_UNKNOWN": 165,
-        "BAND_MISSING": 112,
+        "CONNECTOR_GENDER_UNKNOWN": 166,
+        "BAND_MISSING": 113,
         "CONNECTOR_FAMILY_MISMATCH": 487,
         "PATHS_INSUFFICIENT": 56,
-        "PATHS_EXTRA": 2
+        "PATHS_EXTRA": 1
       },
       "results": [
         {
@@ -93247,11 +93334,11 @@
         ]
       },
       "datasheet_url": "https://docs.fortinet.com/document/fortiap-u/hardware/fortiap-u432f-u234f-quickstart-guide",
-      "result_count": 329,
-      "excluded_count": 350,
+      "result_count": 328,
+      "excluded_count": 351,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 350,
-        "CONNECTOR_FAMILY_MISMATCH": 350
+        "AP_PROFILE_INCOMPLETE": 351,
+        "CONNECTOR_FAMILY_MISMATCH": 351
       },
       "results": [
         {
@@ -93379,19 +93466,6 @@
             "PATH_GROUPS_UNKNOWN",
             "PATHS_INSUFFICIENT",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "acceltex-hubbell:ats-01082",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
         },
@@ -98446,29 +98520,16 @@
         ]
       },
       "datasheet_url": "https://docs.fortinet.com/document/fortiap-u/hardware/fortiap-u431f-u433f-quickstart-guide",
-      "result_count": 18,
-      "excluded_count": 661,
+      "result_count": 17,
+      "excluded_count": 662,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 661,
-        "CONNECTOR_GENDER_UNKNOWN": 174,
-        "PATHS_INSUFFICIENT": 169,
+        "AP_PROFILE_INCOMPLETE": 662,
+        "CONNECTOR_GENDER_UNKNOWN": 175,
+        "PATHS_INSUFFICIENT": 170,
         "CONNECTOR_FAMILY_MISMATCH": 487,
         "BAND_MISSING": 7
       },
       "results": [
-        {
-          "antenna_id": "acceltex-hubbell:ats-01082",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
-        },
         {
           "antenna_id": "mobile-mark:a10245b",
           "status": "review_required",
@@ -98718,10 +98779,10 @@
       "excluded_count": 637,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 637,
-        "CONNECTOR_GENDER_UNKNOWN": 149,
-        "BAND_MISSING": 86,
+        "CONNECTOR_GENDER_UNKNOWN": 150,
+        "BAND_MISSING": 87,
         "CONNECTOR_FAMILY_MISMATCH": 487,
-        "PATHS_EXTRA": 54,
+        "PATHS_EXTRA": 53,
         "PATHS_INSUFFICIENT": 14
       },
       "results": [
@@ -99443,19 +99504,19 @@
         "missing": []
       },
       "datasheet_url": "https://www.juniper.net/content/dam/www/assets/datasheets/us/en/access-points/ap32.pdf",
-      "result_count": 39,
-      "excluded_count": 640,
+      "result_count": 27,
+      "excluded_count": 652,
       "exclusion_reason_counts": {
-        "CONNECTOR_GENDER_MISMATCH": 135,
+        "CONNECTOR_GENDER_MISMATCH": 155,
         "CONNECTOR_FAMILY_MISMATCH": 487,
-        "PATHS_EXTRA": 12,
-        "CONNECTOR_GENDER_UNKNOWN": 17,
-        "BAND_MISSING": 4,
+        "CONNECTOR_GENDER_UNKNOWN": 10,
+        "PATHS_EXTRA": 7,
+        "BAND_MISSING": 1,
         "PATHS_INSUFFICIENT": 2
       },
       "results": [
         {
-          "antenna_id": "extreme:ai-dq04360s",
+          "antenna_id": "acceltex-hubbell:ats-01082",
           "status": "review_required",
           "confidence": "low",
           "units_required": 1,
@@ -99469,26 +99530,6 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ai-ds0305360-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
           ],
           "warning_codes": [
             "MULTI_INTERFACE"
@@ -99635,146 +99676,6 @@
           ]
         },
         {
-          "antenna_id": "extreme:ml-2452-apa2-01",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ml-2452-apa2-02",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ml-2452-hpa5-036",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ml-2452-pta2m2-036",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ml-2452-pta4m4-036",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ml-2452-sec6m4-036",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ws-ai-dq05120",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
           "antenna_id": "mobile-mark:a10245b",
           "status": "review_required",
           "confidence": "low",
@@ -99867,26 +99768,6 @@
           "evidence": [],
           "reason_codes": [
             "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "pctel:mcmi24583rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
           ],
           "warning_codes": [
             "MULTI_INTERFACE"
@@ -100057,54 +99938,6 @@
           ]
         },
         {
-          "antenna_id": "te-connectivity:vlq24593bn4n-518b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_UNKNOWN",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "te-connectivity:vlq24593wn4n-518ba",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_UNKNOWN",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "te-connectivity:vmd24493rsm-366",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_UNKNOWN",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
           "antenna_id": "ventev:610816",
           "status": "review_required",
           "confidence": "low",
@@ -100157,8 +99990,7 @@
       "result_count": 19,
       "excluded_count": 660,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 654,
-        "PATHS_EXTRA": 1,
+        "CONNECTOR_FAMILY_MISMATCH": 655,
         "CONNECTOR_VARIANT_MISMATCH": 5
       },
       "results": [
@@ -100486,19 +100318,19 @@
         "missing": []
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00150854enw",
-      "result_count": 39,
-      "excluded_count": 640,
+      "result_count": 27,
+      "excluded_count": 652,
       "exclusion_reason_counts": {
-        "CONNECTOR_GENDER_MISMATCH": 135,
+        "CONNECTOR_GENDER_MISMATCH": 155,
         "CONNECTOR_FAMILY_MISMATCH": 487,
-        "PATHS_EXTRA": 12,
-        "CONNECTOR_GENDER_UNKNOWN": 17,
-        "BAND_MISSING": 4,
+        "CONNECTOR_GENDER_UNKNOWN": 10,
+        "PATHS_EXTRA": 7,
+        "BAND_MISSING": 1,
         "PATHS_INSUFFICIENT": 2
       },
       "results": [
         {
-          "antenna_id": "extreme:ai-dq04360s",
+          "antenna_id": "acceltex-hubbell:ats-01082",
           "status": "review_required",
           "confidence": "low",
           "units_required": 1,
@@ -100512,26 +100344,6 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ai-ds0305360-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
           ],
           "warning_codes": [
             "MULTI_INTERFACE"
@@ -100678,146 +100490,6 @@
           ]
         },
         {
-          "antenna_id": "extreme:ml-2452-apa2-01",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ml-2452-apa2-02",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ml-2452-hpa5-036",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ml-2452-pta2m2-036",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ml-2452-pta4m4-036",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ml-2452-sec6m4-036",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ws-ai-dq05120",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
           "antenna_id": "mobile-mark:a10245b",
           "status": "review_required",
           "confidence": "low",
@@ -100910,26 +100582,6 @@
           "evidence": [],
           "reason_codes": [
             "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "pctel:mcmi24583rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
           ],
           "warning_codes": [
             "MULTI_INTERFACE"
@@ -101100,54 +100752,6 @@
           ]
         },
         {
-          "antenna_id": "te-connectivity:vlq24593bn4n-518b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_UNKNOWN",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "te-connectivity:vlq24593wn4n-518ba",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_UNKNOWN",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "te-connectivity:vmd24493rsm-366",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_UNKNOWN",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
           "antenna_id": "ventev:610816",
           "status": "review_required",
           "confidence": "low",
@@ -101200,8 +100804,7 @@
       "result_count": 19,
       "excluded_count": 660,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 654,
-        "PATHS_EXTRA": 1,
+        "CONNECTOR_FAMILY_MISMATCH": 655,
         "CONNECTOR_VARIANT_MISMATCH": 5
       },
       "results": [
@@ -101532,8 +101135,7 @@
       "result_count": 18,
       "excluded_count": 661,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 654,
-        "PATHS_EXTRA": 1,
+        "CONNECTOR_FAMILY_MISMATCH": 655,
         "CONNECTOR_VARIANT_MISMATCH": 6
       },
       "results": [
@@ -101839,14 +101441,14 @@
         "missing": []
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00150787enw",
-      "result_count": 105,
-      "excluded_count": 574,
+      "result_count": 104,
+      "excluded_count": 575,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 350,
-        "CONNECTOR_GENDER_MISMATCH": 159,
-        "CONNECTOR_EXACT": 52,
-        "PATHS_EXTRA": 31,
-        "CONNECTOR_GENDER_UNKNOWN": 12,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
+        "CONNECTOR_GENDER_MISMATCH": 160,
+        "CONNECTOR_EXACT": 55,
+        "PATHS_EXTRA": 30,
+        "CONNECTOR_GENDER_UNKNOWN": 9,
         "BAND_MISSING": 34
       },
       "results": [
@@ -102104,6 +101706,69 @@
         },
         {
           "antenna_id": "acceltex-hubbell:ats-04153",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:ml-2452-pna5-01r",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:ml-2452-pna7-01r",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:ws-ao-dq04360n",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -103007,11 +102672,12 @@
           "units_required": 1,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -103027,11 +102693,12 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -103047,74 +102714,15 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ml-2452-pna5-01r",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ml-2452-pna7-01r",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ws-ao-dq04360n",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
           ],
           "warning_codes": [
             "MULTI_INTERFACE"
@@ -103570,22 +103178,6 @@
           ]
         },
         {
-          "antenna_id": "te-connectivity:ant-w63-spnf1",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_UNKNOWN",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
           "antenna_id": "te-connectivity:oc24005-fnm",
           "status": "review_required",
           "confidence": "low",
@@ -103944,9 +103536,9 @@
       "excluded_count": 384,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 384,
-        "CONNECTOR_FAMILY_MISMATCH": 350,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
         "CONNECTOR_GENDER_UNKNOWN": 33,
-        "PATHS_EXTRA": 34
+        "PATHS_EXTRA": 33
       },
       "results": [
         {
@@ -108527,13 +108119,13 @@
         ]
       },
       "datasheet_url": "https://downloads.linksys.com/downloads/datasheet/WRT54GL_V11_DS_NC-WEB,0.pdf",
-      "result_count": 38,
-      "excluded_count": 641,
+      "result_count": 39,
+      "excluded_count": 640,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 641,
+        "AP_PROFILE_INCOMPLETE": 640,
         "CONNECTOR_FAMILY_MISMATCH": 575,
         "CONNECTOR_GENDER_UNKNOWN": 65,
-        "PATHS_EXTRA": 66
+        "PATHS_EXTRA": 65
       },
       "results": [
         {
@@ -108963,6 +108555,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "mobile-mark:psn3-2400rt",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "AP_PROFILE_INCOMPLETE",
+            "CONNECTOR_GENDER_UNKNOWN",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_UNKNOWN"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "mobile-mark:pstg0-2400",
           "status": "review_required",
           "confidence": "low",
@@ -109196,8 +108807,7 @@
       "excluded_count": 666,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 666,
-        "CONNECTOR_FAMILY_MISMATCH": 665,
-        "PATHS_EXTRA": 1
+        "CONNECTOR_FAMILY_MISMATCH": 666
       },
       "results": [
         {
@@ -109379,17 +108989,55 @@
         "missing": []
       },
       "datasheet_url": "https://webresources.ruckuswireless.com/datasheets/t350/ds-ruckus-t350.pdf",
-      "result_count": 60,
-      "excluded_count": 619,
+      "result_count": 59,
+      "excluded_count": 620,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 350,
-        "CONNECTOR_GENDER_MISMATCH": 159,
-        "CONNECTOR_EXACT": 90,
-        "PATHS_EXTRA": 82,
-        "CONNECTOR_GENDER_UNKNOWN": 19,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
+        "CONNECTOR_GENDER_MISMATCH": 160,
+        "CONNECTOR_EXACT": 95,
+        "PATHS_EXTRA": 81,
+        "CONNECTOR_GENDER_UNKNOWN": 14,
         "BAND_MISSING": 28
       },
       "results": [
+        {
+          "antenna_id": "extreme:ml-2452-pna5-01r",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ml-2452-pna7-01r",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
         {
           "antenna_id": "fortinet:fant-02acax-0505-d-n",
           "status": "direct_fit",
@@ -109680,11 +109328,12 @@
           "units_required": 2,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -109698,50 +109347,15 @@
           "units_required": 2,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ml-2452-pna5-01r",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ml-2452-pna7-01r",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -110111,20 +109725,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:ant-w63-spnf1",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_UNKNOWN",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "te-connectivity:oc24005-fnm",
           "status": "review_required",
           "confidence": "low",
@@ -110419,14 +110019,14 @@
         "missing": []
       },
       "datasheet_url": "https://webresources.commscope.com/download/assets/RUCKUS+T750+Data+Sheet/b363d8c63bd511f0b896d2e4a07eb9db",
-      "result_count": 105,
-      "excluded_count": 574,
+      "result_count": 104,
+      "excluded_count": 575,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 350,
-        "CONNECTOR_GENDER_MISMATCH": 159,
-        "CONNECTOR_EXACT": 52,
-        "PATHS_EXTRA": 31,
-        "CONNECTOR_GENDER_UNKNOWN": 12,
+        "CONNECTOR_FAMILY_MISMATCH": 351,
+        "CONNECTOR_GENDER_MISMATCH": 160,
+        "CONNECTOR_EXACT": 55,
+        "PATHS_EXTRA": 30,
+        "CONNECTOR_GENDER_UNKNOWN": 9,
         "BAND_MISSING": 34
       },
       "results": [
@@ -110660,6 +110260,63 @@
         },
         {
           "antenna_id": "acceltex-hubbell:ats-04153",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ml-2452-pna5-01r",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ml-2452-pna7-01r",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ws-ao-dq04360n",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -111477,11 +111134,12 @@
           "units_required": 1,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -111495,11 +111153,12 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -111513,68 +111172,15 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ml-2452-pna5-01r",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ml-2452-pna7-01r",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ws-ao-dq04360n",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -111980,20 +111586,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:ant-w63-spnf1",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_UNKNOWN",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "te-connectivity:oc24005-fnm",
           "status": "review_required",
           "confidence": "low",
@@ -112314,8 +111906,7 @@
       "excluded_count": 666,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 666,
-        "CONNECTOR_FAMILY_MISMATCH": 665,
-        "PATHS_EXTRA": 1
+        "CONNECTOR_FAMILY_MISMATCH": 666
       },
       "results": [
         {
@@ -112503,8 +112094,7 @@
       "excluded_count": 666,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 666,
-        "CONNECTOR_FAMILY_MISMATCH": 665,
-        "PATHS_EXTRA": 1
+        "CONNECTOR_FAMILY_MISMATCH": 666
       },
       "results": [
         {
@@ -112692,8 +112282,7 @@
       "excluded_count": 666,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 666,
-        "CONNECTOR_FAMILY_MISMATCH": 665,
-        "PATHS_EXTRA": 1
+        "CONNECTOR_FAMILY_MISMATCH": 666
       },
       "results": [
         {
@@ -112882,8 +112471,7 @@
       "excluded_count": 666,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 666,
-        "CONNECTOR_FAMILY_MISMATCH": 665,
-        "PATHS_EXTRA": 1
+        "CONNECTOR_FAMILY_MISMATCH": 666
       },
       "results": [
         {
@@ -113071,8 +112659,7 @@
       "excluded_count": 666,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 666,
-        "CONNECTOR_FAMILY_MISMATCH": 665,
-        "PATHS_EXTRA": 1
+        "CONNECTOR_FAMILY_MISMATCH": 666
       },
       "results": [
         {
@@ -113261,8 +112848,7 @@
       "excluded_count": 666,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 666,
-        "CONNECTOR_FAMILY_MISMATCH": 665,
-        "PATHS_EXTRA": 1
+        "CONNECTOR_FAMILY_MISMATCH": 666
       },
       "results": [
         {
@@ -113451,7 +113037,7 @@
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 617,
         "CONNECTOR_FAMILY_MISMATCH": 487,
-        "CONNECTOR_GENDER_UNKNOWN": 129,
+        "CONNECTOR_GENDER_UNKNOWN": 130,
         "PATHS_EXTRA": 129,
         "BAND_MISSING": 1
       },
@@ -114561,8 +114147,7 @@
       "excluded_count": 666,
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 666,
-        "CONNECTOR_FAMILY_MISMATCH": 665,
-        "PATHS_EXTRA": 1
+        "CONNECTOR_FAMILY_MISMATCH": 666
       },
       "results": [
         {
