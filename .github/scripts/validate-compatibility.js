@@ -16,7 +16,7 @@ const FAMILIES = new Set([
   'rp-sma', 'sma', 'rp-tnc', 'tnc', 'n', 'qn', 'dart', 'mpc', 'msoc',
   'juniper-pin-block', 'vendor-proprietary'
 ]);
-const GENDERS = new Set(['male', 'female']);
+const MATINGS = new Set(['plug', 'jack']);
 const ATTACHMENTS = new Set(['pigtail', 'direct', 'bulkhead', 'proprietary_multiport', 'breakout']);
 const CLAIMS = new Set(['vendor_listed', 'inferred']);
 
@@ -99,8 +99,14 @@ data.forEach((entry, index) => {
     if (iface.connector_family && !FAMILIES.has(iface.connector_family)) {
       fail(where + ': unknown connector_family ' + iface.connector_family);
     }
-    if (iface.gender != null && !GENDERS.has(iface.gender)) {
-      fail(where + ': invalid gender');
+    if (iface.mating != null && !MATINGS.has(iface.mating)) {
+      fail(where + ': invalid mating (plug or jack)');
+    }
+    if ('gender' in iface) {
+      fail(where + ': gender is replaced by mating (plug/jack) and connector_label (the datasheet wording)');
+    }
+    if (iface.connector_label != null && (typeof iface.connector_label !== 'string' || !iface.connector_label.trim())) {
+      fail(where + ': connector_label must be the datasheet wording or null');
     }
     if (iface.attachment && !ATTACHMENTS.has(iface.attachment)) {
       fail(where + ': invalid attachment');

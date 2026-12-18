@@ -3742,6 +3742,37 @@ table.antenna-table td.beamwidth-cell {
   color: var(--ink);
 }
 
+.conn-info {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--accent);
+  font: italic 600 11px/1 Georgia, serif;
+  cursor: pointer;
+  vertical-align: 1px;
+}
+.conn-info:hover,
+.conn-info:focus-visible,
+.conn-info[aria-expanded="true"] {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  outline: none;
+}
+.finder-ap-connector-note {
+  margin: 6px 0 0;
+  max-width: 72ch;
+  font-size: 13px;
+  color: var(--muted);
+}
+.finder-ap-connector-note[hidden] {
+  display: none;
+}
 .finder-ap-compact-meta {
   margin: 0.15rem 0 0;
   font-size: 0.8rem;

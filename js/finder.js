@@ -472,23 +472,43 @@ function formatConnectorFamilyLabel(family) {
   }).join('');
 }
 
-function formatConnectorGenderLabel(gender) {
-  const raw = String(gender || '').trim().toLowerCase();
-  if (!raw) return 'Gender unknown';
-  if (raw === 'male' || raw === 'plug') return 'Male';
-  if (raw === 'female' || raw === 'jack') return 'Female';
-  return raw.charAt(0).toUpperCase() + raw.slice(1);
+const RP_FAMILIES = new Set(['rp-sma', 'rp-tnc']);
+const PROPRIETARY_CONNECTORS = new Set(['dart', 'juniper-pin-block', 'msoc', 'mpc', 'vendor-proprietary']);
+
+/*
+ * The connector as the datasheet words it (connector_label), plus a note when that wording runs
+ * against the usual convention. Matching uses `mating` (plug or jack: the connector body), never
+ * the label, because vendors use "male" and "female" for either the body or the center pin,
+ * especially on reverse-polarity connectors.
+ */
+function connectorLabelNote(c) {
+  const label = String(c.connector_label || '').trim();
+  if (!label || PROPRIETARY_CONNECTORS.has(c.family)) return null;
+  const family = formatConnectorFamilyLabel(c.family);
+  const saysMale = /\bmale\b/i.test(label);
+  const saysFemale = /\bfemale\b/i.test(label);
+  if (c.mating === 'jack' && saysMale) {
+    return `The datasheet calls this "${label}", describing its center pin. The port is a jack (threads on the outside), so it takes ${family} plug antennas.`;
+  }
+  if (c.mating === 'plug' && saysFemale) {
+    return `The datasheet calls this "${label}", describing its center contact. The connector is a plug, so it mates with ${family} jacks.`;
+  }
+  if (!c.mating && (saysMale || saysFemale) && RP_FAMILIES.has(c.family)) {
+    return `The datasheet says "${label}". On reverse-polarity connectors, vendors use "male" and "female" for either the connector body or the center pin, so we can't tell yet whether this port is a plug or a jack. Fits for this AP stay "needs review" until a vendor document settles it.`;
+  }
+  return null;
 }
 
 function formatApInterfaceSummary(profile) {
   const cfg = AntennaCompatibility.defaultConfiguration(profile);
-  if (!cfg) return 'No external interface data';
+  if (!cfg) return { text: 'No external interface data', notes: [] };
   const ifaces = (cfg.external_interfaces || []).filter(i =>
     i && i.requirement === 'required' &&
     i.purpose !== 'iot' && i.purpose !== 'gnss' && i.purpose !== 'lorawan' && i.purpose !== 'lte'
   );
-  if (!ifaces.length) return 'No required Wi-Fi external interface';
-  return ifaces.map(iface => {
+  if (!ifaces.length) return { text: 'No required Wi-Fi external interface', notes: [] };
+  const notes = [];
+  const text = ifaces.map(iface => {
     const c = iface.connector || {};
     const count = iface.connector_count;
     const countLabel = count == null
@@ -496,17 +516,21 @@ function formatApInterfaceSummary(profile) {
       : `${count} connector${count === 1 ? '' : 's'}`;
     const family = formatConnectorFamilyLabel(c.family);
     const dartPorts = String(c.variant || '').match(/^dart-(\d+)$/i);
+    // Show the datasheet's wording when there is one; otherwise the family and plug/jack.
     const connectorLabel = dartPorts
       ? `${dartPorts[1]}-port ${family}`
-      : (c.variant ? `${family} (${c.variant})` : family);
+      : c.connector_label
+        ? c.connector_label
+        : [c.variant ? `${family} (${c.variant})` : family, c.mating === 'jack' ? 'Jack' : c.mating === 'plug' ? 'Plug' : null].filter(Boolean).join(' ');
+    const note = connectorLabelNote(c);
+    if (note) notes.push(note);
     const parts = [
       connectorLabel,
-      // Only state gender when it's known; "unknown" is noise here.
-      c.gender ? formatConnectorGenderLabel(c.gender) : null,
       dartPorts && count === 1 ? null : countLabel
     ].filter(Boolean);
     return parts.join(' · ');
   }).join('; ');
+  return { text, notes };
 }
 
 // One-line banner; the full explanation lives in "About compatibility results".
@@ -558,8 +582,30 @@ function renderApSummary(profile) {
   status.textContent = '';
   document.getElementById('ap-compact-name').textContent = profile.display_name || profile.ap_id;
   const bands = (profile.supported_bands || []).join(' / ');
-  document.getElementById('ap-compact-meta').textContent =
-    [formatApInterfaceSummary(profile), bands ? `${bands} GHz` : null].filter(Boolean).join(' \u00b7 ');
+  const summary = formatApInterfaceSummary(profile);
+  const meta = document.getElementById('ap-compact-meta');
+  meta.replaceChildren(document.createTextNode(
+    [summary.text, bands ? `${bands} GHz` : null].filter(Boolean).join(' \u00b7 ')));
+  const noteEl = document.getElementById('ap-connector-note');
+  noteEl.hidden = true;
+  noteEl.textContent = summary.notes.join(' ');
+  if (summary.notes.length) {
+    // "i" next to the connector wording when the datasheet's words run against convention.
+    const info = document.createElement('button');
+    info.type = 'button';
+    info.className = 'conn-info';
+    info.textContent = 'i';
+    info.setAttribute('aria-label', 'About this connector wording');
+    info.setAttribute('aria-controls', 'ap-connector-note');
+    info.setAttribute('aria-expanded', 'false');
+    info.addEventListener('click', () => {
+      const open = noteEl.hidden;
+      noteEl.hidden = !open;
+      info.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    meta.appendChild(document.createTextNode(' '));
+    meta.appendChild(info);
+  }
 
   const links = document.getElementById('ap-compact-links');
   links.replaceChildren();

@@ -146,10 +146,12 @@
     });
   }
 
-  function complementaryGender(a, b) {
+  // Connectors mate plug to jack. `mating` is the connector body (plug or jack), recorded
+  // separately from the datasheet's own wording (connector_label), which is display only.
+  function complementaryMating(a, b) {
     if (!a || !b) return null;
     if (a === b) return false;
-    return (a === 'male' && b === 'female') || (a === 'female' && b === 'male');
+    return (a === 'plug' && b === 'jack') || (a === 'jack' && b === 'plug');
   }
 
   function normalizeBand(token) {
@@ -236,11 +238,11 @@
     if (PROPRIETARY_FAMILIES[antConn.connector_family] && !antConn.connector_variant) {
       missing.push('antenna.connector_variant');
     }
-    if (!PROPRIETARY_FAMILIES[apConn.family] && !apConn.gender) {
-      missing.push('ap.connector.gender');
+    if (!PROPRIETARY_FAMILIES[apConn.family] && !apConn.mating) {
+      missing.push('ap.connector.mating');
     }
-    if (!PROPRIETARY_FAMILIES[antConn.connector_family] && !antConn.gender) {
-      missing.push('antenna.connector.gender');
+    if (!PROPRIETARY_FAMILIES[antConn.connector_family] && !antConn.mating) {
+      missing.push('antenna.connector.mating');
     }
     if (apIface && (!Array.isArray(apIface.path_groups) || !apIface.path_groups.length)) {
       missing.push('ap.path_groups');
@@ -258,7 +260,7 @@
     var apConn = apIface.connector || {};
     var antFamily = antIface.connector_family;
     var antVariant = antIface.connector_variant || null;
-    var antGender = antIface.gender == null ? null : antIface.gender;
+    var antMating = antIface.mating == null ? null : antIface.mating;
 
     if (!apConn.family || !antFamily) {
       return { status: 'review_required', code: 'CONNECTOR_UNKNOWN' };
@@ -307,27 +309,28 @@
       return { status: 'ok', code: 'CONNECTOR_EXACT' };
     }
 
-    // Standard coax: complementary gender required for direct fit.
-    if (!apConn.gender || !antGender) {
+    // Standard coax: a plug on one side and a jack on the other is required for a direct fit.
+    // The reason codes keep their GENDER names so existing index consumers stay stable.
+    if (!apConn.mating || !antMating) {
       reasons.push(reason(
         'CONNECTOR_GENDER_UNKNOWN',
-        'Standard connector family matches, but mating gender is not fully sourced.'
+        'Standard connector family matches, but whether each side is a plug or a jack is not fully sourced.'
       ));
       return { status: 'review_required', code: 'CONNECTOR_GENDER_UNKNOWN' };
     }
 
-    var mate = complementaryGender(apConn.gender, antGender);
+    var mate = complementaryMating(apConn.mating, antMating);
     if (mate === false) {
       reasons.push(reason(
         'CONNECTOR_GENDER_MISMATCH',
-        'AP gender "' + apConn.gender + '" does not mate with antenna gender "' + antGender + '".'
+        'AP "' + apConn.mating + '" does not mate with antenna "' + antMating + '".'
       ));
       return { status: 'incompatible', code: 'CONNECTOR_GENDER_MISMATCH' };
     }
 
     reasons.push(reason(
       'CONNECTOR_EXACT',
-      'Connector family "' + apConn.family + '" mates (' + apConn.gender + ' ↔ ' + antGender + ').'
+      'Connector family "' + apConn.family + '" mates (' + apConn.mating + ' ↔ ' + antMating + ').'
     ));
     return { status: 'ok', code: 'CONNECTOR_EXACT' };
   }

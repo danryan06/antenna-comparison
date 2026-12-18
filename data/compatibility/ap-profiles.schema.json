@@ -323,7 +323,8 @@
       "required": [
         "family",
         "variant",
-        "gender",
+        "connector_label",
+        "mating",
         "orientation"
       ],
       "properties": {
@@ -347,7 +348,14 @@
             "null"
           ]
         },
-        "gender": {
+        "connector_label": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "mating": {
           "anyOf": [
             {
               "type": "null"
@@ -355,8 +363,8 @@
             {
               "type": "string",
               "enum": [
-                "male",
-                "female"
+                "plug",
+                "jack"
               ]
             }
           ]

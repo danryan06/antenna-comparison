@@ -16,7 +16,8 @@ Save `antenna_data.json` as UTF-8: write characters such as °, × and Ø as the
 
 ## RF interfaces (compatibility)
 
-- `rf_interfaces[]` — structured connector/path/cable facts for AP matching (`connector_family`, gender, counts, bands, cable inclusion)
+- `rf_interfaces[]` — structured connector/path/cable facts for AP matching (`connector_family`, `connector_label`, `mating`, counts, bands, cable inclusion)
+  Each connector in `rf_interfaces` has two fields. `connector_label` is the datasheet's own wording, verbatim ("RP-SMA plug", "N-Female", "RPSMA"); the site displays it. `mating` is `plug`, `jack` or null, is used only for matching, and describes the connector body: a plug has the coupling nut (threads inside), a jack has threads outside. "Plug" and "jack" in a document map directly. "Male"/"female" on N, SMA, TNC and QN follow the usual body convention (female = jack). On RP-SMA and RP-TNC, vendors use "male"/"female" for either the body or the center pin, so leave `mating` null unless the document says plug/jack or the vendor's listed mating part settles it, and say which in the source note. The Finder matches a plug to a jack and shows an "i" note when the label runs against the convention.
 - Keep raw `connector` / `lead_count` / `cable_*` for display; do not invent proprietary variants
 - `compatibility_claims[]` — curated public claims with `ap_id` + `source_id` only (legacy `internal_notes.compatible_aps` stays internal and is never rendered)
 
