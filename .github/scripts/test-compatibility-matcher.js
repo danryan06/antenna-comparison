@@ -394,9 +394,9 @@ console.log('compatibility matcher tests');
     ]
   });
   const r = matcher.matchAntennaToAp(ant, makeAp());
-  assert.strictEqual(r.status, 'review_required');
-  assert.ok(r.reasons.some(x => x.code === 'CABLE_REQUIRED' || x.code === 'ACCESSORY_UNMODELED'));
-  pass('cable-required without curated SKU stays review_required');
+  assert.strictEqual(r.status, 'requires_cable');
+  assert.ok(r.reasons.some(x => x.code === 'MOUNT_REMOTE'));
+  pass('plug on the body with no cable (sourced) requires an extension cable');
 }
 
 {

@@ -584,12 +584,21 @@
     }
 
     // No included cable: body bulkhead typically needs a cable to reach the AP.
+    // A plug on the body with no cable (sourced) means the antenna mounts away from the AP:
+    // a plug-to-jack extension cable joins them. The extension isn't a curated SKU yet, so the
+    // result says "Requires cable" without naming a part.
+    if (attachment === 'bulkhead' && antIface.mating === 'plug') {
+      reasons.push(reason('MOUNT_REMOTE', 'Antenna has a plug on its body and no cable (' +
+        ((antenna && (antenna.mount_type || antenna.form)) || 'remote mount') +
+        '), so a plug-to-jack extension cable is needed.'));
+      return { status: 'cable' };
+    }
+
     if (attachment === 'bulkhead') {
       reasons.push(reason(
         'CABLE_REQUIRED',
         'No included pigtail; a qualified cable assembly is required to reach the AP.'
       ));
-      // First release: accessory SKUs not modeled → review_required, not requires_cable.
       reasons.push(reason(
         'ACCESSORY_UNMODELED',
         'Cable/adaptor SKUs are not yet curated; treating as review required.'
