@@ -111,6 +111,22 @@
     return found || configs[0] || null;
   }
 
+  /**
+   * Prefer the default config when it has Wi-Fi external interfaces.
+   * For selectable internal/external APs (e.g. Ruckus T350se), fall back to
+   * the first configuration that exposes Wi-Fi external ports.
+   */
+  function configurationForMatching(profile) {
+    var configs = (profile && profile.antenna_configurations) || [];
+    var def = defaultConfiguration(profile);
+    if (def && wifiInterfaces(def).length) return def;
+    var i;
+    for (i = 0; i < configs.length; i++) {
+      if (configs[i] && wifiInterfaces(configs[i]).length) return configs[i];
+    }
+    return def;
+  }
+
   function wifiInterfaces(configuration) {
     if (!configuration || !Array.isArray(configuration.external_interfaces)) return [];
     return configuration.external_interfaces.filter(function (iface) {
@@ -275,7 +291,12 @@
         apConn.family === 'dart' &&
         ((apVar === 'dart-4' || apVar === 'quad') &&
           (antVar.indexOf('dart-4') !== -1 || antVar.indexOf('4-port') !== -1 || antVar === 'dart'));
-      if (apVar !== antVar && !dartAlias && !dart4Alias) {
+      // Same physical 6MPC plug serves AP45E (6+scan) and AP36M (6 GHz) roles.
+      var juniperSixAlias =
+        apConn.family === 'juniper-pin-block' &&
+        (apVar === '6-pin-6' || apVar === '6-pin-6-scan') &&
+        (antVar === '6-pin-6' || antVar === '6-pin-6-scan');
+      if (apVar !== antVar && !dartAlias && !dart4Alias && !juniperSixAlias) {
         reasons.push(reason(
           'CONNECTOR_VARIANT_MISMATCH',
           'AP variant "' + apConn.variant + '" does not match antenna variant "' + antVariant + '".'
@@ -510,11 +531,17 @@
     var list = (antenna && Array.isArray(antenna.rf_interfaces)) ? antenna.rf_interfaces : [];
     if (!list.length) return null;
     var apFamily = apIface && apIface.connector && apIface.connector.family;
-    var exact = null;
+    var apVariant = apIface && apIface.connector && apIface.connector.variant;
+    var familyAndVariant = null;
+    var familyOnly = null;
     list.forEach(function (iface) {
-      if (!exact && apFamily && iface.connector_family === apFamily) exact = iface;
+      if (!apFamily || iface.connector_family !== apFamily) return;
+      if (!familyOnly) familyOnly = iface;
+      if (apVariant && iface.connector_variant && String(iface.connector_variant).toLowerCase() === String(apVariant).toLowerCase()) {
+        if (!familyAndVariant) familyAndVariant = iface;
+      }
     });
-    return exact || list[0];
+    return familyAndVariant || familyOnly || list[0];
   }
 
   function emptyResult(antennaId, status, reasons, extra) {
@@ -552,7 +579,7 @@
     var vendorListed = !!(claim && claim.claim === 'vendor_listed');
     if (vendorListed) evidence.push('vendor_claim');
 
-    var cfg = defaultConfiguration(profile);
+    var cfg = configurationForMatching(profile);
     if (!cfg) {
       return emptyResult(antennaId, 'review_required', [
         reason('AP_CONFIG_MISSING', 'AP has no antenna configuration in the pinned export.')

@@ -783,7 +783,7 @@
         "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
@@ -1485,7 +1485,48 @@
           "5",
           "6"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "5": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "6": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "1": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "2": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "3": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "4": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "7": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "8": [
+            "2.4",
+            "5",
+            "6"
+          ]
+        },
         "cable": {
           "included": true,
           "length_mm": 910,
@@ -1701,7 +1742,48 @@
           "5",
           "6"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "5": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "6": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "1": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "2": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "3": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "4": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "7": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "8": [
+            "2.4",
+            "5",
+            "6"
+          ]
+        },
         "cable": {
           "included": true,
           "length_mm": 910,
@@ -2239,7 +2321,7 @@
         "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
@@ -2590,7 +2672,7 @@
         "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 6,
         "physical_lead_count": 6,
@@ -3937,7 +4019,48 @@
           "5",
           "6"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "5": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "6": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "1": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "2": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "3": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "4": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "7": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "8": [
+            "2.4",
+            "5",
+            "6"
+          ]
+        },
         "cable": {
           "included": true,
           "length_mm": 910,
@@ -4045,7 +4168,48 @@
           "5",
           "6"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "5": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "6": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "1": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "2": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "3": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "4": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "7": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "8": [
+            "2.4",
+            "5",
+            "6"
+          ]
+        },
         "cable": {
           "included": true,
           "length_mm": 910,
@@ -4346,7 +4510,67 @@
         "url": "https://hubbellcdn.com/specsheet/ATS-OO-2456-466-10MPC-36%20Spec%20Sheet.pdf"
       }
     ],
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "mpc-4pin",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "4-pin-2.4-5",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 910,
+          "type": "RG316",
+          "removable": false
+        }
+      },
+      {
+        "interface_id": "mpc-6pin",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "6-pin-6-scan",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 6,
+        "rf_path_count": 6,
+        "bands": [
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 910,
+          "type": "RG316",
+          "removable": false
+        }
+      }
+    ],
+    "compatibility_claims": [
+      {
+        "ap_id": "juniper:ap45e",
+        "claim": "vendor_listed",
+        "source_id": "ATS-ATS02624-SPEC-EN",
+        "restrictions": [],
+        "note": "Hubbell/AccelTex Mist AP45E compatibility on Hubbell SPEC"
+      },
+      {
+        "ap_id": "juniper:ap36m",
+        "claim": "vendor_listed",
+        "source_id": "ATS-ATS02624-SPEC-EN",
+        "restrictions": [],
+        "note": "Hubbell/AccelTex Mist AP36M compatibility on Hubbell SPEC"
+      }
+    ]
   },
   {
     "antenna_id": "acceltex-hubbell:ats-02627",
@@ -6869,7 +7093,24 @@
           "2.4",
           "5"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "1": [
+            "2.4",
+            "5"
+          ],
+          "2": [
+            "2.4",
+            "5"
+          ],
+          "3": [
+            "2.4",
+            "5"
+          ],
+          "4": [
+            "2.4",
+            "5"
+          ]
+        },
         "cable": {
           "included": true,
           "length_mm": 910,
@@ -7681,7 +7922,24 @@
           "2.4",
           "5"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "1": [
+            "2.4",
+            "5"
+          ],
+          "2": [
+            "2.4",
+            "5"
+          ],
+          "3": [
+            "2.4",
+            "5"
+          ],
+          "4": [
+            "2.4",
+            "5"
+          ]
+        },
         "cable": {
           "included": true,
           "length_mm": 910,
@@ -8124,7 +8382,7 @@
         "attachment": "pigtail",
         "connector_family": "n",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 6,
         "physical_lead_count": 6,
@@ -9137,7 +9395,7 @@
         "attachment": "pigtail",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
@@ -9379,7 +9637,7 @@
         "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 6,
         "physical_lead_count": 6,
@@ -9630,7 +9888,48 @@
           "5",
           "6"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "5": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "6": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "1": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "2": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "3": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "4": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "7": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "8": [
+            "2.4",
+            "5",
+            "6"
+          ]
+        },
         "cable": {
           "included": true,
           "length_mm": 910,
@@ -9732,7 +10031,72 @@
         "url": "https://hubbellcdn.com/specsheet/ATS-OP-2456-13-8PRADART-ND-36%20Spec%20Sheet.pdf"
       }
     ],
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "proprietary_multiport",
+        "connector_family": "dart",
+        "connector_variant": "octal-right-angle",
+        "gender": null,
+        "orientation": "right-angle",
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 8,
+        "bands": [
+          "2.4",
+          "5",
+          "6"
+        ],
+        "path_bands": {
+          "5": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "6": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "1": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "2": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "3": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "4": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "7": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "8": [
+            "2.4",
+            "5",
+            "6"
+          ]
+        },
+        "cable": {
+          "included": true,
+          "length_mm": 910,
+          "type": "ATS-100",
+          "removable": false
+        }
+      }
+    ]
   },
   {
     "antenna_id": "acceltex-hubbell:ats-01146",
@@ -9960,7 +10324,48 @@
           "5",
           "6"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "5": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "6": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "1": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "2": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "3": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "4": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "7": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "8": [
+            "2.4",
+            "5",
+            "6"
+          ]
+        },
         "cable": {
           "included": true,
           "length_mm": 910,
@@ -10078,7 +10483,48 @@
           "5",
           "6"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "5": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "6": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "1": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "2": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "3": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "4": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "7": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "8": [
+            "2.4",
+            "5",
+            "6"
+          ]
+        },
         "cable": {
           "included": true,
           "length_mm": 910,
@@ -10190,7 +10636,48 @@
           "5",
           "6"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "5": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "6": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "1": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "2": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "3": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "4": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "7": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "8": [
+            "2.4",
+            "5",
+            "6"
+          ]
+        },
         "cable": {
           "included": true,
           "length_mm": 910,
@@ -10302,7 +10789,48 @@
           "5",
           "6"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "5": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "6": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "1": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "2": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "3": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "4": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "7": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "8": [
+            "2.4",
+            "5",
+            "6"
+          ]
+        },
         "cable": {
           "included": true,
           "length_mm": 910,
@@ -10532,7 +11060,48 @@
           "5",
           "6"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "5": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "6": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "1": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "2": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "3": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "4": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "7": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "8": [
+            "2.4",
+            "5",
+            "6"
+          ]
+        },
         "cable": {
           "included": true,
           "length_mm": 910,
@@ -10650,7 +11219,48 @@
           "5",
           "6"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "5": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "6": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "1": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "2": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "3": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "4": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "7": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "8": [
+            "2.4",
+            "5",
+            "6"
+          ]
+        },
         "cable": {
           "included": true,
           "length_mm": 910,
@@ -11332,7 +11942,48 @@
           "5",
           "6"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "5": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "6": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "1": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "2": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "3": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "4": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "7": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "8": [
+            "2.4",
+            "5",
+            "6"
+          ]
+        },
         "cable": {
           "included": true,
           "length_mm": 910,
@@ -11444,7 +12095,48 @@
           "5",
           "6"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "5": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "6": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "1": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "2": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "3": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "4": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "7": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "8": [
+            "2.4",
+            "5",
+            "6"
+          ]
+        },
         "cable": {
           "included": true,
           "length_mm": 910,
@@ -11663,7 +12355,67 @@
         "url": "https://hubbellcdn.com/salesdrawings/ATS-OP-2456-477-10MPC-36%20Outline%20Drawing.pdf"
       }
     ],
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "mpc-4pin",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "4-pin-2.4-5",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 910,
+          "type": "RG316",
+          "removable": false
+        }
+      },
+      {
+        "interface_id": "mpc-6pin",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "6-pin-6-scan",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 6,
+        "rf_path_count": 6,
+        "bands": [
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 910,
+          "type": "RG316",
+          "removable": false
+        }
+      }
+    ],
+    "compatibility_claims": [
+      {
+        "ap_id": "juniper:ap45e",
+        "claim": "vendor_listed",
+        "source_id": "ATS-ATS02625-SPEC-EN",
+        "restrictions": [],
+        "note": "Hubbell/AccelTex Mist AP45E compatibility on Hubbell SPEC"
+      },
+      {
+        "ap_id": "juniper:ap36m",
+        "claim": "vendor_listed",
+        "source_id": "ATS-ATS02625-SPEC-EN",
+        "restrictions": [],
+        "note": "Hubbell/AccelTex Mist AP36M compatibility on Hubbell SPEC"
+      }
+    ]
   },
   {
     "antenna_id": "acceltex-hubbell:ats-02626",
@@ -11767,7 +12519,67 @@
         "url": "https://hubbellcdn.com/salesdrawings/ATS-OP-2456-81010-10MPC-36%20Outline%20Drawing.pdf"
       }
     ],
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "mpc-4pin",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "4-pin-2.4-5",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 910,
+          "type": "RG316",
+          "removable": false
+        }
+      },
+      {
+        "interface_id": "mpc-6pin",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "6-pin-6-scan",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 6,
+        "rf_path_count": 6,
+        "bands": [
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 910,
+          "type": "RG316",
+          "removable": false
+        }
+      }
+    ],
+    "compatibility_claims": [
+      {
+        "ap_id": "juniper:ap45e",
+        "claim": "vendor_listed",
+        "source_id": "ATS-ATS02626-SPEC-EN",
+        "restrictions": [],
+        "note": "Hubbell/AccelTex Mist AP45E compatibility on Hubbell SPEC"
+      },
+      {
+        "ap_id": "juniper:ap36m",
+        "claim": "vendor_listed",
+        "source_id": "ATS-ATS02626-SPEC-EN",
+        "restrictions": [],
+        "note": "Hubbell/AccelTex Mist AP36M compatibility on Hubbell SPEC"
+      }
+    ]
   },
   {
     "antenna_id": "acceltex-hubbell:ats-02789",
@@ -11874,7 +12686,67 @@
         "url": "https://hubbellcdn.com/salesdrawings/ATS-OP-2456-8-10MPC-36%20Outline%20Drawing.pdf"
       }
     ],
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "mpc-4pin",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "4-pin-2.4-5",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 910,
+          "type": "RG316",
+          "removable": false
+        }
+      },
+      {
+        "interface_id": "mpc-6pin",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "6-pin-6-scan",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 6,
+        "rf_path_count": 6,
+        "bands": [
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 910,
+          "type": "RG316",
+          "removable": false
+        }
+      }
+    ],
+    "compatibility_claims": [
+      {
+        "ap_id": "juniper:ap45e",
+        "claim": "vendor_listed",
+        "source_id": "ATS-ATS02789-SPEC-EN",
+        "restrictions": [],
+        "note": "Hubbell/AccelTex Mist AP45E compatibility on Hubbell SPEC"
+      },
+      {
+        "ap_id": "juniper:ap36m",
+        "claim": "vendor_listed",
+        "source_id": "ATS-ATS02789-SPEC-EN",
+        "restrictions": [],
+        "note": "Hubbell/AccelTex Mist AP36M compatibility on Hubbell SPEC"
+      }
+    ]
   },
   {
     "antenna_id": "acceltex-hubbell:ats-02839",
@@ -11987,7 +12859,48 @@
           "5",
           "6"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "5": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "6": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "1": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "2": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "3": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "4": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "7": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "8": [
+            "2.4",
+            "5",
+            "6"
+          ]
+        },
         "cable": {
           "included": true,
           "length_mm": 910,
@@ -12108,7 +13021,48 @@
           "5",
           "6"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "5": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "6": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "1": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "2": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "3": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "4": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "7": [
+            "2.4",
+            "5",
+            "6"
+          ],
+          "8": [
+            "2.4",
+            "5",
+            "6"
+          ]
+        },
         "cable": {
           "included": true,
           "length_mm": 910,
@@ -12341,7 +13295,67 @@
         "url": "https://hubbellcdn.com/salesdrawings/ATS-OP-2456-7-10MPC-36%20Outline%20Drawing.pdf"
       }
     ],
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "mpc-4pin",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "4-pin-2.4-5",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 910,
+          "type": "RG316",
+          "removable": false
+        }
+      },
+      {
+        "interface_id": "mpc-6pin",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "6-pin-6-scan",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 6,
+        "rf_path_count": 6,
+        "bands": [
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 910,
+          "type": "RG316",
+          "removable": false
+        }
+      }
+    ],
+    "compatibility_claims": [
+      {
+        "ap_id": "juniper:ap45e",
+        "claim": "vendor_listed",
+        "source_id": "ATS-ATS02855-SPEC-EN",
+        "restrictions": [],
+        "note": "Hubbell/AccelTex Mist AP45E compatibility on Hubbell SPEC"
+      },
+      {
+        "ap_id": "juniper:ap36m",
+        "claim": "vendor_listed",
+        "source_id": "ATS-ATS02855-SPEC-EN",
+        "restrictions": [],
+        "note": "Hubbell/AccelTex Mist AP36M compatibility on Hubbell SPEC"
+      }
+    ]
   },
   {
     "antenna_id": "acceltex-hubbell:ats-03018",
@@ -15011,7 +16025,67 @@
         "url": "https://hubbellcdn.com/specsheet/ATS-OP-2456-5-10MPC-36_Specsheet.pdf"
       }
     ],
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "mpc-4pin",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "4-pin-2.4-5",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": null,
+          "type": "ATS-100",
+          "removable": null
+        }
+      },
+      {
+        "interface_id": "mpc-6pin",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "6-pin-6-scan",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 6,
+        "rf_path_count": 6,
+        "bands": [
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": null,
+          "type": "ATS-100",
+          "removable": null
+        }
+      }
+    ],
+    "compatibility_claims": [
+      {
+        "ap_id": "juniper:ap45e",
+        "claim": "vendor_listed",
+        "source_id": "ATS-ATS03464-SPEC-EN",
+        "restrictions": [],
+        "note": "Hubbell/AccelTex Mist AP45E compatibility on Hubbell SPEC"
+      },
+      {
+        "ap_id": "juniper:ap36m",
+        "claim": "vendor_listed",
+        "source_id": "ATS-ATS03464-SPEC-EN",
+        "restrictions": [],
+        "note": "Hubbell/AccelTex Mist AP36M compatibility on Hubbell SPEC"
+      }
+    ]
   },
   {
     "antenna_id": "acceltex-hubbell:ats-03673",
@@ -15629,7 +16703,82 @@
         "url": "https://hubbellcdn.com/specsheet/ATS-03951_Spec_Sheet.pdf"
       }
     ],
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "mpc-4pin-5",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "4-pin-5",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 910,
+          "type": "ATS-100",
+          "removable": false
+        }
+      },
+      {
+        "interface_id": "mpc-6pin-scan",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "6-pin-6-scan",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 6,
+        "rf_path_count": 6,
+        "bands": [
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 910,
+          "type": "ATS-100",
+          "removable": false
+        }
+      },
+      {
+        "interface_id": "mpc-6pin-tri",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "6-pin-2.4-5-6",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 6,
+        "rf_path_count": 6,
+        "bands": [
+          "2.4",
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 910,
+          "type": "ATS-100",
+          "removable": false
+        }
+      }
+    ],
+    "compatibility_claims": [
+      {
+        "ap_id": "juniper:ap47e",
+        "claim": "vendor_listed",
+        "source_id": "ATS-ATS03951-SPEC-EN",
+        "restrictions": [],
+        "note": "Hubbell SPEC: compatible with Juniper Mist AP47E; 4MPC (5 GHz); 6MPC-BLK (6 GHz and Scan); 6MPC-WHT (2.4/5/6 GHz)"
+      }
+    ]
   },
   {
     "antenna_id": "acceltex-hubbell:ats-03952",
@@ -15743,7 +16892,82 @@
         "url": "https://hubbellcdn.com/specsheet/ATS-03952_Spec_Sheet.pdf"
       }
     ],
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "mpc-4pin-5",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "4-pin-5",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 910,
+          "type": "ATS-100",
+          "removable": false
+        }
+      },
+      {
+        "interface_id": "mpc-6pin-scan",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "6-pin-6-scan",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 6,
+        "rf_path_count": 6,
+        "bands": [
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 910,
+          "type": "ATS-100",
+          "removable": false
+        }
+      },
+      {
+        "interface_id": "mpc-6pin-tri",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "6-pin-2.4-5-6",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 6,
+        "rf_path_count": 6,
+        "bands": [
+          "2.4",
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 910,
+          "type": "ATS-100",
+          "removable": false
+        }
+      }
+    ],
+    "compatibility_claims": [
+      {
+        "ap_id": "juniper:ap47e",
+        "claim": "vendor_listed",
+        "source_id": "ATS-ATS03952-SPEC-EN",
+        "restrictions": [],
+        "note": "Hubbell SPEC: compatible with Juniper Mist AP47E; 4MPC (5 GHz); 6MPC-BLK (6 GHz and Scan); 6MPC-WHT (2.4/5/6 GHz)"
+      }
+    ]
   },
   {
     "antenna_id": "acceltex-hubbell:ats-03953",
@@ -15849,7 +17073,82 @@
         "url": "https://hubbellcdn.com/specsheet/EP-ACC-SPEC-EN-03494.pdf"
       }
     ],
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "mpc-4pin-5",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "4-pin-5",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 910,
+          "type": "ATS-100",
+          "removable": false
+        }
+      },
+      {
+        "interface_id": "mpc-6pin-scan",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "6-pin-6-scan",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 6,
+        "rf_path_count": 6,
+        "bands": [
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 910,
+          "type": "ATS-100",
+          "removable": false
+        }
+      },
+      {
+        "interface_id": "mpc-6pin-tri",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "6-pin-2.4-5-6",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 6,
+        "rf_path_count": 6,
+        "bands": [
+          "2.4",
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 910,
+          "type": "ATS-100",
+          "removable": false
+        }
+      }
+    ],
+    "compatibility_claims": [
+      {
+        "ap_id": "juniper:ap47e",
+        "claim": "vendor_listed",
+        "source_id": "ATS-ATS03953-SPEC-EN",
+        "restrictions": [],
+        "note": "Hubbell SPEC: compatible with Juniper Mist AP47E; 4MPC (5 GHz); 6MPC-BLK (6 GHz and Scan); 6MPC-WHT (2.4/5/6 GHz)"
+      }
+    ]
   },
   {
     "antenna_id": "acceltex-hubbell:ats-03954",
@@ -15955,7 +17254,82 @@
         "url": "https://hubbellcdn.com/specsheet/ATS-03954_Spec_Sheet.pdf"
       }
     ],
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "mpc-4pin-5",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "4-pin-5",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 910,
+          "type": "ATS-100",
+          "removable": false
+        }
+      },
+      {
+        "interface_id": "mpc-6pin-scan",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "6-pin-6-scan",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 6,
+        "rf_path_count": 6,
+        "bands": [
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 910,
+          "type": "ATS-100",
+          "removable": false
+        }
+      },
+      {
+        "interface_id": "mpc-6pin-tri",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "6-pin-2.4-5-6",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 6,
+        "rf_path_count": 6,
+        "bands": [
+          "2.4",
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 910,
+          "type": "ATS-100",
+          "removable": false
+        }
+      }
+    ],
+    "compatibility_claims": [
+      {
+        "ap_id": "juniper:ap47e",
+        "claim": "vendor_listed",
+        "source_id": "ATS-ATS03954-SPEC-EN",
+        "restrictions": [],
+        "note": "Hubbell SPEC: compatible with Juniper Mist AP47E; 4MPC (5 GHz); 6MPC-BLK (6 GHz and Scan); 6MPC-WHT (2.4/5/6 GHz)"
+      }
+    ]
   },
   {
     "antenna_id": "acceltex-hubbell:ats-03955",
@@ -16061,7 +17435,82 @@
         "url": "https://hubbellcdn.com/specsheet/EP-ACC-SPEC-EN-03493.pdf"
       }
     ],
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "mpc-4pin-5",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "4-pin-5",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 910,
+          "type": "ATS-100",
+          "removable": false
+        }
+      },
+      {
+        "interface_id": "mpc-6pin-scan",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "6-pin-6-scan",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 6,
+        "rf_path_count": 6,
+        "bands": [
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 910,
+          "type": "ATS-100",
+          "removable": false
+        }
+      },
+      {
+        "interface_id": "mpc-6pin-tri",
+        "attachment": "proprietary_multiport",
+        "connector_family": "juniper-pin-block",
+        "connector_variant": "6-pin-2.4-5-6",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 6,
+        "rf_path_count": 6,
+        "bands": [
+          "2.4",
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 910,
+          "type": "ATS-100",
+          "removable": false
+        }
+      }
+    ],
+    "compatibility_claims": [
+      {
+        "ap_id": "juniper:ap47e",
+        "claim": "vendor_listed",
+        "source_id": "ATS-ATS03955-SPEC-EN",
+        "restrictions": [],
+        "note": "Hubbell SPEC: compatible with Juniper Mist AP47E; 4MPC (5 GHz); 6MPC-BLK (6 GHz and Scan); 6MPC-WHT (2.4/5/6 GHz)"
+      }
+    ]
   },
   {
     "antenna_id": "acceltex-hubbell:ats-03997",
@@ -19317,7 +20766,40 @@
           "2.4",
           "5"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "5": [
+            "2.4",
+            "5"
+          ],
+          "6": [
+            "2.4",
+            "5"
+          ],
+          "1": [
+            "2.4",
+            "5"
+          ],
+          "2": [
+            "2.4",
+            "5"
+          ],
+          "3": [
+            "2.4",
+            "5"
+          ],
+          "4": [
+            "2.4",
+            "5"
+          ],
+          "7": [
+            "2.4",
+            "5"
+          ],
+          "8": [
+            "2.4",
+            "5"
+          ]
+        },
         "cable": {
           "included": true,
           "length_mm": 914,
@@ -19845,7 +21327,40 @@
           "2.4",
           "5"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "5": [
+            "2.4",
+            "5"
+          ],
+          "6": [
+            "2.4",
+            "5"
+          ],
+          "1": [
+            "2.4",
+            "5"
+          ],
+          "2": [
+            "2.4",
+            "5"
+          ],
+          "3": [
+            "2.4",
+            "5"
+          ],
+          "4": [
+            "2.4",
+            "5"
+          ],
+          "7": [
+            "2.4",
+            "5"
+          ],
+          "8": [
+            "2.4",
+            "5"
+          ]
+        },
         "cable": {
           "included": true,
           "length_mm": 914,
@@ -19957,7 +21472,24 @@
           "2.4",
           "5"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "1": [
+            "2.4",
+            "5"
+          ],
+          "2": [
+            "2.4",
+            "5"
+          ],
+          "3": [
+            "2.4",
+            "5"
+          ],
+          "4": [
+            "2.4",
+            "5"
+          ]
+        },
         "cable": {
           "included": true,
           "length_mm": 914,
@@ -20067,7 +21599,40 @@
           "2.4",
           "5"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "5": [
+            "2.4",
+            "5"
+          ],
+          "6": [
+            "2.4",
+            "5"
+          ],
+          "1": [
+            "2.4",
+            "5"
+          ],
+          "2": [
+            "2.4",
+            "5"
+          ],
+          "3": [
+            "2.4",
+            "5"
+          ],
+          "4": [
+            "2.4",
+            "5"
+          ],
+          "7": [
+            "2.4",
+            "5"
+          ],
+          "8": [
+            "2.4",
+            "5"
+          ]
+        },
         "cable": {
           "included": true,
           "length_mm": 762,
@@ -22848,7 +24413,7 @@
     "polarization": "Vertical",
     "cable_length": null,
     "cable_type": null,
-    "dimensions": "\u0003\u000325 diameter x 2\u00130 mm",
+    "dimensions": null,
     "weight": "0.2 lbs.",
     "ip_rating": null,
     "radome": null,
@@ -23486,7 +25051,54 @@
         "url": "https://ventevinfra.com/product/terrawave-2-4-5-6-ghz-6-6-6-dbi-directional-antenna/"
       }
     ],
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "rpsma",
+        "attachment": "pigtail",
+        "connector_family": "rp-sma",
+        "connector_variant": null,
+        "gender": "male",
+        "orientation": null,
+        "connector_count": 4,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "2.4",
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 10,
+          "type": null,
+          "removable": false
+        }
+      },
+      {
+        "interface_id": "n-type",
+        "attachment": "pigtail",
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "male",
+        "orientation": null,
+        "connector_count": 4,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "2.4",
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 10,
+          "type": null,
+          "removable": false
+        }
+      }
+    ]
   },
   {
     "antenna_id": "ventev:610700",
@@ -23701,7 +25313,54 @@
         "url": "https://ventevinfra.com/product/2-4-5-6-ghz-6-6-6-dbi-directional-antenna/"
       }
     ],
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "rpsma",
+        "attachment": "pigtail",
+        "connector_family": "rp-sma",
+        "connector_variant": null,
+        "gender": "male",
+        "orientation": null,
+        "connector_count": 4,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "2.4",
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 10,
+          "type": null,
+          "removable": false
+        }
+      },
+      {
+        "interface_id": "n-type",
+        "attachment": "pigtail",
+        "connector_family": "n",
+        "connector_variant": null,
+        "gender": "male",
+        "orientation": null,
+        "connector_count": 4,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "2.4",
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 10,
+          "type": null,
+          "removable": false
+        }
+      }
+    ]
   },
   {
     "antenna_id": "ventev:611751",
@@ -24388,7 +26047,52 @@
         "url": "https://ventevinfra.com/product/terrawave-2-4-5-6-ghz-4-6-6-dbi-wi-fi-6e-mimo-omni-antenna-with-10-lead-male-msoc-connector/"
       }
     ],
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "msoc-4",
+        "attachment": "proprietary_multiport",
+        "connector_family": "msoc",
+        "connector_variant": "4-lead-male-msoc",
+        "gender": "male",
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 914,
+          "type": null,
+          "removable": false
+        }
+      },
+      {
+        "interface_id": "msoc-6",
+        "attachment": "proprietary_multiport",
+        "connector_family": "msoc",
+        "connector_variant": "6-lead-male-msoc",
+        "gender": "male",
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 6,
+        "rf_path_count": 6,
+        "bands": [
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 914,
+          "type": null,
+          "removable": false
+        }
+      }
+    ]
   },
   {
     "antenna_id": "ventev:607084",
@@ -24476,7 +26180,52 @@
         "url": "https://ventevinfra.com/product/terrawave-2-4-5-6-ghz-8-10-10-dbi-wi-fi-6e-mimo-panel-antenna-with-10-leads-4-lead-male-msoc-and-6-lead-male-msoc-connectors/"
       }
     ],
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "msoc-4",
+        "attachment": "proprietary_multiport",
+        "connector_family": "msoc",
+        "connector_variant": "4-lead-male-msoc",
+        "gender": "male",
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 914,
+          "type": null,
+          "removable": false
+        }
+      },
+      {
+        "interface_id": "msoc-6",
+        "attachment": "proprietary_multiport",
+        "connector_family": "msoc",
+        "connector_variant": "6-lead-male-msoc",
+        "gender": "male",
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 6,
+        "rf_path_count": 6,
+        "bands": [
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 914,
+          "type": null,
+          "removable": false
+        }
+      }
+    ]
   },
   {
     "antenna_id": "ventev:607085",
@@ -24552,7 +26301,52 @@
         "url": "https://ventevinfra.com/product/terrawave-2-4-5-6-ghz-4-7-7-dbi-wi-fi-6e-mimo-patch-antenna-with-10-lead-male-msoc-connector/"
       }
     ],
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "msoc-4",
+        "attachment": "proprietary_multiport",
+        "connector_family": "msoc",
+        "connector_variant": "4-lead-male-msoc",
+        "gender": "male",
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 914,
+          "type": null,
+          "removable": false
+        }
+      },
+      {
+        "interface_id": "msoc-6",
+        "attachment": "proprietary_multiport",
+        "connector_family": "msoc",
+        "connector_variant": "6-lead-male-msoc",
+        "gender": "male",
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 6,
+        "rf_path_count": 6,
+        "bands": [
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 914,
+          "type": null,
+          "removable": false
+        }
+      }
+    ]
   },
   {
     "antenna_id": "ventev:609961",
@@ -28707,7 +30501,7 @@
         "attachment": "bulkhead",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 1,
         "physical_lead_count": 1,
@@ -28804,7 +30598,7 @@
         "attachment": "bulkhead",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 1,
         "physical_lead_count": 1,
@@ -28901,7 +30695,7 @@
         "attachment": "bulkhead",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 1,
         "physical_lead_count": 1,
@@ -28998,7 +30792,7 @@
         "attachment": "bulkhead",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 1,
         "physical_lead_count": 1,
@@ -29098,7 +30892,7 @@
         "attachment": "bulkhead",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 1,
         "physical_lead_count": 1,
@@ -29198,7 +30992,7 @@
         "attachment": "bulkhead",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 1,
         "physical_lead_count": 1,
@@ -29320,7 +31114,7 @@
         "attachment": "pigtail",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
@@ -29442,7 +31236,7 @@
         "attachment": "pigtail",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
@@ -29564,7 +31358,7 @@
         "attachment": "pigtail",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
@@ -29686,7 +31480,7 @@
         "attachment": "pigtail",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
@@ -29794,7 +31588,7 @@
         "attachment": "pigtail",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
@@ -29902,7 +31696,7 @@
         "attachment": "pigtail",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
@@ -30018,7 +31812,7 @@
         "attachment": "pigtail",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
@@ -30134,7 +31928,7 @@
         "attachment": "pigtail",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
@@ -30298,7 +32092,24 @@
           "2.4",
           "5"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "1": [
+            "2.4",
+            "5"
+          ],
+          "2": [
+            "2.4",
+            "5"
+          ],
+          "3": [
+            "2.4",
+            "5"
+          ],
+          "4": [
+            "2.4",
+            "5"
+          ]
+        },
         "cable": {
           "included": true,
           "length_mm": 914,
@@ -30508,7 +32319,40 @@
           "5",
           "6"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "5": [
+            "5",
+            "6"
+          ],
+          "6": [
+            "5",
+            "6"
+          ],
+          "1": [
+            "2.4",
+            "5"
+          ],
+          "2": [
+            "2.4",
+            "5"
+          ],
+          "3": [
+            "2.4",
+            "5"
+          ],
+          "4": [
+            "2.4",
+            "5"
+          ],
+          "7": [
+            "5",
+            "6"
+          ],
+          "8": [
+            "5",
+            "6"
+          ]
+        },
         "cable": {
           "included": true,
           "length_mm": 610,
@@ -30728,7 +32572,40 @@
           "5",
           "6"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "5": [
+            "5",
+            "6"
+          ],
+          "6": [
+            "5",
+            "6"
+          ],
+          "1": [
+            "2.4",
+            "5"
+          ],
+          "2": [
+            "2.4",
+            "5"
+          ],
+          "3": [
+            "2.4",
+            "5"
+          ],
+          "4": [
+            "2.4",
+            "5"
+          ],
+          "7": [
+            "5",
+            "6"
+          ],
+          "8": [
+            "5",
+            "6"
+          ]
+        },
         "cable": {
           "included": true,
           "length_mm": 610,
@@ -30888,7 +32765,40 @@
           "5",
           "6"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "5": [
+            "5",
+            "6"
+          ],
+          "6": [
+            "5",
+            "6"
+          ],
+          "1": [
+            "2.4",
+            "5"
+          ],
+          "2": [
+            "2.4",
+            "5"
+          ],
+          "3": [
+            "2.4",
+            "5"
+          ],
+          "4": [
+            "2.4",
+            "5"
+          ],
+          "7": [
+            "5",
+            "6"
+          ],
+          "8": [
+            "5",
+            "6"
+          ]
+        },
         "cable": {
           "included": true,
           "length_mm": 762,
@@ -31027,7 +32937,40 @@
           "2.4",
           "5"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "5": [
+            "2.4",
+            "5"
+          ],
+          "6": [
+            "2.4",
+            "5"
+          ],
+          "1": [
+            "2.4",
+            "5"
+          ],
+          "2": [
+            "2.4",
+            "5"
+          ],
+          "3": [
+            "2.4",
+            "5"
+          ],
+          "4": [
+            "2.4",
+            "5"
+          ],
+          "7": [
+            "2.4",
+            "5"
+          ],
+          "8": [
+            "2.4",
+            "5"
+          ]
+        },
         "cable": {
           "included": null,
           "length_mm": null,
@@ -32561,7 +34504,7 @@
         "attachment": "pigtail",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 1,
         "physical_lead_count": 1,
@@ -32658,7 +34601,7 @@
         "attachment": "pigtail",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 3,
         "physical_lead_count": 3,
@@ -32765,7 +34708,7 @@
         "attachment": "pigtail",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 6,
         "physical_lead_count": 6,
@@ -32857,7 +34800,7 @@
         "attachment": "pigtail",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 3,
         "physical_lead_count": 3,
@@ -32949,7 +34892,7 @@
         "attachment": "pigtail",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 2,
         "physical_lead_count": 2,
@@ -33041,7 +34984,7 @@
         "attachment": "pigtail",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 1,
         "physical_lead_count": 1,
@@ -33134,7 +35077,7 @@
         "attachment": "pigtail",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 1,
         "physical_lead_count": 1,
@@ -33231,7 +35174,7 @@
         "attachment": "pigtail",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 3,
         "physical_lead_count": 3,
@@ -33322,7 +35265,7 @@
         "attachment": "pigtail",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 3,
         "physical_lead_count": 3,
@@ -33413,7 +35356,7 @@
         "attachment": "pigtail",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 3,
         "physical_lead_count": 3,
@@ -33500,7 +35443,7 @@
         "attachment": "bulkhead",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 1,
         "physical_lead_count": 1,
@@ -33592,7 +35535,7 @@
         "attachment": "bulkhead",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 1,
         "physical_lead_count": 1,
@@ -33705,7 +35648,7 @@
         "attachment": "pigtail",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 6,
         "physical_lead_count": 6,
@@ -33805,7 +35748,7 @@
         "attachment": "pigtail",
         "connector_family": "rp-tnc",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
@@ -33889,7 +35832,24 @@
           "2.4",
           "5"
         ],
-        "path_bands": null,
+        "path_bands": {
+          "1": [
+            "2.4",
+            "5"
+          ],
+          "2": [
+            "2.4",
+            "5"
+          ],
+          "3": [
+            "2.4",
+            "5"
+          ],
+          "4": [
+            "2.4",
+            "5"
+          ]
+        },
         "cable": {
           "included": true,
           "length_mm": 914,
@@ -47592,7 +49552,60 @@
         "note": "Peak gain + radiation patterns for CW-ANT-T-O2-D8"
       }
     ],
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "proprietary_multiport",
+        "connector_family": "dart",
+        "connector_variant": "dart-8",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 8,
+        "rf_path_count": 8,
+        "bands": [
+          "2.4",
+          "5",
+          "6"
+        ],
+        "path_bands": {
+          "5": [
+            "2.4",
+            "5"
+          ],
+          "6": [
+            "2.4",
+            "5"
+          ],
+          "1": [
+            "6"
+          ],
+          "2": [
+            "6"
+          ],
+          "3": [
+            "6"
+          ],
+          "4": [
+            "6"
+          ],
+          "7": [
+            "2.4",
+            "5"
+          ],
+          "8": [
+            "2.4",
+            "5"
+          ]
+        },
+        "cable": {
+          "included": true,
+          "length_mm": 610,
+          "type": null,
+          "removable": false
+        }
+      }
+    ]
   },
   {
     "antenna_id": "meraki:cw-ant-t-d2-d8",
@@ -47695,7 +49708,60 @@
         "note": "Peak gain 6.6/5.7/5.7 and 75\u00d775 beamwidth"
       }
     ],
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "proprietary_multiport",
+        "connector_family": "dart",
+        "connector_variant": "dart-8",
+        "gender": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 8,
+        "rf_path_count": 8,
+        "bands": [
+          "2.4",
+          "5",
+          "6"
+        ],
+        "path_bands": {
+          "5": [
+            "2.4",
+            "5"
+          ],
+          "6": [
+            "2.4",
+            "5"
+          ],
+          "1": [
+            "6"
+          ],
+          "2": [
+            "6"
+          ],
+          "3": [
+            "6"
+          ],
+          "4": [
+            "6"
+          ],
+          "7": [
+            "2.4",
+            "5"
+          ],
+          "8": [
+            "2.4",
+            "5"
+          ]
+        },
+        "cable": {
+          "included": true,
+          "length_mm": 610,
+          "type": null,
+          "removable": false
+        }
+      }
+    ]
   },
   {
     "antenna_id": "meraki:cw-ant-t-o4-r",
@@ -62845,7 +64911,7 @@
         "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
-        "gender": null,
+        "gender": "male",
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,

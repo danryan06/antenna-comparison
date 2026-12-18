@@ -93,9 +93,11 @@ reads('for AP514', ['Direct fit for Aruba AP-514'], index);
 const direct514 = new Set(index.by_ap['aruba:ap-514'].results.filter(r => r.status === 'direct_fit').map(r => r.antenna_id));
 assert.ok(run('for AP-514', index).every(e => direct514.has(e.antenna_id)));
 assert.ok(labels('works with Juniper AP27E', index)[0].includes('needs review'));
-// An AP whose antenna ports the index can't compare yet (AP47E's 6-pin connector) doesn't narrow.
-reads('compatible with AP47E', ["Fit for Juniper AP47E can't be checked yet"], index);
-assert.strictEqual(run('narrow patch compatible with AP47E', index).length, run('narrow patch').length);
+// The AP47E's 6-pin ports are described now, so its AccelTex MPC antennas are direct fits.
+reads('compatible with AP47E', ['Direct fit for Juniper AP47E'], index);
+// An AP whose antenna ports the index can't compare yet (Meter MW09's unpublished connector) doesn't narrow.
+reads('compatible with MW09', ["Fit for Meter MW09 can't be checked yet"], index);
+assert.strictEqual(run('narrow patch compatible with MW09', index).length, run('narrow patch').length);
 
 // The whole sentence, and what isn't understood.
 const r = run('tri-band omni outdoor N-type at least 6 dBi');

@@ -1,11 +1,11 @@
 {
-  "pinned_from": "https://github.com/danryan06/ap-comparison/pull/124",
-  "pin_ref": "main (merged in 1bf98cb095b6d4d359337c55f00bc9d0daf8343c)",
-  "pin_commit": "aa613dcd23d41edc9bb9bf009fd3612e04774262",
+  "pinned_from": "https://github.com/danryan06/ap-comparison/pull/149",
+  "pin_ref": "fc4630ad6e49b3f2fa29e66ac3c0a8504026b7cb (merged PR #149 head; merge commit 522dfeb0dab0073f8b4ac0023397e8dc62c58228 on main)",
+  "pin_commit": "1f442a68bc38bef7434cb8548a9d081ef6992e05",
   "schema_name": "apcomparison.external-antenna-profiles",
   "schema_version": "1.0.0",
-  "generated_at": "2026-11-27T16:39:48Z",
-  "profile_count": 48,
-  "sha256": "fa1470f831be8f8ae13538cdde5a560e1c8a675500f796a08ecff7dd850c31be",
-  "note": "Snapshot of the APComparison v1 export from ap-comparison main. Refresh by copying exports/antenna-compatibility/v1/ap-profiles.json and updating this file."
+  "generated_at": "2026-12-18T16:46:40Z",
+  "profile_count": 88,
+  "sha256": "2c7194a5f312e3a3cefeaebddb94abb6b94231d8335acb97e4a7c98431b232c6",
+  "note": "Export copied from ap-comparison PR #149 head fc4630ad6e49b3f2fa29e66ac3c0a8504026b7cb (byte-identical on merge 522dfeb and current main). Profile bytes unchanged vs the previous snapshot. pin_commit matches envelope source_revision 1f442a68bc38bef7434cb8548a9d081ef6992e05 (required by the validator). Refresh by copying exports/antenna-compatibility/v1/ap-profiles.json from main and updating this file."
 }
