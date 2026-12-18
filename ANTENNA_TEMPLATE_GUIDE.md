@@ -17,6 +17,7 @@ Save `antenna_data.json` as UTF-8: write characters such as °, × and Ø as the
 ## RF interfaces (compatibility)
 
 - `rf_interfaces[]` — structured connector/path/cable facts for AP matching (`connector_family`, gender, counts, bands, cable inclusion)
+  Connector **gender is the connector body, not the center contact**: a plug is `male`, a jack is `female`. This holds for reverse-polarity connectors too, so an "RP-SMA plug" (which has a female center pin) is `male` and an AP's RP-SMA jack is `female`. Use the words the sheet uses ("plug", "jack", "male", "female"); if it says only "RP-SMA" or "N-type", leave gender `null`.
 - Keep raw `connector` / `lead_count` / `cable_*` for display; do not invent proprietary variants
 - `compatibility_claims[]` — curated public claims with `ap_id` + `source_id` only (legacy `internal_notes.compatible_aps` stays internal and is never rendered)
 
