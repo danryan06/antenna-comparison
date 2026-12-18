@@ -2,6 +2,8 @@
 
 Use `antenna_template.json` as the shape for new rows in `antenna_data.json`.
 
+Save `antenna_data.json` as UTF-8: write characters such as °, × and Ø as themselves, not as `\u00b0`-style escapes, and keep the file's formatting so a diff shows only changed entries. CI rejects escaped characters (`check-json-utf8.js`). Agents: see AGENTS.md.
+
 ## Identity
 
 - `antenna_id` — immutable `vendor-slug:sku-slug` used by AP compatibility matching; freeze after assignment even if display vendor/SKU text changes
