@@ -137,6 +137,20 @@ console.log('compatibility matcher tests');
 }
 
 {
+  // A gap on another port (BLE here) does not hold up a Wi-Fi match; a gap on the Wi-Fi port does.
+  const apIfaceId = makeAp().antenna_configurations[0].external_interfaces[0].interface_id;
+  const bleGap = makeAp({
+    completeness: { status: 'incomplete', missing: ['antenna_configurations.default.external_interfaces.ble-n.connector.mating'] }
+  });
+  assert.strictEqual(matcher.matchAntennaToAp(makeAntenna(), bleGap).status, 'direct_fit');
+  const wifiGap = makeAp({
+    completeness: { status: 'incomplete', missing: ['antenna_configurations.default.external_interfaces.' + apIfaceId + '.connector.mating'] }
+  });
+  assert.strictEqual(matcher.matchAntennaToAp(makeAntenna(), wifiGap).status, 'review_required');
+  pass('only profile gaps on the matched Wi-Fi port force review');
+}
+
+{
   const ant = makeAntenna({
     rf_interfaces: [
       Object.assign({}, makeAntenna().rf_interfaces[0], { connector_family: 'n', mating: 'plug' })

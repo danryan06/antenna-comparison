@@ -627,12 +627,24 @@
       ));
     });
 
-    var completeness = profile.completeness || {};
+    // Only gaps that touch the matched Wi-Fi interface (or the profile as a whole) count. A
+    // missing fact on a BLE, GNSS or IoT port says nothing about a Wi-Fi antenna.
+    var rawCompleteness = profile.completeness || {};
+    var relevantMissing = (rawCompleteness.missing || []).filter(function (path) {
+      var m = /external_interfaces\.([^.]+)\./.exec(String(path));
+      return !m || m[1] === apIface.interface_id;
+    });
+    var completeness = {
+      status: rawCompleteness.status === 'incomplete' &&
+        (relevantMissing.length > 0 || !(rawCompleteness.missing || []).length)
+        ? 'incomplete' : 'complete',
+      missing: relevantMissing
+    };
     if (completeness.status === 'incomplete') {
       reasons.push(reason(
         'AP_PROFILE_INCOMPLETE',
         'Pinned AP profile lists missing hard facts: ' +
-          ((completeness.missing || []).slice(0, 4).join(', ') || 'unspecified') + '.'
+          (relevantMissing.slice(0, 4).join(', ') || 'unspecified') + '.'
       ));
     }
 
