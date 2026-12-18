@@ -27725,7 +27725,7 @@
     "polarization": "Vertical",
     "cable_length": null,
     "cable_type": null,
-    "dimensions": null,
+    "dimensions": "25 mm diameter × 200 mm",
     "weight": "0.2 lbs.",
     "ip_rating": null,
     "radome": null,
@@ -27766,6 +27766,11 @@
         "label": "Ventev product page",
         "id": "ventev-612235",
         "url": "https://ventevinfra.com/product/2400-2500-5150-7125mhz4-7dbi-omnidirectionalantenna/"
+      },
+      {
+        "label": "Ventev SPEC 607966 (same antenna, part M7040070O10007B)",
+        "id": "vspec_607966",
+        "url": "https://ventevinfra.com/wp-content/uploads/vspecs_607966_2400-7125OmniAntWBoot_121924.pdf"
       }
     ],
     "field_notes": {
@@ -27773,7 +27778,8 @@
       "form": "Inventory classified Patch; datasheet/name indicate Omni — using Omni.",
       "pattern_images": "No radiation pattern figures extracted from datasheet.",
       "gain_dbi": "Gain from datasheet '4/7' mapped onto bands ['2.4', '5', '6'].",
-      "radome": "Cleared SKU erroneously stored as radome (2026-11-22 audit)"
+      "radome": "Cleared SKU erroneously stored as radome (2026-11-22 audit)",
+      "dimensions": "From the 612235 sheet (25 diameter x 200 mm; checked by Dan 2026-12-18, since text extraction drops its diameter symbol and a digit). Ventev's 607966 sheet for M7040070O10007B lists 0.98 diameter x 8.27 in (210 mm); the 612235 sheet governs for this SKU."
     },
     "internal_notes": {
       "compatible_aps": [],
