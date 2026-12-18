@@ -1,8 +1,8 @@
 {
   "schema_name": "apcomparison.external-antenna-profiles",
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-18T22:30:32Z",
-  "source_revision": "cdd02d834b614fdd87a7b0a202d5ede5ce88141f",
+  "generated_at": "2026-12-18T22:51:16Z",
+  "source_revision": "12ff52eda80c9e70fc7e2522bcb0520d82bf810b",
   "profile_count": 88,
   "profiles": [
     {
@@ -6716,7 +6716,7 @@
                 "family": "rp-sma",
                 "variant": null,
                 "connector_label": "RP-SMA",
-                "mating": null,
+                "mating": "jack",
                 "orientation": null
               },
               "connector_count": 4,
@@ -6760,13 +6760,11 @@
         }
       ],
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
-        ]
+        "status": "complete",
+        "missing": []
       },
       "datasheet_url": "https://h20195.www2.hpe.com/v2/getpdf.aspx/a00156795enw.pdf",
-      "notes": "AccelTex Hubbell Mist AP27E compatibility lists ATS-03561 (RPSMA Plug) but Installation Type is cable/flush mount, not Direct Connect, so mating left null under Plug + Direct Connect rule: https://www.hubbell.com/acceltex/en/compatibility/access-points/mist/ap27e/cl/21105576."
+      "notes": "Mating jack from AccelTex ATS-03561 (RPSMA Plug on leads) listed for Mist AP27E on AccelTex compatibility: https://www.hubbell.com/acceltex/en/compatibility/access-points/mist/ap27e/cl/21105576 (product https://www.hubbell.com/acceltex/en/products/2-456ghz-466-dbi-4-element-omni-antenna-w-rpsma/p/19383186)."
     },
     {
       "ap_id": "juniper:ap32e",
@@ -7523,7 +7521,7 @@
                 "family": "n",
                 "variant": null,
                 "connector_label": "N-type",
-                "mating": null,
+                "mating": "jack",
                 "orientation": null
               },
               "connector_count": 4,
@@ -7560,13 +7558,11 @@
         }
       ],
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.wifi-n.connector.mating"
-        ]
+        "status": "complete",
+        "missing": []
       },
       "datasheet_url": "https://www.mist.com/wp-content/uploads/AP66-Mist-Installation-Guide-v8.pdf",
-      "notes": "Mist AP66 Installation Guide: 4x N-type connectors for data radios. Per-port band map and gender not stated beyond N-type; modeled as one interchangeable tri-band group pending a clearer map. AccelTex Hubbell Mist AP66E compatibility lists ATS-03478 (N-Style Plug) but it is cable-mounted, not Direct Connect, so mating left null under Plug + Direct Connect rule: https://www.hubbell.com/acceltex/en/compatibility/access-points/mist/ap66e/cl/21105578."
+      "notes": "Mist AP66 Installation Guide: 4x N-type connectors for data radios. Per-port band map not stated beyond N-type; modeled as one interchangeable tri-band group. Mating jack from AccelTex ATS-03478 (N-Style Plug on leads) listed for Mist AP66E on AccelTex compatibility: https://www.hubbell.com/acceltex/en/compatibility/access-points/mist/ap66e/cl/21105578 (product https://www.hubbell.com/acceltex/en/products/2-456ghz-466-dbi-4-element-omni-antenna-w-n-style/p/19383183)."
     },
     {
       "ap_id": "linksys:wrt54g",

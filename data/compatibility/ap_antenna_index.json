@@ -1,33 +1,33 @@
 {
   "schema_name": "antennacomparison.ap-antenna-index",
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-18T22:50:29.456Z",
+  "generated_at": "2026-12-18T22:56:22.189Z",
   "ap_export": {
     "schema_name": "apcomparison.external-antenna-profiles",
     "schema_version": "1.1.0",
-    "source_revision": "cdd02d834b614fdd87a7b0a202d5ede5ce88141f",
-    "generated_at": "2026-12-18T22:30:32Z",
+    "source_revision": "12ff52eda80c9e70fc7e2522bcb0520d82bf810b",
+    "generated_at": "2026-12-18T22:51:16Z",
     "profile_count": 88,
-    "sha256": "0edff0e8d11392e506ccf78bbadb787df09cc98d456d4181beba3450770901cb",
+    "sha256": "dcffb20d410e3bdcf1550d777e4f18199e5d9500a7e4b066bd51d99f988431bc",
     "pin": {
       "pinned_from": "https://github.com/danryan06/ap-comparison/pull/153",
-      "pin_ref": "4ff62f1 (PR #153 head)",
-      "pin_commit": "cdd02d834b614fdd87a7b0a202d5ede5ce88141f",
+      "pin_ref": "2b48a74 (PR #153 head)",
+      "pin_commit": "12ff52eda80c9e70fc7e2522bcb0520d82bf810b",
       "schema_name": "apcomparison.external-antenna-profiles",
       "schema_version": "1.1.0",
-      "generated_at": "2026-12-18T22:30:32Z",
+      "generated_at": "2026-12-18T22:51:16Z",
       "profile_count": 88,
-      "sha256": "0edff0e8d11392e506ccf78bbadb787df09cc98d456d4181beba3450770901cb",
-      "note": "Export copied from ap-comparison PR #153 head 4ff62f1 (schema 1.1.0: connector_label for display, mating plug/jack for matching). pin_commit matches the envelope source_revision (required by the validator). Merge ap-comparison #153 before this PR. Refresh by copying exports/antenna-compatibility/v1/ap-profiles.json and its schema from main and updating this file."
+      "sha256": "dcffb20d410e3bdcf1550d777e4f18199e5d9500a7e4b066bd51d99f988431bc",
+      "note": "Export copied from ap-comparison PR #153 head 2b48a74 (schema 1.1.0: connector_label for display, mating plug/jack for matching). pin_commit matches the envelope source_revision (required by the validator). Merge ap-comparison #153 before this PR. Refresh by copying exports/antenna-compatibility/v1/ap-profiles.json and its schema from main and updating this file."
     }
   },
   "antenna_count": 679,
   "status_counts": {
-    "direct_fit": 1532,
-    "requires_cable": 457,
+    "direct_fit": 1564,
+    "requires_cable": 465,
     "requires_adapter": 0,
     "vendor_listed_unverified": 0,
-    "review_required": 3180,
+    "review_required": 3140,
     "incompatible": 54583
   },
   "disclaimer": "Compatibility results are best-effort informational guidance, not a manufacturer approval, warranty, installation instruction, regulatory determination, or guarantee of performance. Verify all part numbers, accessories, restrictions, and regional requirements with the manufacturers before purchase or installation.",
@@ -71810,36 +71810,338 @@
       "ap_id": "juniper:ap27e",
       "display_name": "Juniper AP27E",
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
-        ]
+        "status": "complete",
+        "missing": []
       },
       "datasheet_url": "https://h20195.www2.hpe.com/v2/getpdf.aspx/a00156795enw.pdf",
       "result_count": 39,
       "excluded_count": 640,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 640,
-        "CONNECTOR_GENDER_UNKNOWN": 153,
+        "CONNECTOR_EXACT": 135,
         "BAND_MISSING": 90,
         "CONNECTOR_FAMILY_MISMATCH": 487,
         "PATHS_EXTRA": 53,
+        "CONNECTOR_GENDER_UNKNOWN": 18,
         "PATHS_INSUFFICIENT": 14
       },
       "results": [
         {
           "antenna_id": "acceltex-hubbell:ats-02959",
-          "status": "review_required",
-          "confidence": "low",
+          "status": "direct_fit",
+          "confidence": "medium",
           "units_required": 1,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-03674",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-03676",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-03998",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-04154",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "aruba:ap-ant-340",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "aruba:ap-ant-345",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "aruba:ap-ant-348",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "fortinet:fant-04beax-0606-p-r",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:277197",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:209391",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:276858",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:227601",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:606460",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:610700",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:610822",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:ven612069",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
@@ -71853,53 +72155,15 @@
           "units_required": 1,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "acceltex-hubbell:ats-03674",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "acceltex-hubbell:ats-03676",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -71910,110 +72174,15 @@
           "units_required": 1,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "acceltex-hubbell:ats-03998",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "acceltex-hubbell:ats-04154",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "aruba:ap-ant-340",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "aruba:ap-ant-345",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "aruba:ap-ant-348",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -72028,7 +72197,6 @@
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
@@ -72047,30 +72215,10 @@
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "fortinet:fant-04beax-0606-p-r",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -72082,7 +72230,6 @@
           "vendor_listed": false,
           "evidence": [],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
@@ -72095,7 +72242,6 @@
           "vendor_listed": false,
           "evidence": [],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
@@ -72108,7 +72254,6 @@
           "vendor_listed": false,
           "evidence": [],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
@@ -72121,7 +72266,6 @@
           "vendor_listed": false,
           "evidence": [],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
@@ -72134,7 +72278,6 @@
           "vendor_listed": false,
           "evidence": [],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
@@ -72147,7 +72290,6 @@
           "vendor_listed": false,
           "evidence": [],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
@@ -72160,7 +72302,6 @@
           "vendor_listed": false,
           "evidence": [],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
@@ -72176,7 +72317,6 @@
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
@@ -72195,7 +72335,6 @@
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
@@ -72211,7 +72350,6 @@
           "vendor_listed": false,
           "evidence": [],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
@@ -72224,7 +72362,6 @@
           "vendor_listed": false,
           "evidence": [],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
@@ -72237,7 +72374,6 @@
           "vendor_listed": false,
           "evidence": [],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
@@ -72250,7 +72386,6 @@
           "vendor_listed": false,
           "evidence": [],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
@@ -72263,7 +72398,6 @@
           "vendor_listed": false,
           "evidence": [],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
@@ -72276,84 +72410,7 @@
           "vendor_listed": false,
           "evidence": [],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:277197",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:209391",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:276858",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:227601",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -72368,45 +72425,6 @@
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:606460",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:610700",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
@@ -72421,34 +72439,15 @@
           "units_required": 1,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:610822",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -72463,26 +72462,6 @@
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:ven612069",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
@@ -81371,38 +81350,447 @@
       "ap_id": "juniper:ap66e",
       "display_name": "Juniper AP66E",
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.wifi-n.connector.mating"
-        ]
+        "status": "complete",
+        "missing": []
       },
       "datasheet_url": "https://www.mist.com/wp-content/uploads/AP66-Mist-Installation-Guide-v8.pdf",
       "result_count": 58,
       "excluded_count": 621,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 621,
         "CONNECTOR_FAMILY_MISMATCH": 351,
-        "CONNECTOR_GENDER_UNKNOWN": 270,
+        "CONNECTOR_EXACT": 104,
         "BAND_MISSING": 381,
-        "PATHS_EXTRA": 33
+        "CONNECTOR_JUMPER_REQUIRED": 152,
+        "PATHS_EXTRA": 33,
+        "CONNECTOR_GENDER_UNKNOWN": 14
       },
       "results": [
         {
           "antenna_id": "acceltex-hubbell:ats-02960",
-          "status": "review_required",
-          "confidence": "low",
+          "status": "direct_fit",
+          "confidence": "medium",
           "units_required": 1,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-03673",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-03675",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-03997",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-04153",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:607904",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:611741",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:611751",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:610822",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:610693",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:609961",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:609446",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:611750",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:614891",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:ven612069",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "fortinet:fant-04beax-1313-d-n",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "PATHS_EXACT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "mobile-mark:eco5-2400-5500",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "MULTI_UNIT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "pctel:mho245607nf-v",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "MULTI_UNIT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "pctel:mhotbnf",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "MULTI_UNIT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:ant-w63-spnf1",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "MULTI_UNIT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:610484",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "PATHS_EXACT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:606346",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "PATHS_EXACT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:606347",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "PATHS_EXACT",
+            "BANDS_COVERED"
           ],
           "warning_codes": []
         },
@@ -81413,53 +81801,15 @@
           "units_required": 1,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "acceltex-hubbell:ats-03673",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "acceltex-hubbell:ats-03675",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -81470,34 +81820,15 @@
           "units_required": 1,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "acceltex-hubbell:ats-03997",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -81508,12 +81839,12 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -81527,34 +81858,15 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "acceltex-hubbell:ats-04153",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -81565,12 +81877,12 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -81584,12 +81896,12 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -81607,7 +81919,6 @@
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
@@ -81626,7 +81937,6 @@
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
@@ -81645,7 +81955,6 @@
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
@@ -81664,28 +81973,8 @@
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "fortinet:fant-04beax-1313-d-n",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
           ],
@@ -81702,7 +81991,6 @@
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
@@ -81721,7 +82009,6 @@
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
             "BANDS_COVERED",
@@ -81737,7 +82024,6 @@
           "vendor_listed": false,
           "evidence": [],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
@@ -81750,27 +82036,7 @@
           "vendor_listed": false,
           "evidence": [],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:eco5-2400-5500",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         },
@@ -81782,7 +82048,6 @@
           "vendor_listed": false,
           "evidence": [],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
@@ -81795,7 +82060,6 @@
           "vendor_listed": false,
           "evidence": [],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
@@ -81808,7 +82072,6 @@
           "vendor_listed": false,
           "evidence": [],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
@@ -81821,7 +82084,6 @@
           "vendor_listed": false,
           "evidence": [],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
@@ -81834,27 +82096,7 @@
           "vendor_listed": false,
           "evidence": [],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "pctel:mho245607nf-v",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         },
@@ -81865,31 +82107,12 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "pctel:mhotbnf",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -81903,12 +82126,12 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -81922,12 +82145,12 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -81941,12 +82164,12 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -81960,31 +82183,12 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "te-connectivity:ant-w63-spnf1",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -81999,7 +82203,6 @@
           "vendor_listed": false,
           "evidence": [],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
@@ -82012,7 +82215,6 @@
           "vendor_listed": false,
           "evidence": [],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
@@ -82025,7 +82227,6 @@
           "vendor_listed": false,
           "evidence": [],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
@@ -82038,7 +82239,6 @@
           "vendor_listed": false,
           "evidence": [],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
@@ -82051,7 +82251,6 @@
           "vendor_listed": false,
           "evidence": [],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
@@ -82064,46 +82263,7 @@
           "vendor_listed": false,
           "evidence": [],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
             "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:607904",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:611741",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -82114,12 +82274,12 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -82133,12 +82293,12 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -82152,12 +82312,12 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -82171,34 +82331,15 @@
           "units_required": 4,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:611751",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -82209,205 +82350,15 @@
           "units_required": 1,
           "vendor_listed": false,
           "evidence": [
+            "connector",
             "path_count",
             "bands"
           ],
           "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
+            "CONNECTOR_EXACT",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:610822",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:610693",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:609961",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:609446",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:611750",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:614891",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:610484",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:606346",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:606347",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:ven612069",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
