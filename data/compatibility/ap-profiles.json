@@ -134,7 +134,7 @@
               "connector": {
                 "family": "n",
                 "variant": null,
-                "gender": null,
+                "gender": "female",
                 "orientation": null
               },
               "connector_count": 8,
@@ -178,10 +178,8 @@
         }
       ],
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.wifi-n.connector.gender"
-        ]
+        "status": "complete",
+        "missing": []
       },
       "datasheet_url": "https://www.alliedtelesis.com/sites/default/files/file/2023-09/ati-tq6702e-gen2-ds.pdf",
       "notes": null
@@ -1168,8 +1166,8 @@
       "completeness": {
         "status": "incomplete",
         "missing": [
-          "antenna_configurations.default.external_interfaces.gnss-rpsma.connector.gender",
-          "antenna_configurations.default.external_interfaces.iot-rpsma.connector.gender"
+          "antenna_configurations.default.external_interfaces.iot-rpsma.connector.gender",
+          "antenna_configurations.default.external_interfaces.gnss-rpsma.connector.gender"
         ]
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00147705enw",
@@ -1438,7 +1436,25 @@
               },
               "connector_count": 1,
               "rf_path_count": 8,
-              "path_groups": [],
+              "path_groups": [
+                {
+                  "path_group_id": "six",
+                  "count": 4,
+                  "bands": [
+                    "6"
+                  ],
+                  "interchangeable": true
+                },
+                {
+                  "path_group_id": "dual-band",
+                  "count": 4,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
               "included_accessory_ids": [],
               "capabilities": [
                 "self_identifying"
@@ -1461,10 +1477,8 @@
         }
       ],
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.dart-8.path_groups"
-        ]
+        "status": "complete",
+        "missing": []
       },
       "datasheet_url": "https://www.cisco.com/site/us/en/products/collateral/networking/wireless/access-points/wireless-9174-series-access-points-ds.html",
       "notes": "Hardware twin of Cisco CW9174E; distinct ap_id and claim provenance."
@@ -1714,7 +1728,34 @@
               },
               "connector_count": 6,
               "rf_path_count": 6,
-              "path_groups": [],
+              "path_groups": [
+                {
+                  "path_group_id": "client-dual-band",
+                  "count": 4,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                },
+                {
+                  "path_group_id": "scan",
+                  "count": 1,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                },
+                {
+                  "path_group_id": "ble",
+                  "count": 1,
+                  "bands": [
+                    "2.4"
+                  ],
+                  "interchangeable": true
+                }
+              ],
               "included_accessory_ids": [],
               "capabilities": [],
               "restrictions": [],
@@ -1737,8 +1778,7 @@
       "completeness": {
         "status": "incomplete",
         "missing": [
-          "antenna_configurations.default.external_interfaces.wifi-rptnc.connector.gender",
-          "antenna_configurations.default.external_interfaces.wifi-rptnc.path_groups"
+          "antenna_configurations.default.external_interfaces.wifi-rptnc.connector.gender"
         ]
       },
       "datasheet_url": "https://documentation.meraki.com/MR/MR_Datasheets/MR46E_Datasheet",
@@ -1974,7 +2014,17 @@
               },
               "connector_count": 1,
               "rf_path_count": 4,
-              "path_groups": [],
+              "path_groups": [
+                {
+                  "path_group_id": "slot0-flexible",
+                  "count": 4,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
               "included_accessory_ids": [],
               "capabilities": [
                 "self_identifying"
@@ -1999,7 +2049,6 @@
       "completeness": {
         "status": "incomplete",
         "missing": [
-          "antenna_configurations.dart-4.external_interfaces.dart-4.path_groups",
           "antenna_configurations.rp-tnc.external_interfaces.wifi-rptnc.connector.gender"
         ]
       },
@@ -2043,7 +2092,25 @@
               },
               "connector_count": 1,
               "rf_path_count": 8,
-              "path_groups": [],
+              "path_groups": [
+                {
+                  "path_group_id": "dual-band",
+                  "count": 4,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                },
+                {
+                  "path_group_id": "five-secondary",
+                  "count": 4,
+                  "bands": [
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
               "included_accessory_ids": [],
               "capabilities": [
                 "self_identifying"
@@ -2066,10 +2133,8 @@
         }
       ],
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.dart-8.path_groups"
-        ]
+        "status": "complete",
+        "missing": []
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat-9130-ser-ap-ds-cte-en.html",
       "notes": "DART-8; detailed per-path band topology left incomplete in v1."
@@ -2223,7 +2288,25 @@
               },
               "connector_count": 1,
               "rf_path_count": 8,
-              "path_groups": [],
+              "path_groups": [
+                {
+                  "path_group_id": "six",
+                  "count": 4,
+                  "bands": [
+                    "6"
+                  ],
+                  "interchangeable": true
+                },
+                {
+                  "path_group_id": "dual-band",
+                  "count": 4,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
               "included_accessory_ids": [],
               "capabilities": [
                 "self_identifying"
@@ -2246,10 +2329,8 @@
         }
       ],
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.dart-8.path_groups"
-        ]
+        "status": "complete",
+        "missing": []
       },
       "datasheet_url": "https://www.cisco.com/site/us/en/products/collateral/networking/wireless/access-points/wireless-9174-series-access-points-ds.html",
       "notes": "DART-8 multiport; per-path bands not authored in v1."
@@ -2495,12 +2576,31 @@
               "connector": {
                 "family": "n",
                 "variant": null,
-                "gender": null,
+                "gender": "female",
                 "orientation": null
               },
               "connector_count": 8,
               "rf_path_count": 8,
-              "path_groups": [],
+              "path_groups": [
+                {
+                  "path_group_id": "dual-band",
+                  "count": 4,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                },
+                {
+                  "path_group_id": "five-six",
+                  "count": 4,
+                  "bands": [
+                    "5",
+                    "6"
+                  ],
+                  "interchangeable": true
+                }
+              ],
               "included_accessory_ids": [],
               "capabilities": [],
               "restrictions": [],
@@ -2516,7 +2616,7 @@
               "connector": {
                 "family": "tnc",
                 "variant": null,
-                "gender": null,
+                "gender": "female",
                 "orientation": null
               },
               "connector_count": 1,
@@ -2549,12 +2649,8 @@
         }
       ],
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.gnss-tnc.connector.gender",
-          "antenna_configurations.default.external_interfaces.wifi-n.connector.gender",
-          "antenna_configurations.default.external_interfaces.wifi-n.path_groups"
-        ]
+        "status": "complete",
+        "missing": []
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-iw9167-series/cat-iw9167e-heavy-duty-ap-ds.html",
       "notes": "Wi-Fi path band map not published in catalog connector text."
@@ -2960,8 +3056,8 @@
       "completeness": {
         "status": "incomplete",
         "missing": [
-          "antenna_configurations.default.external_interfaces.ble-n.connector.gender",
-          "antenna_configurations.default.external_interfaces.wifi-n.connector.gender"
+          "antenna_configurations.default.external_interfaces.wifi-n.connector.gender",
+          "antenna_configurations.default.external_interfaces.ble-n.connector.gender"
         ]
       },
       "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/7d50fe82f75041e1a2876b1c9862b02f?v=b19b8e5b",
@@ -3004,7 +3100,25 @@
               },
               "connector_count": 6,
               "rf_path_count": 6,
-              "path_groups": [],
+              "path_groups": [
+                {
+                  "path_group_id": "r1-r2-shared",
+                  "count": 4,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                },
+                {
+                  "path_group_id": "r3",
+                  "count": 2,
+                  "bands": [
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
               "included_accessory_ids": [],
               "capabilities": [],
               "restrictions": [],
@@ -3057,9 +3171,8 @@
       "completeness": {
         "status": "incomplete",
         "missing": [
-          "antenna_configurations.default.external_interfaces.ble-rpsma.connector.gender",
           "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.gender",
-          "antenna_configurations.default.external_interfaces.wifi-rpsma.path_groups"
+          "antenna_configurations.default.external_interfaces.ble-rpsma.connector.gender"
         ]
       },
       "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/8575c683463142ea8e0b9685b38e9a28?v=531b8602",
@@ -3352,10 +3465,10 @@
       "completeness": {
         "status": "incomplete",
         "missing": [
-          "antenna_configurations.default.external_interfaces.gnss-n.connector.gender",
+          "antenna_configurations.default.external_interfaces.wifi-n.connector.gender",
           "antenna_configurations.default.external_interfaces.lorawan-n.connector.gender",
           "antenna_configurations.default.external_interfaces.lte-n.connector.gender",
-          "antenna_configurations.default.external_interfaces.wifi-n.connector.gender"
+          "antenna_configurations.default.external_interfaces.gnss-n.connector.gender"
         ]
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf",
@@ -3472,8 +3585,8 @@
       "completeness": {
         "status": "incomplete",
         "missing": [
-          "antenna_configurations.default.external_interfaces.scan-rpsma.connector.gender",
-          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.gender"
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.gender",
+          "antenna_configurations.default.external_interfaces.scan-rpsma.connector.gender"
         ]
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortiap-series.pdf",
@@ -3619,9 +3732,9 @@
       "completeness": {
         "status": "incomplete",
         "missing": [
-          "antenna_configurations.default.external_interfaces.iot-n.connector.gender",
           "antenna_configurations.default.external_interfaces.wifi-n.connector.gender",
-          "antenna_configurations.default.external_interfaces.wifi-scan-n.connector.gender"
+          "antenna_configurations.default.external_interfaces.wifi-scan-n.connector.gender",
+          "antenna_configurations.default.external_interfaces.iot-n.connector.gender"
         ]
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortiap-series.pdf",
@@ -3826,8 +3939,8 @@
       "completeness": {
         "status": "incomplete",
         "missing": [
-          "antenna_configurations.default.external_interfaces.scan-rpsma.connector.gender",
-          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.gender"
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.gender",
+          "antenna_configurations.default.external_interfaces.scan-rpsma.connector.gender"
         ]
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortiap-series.pdf",
@@ -4084,7 +4197,17 @@
               },
               "connector_count": 1,
               "rf_path_count": 4,
-              "path_groups": [],
+              "path_groups": [
+                {
+                  "path_group_id": "dual-band",
+                  "count": 4,
+                  "bands": [
+                    "2.4",
+                    "5"
+                  ],
+                  "interchangeable": true
+                }
+              ],
               "included_accessory_ids": [],
               "capabilities": [],
               "restrictions": [],
@@ -4105,7 +4228,16 @@
               },
               "connector_count": 1,
               "rf_path_count": 6,
-              "path_groups": [],
+              "path_groups": [
+                {
+                  "path_group_id": "six",
+                  "count": 6,
+                  "bands": [
+                    "6"
+                  ],
+                  "interchangeable": true
+                }
+              ],
               "included_accessory_ids": [],
               "capabilities": [],
               "restrictions": [],
@@ -4126,11 +4258,8 @@
         }
       ],
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.pluggable-blocks.external_interfaces.dual-band-4pin.path_groups",
-          "antenna_configurations.pluggable-blocks.external_interfaces.six-6pin.path_groups"
-        ]
+        "status": "complete",
+        "missing": []
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a50014091enw",
       "notes": "Pin-block path counts are approximate from pin naming; path groups left empty until vendor topology is confirmed."
@@ -4204,7 +4333,26 @@
               },
               "connector_count": 1,
               "rf_path_count": 6,
-              "path_groups": [],
+              "path_groups": [
+                {
+                  "path_group_id": "six",
+                  "count": 4,
+                  "bands": [
+                    "6"
+                  ],
+                  "interchangeable": true
+                },
+                {
+                  "path_group_id": "scan",
+                  "count": 2,
+                  "bands": [
+                    "2.4",
+                    "5",
+                    "6"
+                  ],
+                  "interchangeable": true
+                }
+              ],
               "included_accessory_ids": [],
               "capabilities": [],
               "restrictions": [
@@ -4232,10 +4380,8 @@
         }
       ],
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.six-scan-6pin.path_groups"
-        ]
+        "status": "complete",
+        "missing": []
       },
       "datasheet_url": "https://www.juniper.net/content/dam/www/assets/datasheets/us/en/access-points/ap45-datasheet.pdf",
       "notes": "Proprietary pin blocks cannot be reduced to N× standard coax; exact RF-path topology incomplete."
@@ -4278,7 +4424,18 @@
               },
               "connector_count": 1,
               "rf_path_count": 6,
-              "path_groups": [],
+              "path_groups": [
+                {
+                  "path_group_id": "tri-band",
+                  "count": 6,
+                  "bands": [
+                    "2.4",
+                    "5",
+                    "6"
+                  ],
+                  "interchangeable": true
+                }
+              ],
               "included_accessory_ids": [],
               "capabilities": [],
               "restrictions": [],
@@ -4299,7 +4456,26 @@
               },
               "connector_count": 1,
               "rf_path_count": 6,
-              "path_groups": [],
+              "path_groups": [
+                {
+                  "path_group_id": "six",
+                  "count": 4,
+                  "bands": [
+                    "6"
+                  ],
+                  "interchangeable": true
+                },
+                {
+                  "path_group_id": "scan",
+                  "count": 2,
+                  "bands": [
+                    "2.4",
+                    "5",
+                    "6"
+                  ],
+                  "interchangeable": true
+                }
+              ],
               "included_accessory_ids": [],
               "capabilities": [],
               "restrictions": [],
@@ -4350,11 +4526,8 @@
         }
       ],
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.six-scan-6pin.path_groups",
-          "antenna_configurations.default.external_interfaces.tri-band-6pin.path_groups"
-        ]
+        "status": "complete",
+        "missing": []
       },
       "datasheet_url": "https://www.juniper.net/content/dam/www/assets/datasheets/us/en/access-points/ap47-access-point-datasheet.pdf",
       "notes": "Three proprietary pin blocks; path-band maps incomplete where not stated."
@@ -4560,7 +4733,7 @@
             {
               "interface_id": "wifi-n",
               "purpose": "client_radio",
-              "requirement": "optional",
+              "requirement": "required",
               "attachment": "bulkhead",
               "connector": {
                 "family": "n",
@@ -4655,7 +4828,7 @@
             {
               "interface_id": "wifi-n",
               "purpose": "client_radio",
-              "requirement": "optional",
+              "requirement": "required",
               "attachment": "bulkhead",
               "connector": {
                 "family": "n",

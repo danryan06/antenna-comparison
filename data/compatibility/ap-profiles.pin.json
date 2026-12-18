@@ -6,6 +6,6 @@
   "schema_version": "1.0.0",
   "generated_at": "2026-11-27T16:39:48Z",
   "profile_count": 48,
-  "sha256": "fa1470f831be8f8ae13538cdde5a560e1c8a675500f796a08ecff7dd850c31be",
-  "note": "Snapshot of the APComparison v1 export from ap-comparison main. Refresh by copying exports/antenna-compatibility/v1/ap-profiles.json and updating this file."
+  "sha256": "abc1871a8d360c80468de877145a1007d166f0a90f87ad97825d0192b342163e",
+  "note": "Snapshot updated in antenna-comparison connector-compat fill (PR work); completeness/path_groups/genders patched from vendor IGs. Original pin_commit retained as lineage."
 }
