@@ -92,7 +92,12 @@ reads('for an Aruba AP-514', ['Direct fit for Aruba AP-514'], index);
 reads('for AP514', ['Direct fit for Aruba AP-514'], index);
 const direct514 = new Set(index.by_ap['aruba:ap-514'].results.filter(r => r.status === 'direct_fit').map(r => r.antenna_id));
 assert.ok(run('for AP-514', index).every(e => direct514.has(e.antenna_id)));
-assert.ok(labels('works with Juniper AP27E', index)[0].includes('needs review'));
+// AP27E is settled (AccelTex lead-end RP-SMA plugs), so it has direct fits now.
+reads('works with Juniper AP27E', ['Direct fit for Juniper AP27E'], index);
+// An AP whose Wi-Fi port plug/jack is still unsourced only has fits that need review.
+assert.ok(labels('works with AP4020X', index)[0].includes('needs review'));
+// The WRT54G easter egg is left out of antenna matching entirely.
+assert.ok(!index.by_ap['linksys:wrt54g']);
 // The AP47E's 6-pin ports are described now, so its AccelTex MPC antennas are direct fits.
 reads('compatible with AP47E', ['Direct fit for Juniper AP47E'], index);
 // An AP whose antenna ports the index can't compare yet (Meter MW09's unpublished connector) doesn't narrow.

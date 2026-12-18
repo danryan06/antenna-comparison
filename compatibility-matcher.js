@@ -89,16 +89,22 @@
     return envelope;
   }
 
+  // The WRT54G is an easter egg on the AP site, not a real AP for antenna matching.
+  var EXCLUDED_AP_IDS = { 'linksys:wrt54g': true };
+
   function indexProfiles(envelope) {
     assertEnvelope(envelope);
     var byId = Object.create(null);
-    envelope.profiles.forEach(function (profile) {
-      if (profile && profile.ap_id) byId[profile.ap_id] = profile;
+    var list = envelope.profiles.filter(function (profile) {
+      return profile && profile.ap_id && !EXCLUDED_AP_IDS[profile.ap_id];
+    });
+    list.forEach(function (profile) {
+      byId[profile.ap_id] = profile;
     });
     return {
       envelope: envelope,
       byId: byId,
-      list: envelope.profiles.slice()
+      list: list
     };
   }
 
