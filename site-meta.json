@@ -684,6 +684,11 @@
  "changes": [
   {
    "date": "2026-12-18",
+   "pr": 83,
+   "title": "Plain-language search on the antenna table"
+  },
+  {
+   "date": "2026-12-18",
    "pr": 85,
    "title": "Guardrails: UTF-8 check for JSON, and AGENTS.md house rules"
   },
@@ -826,11 +831,6 @@
    "date": "2026-11-23",
    "pr": 52,
    "title": "Conference polish: security, a11y, and Pages hygiene"
-  },
-  {
-   "date": "2026-11-22",
-   "pr": 43,
-   "title": "Add AP→antenna compatibility lookup on Finder"
   }
  ]
 }
