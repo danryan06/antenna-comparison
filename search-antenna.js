@@ -55,7 +55,7 @@
     'connector connectors connection plus more least minimum min max maximum capable compatible ' +
     'support supports supported option options type rated ready grade only just also both ' +
     'either use using is are be can will should would must please it its one something ghz ' +
-    'band bands gain dbi beam beamwidth degree degrees deg wide width radio radios wifi wi-fi ' +
+    'band bands gain dbi beam beamwidth degree degrees deg width radio radios wifi wi-fi ' +
     'mount mounted mounting style kit'
   ).split(/\s+/));
 
@@ -92,7 +92,10 @@
         const typed = m[1].replace(/[\s-]/g, '');
         const ap = apList.find(a => typed.endsWith(a.model.toLowerCase().replace(/[\s-]/g, '')));
         if (!ap) return null;
-        return { kind: 'fitsap', value: ap.id, label: ap.direct ? `Direct fit for ${ap.display}` : `Possible fit for ${ap.display} (needs review)` };
+        const label = ap.fit === 'direct_fit' ? `Direct fit for ${ap.display}`
+          : ap.fit === 'review_required' ? `Possible fit for ${ap.display} (needs review)`
+            : `Fit for ${ap.display} can't be checked yet`;
+        return { kind: 'fitsap', value: ap.id, label };
       } });
     }
 
@@ -135,7 +138,9 @@
           const n = +m[2];
           return { kind: 'beam', value: { op, n }, label: op ? `Beamwidth ${core.opWords(op, n, '°')}` : `Beamwidth about ${n}°` };
         } },
-      { re: /\bnarrow[\s-]?beam(?:width)?\b|\bnarrow\b/g, make: () => ({ kind: 'beam', value: { op: 'le', n: 35 }, label: 'Beamwidth 35° or less' }) },
+      // Narrow and wide, in horizontal beamwidth.
+      { re: /\bnarrow(?:[\s-]?(?:beam(?:width)?|angle))?\b/g, make: () => ({ kind: 'beam', value: { op: 'le', n: 35 }, label: 'Narrow: beamwidth 35° or less' }) },
+      { re: /\bwide(?:[\s-]?(?:beam(?:width)?|angle))?\b/g, make: () => ({ kind: 'beam', value: { op: 'ge', n: 60 }, label: 'Wide: beamwidth 60° or more' }) },
 
       // Form: omni, patch/panel/directional, high-density patch.
       { re: /\b(?:high[\s-]density|hd)[\s-]*(?:patch|panel)?\b|\bstadium\b/g, make: () => ({ kind: 'form', value: ['High-density patch'], label: 'High-density patch' }) },
@@ -199,8 +204,7 @@
       const display = ap.display_name || id;
       const vendor = id.split(':')[0].replace(/-/g, ' ');
       const vendorShown = display.toLowerCase().startsWith(vendor) ? display.slice(0, vendor.length) : vendor;
-      const direct = (ap.results || []).some(r => r.status === 'direct_fit');
-      return { id, display, direct, vendor: vendorShown, model: display.slice(vendorShown.length).trim() || id.split(':')[1] };
+      return { id, display, fit: fitsFor(index, id).status, vendor: vendorShown, model: display.slice(vendorShown.length).trim() || id.split(':')[1] };
     });
   }
 
@@ -261,13 +265,20 @@
   }
 
   /* Which antennas the compatibility index lists for an AP: direct fits when it has any,
-     otherwise the ones it marks for review (some APs have no confirmed direct fit yet). */
+     otherwise the ones it marks for review. A review entry only counts when the index could
+     compare the two at all: not when the antenna has no RF interface data or the AP's
+     antenna ports aren't described yet (e.g. a proprietary 6-pin connector). When nothing
+     is left, the fit can't be checked, and the search doesn't narrow by it. */
+  const UNCHECKABLE = ['ANTENNA_RF_INTERFACE_MISSING', 'AP_NO_WIFI_INTERFACE'];
   function fitsFor(apIndex, apId) {
     const ap = apIndex && apIndex.by_ap && apIndex.by_ap[apId];
-    if (!ap) return { ids: new Set(), status: 'none' };
+    if (!ap) return { ids: new Set(), status: 'unknown' };
     const direct = ap.results.filter(r => r.status === 'direct_fit');
-    const pick = direct.length ? direct : ap.results.filter(r => r.status === 'review_required');
-    return { ids: new Set(pick.map(r => r.antenna_id)), status: direct.length ? 'direct_fit' : 'review_required' };
+    if (direct.length) return { ids: new Set(direct.map(r => r.antenna_id)), status: 'direct_fit' };
+    const review = ap.results.filter(r => r.status === 'review_required' &&
+      !(r.reason_codes || []).some(c => UNCHECKABLE.includes(c)));
+    if (review.length) return { ids: new Set(review.map(r => r.antenna_id)), status: 'review_required' };
+    return { ids: new Set(), status: 'unknown' };
   }
 
   // Same kind is OR, different kinds AND. Bands asked for must all be covered.
@@ -329,7 +340,7 @@
       if (mounts.some(m => !String(e.mount_type || '').toLowerCase().includes(m) &&
         !(m === 'pole' && /mast|pipe/.test(String(e.mount_type || '').toLowerCase())))) return false;
       if (pigtail && !(e.rf_interfaces || []).some(i => i.attachment === 'pigtail' || (i.cable && i.cable.included))) return false;
-      if (fits.some(f => !f.ids.has(e.antenna_id))) return false;
+      if (fits.some(f => f.status !== 'unknown' && !f.ids.has(e.antenna_id))) return false;
       return true;
     };
   }
