@@ -24413,7 +24413,7 @@
     "polarization": "Vertical",
     "cable_length": null,
     "cable_type": null,
-    "dimensions": null,
+    "dimensions": "25 mm diameter \u00d7 210 mm",
     "weight": "0.2 lbs.",
     "ip_rating": null,
     "radome": null,
@@ -24454,6 +24454,11 @@
         "label": "Ventev product page",
         "id": "ventev-612235",
         "url": "https://ventevinfra.com/product/2400-2500-5150-7125mhz4-7dbi-omnidirectionalantenna/"
+      },
+      {
+        "label": "Ventev SPEC 607966 (same antenna, part M7040070O10007B)",
+        "id": "vspec_607966",
+        "url": "https://ventevinfra.com/wp-content/uploads/vspecs_607966_2400-7125OmniAntWBoot_121924.pdf"
       }
     ],
     "rf_interfaces": [
