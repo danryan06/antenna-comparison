@@ -574,8 +574,17 @@
       return { status: 'ok' };
     }
 
-    // No included cable: direct bulkhead N-female typically needs a cable.
-    if (attachment === 'bulkhead' || attachment === 'direct') {
+    // Screw-on plug: no pigtail by design; the connector on the antenna mates the AP port.
+    if (attachment === 'direct') {
+      reasons.push(reason(
+        'MOUNT_DIRECT',
+        'Antenna attaches directly to the AP connector (no included pigtail).'
+      ));
+      return { status: 'ok' };
+    }
+
+    // No included cable: body bulkhead typically needs a cable to reach the AP.
+    if (attachment === 'bulkhead') {
       reasons.push(reason(
         'CABLE_REQUIRED',
         'No included pigtail; a qualified cable assembly is required to reach the AP.'
