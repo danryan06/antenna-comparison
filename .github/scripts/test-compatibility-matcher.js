@@ -125,9 +125,15 @@ console.log('compatibility matcher tests');
     rf_interfaces: [Object.assign({}, makeAntenna().rf_interfaces[0], { mating: 'jack' })]
   });
   const r2 = matcher.matchAntennaToAp(jackToJack, makeAp());
-  assert.strictEqual(r2.status, 'incompatible');
-  assert.ok(r2.reasons.some(x => x.code === 'CONNECTOR_GENDER_MISMATCH'));
-  pass('plug mates jack whatever the label says; jack to jack does not');
+  assert.strictEqual(r2.status, 'requires_cable');
+  assert.ok(r2.reasons.some(x => x.code === 'CONNECTOR_JUMPER_REQUIRED'));
+  assert.ok(!r2.reasons.some(x => x.code === 'CABLE_UNKNOWN'));
+  const plugAp = makeAp();
+  plugAp.antenna_configurations[0].external_interfaces[0].connector.mating = 'plug';
+  const r3 = matcher.matchAntennaToAp(makeAntenna(), plugAp);
+  assert.strictEqual(r3.status, 'incompatible');
+  assert.ok(r3.reasons.some(x => x.code === 'CONNECTOR_GENDER_MISMATCH'));
+  pass('plug mates jack whatever the label says; jack to jack needs a jumper; plug to plug does not fit');
 }
 
 {

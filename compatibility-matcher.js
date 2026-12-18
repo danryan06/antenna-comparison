@@ -148,6 +148,11 @@
 
   // Connectors mate plug to jack. `mating` is the connector body (plug or jack), recorded
   // separately from the datasheet's own wording (connector_label), which is display only.
+  var FAMILY_NAMES = { n: 'N-type', sma: 'SMA', tnc: 'TNC', qn: 'QN', 'rp-sma': 'RP-SMA', 'rp-tnc': 'RP-TNC' };
+  function formatFamilyName(family) {
+    return FAMILY_NAMES[family] || String(family || '').toUpperCase();
+  }
+
   function complementaryMating(a, b) {
     if (!a || !b) return null;
     if (a === b) return false;
@@ -320,6 +325,16 @@
     }
 
     var mate = complementaryMating(apConn.mating, antMating);
+    if (mate === false && apConn.mating === 'jack') {
+      // Jack to jack is the normal remote-mount case (an N-female AP port and an N-female
+      // panel, for example): a plug-to-plug jumper joins them.
+      var fam = formatFamilyName(apConn.family);
+      reasons.push(reason(
+        'CONNECTOR_JUMPER_REQUIRED',
+        'AP "jack" and antenna "jack" (' + fam + '): a ' + fam + ' plug-to-plug jumper cable is needed.'
+      ));
+      return { status: 'cable', code: 'CONNECTOR_JUMPER_REQUIRED' };
+    }
     if (mate === false) {
       reasons.push(reason(
         'CONNECTOR_GENDER_MISMATCH',
@@ -679,7 +694,9 @@
       });
     }
 
-    var cable = evaluateCable(antIface, reasons);
+    // A jack-to-jack pair already calls for a jumper, so the antenna's own cable facts
+    // don't change the answer.
+    var cable = conn.status === 'cable' ? { status: 'ok' } : evaluateCable(antIface, reasons);
 
     if (conn.status === 'ok') evidence.push('connector');
     if (paths.status === 'ok') {
@@ -712,6 +729,16 @@
         confidence: 'low',
         evidence: evidence,
         units_required: paths.units_required
+      });
+    }
+
+    if (conn.status === 'cable') {
+      return emptyResult(antennaId, 'requires_cable', reasons, {
+        vendor_listed: vendorListed,
+        warnings: warnings,
+        confidence: vendorListed ? 'high' : 'medium',
+        evidence: evidence.concat(['connector']),
+        units_required: paths.units_required || 1
       });
     }
 
@@ -911,6 +938,15 @@
         text: q.length === 2
           ? 'Connector variant doesn’t match: the AP uses ' + variantName(q[0]) + ', this antenna is ' + variantName(q[1]) + '.'
           : 'Connector variant doesn’t match the AP (for example, 4-port vs 8-port DART).'
+      };
+    },
+    CONNECTOR_JUMPER_REQUIRED: function (msg) {
+      var m = /a (.+?) plug-to-plug jumper/.exec(String(msg || ''));
+      var fam = m ? m[1] : '';
+      return {
+        tone: 'check',
+        text: 'Both the AP port and this antenna are jacks (female), so they connect with a ' +
+          (fam ? fam + ' male-to-male' : 'male-to-male') + ' jumper cable, sold separately.'
       };
     },
     CONNECTOR_GENDER_MISMATCH: function (msg) {
