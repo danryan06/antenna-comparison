@@ -367,6 +367,24 @@ console.log('compatibility matcher tests');
 }
 
 {
+  // Blank cable facts on a plug antenna: leads, then mount wording, then form decide.
+  const blank = { included: null, length_mm: null, type: null, removable: null };
+  const oneLead = { connector_count: 1, physical_lead_count: 1, rf_path_count: 1, cable: blank, attachment: 'bulkhead' };
+  const base = makeAntenna().rf_interfaces[0];
+  const withLeads = makeAntenna({ cable_type: 'ATS-200', rf_interfaces: [Object.assign({}, base, { cable: blank, attachment: 'bulkhead' })] });
+  const leadsResult = matcher.matchAntennaToAp(withLeads, makeAp());
+  assert.strictEqual(leadsResult.status, 'direct_fit');
+  assert.ok(leadsResult.reasons.some(x => x.code === 'LEADS_INCLUDED'));
+  const dipole = makeAntenna({ lead_count: 1, form: 'Omni', mount_type: 'Direct connect to radio', rf_interfaces: [Object.assign({}, base, oneLead)] });
+  assert.ok(matcher.matchAntennaToAp(dipole, makeAp()).reasons.some(x => x.code === 'MOUNT_DIRECT'));
+  const mastOmni = makeAntenna({ lead_count: 1, form: 'Omni', mount_type: 'Pole/mast', rf_interfaces: [Object.assign({}, base, oneLead)] });
+  const mastResult = matcher.matchAntennaToAp(mastOmni, makeAp());
+  assert.ok(mastResult.reasons.some(x => x.code === 'MOUNT_REMOTE'));
+  assert.notStrictEqual(mastResult.status, 'direct_fit');
+  pass('plug antenna with blank cable facts: leads, mount wording, then form decide');
+}
+
+{
   const ant = makeAntenna({
     rf_interfaces: [
       Object.assign({}, makeAntenna().rf_interfaces[0], {

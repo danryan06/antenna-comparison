@@ -512,9 +512,54 @@
     return { status: 'review_required', units_required: null };
   }
 
-  function evaluateCable(antIface, reasons) {
+  // How a plug-on-the-body antenna reaches the AP when the datasheet doesn't say whether a
+  // cable is included. The mount wording wins; the antenna form is the fallback. 'direct' means
+  // it screws onto the AP; 'remote' means it mounts elsewhere and needs a plug-to-jack extension.
+  var DIRECT_MOUNT = /\bdirect\b|plug into|connector mount|terminal swivel|articulat/i;
+  var REMOTE_MOUNT = /\b(mast|pole|wall|pipe|stud|thru-hole|through-hole|surface|ceiling|magnetic|flush|panel|covert|dome)\b/i;
+  var REMOTE_FORMS = /patch|panel|sector|high-density|corner|yagi|grid|dish|parabolic/i;
+  function mountClass(antenna) {
+    var mount = String((antenna && antenna.mount_type) || '');
+    if (DIRECT_MOUNT.test(mount)) return 'direct';
+    if (REMOTE_MOUNT.test(mount)) return 'remote';
+    if (REMOTE_FORMS.test(String((antenna && antenna.form) || ''))) return 'remote';
+    return null;
+  }
+
+  function hasLeads(antenna, antIface) {
+    if (!antenna) return false;
+    var len = antenna.cable_length, type = antenna.cable_type;
+    if ((len != null && String(len).trim() && !/n\/?a|none/i.test(String(len))) ||
+        (type != null && String(type).trim() && !/n\/?a|none/i.test(String(type)))) return true;
+    var leads = antenna.lead_count != null ? antenna.lead_count
+      : (antIface && (antIface.physical_lead_count || antIface.connector_count));
+    return Number(leads) >= 2;
+  }
+
+  function evaluateCable(antIface, reasons, antenna) {
     var cable = antIface && antIface.cable;
     var attachment = antIface && antIface.attachment;
+
+    // Plug and no sourced cable facts. Leads first: a listed cable type or length, or two or
+    // more leads, means the plugs sit at the ends of pigtails that reach the AP. Otherwise the
+    // plug is on the body, and how the antenna mounts decides.
+    if (antIface && antIface.mating === 'plug' && (!cable || cable.included == null)) {
+      if (hasLeads(antenna, antIface)) {
+        reasons.push(reason('LEADS_INCLUDED', 'Antenna has attached leads ending in plugs.'));
+        return { status: 'ok', byMount: true };
+      }
+      var mc = mountClass(antenna);
+      if (mc === 'direct') {
+        reasons.push(reason('MOUNT_DIRECT', 'Antenna mounts directly on the AP connector (' +
+          (antenna.mount_type || antenna.form || 'direct mount') + ').'));
+        return { status: 'ok', byMount: true };
+      }
+      if (mc === 'remote') {
+        reasons.push(reason('MOUNT_REMOTE', 'Antenna mounts away from the AP (' +
+          (antenna.mount_type || antenna.form) + '), so a plug-to-jack extension cable is needed.'));
+        return { status: 'cable', byMount: true };
+      }
+    }
 
     if (!cable || cable.included == null) {
       reasons.push(reason(
@@ -714,8 +759,8 @@
 
     // A jack-to-jack pair already calls for a jumper, so the antenna's own cable facts
     // don't change the answer.
-    var cable = conn.status === 'cable' ? { status: 'ok' } : evaluateCable(antIface, reasons);
-    if (conn.status === 'cable') {
+    var cable = conn.status === 'cable' ? { status: 'ok' } : evaluateCable(antIface, reasons, antenna);
+    if (conn.status === 'cable' || cable.byMount) {
       missing = missing.filter(function (f) { return f !== 'antenna.cable.included'; });
     }
 
@@ -753,7 +798,7 @@
       });
     }
 
-    if (conn.status === 'cable') {
+    if (conn.status === 'cable' || cable.status === 'cable') {
       return emptyResult(antennaId, 'requires_cable', reasons, {
         vendor_listed: vendorListed,
         warnings: warnings,
@@ -960,6 +1005,15 @@
           ? 'Connector variant doesn’t match: the AP uses ' + variantName(q[0]) + ', this antenna is ' + variantName(q[1]) + '.'
           : 'Connector variant doesn’t match the AP (for example, 4-port vs 8-port DART).'
       };
+    },
+    LEADS_INCLUDED: function () {
+      return { tone: 'match', text: 'Comes with attached leads that plug straight into the AP.' };
+    },
+    MOUNT_DIRECT: function () {
+      return { tone: 'match', text: 'Mounts directly on the AP’s connector.' };
+    },
+    MOUNT_REMOTE: function () {
+      return { tone: 'match', text: 'Mounts away from the AP (wall, mast or ceiling), so it needs a male-to-female extension cable, sold separately.' };
     },
     CONNECTOR_JUMPER_REQUIRED: function (msg) {
       var m = /needs a (.+?) plug-to-plug jumper/.exec(String(msg || ''));
