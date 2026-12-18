@@ -14,6 +14,8 @@ const sharedGlobals = Object.fromEntries(
   [
     ...exportedNames('./antenna-format.js'), // top-level declarations in the browser
     ...exportedNames('./antenna-submit.js'), // Object.assign(globalThis, api) in the browser
+    'SearchCore', // search-core.js (shared with the AP and switch sites)
+    'AntennaSearch', // search-antenna.js
     'AntennaCompatibility', // compatibility-matcher.js
     'ConnectorNormalize', // connector-normalize.js
     'Fresh', // fresh.js
@@ -28,7 +30,9 @@ const sharedHelpers = [
   'antenna-format.js',
   'antenna-submit.js',
   'compatibility-matcher.js',
-  'connector-normalize.js'
+  'connector-normalize.js',
+  'search-core.js',
+  'search-antenna.js'
 ];
 
 export default [

@@ -283,14 +283,68 @@ function envMatches(value, selected) {
   return v === s;
 }
 
+/*
+ * Plain-language search (search-core.js + search-antenna.js). The text is parsed once per
+ * query; when the parser recognizes a spec, a vendor or a SKU it replaces the substring
+ * search, and chips under the box show how it read the text. Text with nothing recognized
+ * keeps the old substring search. "for <AP>" needs the AP compatibility index, which is
+ * large, so it is fetched only when a query asks for fit, then the table renders again.
+ */
+const COMPAT_INDEX_URL = 'data/compatibility/ap_antenna_index.json';
+const smart = { query: null, index: null, parsed: null, match: null };
+let compatIndex = null;
+let compatIndexState = '';
+
+function loadCompatIndex() {
+  if (compatIndexState) return;
+  compatIndexState = 'loading';
+  fetch(COMPAT_INDEX_URL)
+    .then(res => { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); })
+    .then(data => { compatIndex = data; compatIndexState = 'ready'; smart.query = null; renderTable(); })
+    .catch(() => { compatIndexState = 'failed'; });
+}
+
+function refreshSmartSearch() {
+  if (typeof AntennaSearch === 'undefined') return smart;
+  if (AntennaSearch.needsApIndex(currentQuery)) loadCompatIndex();
+  if (smart.query === currentQuery && smart.index === compatIndex) return smart;
+  smart.query = currentQuery;
+  smart.index = compatIndex;
+  smart.parsed = currentQuery.trim() ? AntennaSearch.parseAntennaQuery(currentQuery, antennaData, compatIndex) : null;
+  smart.match = smart.parsed && smart.parsed.recognized ? AntennaSearch.buildAntennaMatcher(smart.parsed, compatIndex) : null;
+  renderSmartChips();
+  return smart;
+}
+
+function renderSmartChips() {
+  const box = document.getElementById('search-understood');
+  SearchCore.renderSearchChips(box, smart.parsed, (start, end, also) => {
+    currentQuery = SearchCore.removeSpan(currentQuery, start, end, also);
+    document.getElementById('search').value = currentQuery;
+    updateUrl();
+    renderTable();
+  });
+  // "for <AP>": point to the Finder, which explains each fit.
+  const fits = smart.parsed ? smart.parsed.criteria.filter(c => c.kind === 'fitsap') : [];
+  if (box && fits.length) {
+    const link = document.createElement('a');
+    link.className = 'sq-link';
+    link.href = 'finder.html?ap=' + encodeURIComponent(fits[0].value);
+    link.textContent = 'Why these fit: open in the Finder';
+    box.appendChild(link);
+  }
+}
+
 function renderTable() {
   const tbody = document.getElementById('antenna-table-body');
   const q = currentQuery.trim().toLowerCase();
+  const sm = refreshSmartSearch();
   const filtered = antennaData.filter(entry => {
     if (currentFilters.vendor && entry.vendor !== currentFilters.vendor) return false;
     if (currentFilters.form && String(entry.form || '').toLowerCase() !== currentFilters.form.toLowerCase()) return false;
     if (currentFilters.env && !envMatches(entry.indoor_outdoor, currentFilters.env)) return false;
     if (!q) return true;
+    if (sm.match) return sm.match(entry);
     return searchBlob(entry).includes(q);
   });
 

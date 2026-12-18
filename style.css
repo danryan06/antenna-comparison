@@ -1970,12 +1970,73 @@ a.inline-link:focus-visible {
   flex-wrap: wrap;
 }
 
-/* Search Box */
+/* Search Box: its own full-width row, so a sentence fits */
 .search-wrapper {
   position: relative;
-  flex: 0 0 300px;
-  min-width: 240px;
-  max-width: 300px;
+  flex: 1 1 100%;
+  min-width: 0;
+  max-width: none;
+}
+
+/* Plain-language search: chips for what it understood and the words it didn't use */
+.search-understood {
+  flex: 1 1 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: -6px;
+  font-size: 13px;
+}
+.search-understood[hidden] {
+  display: none;
+}
+.sq-lead {
+  color: var(--muted);
+  margin-right: 2px;
+}
+.sq-lead-ignored {
+  margin-left: 10px;
+}
+.sq-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 4px 2px 10px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line));
+  background: var(--accent-soft);
+  color: var(--accent);
+  line-height: 1.5;
+}
+.sq-chip-ignored {
+  border-style: dashed;
+  border-color: var(--line);
+  background: transparent;
+  color: var(--muted);
+}
+.sq-chip-x {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 15px;
+  line-height: 1;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  cursor: pointer;
+  opacity: 0.75;
+}
+.sq-chip-x:hover,
+.sq-chip-x:focus-visible {
+  opacity: 1;
+  background: color-mix(in srgb, currentColor 15%, transparent);
+  outline: none;
+}
+.sq-link {
+  margin-left: 10px;
+  color: var(--accent);
 }
 
 .search-icon {
@@ -3923,6 +3984,7 @@ td a.model-link,
 @media (min-width: 769px) and (max-width: 1100px) {
   .filter-bar-content { flex-direction: row; flex-wrap: wrap; align-items: center; gap: 8px; }
   .search-wrapper { order: 1; flex: 1 1 260px; width: auto; max-width: none; min-width: 0; }
+  .search-understood { order: 1; }
   .filter-actions { order: 2; width: auto; margin-left: 0; }
   .btn-filter-action { flex: none; }
   .filter-bar .filter-group { order: 3; width: 100%; flex-direction: row; flex-wrap: nowrap; gap: 8px; }

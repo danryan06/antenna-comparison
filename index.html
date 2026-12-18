@@ -38,10 +38,14 @@
           type="text"
           id="search"
           class="search-input"
-          placeholder="Search vendor, SKU, legacy AccelTex SKU, connector..."
-          aria-label="Search antennas"
+          placeholder='Try "tri-band omni outdoor N-type at least 6 dBi" or "antennas for an AP-514"'
+          aria-label="Search antennas in plain language"
+          aria-describedby="search-understood"
+          autocomplete="off"
         >
       </div>
+      <!-- What the search understood: one chip per phrase, plus words it didn't use -->
+      <div id="search-understood" class="search-understood" hidden aria-live="polite"></div>
 
       <div class="filter-group">
         <select id="filter-vendor" class="filter-select" aria-label="Filter by vendor">
@@ -138,6 +142,8 @@
   <button id="compare-fab" class="is-hidden btn-primary floating-compare" type="button" disabled>Compare (0)</button>
 
   <script src="antenna-format.js"></script>
-  <script src="js/index.js?v=1"></script>
+  <script src="search-core.js?v=2"></script>
+  <script src="search-antenna.js?v=1"></script>
+  <script src="js/index.js?v=2"></script>
 </body>
 </html>
