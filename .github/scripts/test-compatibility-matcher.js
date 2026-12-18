@@ -128,6 +128,12 @@ console.log('compatibility matcher tests');
   assert.strictEqual(r2.status, 'requires_cable');
   assert.ok(r2.reasons.some(x => x.code === 'CONNECTOR_JUMPER_REQUIRED'));
   assert.ok(!r2.reasons.some(x => x.code === 'CABLE_UNKNOWN'));
+  const jackNoCableFacts = makeAntenna({
+    rf_interfaces: [Object.assign({}, makeAntenna().rf_interfaces[0], {
+      mating: 'jack', cable: { included: null, length_mm: null, type: null, removable: null }
+    })]
+  });
+  assert.strictEqual(matcher.matchAntennaToAp(jackNoCableFacts, makeAp()).status, 'requires_cable');
   const plugAp = makeAp();
   plugAp.antenna_configurations[0].external_interfaces[0].connector.mating = 'plug';
   const r3 = matcher.matchAntennaToAp(makeAntenna(), plugAp);

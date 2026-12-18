@@ -709,6 +709,9 @@
     // A jack-to-jack pair already calls for a jumper, so the antenna's own cable facts
     // don't change the answer.
     var cable = conn.status === 'cable' ? { status: 'ok' } : evaluateCable(antIface, reasons);
+    if (conn.status === 'cable') {
+      missing = missing.filter(function (f) { return f !== 'antenna.cable.included'; });
+    }
 
     if (conn.status === 'ok') evidence.push('connector');
     if (paths.status === 'ok') {
