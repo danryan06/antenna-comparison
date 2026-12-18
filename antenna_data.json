@@ -28043,7 +28043,8 @@
       "pattern_images": "No radiation pattern figures extracted from datasheet.",
       "gain_dbi": "Gain from datasheet '4/7' mapped onto bands ['2.4', '5', '6'].",
       "radome": "Cleared SKU erroneously stored as radome (2026-11-22 audit)",
-      "dimensions": "From the 612235 sheet (25 diameter x 200 mm; checked by Dan 2026-12-18, since text extraction drops its diameter symbol and a digit). Ventev's 607966 sheet for M7040070O10007B lists 0.98 diameter x 8.27 in (210 mm); the 612235 sheet governs for this SKU."
+      "dimensions": "From the 612235 sheet (25 diameter x 200 mm; checked by Dan 2026-12-18, since text extraction drops its diameter symbol and a digit). Ventev's 607966 sheet for M7040070O10007B lists 0.98 diameter x 8.27 in (210 mm); the 612235 sheet governs for this SKU.",
+      "rf_interfaces_counts": "Ventev SPEC https://ventevinfra.com/wp-content/uploads/612235-1.pdf: \"RF Connector N-Male\" (singular); Direct Plug into Access Point."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -28060,9 +28061,9 @@
         "connector_label": "N-Male",
         "mating": "plug",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4",
           "5",
@@ -29530,7 +29531,8 @@
     "field_notes": {
       "sku": "Primary identifier is the Ventev manufacturer part number M7040070O10007B (how Ventev refers to its antennas); Ventev/Tessco SKU 607966 kept in legacy_sku as a searchable alias.",
       "form": "Inventory classified Patch; datasheet/name indicate Omni — using Omni.",
-      "gain_dbi": "Gain from datasheet '4/7' mapped onto bands ['2.4', '5', '6']."
+      "gain_dbi": "Gain from datasheet '4/7' mapped onto bands ['2.4', '5', '6'].",
+      "rf_interfaces_counts": "Ventev SPEC https://ventevinfra.com/wp-content/uploads/vspecs_607966_2400-7125OmniAntWBoot_121924.pdf: \"RF Connector N-Male\" (singular); Direct Plug into Access Point."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -29547,9 +29549,9 @@
         "connector_label": "N-Male",
         "mating": "plug",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4",
           "5",
@@ -63249,7 +63251,8 @@
       }
     ],
     "field_notes": {
-      "source": "Shared ECO series spec sheet (lists ECO5-2400, ECO8-2400, ECO6-5500, ECO9-5500, ECO12-5800, ECO5-2400RN); dated (11/2017). Fields not on the sheet are left out."
+      "source": "Shared ECO series spec sheet (lists ECO5-2400, ECO8-2400, ECO6-5500, ECO9-5500, ECO12-5800, ECO5-2400RN); dated (11/2017). Fields not on the sheet are left out.",
+      "rf_interfaces_counts": "Mobile Mark ECO series spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7448/eco5-2400-eco8-2400-eco6-5500-eco9-5500-eco12-5800-eco5-2400rn-eco8-2400rm-spec-sheet.pdf: \"Connector: N Jack (Female) standard\"; \"The antenna element is enclosed\" (singular)."
     },
     "antenna_id": "mobile-mark:eco12-5800-wht",
     "rf_interfaces": [
@@ -63261,9 +63264,9 @@
         "connector_label": "N Jack",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "5"
         ],
@@ -63322,7 +63325,8 @@
       }
     ],
     "field_notes": {
-      "source": "Shared ECO series spec sheet (lists ECO5-2400, ECO8-2400, ECO6-5500, ECO9-5500, ECO12-5800, ECO5-2400RN); dated (11/2017). Fields not on the sheet are left out."
+      "source": "Shared ECO series spec sheet (lists ECO5-2400, ECO8-2400, ECO6-5500, ECO9-5500, ECO12-5800, ECO5-2400RN); dated (11/2017). Fields not on the sheet are left out.",
+      "rf_interfaces_counts": "Mobile Mark ECO series spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7448/eco5-2400-eco8-2400-eco6-5500-eco9-5500-eco12-5800-eco5-2400rn-eco8-2400rm-spec-sheet.pdf: \"Connector: N Jack (Female) standard\"; \"The antenna element is enclosed\" (singular)."
     },
     "antenna_id": "mobile-mark:eco5-2400-wht",
     "rf_interfaces": [
@@ -63334,9 +63338,9 @@
         "connector_label": "N Jack",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -63395,7 +63399,8 @@
       }
     ],
     "field_notes": {
-      "source": "Shared ECO series spec sheet (lists ECO5-2400, ECO8-2400, ECO6-5500, ECO9-5500, ECO12-5800, ECO5-2400RN); dated (11/2017). Fields not on the sheet are left out."
+      "source": "Shared ECO series spec sheet (lists ECO5-2400, ECO8-2400, ECO6-5500, ECO9-5500, ECO12-5800, ECO5-2400RN); dated (11/2017). Fields not on the sheet are left out.",
+      "rf_interfaces_counts": "Mobile Mark ECO series spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7448/eco5-2400-eco8-2400-eco6-5500-eco9-5500-eco12-5800-eco5-2400rn-eco8-2400rm-spec-sheet.pdf: \"Connector: N Jack (Female) standard\"; \"The antenna element is enclosed\" (singular)."
     },
     "antenna_id": "mobile-mark:eco6-5500-wht",
     "rf_interfaces": [
@@ -63407,9 +63412,9 @@
         "connector_label": "N Jack",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "5"
         ],
@@ -63468,7 +63473,8 @@
       }
     ],
     "field_notes": {
-      "source": "Shared ECO series spec sheet (lists ECO5-2400, ECO8-2400, ECO6-5500, ECO9-5500, ECO12-5800, ECO5-2400RN); dated (11/2017). Fields not on the sheet are left out."
+      "source": "Shared ECO series spec sheet (lists ECO5-2400, ECO8-2400, ECO6-5500, ECO9-5500, ECO12-5800, ECO5-2400RN); dated (11/2017). Fields not on the sheet are left out.",
+      "rf_interfaces_counts": "Mobile Mark ECO series spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7448/eco5-2400-eco8-2400-eco6-5500-eco9-5500-eco12-5800-eco5-2400rn-eco8-2400rm-spec-sheet.pdf: \"Connector: N Jack (Female) standard\"; \"The antenna element is enclosed\" (singular)."
     },
     "antenna_id": "mobile-mark:eco9-5500-wht",
     "rf_interfaces": [
@@ -63480,9 +63486,9 @@
         "connector_label": "N Jack",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "5"
         ],
@@ -63537,7 +63543,8 @@
       }
     ],
     "field_notes": {
-      "source": "Multi-model OD-MOD2 / MOD spec sheet (9/2018). Gain, frequency and length/weight are from this SKU's rows; other values are sheet-wide. The sheet lists the MOD Marine series only as -WHT (material row: \"MOD Marine Series White Fiberglass radome\"); its \"WHT or BLK\" colour options apply to the OD-MOD2 series, not MOD."
+      "source": "Multi-model OD-MOD2 / MOD spec sheet (9/2018). Gain, frequency and length/weight are from this SKU's rows; other values are sheet-wide. The sheet lists the MOD Marine series only as -WHT (material row: \"MOD Marine Series White Fiberglass radome\"); its \"WHT or BLK\" colour options apply to the OD-MOD2 series, not MOD.",
+      "rf_interfaces_counts": "Mobile Mark OD/MOD 2.4 GHz spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7453/od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet.pdf: \"Connector: N female connector\" (singular)."
     },
     "antenna_id": "mobile-mark:mod12-2400-wht",
     "rf_interfaces": [
@@ -63549,9 +63556,9 @@
         "connector_label": "N female",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -63611,7 +63618,8 @@
       }
     ],
     "field_notes": {
-      "source": "Multi-model OD-MOD2 / MOD spec sheet (9/2018). Gain, frequency and length/weight are from this SKU's rows; other values are sheet-wide. The sheet lists the MOD Marine series only as -WHT (material row: \"MOD Marine Series White Fiberglass radome\"); its \"WHT or BLK\" colour options apply to the OD-MOD2 series, not MOD."
+      "source": "Multi-model OD-MOD2 / MOD spec sheet (9/2018). Gain, frequency and length/weight are from this SKU's rows; other values are sheet-wide. The sheet lists the MOD Marine series only as -WHT (material row: \"MOD Marine Series White Fiberglass radome\"); its \"WHT or BLK\" colour options apply to the OD-MOD2 series, not MOD.",
+      "rf_interfaces_counts": "Mobile Mark OD/MOD 2.4 GHz spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7453/od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet.pdf: \"Connector: N female connector\" (singular)."
     },
     "rf_interfaces": [
       {
@@ -63622,9 +63630,9 @@
         "connector_label": "N female",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -63679,7 +63687,8 @@
       }
     ],
     "field_notes": {
-      "source": "Multi-model OD-MOD2 / MOD spec sheet (9/2018). Gain, frequency and length/weight are from this SKU's rows; other values are sheet-wide. The sheet lists the MOD Marine series only as -WHT (material row: \"MOD Marine Series White Fiberglass radome\"); its \"WHT or BLK\" colour options apply to the OD-MOD2 series, not MOD."
+      "source": "Multi-model OD-MOD2 / MOD spec sheet (9/2018). Gain, frequency and length/weight are from this SKU's rows; other values are sheet-wide. The sheet lists the MOD Marine series only as -WHT (material row: \"MOD Marine Series White Fiberglass radome\"); its \"WHT or BLK\" colour options apply to the OD-MOD2 series, not MOD.",
+      "rf_interfaces_counts": "Mobile Mark OD/MOD 2.4 GHz spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7453/od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet.pdf: \"Connector: N female connector\" (singular)."
     },
     "antenna_id": "mobile-mark:mod6-2400-wht",
     "rf_interfaces": [
@@ -63691,9 +63700,9 @@
         "connector_label": "N female",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -63750,7 +63759,8 @@
       }
     ],
     "field_notes": {
-      "source": "Multi-model OD-MOD2 / MOD spec sheet (9/2018). Gain, frequency and length/weight are from this SKU's rows; other values are sheet-wide. The sheet lists the MOD Marine series only as -WHT (material row: \"MOD Marine Series White Fiberglass radome\"); its \"WHT or BLK\" colour options apply to the OD-MOD2 series, not MOD."
+      "source": "Multi-model OD-MOD2 / MOD spec sheet (9/2018). Gain, frequency and length/weight are from this SKU's rows; other values are sheet-wide. The sheet lists the MOD Marine series only as -WHT (material row: \"MOD Marine Series White Fiberglass radome\"); its \"WHT or BLK\" colour options apply to the OD-MOD2 series, not MOD.",
+      "rf_interfaces_counts": "Mobile Mark OD/MOD 2.4 GHz spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7453/od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet.pdf: \"Connector: N female connector\" (singular)."
     },
     "antenna_id": "mobile-mark:mod9-2400-wht",
     "rf_interfaces": [
@@ -63762,9 +63772,9 @@
         "connector_label": "N female",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -63823,7 +63833,8 @@
       }
     ],
     "field_notes": {
-      "source": "Multi-model OD Series spec sheet (OD3, OD6, OD9, OD12 and reflector kits, 9/2018). Gain, frequency and length/weight are from this SKU's rows; connector, VSWR, wind, temperature, IP and mounting are sheet-wide."
+      "source": "Multi-model OD Series spec sheet (OD3, OD6, OD9, OD12 and reflector kits, 9/2018). Gain, frequency and length/weight are from this SKU's rows; connector, VSWR, wind, temperature, IP and mounting are sheet-wide.",
+      "rf_interfaces_counts": "Mobile Mark OD Series spec sheet https://www.mobilemark.com/download/2031/accessories/7236/od3-2400-od6-2400-od9-2400-od12-2400-odr9-2400-odr9-2400t120k-odr9-2400t180k-spec-sheet.pdf: \"OD Series Interface: N Jack (Female)\" (singular)."
     },
     "rf_interfaces": [
       {
@@ -63834,9 +63845,9 @@
         "connector_label": "N Jack (Female)",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -63894,7 +63905,8 @@
       }
     ],
     "field_notes": {
-      "source": "Multi-model OD Series spec sheet (OD3, OD6, OD9, OD12 and reflector kits, 9/2018). Gain, frequency and length/weight are from this SKU's rows; connector, VSWR, wind, temperature, IP and mounting are sheet-wide."
+      "source": "Multi-model OD Series spec sheet (OD3, OD6, OD9, OD12 and reflector kits, 9/2018). Gain, frequency and length/weight are from this SKU's rows; connector, VSWR, wind, temperature, IP and mounting are sheet-wide.",
+      "rf_interfaces_counts": "Mobile Mark OD Series spec sheet https://www.mobilemark.com/download/2031/accessories/7236/od3-2400-od6-2400-od9-2400-od12-2400-odr9-2400-odr9-2400t120k-odr9-2400t180k-spec-sheet.pdf: \"OD Series Interface: N Jack (Female)\" (singular)."
     },
     "rf_interfaces": [
       {
@@ -63905,9 +63917,9 @@
         "connector_label": "N Jack (Female)",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -63966,7 +63978,8 @@
       }
     ],
     "field_notes": {
-      "source": "Multi-model OD-MOD2 / MOD spec sheet (9/2018). Gain, frequency and length/weight are from this SKU's rows; other values are sheet-wide. Sheet says colour options WHT or BLK; only the listed part number is added here."
+      "source": "Multi-model OD-MOD2 / MOD spec sheet (9/2018). Gain, frequency and length/weight are from this SKU's rows; other values are sheet-wide. Sheet says colour options WHT or BLK; only the listed part number is added here.",
+      "rf_interfaces_counts": "Mobile Mark OD/MOD 2.4 GHz spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7453/od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet.pdf: \"Connector: N female connector\" (singular)."
     },
     "rf_interfaces": [
       {
@@ -63977,9 +63990,9 @@
         "connector_label": "N female",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -64041,7 +64054,8 @@
     ],
     "field_notes": {
       "source": "Multi-model OD-MOD2 / MOD spec sheet (9/2018). Gain, frequency and length/weight are from this SKU's rows; other values are sheet-wide. Sheet says colour options WHT or BLK; only the listed part number is added here.",
-      "gain_dbi": "Sheet gives a single 5 dBi figure for the dual-band row, applied to both bands."
+      "gain_dbi": "Sheet gives a single 5 dBi figure for the dual-band row, applied to both bands.",
+      "rf_interfaces_counts": "Mobile Mark OD/MOD 2.4 GHz spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7453/od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet.pdf: \"Connector: N female connector\" (singular)."
     },
     "rf_interfaces": [
       {
@@ -64052,9 +64066,9 @@
         "connector_label": "N female",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4",
           "5"
@@ -64112,7 +64126,8 @@
       }
     ],
     "field_notes": {
-      "source": "Multi-model OD Series spec sheet (OD3, OD6, OD9, OD12 and reflector kits, 9/2018). Gain, frequency and length/weight are from this SKU's rows; connector, VSWR, wind, temperature, IP and mounting are sheet-wide."
+      "source": "Multi-model OD Series spec sheet (OD3, OD6, OD9, OD12 and reflector kits, 9/2018). Gain, frequency and length/weight are from this SKU's rows; connector, VSWR, wind, temperature, IP and mounting are sheet-wide.",
+      "rf_interfaces_counts": "Mobile Mark OD Series spec sheet https://www.mobilemark.com/download/2031/accessories/7236/od3-2400-od6-2400-od9-2400-od12-2400-odr9-2400-odr9-2400t120k-odr9-2400t180k-spec-sheet.pdf: \"OD Series Interface: N Jack (Female)\" (singular)."
     },
     "rf_interfaces": [
       {
@@ -64123,9 +64138,9 @@
         "connector_label": "N Jack (Female)",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -64184,7 +64199,8 @@
       }
     ],
     "field_notes": {
-      "source": "Multi-model OD-MOD2 / MOD spec sheet (9/2018). Gain, frequency and length/weight are from this SKU's rows; other values are sheet-wide. Sheet says colour options WHT or BLK; only the listed part number is added here."
+      "source": "Multi-model OD-MOD2 / MOD spec sheet (9/2018). Gain, frequency and length/weight are from this SKU's rows; other values are sheet-wide. Sheet says colour options WHT or BLK; only the listed part number is added here.",
+      "rf_interfaces_counts": "Mobile Mark OD/MOD 2.4 GHz spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7453/od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet.pdf: \"Connector: N female connector\" (singular)."
     },
     "rf_interfaces": [
       {
@@ -64195,9 +64211,9 @@
         "connector_label": "N female",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -64254,7 +64270,8 @@
       }
     ],
     "field_notes": {
-      "source": "Multi-model OD Series spec sheet (OD3, OD6, OD9, OD12 and reflector kits, 9/2018). Gain, frequency and length/weight are from this SKU's rows; connector, VSWR, wind, temperature, IP and mounting are sheet-wide."
+      "source": "Multi-model OD Series spec sheet (OD3, OD6, OD9, OD12 and reflector kits, 9/2018). Gain, frequency and length/weight are from this SKU's rows; connector, VSWR, wind, temperature, IP and mounting are sheet-wide.",
+      "rf_interfaces_counts": "Mobile Mark OD Series spec sheet https://www.mobilemark.com/download/2031/accessories/7236/od3-2400-od6-2400-od9-2400-od12-2400-odr9-2400-odr9-2400t120k-odr9-2400t180k-spec-sheet.pdf: \"OD Series Interface: N Jack (Female)\" (singular)."
     },
     "rf_interfaces": [
       {
@@ -64265,9 +64282,9 @@
         "connector_label": "N Jack (Female)",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -64326,7 +64343,8 @@
       }
     ],
     "field_notes": {
-      "source": "Multi-model OD-MOD2 / MOD spec sheet (9/2018). Gain, frequency and length/weight are from this SKU's rows; other values are sheet-wide. Sheet says colour options WHT or BLK; only the listed part number is added here."
+      "source": "Multi-model OD-MOD2 / MOD spec sheet (9/2018). Gain, frequency and length/weight are from this SKU's rows; other values are sheet-wide. Sheet says colour options WHT or BLK; only the listed part number is added here.",
+      "rf_interfaces_counts": "Mobile Mark OD/MOD 2.4 GHz spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7453/od3-2400mod2-od6-2400mod2-od9-2400mod2-od5-2400-5500mod2-mod3-2400-mod6-2400-mod9-2400-mod12-2400-spec-sheet.pdf: \"Connector: N female connector\" (singular)."
     },
     "rf_interfaces": [
       {
@@ -64337,9 +64355,9 @@
         "connector_label": "N female",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -64400,7 +64418,8 @@
       }
     ],
     "field_notes": {
-      "source": "Shared PND8/DOD5 spec sheet (9/2018) covering PND8 2- and 3-input and DOD5 2- and 3-input; PND8 rows used. Gain, frequency and beamwidth are given for the PND8 series, not per input count."
+      "source": "Shared PND8/DOD5 spec sheet (9/2018) covering PND8 2- and 3-input and DOD5 2- and 3-input; PND8 rows used. Gain, frequency and beamwidth are given for the PND8 series, not per input count.",
+      "rf_interfaces_counts": "Mobile Mark PND8/DOD5 MIMO spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7460/pnd8-2400-5500-dod5-2400-5500-spec-sheet.pdf: model table \"# of Connections\" / \"2 inputs\"; \"2 or 3 SMA Jack (female) bulkhead connectors built-in\"; \"Each element is fed to a separate connector\"."
     },
     "antenna_id": "mobile-mark:pnd8-2400-5500-2-gry",
     "rf_interfaces": [
@@ -64413,8 +64432,8 @@
         "mating": "jack",
         "orientation": null,
         "connector_count": 2,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "physical_lead_count": 2,
+        "rf_path_count": 2,
         "bands": [
           "2.4",
           "5"
@@ -64477,7 +64496,8 @@
       }
     ],
     "field_notes": {
-      "source": "Shared PND8/DOD5 spec sheet (9/2018) covering PND8 2- and 3-input and DOD5 2- and 3-input; PND8 rows used. Gain, frequency and beamwidth are given for the PND8 series, not per input count."
+      "source": "Shared PND8/DOD5 spec sheet (9/2018) covering PND8 2- and 3-input and DOD5 2- and 3-input; PND8 rows used. Gain, frequency and beamwidth are given for the PND8 series, not per input count.",
+      "rf_interfaces_counts": "Mobile Mark PND8/DOD5 MIMO spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7460/pnd8-2400-5500-dod5-2400-5500-spec-sheet.pdf: model table \"# of Connections\" / \"3 inputs\"; \"2 or 3 SMA Jack (female) bulkhead connectors built-in\"; \"Each element is fed to a separate connector\"."
     },
     "antenna_id": "mobile-mark:pnd8-2400-5500-3-gry",
     "rf_interfaces": [
@@ -64490,8 +64510,8 @@
         "mating": "jack",
         "orientation": null,
         "connector_count": 3,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "physical_lead_count": 3,
+        "rf_path_count": 3,
         "bands": [
           "2.4",
           "5"
@@ -64553,7 +64573,8 @@
     ],
     "field_notes": {
       "radome": "Spec table: \"Material: Light Grey Polystyrene\". Body text: \"The antenna housing is a very attractive light grey ASA plastic.\" Spec table value used.",
-      "source": "Shared four-model datasheet (PS10/PS11/PS12/PS14-5500, 9/2018); only this model's gain and beamwidth rows used."
+      "source": "Shared four-model datasheet (PS10/PS11/PS12/PS14-5500, 9/2018); only this model's gain and beamwidth rows used.",
+      "rf_interfaces_counts": "Mobile Mark PS Series sector spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7458/ps10-5500-ps11-5500-ps12-5500-ps14-5500-spec-sheet.pdf: \"Connector: Integral N Female\" (singular)."
     },
     "rf_interfaces": [
       {
@@ -64564,9 +64585,9 @@
         "connector_label": "N Female",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "5"
         ],
@@ -64626,7 +64647,8 @@
     ],
     "field_notes": {
       "radome": "Spec table: \"Material: Light Grey Polystyrene\". Body text: \"The antenna housing is a very attractive light grey ASA plastic.\" Spec table value used.",
-      "source": "Shared four-model datasheet (PS10/PS11/PS12/PS14-5500, 9/2018); only this model's gain and beamwidth rows used."
+      "source": "Shared four-model datasheet (PS10/PS11/PS12/PS14-5500, 9/2018); only this model's gain and beamwidth rows used.",
+      "rf_interfaces_counts": "Mobile Mark PS Series sector spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7458/ps10-5500-ps11-5500-ps12-5500-ps14-5500-spec-sheet.pdf: \"Connector: Integral N Female\" (singular)."
     },
     "rf_interfaces": [
       {
@@ -64637,9 +64659,9 @@
         "connector_label": "N Female",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "5"
         ],
@@ -64699,7 +64721,8 @@
     ],
     "field_notes": {
       "radome": "Spec table: \"Material: Light Grey Polystyrene\". Body text: \"The antenna housing is a very attractive light grey ASA plastic.\" Spec table value used.",
-      "source": "Shared four-model datasheet (PS10/PS11/PS12/PS14-5500, 9/2018); only this model's gain and beamwidth rows used."
+      "source": "Shared four-model datasheet (PS10/PS11/PS12/PS14-5500, 9/2018); only this model's gain and beamwidth rows used.",
+      "rf_interfaces_counts": "Mobile Mark PS Series sector spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7458/ps10-5500-ps11-5500-ps12-5500-ps14-5500-spec-sheet.pdf: \"Connector: Integral N Female\" (singular)."
     },
     "rf_interfaces": [
       {
@@ -64710,9 +64733,9 @@
         "connector_label": "N Female",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "5"
         ],
@@ -64772,7 +64795,8 @@
     ],
     "field_notes": {
       "radome": "Spec table: \"Material: Light Grey Polystyrene\". Body text: \"The antenna housing is a very attractive light grey ASA plastic.\" Spec table value used.",
-      "source": "Shared four-model datasheet (PS10/PS11/PS12/PS14-5500, 9/2018); only this model's gain and beamwidth rows used."
+      "source": "Shared four-model datasheet (PS10/PS11/PS12/PS14-5500, 9/2018); only this model's gain and beamwidth rows used.",
+      "rf_interfaces_counts": "Mobile Mark PS Series sector spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7458/ps10-5500-ps11-5500-ps12-5500-ps14-5500-spec-sheet.pdf: \"Connector: Integral N Female\" (singular)."
     },
     "rf_interfaces": [
       {
@@ -64783,9 +64807,9 @@
         "connector_label": "N Female",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "5"
         ],
@@ -64855,9 +64879,9 @@
         "connector_label": "N Jack (Female)",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4",
           "5"
@@ -64870,7 +64894,10 @@
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "rf_interfaces_counts": "Mobile Mark SCR series spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7469/scr9-2400-scr12-2400-scr10-5250-scr12-5725-scr-2400-5500-spec-sheet.pdf: \"Connector: N Jack (Female), attached at rear of antenna\" (singular); \"half-wave element\" (singular)."
+    }
   },
   {
     "vendor": "Mobile Mark",
@@ -64925,9 +64952,9 @@
         "connector_label": "N Jack (Female)",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "5"
         ],
@@ -64939,7 +64966,10 @@
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "rf_interfaces_counts": "Mobile Mark SCR series spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7469/scr9-2400-scr12-2400-scr10-5250-scr12-5725-scr-2400-5500-spec-sheet.pdf: \"Connector: N Jack (Female), attached at rear of antenna\" (singular); \"half-wave element\" (singular)."
+    }
   },
   {
     "vendor": "Mobile Mark",
@@ -64994,9 +65024,9 @@
         "connector_label": "N Jack (Female)",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -65008,7 +65038,10 @@
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "rf_interfaces_counts": "Mobile Mark SCR series spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7469/scr9-2400-scr12-2400-scr10-5250-scr12-5725-scr-2400-5500-spec-sheet.pdf: \"Connector: N Jack (Female), attached at rear of antenna\" (singular); \"half-wave element\" (singular)."
+    }
   },
   {
     "vendor": "Mobile Mark",
@@ -65063,9 +65096,9 @@
         "connector_label": "N Jack (Female)",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "5"
         ],
@@ -65077,7 +65110,10 @@
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "rf_interfaces_counts": "Mobile Mark SCR series spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7469/scr9-2400-scr12-2400-scr10-5250-scr12-5725-scr-2400-5500-spec-sheet.pdf: \"Connector: N Jack (Female), attached at rear of antenna\" (singular); \"half-wave element\" (singular)."
+    }
   },
   {
     "vendor": "Mobile Mark",
@@ -65132,9 +65168,9 @@
         "connector_label": "N Jack (Female)",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -65146,7 +65182,10 @@
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "rf_interfaces_counts": "Mobile Mark SCR series spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7469/scr9-2400-scr12-2400-scr10-5250-scr12-5725-scr-2400-5500-spec-sheet.pdf: \"Connector: N Jack (Female), attached at rear of antenna\" (singular); \"half-wave element\" (singular)."
+    }
   },
   {
     "vendor": "Mobile Mark",
@@ -65191,7 +65230,8 @@
     "field_notes": {
       "source": "Shared sheet for XW-24O-OH7G/W (outdoor) and XW-24I-OH7G/W (indoor); one spec table with no per-model columns.",
       "weight": "Sheet prints \"Weight 5.5 oz (124.7 Kg)\"; 124.7 Kg is an obvious misprint for 5.5 oz, so only 5.5 oz is stored (omitted, not converted). Dan to confirm with vendor.",
-      "beamwidth": "Sheet prints \"Azimuth Beam Width 75 degrees (-3dB), 145 degrees (-6 dB)\" and \"Elevation Beam Width 360 Degrees (+/- 1 dB)\"; entered as printed. Existing XW-24O-OH7G entry shows 360 deg horizontal."
+      "beamwidth": "Sheet prints \"Azimuth Beam Width 75 degrees (-3dB), 145 degrees (-6 dB)\" and \"Elevation Beam Width 360 Degrees (+/- 1 dB)\"; entered as printed. Existing XW-24O-OH7G entry shows 360 deg horizontal.",
+      "rf_interfaces_counts": "Mobile Mark XW-24O-OH7G and XW-24O-OH7W spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf: \"Connector N Female\" (singular) for Indoor XW-24I-OH7G / XW-24I-OH7W."
     },
     "antenna_id": "mobile-mark:xw-24i-oh7g",
     "rf_interfaces": [
@@ -65204,8 +65244,8 @@
         "mating": "jack",
         "orientation": null,
         "connector_count": 1,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -65264,7 +65304,8 @@
       "source": "Shared sheet for XW-24O-OH7G/W (outdoor) and XW-24I-OH7G/W (indoor); one spec table with no per-model columns.",
       "weight": "Sheet prints \"Weight 5.5 oz (124.7 Kg)\"; 124.7 Kg is an obvious misprint for 5.5 oz, so only 5.5 oz is stored (omitted, not converted). Dan to confirm with vendor.",
       "sku": "Table prints \"XW 24I-OH7W\" (space). The ship list prints \"XW-24I-OH7W\"; the hyphenated form is used.",
-      "beamwidth": "Sheet prints \"Azimuth Beam Width 75 degrees (-3dB), 145 degrees (-6 dB)\" and \"Elevation Beam Width 360 Degrees (+/- 1 dB)\"; entered as printed. Existing XW-24O-OH7G entry shows 360 deg horizontal."
+      "beamwidth": "Sheet prints \"Azimuth Beam Width 75 degrees (-3dB), 145 degrees (-6 dB)\" and \"Elevation Beam Width 360 Degrees (+/- 1 dB)\"; entered as printed. Existing XW-24O-OH7G entry shows 360 deg horizontal.",
+      "rf_interfaces_counts": "Mobile Mark XW-24O-OH7G and XW-24O-OH7W spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf: \"Connector N Female\" (singular) for Indoor XW-24I-OH7G / XW-24I-OH7W."
     },
     "antenna_id": "mobile-mark:xw-24i-oh7w",
     "rf_interfaces": [
@@ -65277,8 +65318,8 @@
         "mating": "jack",
         "orientation": null,
         "connector_count": 1,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -75704,9 +75745,9 @@
         "connector_label": "N Jack",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4",
           "5",
@@ -75725,7 +75766,8 @@
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
       "bands": "Band labels 2.4, 5 and 6 are derived from the listed frequency ranges.",
-      "efficiency": "Efficiency (89/85/87 %) is listed but has no field on this site."
+      "efficiency": "Efficiency (89/85/87 %) is listed but has no field on this site.",
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.143): \"Termination N Jack\" (singular) on ANT-W63-SPNF1 block."
     },
     "sources": [
       {
@@ -75776,9 +75818,9 @@
         "connector_label": "N-Type male",
         "mating": "plug",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -75794,7 +75836,8 @@
     "field_notes": {
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
-      "termination": "Catalog block lists both N-Type female and N-Type male under one spec table (OC24005-FNF / OC24005-FNM)."
+      "termination": "Catalog block lists both N-Type female and N-Type male under one spec table (OC24005-FNF / OC24005-FNM).",
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.146): OC24005-* block lists Termination* \"N-Type female / N-Type male\" as gender options for one outdoor dipole baton; FNM is the male variant."
     },
     "sources": [
       {
@@ -75845,9 +75888,9 @@
         "connector_label": "N-Type female",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -75863,7 +75906,8 @@
     "field_notes": {
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
-      "termination": "Catalog block lists both N-Type female and N-Type male under one spec table (OC24006-FNF / OC24006-FNM)."
+      "termination": "Catalog block lists both N-Type female and N-Type male under one spec table (OC24006-FNF / OC24006-FNM).",
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.147): OC24006-* block lists Termination \"N-Type female / N-Type male\" as gender options for one outdoor dipole baton; FNF is the female variant."
     },
     "sources": [
       {
@@ -75914,9 +75958,9 @@
         "connector_label": "N-Type male",
         "mating": "plug",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -75932,7 +75976,8 @@
     "field_notes": {
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
-      "termination": "Catalog block lists both N-Type female and N-Type male under one spec table (OC24006-FNF / OC24006-FNM)."
+      "termination": "Catalog block lists both N-Type female and N-Type male under one spec table (OC24006-FNF / OC24006-FNM).",
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.147): OC24006-* block lists Termination \"N-Type female / N-Type male\" as gender options for one outdoor dipole baton; FNM is the male variant."
     },
     "sources": [
       {
@@ -75983,9 +76028,9 @@
         "connector_label": "N-Type female",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "5"
         ],
@@ -76000,7 +76045,8 @@
     ],
     "field_notes": {
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
-      "beamwidth": "Not listed in the catalog."
+      "beamwidth": "Not listed in the catalog.",
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.151): OC51505-* block: \"Termination N-Type female\" (singular)."
     },
     "sources": [
       {
@@ -76051,9 +76097,9 @@
         "connector_label": "N-Type female",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -76068,7 +76114,8 @@
     ],
     "field_notes": {
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
-      "beamwidth": "Not listed in the catalog."
+      "beamwidth": "Not listed in the catalog.",
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.147): OD24-7D5 block: \"Termination N-Type female\" (singular)."
     },
     "sources": [
       {
@@ -76119,9 +76166,9 @@
         "connector_label": "N-Type female",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -76136,7 +76183,8 @@
     ],
     "field_notes": {
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
-      "beamwidth": "Not listed in the catalog."
+      "beamwidth": "Not listed in the catalog.",
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.146): OD24M-5 block: \"Termination N-Type female\" (singular)."
     },
     "sources": [
       {
@@ -76236,9 +76284,9 @@
         "connector_label": "N Type female",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4",
           "5"
@@ -76256,7 +76304,8 @@
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
       "bands": "Band labels 2.4 and 5 are derived from the listed frequency ranges 2400-2500 and 4900-5850 MHz.",
-      "spec block": "One spec block is shared by the white and black variants; each has its own part number."
+      "spec block": "One spec block is shared by the white and black variants; each has its own part number.",
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.142): TRA24-49003P / TRAB24-49003P block: \"Termination N Type female\" (singular)."
     },
     "sources": [
       {
@@ -76351,9 +76400,9 @@
         "connector_label": "N Type female",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -76370,7 +76419,8 @@
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
       "mount_type": "Catalog also says 'No Ground plane required' for the NP model.",
-      "spec block": "One spec block is shared by the white and black variants; each has its own part number."
+      "spec block": "One spec block is shared by the white and black variants; each has its own part number.",
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.141): TRA24003NP / TRAB24003NP block: \"Termination N Type female\" (singular)."
     },
     "sources": [
       {
@@ -76420,9 +76470,9 @@
         "connector_label": "N Type female",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -76438,7 +76488,8 @@
     "field_notes": {
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
-      "spec block": "One spec block is shared by the white and black variants; each has its own part number."
+      "spec block": "One spec block is shared by the white and black variants; each has its own part number.",
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.141): TRA24003P / TRAB24003P block: \"Termination N Type female\" (singular)."
     },
     "sources": [
       {
@@ -76532,9 +76583,9 @@
         "connector_label": "N Type female",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "5"
         ],
@@ -76549,7 +76600,8 @@
     ],
     "field_notes": {
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
-      "beamwidth": "Not listed in the catalog."
+      "beamwidth": "Not listed in the catalog.",
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.143): TRA58003P block: \"Termination N Type female\" (singular)."
     },
     "sources": [
       {
@@ -76649,9 +76701,9 @@
         "connector_label": "N Type female",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4",
           "5"
@@ -76669,7 +76721,8 @@
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
       "bands": "Band labels 2.4 and 5 are derived from the listed frequency ranges 2400-2500 and 4900-5850 MHz.",
-      "spec block": "One spec block is shared by the white and black variants; each has its own part number."
+      "spec block": "One spec block is shared by the white and black variants; each has its own part number.",
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.142): TRA24-49003P / TRAB24-49003P block: \"Termination N Type female\" (singular)."
     },
     "sources": [
       {
@@ -76764,9 +76817,9 @@
         "connector_label": "N Type female",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -76783,7 +76836,8 @@
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
       "mount_type": "Catalog also says 'No Ground plane required' for the NP model.",
-      "spec block": "One spec block is shared by the white and black variants; each has its own part number."
+      "spec block": "One spec block is shared by the white and black variants; each has its own part number.",
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.141): TRA24003NP / TRAB24003NP block: \"Termination N Type female\" (singular)."
     },
     "sources": [
       {
@@ -76833,9 +76887,9 @@
         "connector_label": "N Type female",
         "mating": "jack",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
         "bands": [
           "2.4"
         ],
@@ -76851,7 +76905,8 @@
     "field_notes": {
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
-      "spec block": "One spec block is shared by the white and black variants; each has its own part number."
+      "spec block": "One spec block is shared by the white and black variants; each has its own part number.",
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.141): TRA24003P / TRAB24003P block: \"Termination N Type female\" (singular)."
     },
     "sources": [
       {
@@ -76948,9 +77003,9 @@
         "connector_label": "N-Type Male",
         "mating": "plug",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 4,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
         "bands": [
           "2.4",
           "5"
@@ -76969,7 +77024,8 @@
       "beamwidth": "Not listed in the catalog.",
       "bands": "Band labels 2.4 and 5 are derived from the listed frequency ranges 2400-2500 and 4900-5850 MHz.",
       "cable_length": "Catalog lists 'Cable Length* 5180mm 3000mm' for the shared block with no per-part mapping, so cable length is not stated here.",
-      "spec block": "One spec block is shared by VLQ24593BN4N-300F (N-Type male), VLQ24593BN4N-518B (black, RP-SMA) and VLQ24593WN4N-518BA (white, RP-SMA); each has its own part number."
+      "spec block": "One spec block is shared by VLQ24593BN4N-300F (N-Type male), VLQ24593BN4N-518B (black, RP-SMA) and VLQ24593WN4N-518BA (white, RP-SMA); each has its own part number.",
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.144): VLQ24593BN4N-* / VLQ24593WN4N-518BA overview: \"Dual Band 4-port MiMO Monopole Dome\"; Cable Length* listed (pigtails)."
     },
     "sources": [
       {
@@ -77022,9 +77078,9 @@
         "connector_label": "RP-SMA plug",
         "mating": "plug",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 4,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
         "bands": [
           "2.4",
           "5"
@@ -77043,7 +77099,8 @@
       "beamwidth": "Not listed in the catalog.",
       "bands": "Band labels 2.4 and 5 are derived from the listed frequency ranges 2400-2500 and 4900-5850 MHz.",
       "cable_length": "Catalog lists 'Cable Length* 5180mm 3000mm' for the shared block with no per-part mapping, so cable length is not stated here.",
-      "spec block": "One spec block is shared by VLQ24593BN4N-300F (N-Type male), VLQ24593BN4N-518B (black, RP-SMA) and VLQ24593WN4N-518BA (white, RP-SMA); each has its own part number."
+      "spec block": "One spec block is shared by VLQ24593BN4N-300F (N-Type male), VLQ24593BN4N-518B (black, RP-SMA) and VLQ24593WN4N-518BA (white, RP-SMA); each has its own part number.",
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.144): VLQ24593BN4N-* / VLQ24593WN4N-518BA overview: \"Dual Band 4-port MiMO Monopole Dome\"; Cable Length* listed (pigtails)."
     },
     "sources": [
       {
@@ -77096,9 +77153,9 @@
         "connector_label": "RP-SMA plug",
         "mating": "plug",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 4,
+        "physical_lead_count": 4,
+        "rf_path_count": 4,
         "bands": [
           "2.4",
           "5"
@@ -77117,7 +77174,8 @@
       "beamwidth": "Not listed in the catalog.",
       "bands": "Band labels 2.4 and 5 are derived from the listed frequency ranges 2400-2500 and 4900-5850 MHz.",
       "cable_length": "Catalog lists 'Cable Length* 5180mm 3000mm' for the shared block with no per-part mapping, so cable length is not stated here.",
-      "spec block": "One spec block is shared by VLQ24593BN4N-300F (N-Type male), VLQ24593BN4N-518B (black, RP-SMA) and VLQ24593WN4N-518BA (white, RP-SMA); each has its own part number."
+      "spec block": "One spec block is shared by VLQ24593BN4N-300F (N-Type male), VLQ24593BN4N-518B (black, RP-SMA) and VLQ24593WN4N-518BA (white, RP-SMA); each has its own part number.",
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.144): VLQ24593BN4N-* / VLQ24593WN4N-518BA overview: \"Dual Band 4-port MiMO Monopole Dome\"; Cable Length* listed (pigtails)."
     },
     "sources": [
       {
@@ -77171,9 +77229,9 @@
         "connector_label": "RP-SMA plug",
         "mating": "plug",
         "orientation": null,
-        "connector_count": null,
-        "physical_lead_count": null,
-        "rf_path_count": null,
+        "connector_count": 2,
+        "physical_lead_count": 2,
+        "rf_path_count": 2,
         "bands": [
           "2.4",
           "5"
@@ -77190,7 +77248,8 @@
     "field_notes": {
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
-      "bands": "Band labels 2.4 and 5 are derived from the listed frequency ranges 2400-2500 and 4900-5850 MHz."
+      "bands": "Band labels 2.4 and 5 are derived from the listed frequency ranges 2400-2500 and 4900-5850 MHz.",
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.144): VMD24493RSM-366 overview: \"Dual Band 2-port MIMO Monopole Dome\"; Termination RP-SMA plug; Cable Length 3660mm."
     },
     "sources": [
       {

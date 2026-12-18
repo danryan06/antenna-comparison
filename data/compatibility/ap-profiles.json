@@ -1,8 +1,8 @@
 {
   "schema_name": "apcomparison.external-antenna-profiles",
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-18T22:03:35Z",
-  "source_revision": "de6b89b35388a0812a02b3f6aaca725be8493956",
+  "generated_at": "2026-12-18T22:30:32Z",
+  "source_revision": "cdd02d834b614fdd87a7b0a202d5ede5ce88141f",
   "profile_count": 88,
   "profiles": [
     {
@@ -1134,7 +1134,7 @@
                 "family": "rp-sma",
                 "variant": null,
                 "connector_label": "RP-SMA female",
-                "mating": null,
+                "mating": "jack",
                 "orientation": null
               },
               "connector_count": 6,
@@ -1177,13 +1177,11 @@
         }
       ],
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
-        ]
+        "status": "complete",
+        "missing": []
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00096371enw",
-      "notes": null
+      "notes": "Datasheet: six RP-SMA female connectors (2x 2.4 GHz, 4x 5 GHz). Mating jack from AccelTex ATS-02627 (RPSMA Plug, Installation Type Direct Connect) Compatibility listing Aruba/HP AP-518: https://www.hubbell.com/acceltex/en/products/2-45-ghz-46-dbi-white-indoor-articulating-rubber-duck-antenna-wrpsma/p/19382997."
     },
     {
       "ap_id": "aruba:ap-534",
@@ -5925,7 +5923,7 @@
         "missing": []
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortiap-series.pdf",
-      "notes": "Mating jack from Fortinet Antenna Portfolio RPSMA Male FANT antennas (including tri-band FANT-04BEAX-0606-P-R) for RP-SMA FortiAPs."
+      "notes": "Mating jack from Fortinet Antenna Portfolio RPSMA Male FANT antennas (including tri-band FANT-04BEAX-0606-P-R) for RP-SMA FortiAPs. Confirmed jack (AP ports are fixed threaded mounts; antennas use a fastening collar) from FortiAP 241K-243K QuickStart Guide page 11 Antenna Installation (FAP-243K only): https://docs.fortinet.com/document/fortiap/hardware/fortiap-241k-243k-quick-start-guide (PDF https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/cfef8737-b7ed-11ef-9411-ae1fcf29f169/FAP-241K-243K-QSG.pdf)."
     },
     {
       "ap_id": "fortinet:fap-432f",
@@ -6417,7 +6415,7 @@
         "missing": []
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortiap-series.pdf",
-      "notes": "Mating jack from Fortinet Antenna Portfolio RPSMA Male FANT antennas (including tri-band FANT-04BEAX-0606-P-R) for RP-SMA FortiAPs."
+      "notes": "Mating jack from Fortinet Antenna Portfolio RPSMA Male FANT antennas (including tri-band FANT-04BEAX-0606-P-R) for RP-SMA FortiAPs. Confirmed jack (detachable antennas use a fastening collar onto fixed AP mounts) from FortiAP 431G/433G Series QSG page 9 Antenna Installation (FAP-433G only), fastening collar callout: https://docs.fortinet.com/document/fortiap/hardware/fortiap-431g-433g-series-qsg (PDF https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/baa97fc5-765b-11ed-8e6d-fa163e15d75b/FAP-431G-433G-QSG.pdf)."
     },
     {
       "ap_id": "fortinet:fap-443k",
@@ -6534,7 +6532,7 @@
         "missing": []
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortiap-series.pdf",
-      "notes": "Mating jack from Fortinet Antenna Portfolio RPSMA Male FANT antennas (including tri-band FANT-04BEAX-0606-P-R) for RP-SMA FortiAPs."
+      "notes": "Mating jack from Fortinet Antenna Portfolio RPSMA Male FANT antennas (including tri-band FANT-04BEAX-0606-P-R) for RP-SMA FortiAPs. Confirmed jack (AP Wi-Fi and GPS ports show external threads on fixed barrels; antennas use a fastening collar) from FortiAP 441K-443K QuickStart Guide page 7 Antenna Installation (FAP-443K only): https://docs.fortinet.com/document/fortiap/hardware/fortiap-441k-443k-quickstart-guide (PDF https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/a4b46ddb-b575-11ee-8673-fa163e15d75b/FAP-441K-443K-QSG.pdf)."
     },
     {
       "ap_id": "fortinet:fap-u432f",
@@ -6768,7 +6766,7 @@
         ]
       },
       "datasheet_url": "https://h20195.www2.hpe.com/v2/getpdf.aspx/a00156795enw.pdf",
-      "notes": null
+      "notes": "AccelTex Hubbell Mist AP27E compatibility lists ATS-03561 (RPSMA Plug) but Installation Type is cable/flush mount, not Direct Connect, so mating left null under Plug + Direct Connect rule: https://www.hubbell.com/acceltex/en/compatibility/access-points/mist/ap27e/cl/21105576."
     },
     {
       "ap_id": "juniper:ap32e",
@@ -6802,7 +6800,7 @@
                 "family": "rp-sma",
                 "variant": null,
                 "connector_label": "RP-SMA male",
-                "mating": null,
+                "mating": "jack",
                 "orientation": null
               },
               "connector_count": 4,
@@ -6834,7 +6832,7 @@
                 "family": "rp-sma",
                 "variant": null,
                 "connector_label": "RP-SMA male",
-                "mating": null,
+                "mating": "jack",
                 "orientation": null
               },
               "connector_count": 1,
@@ -6870,14 +6868,11 @@
         }
       ],
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.scan-rpsma.connector.mating",
-          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
-        ]
+        "status": "complete",
+        "missing": []
       },
       "datasheet_url": "https://www.juniper.net/content/dam/www/assets/datasheets/us/en/access-points/ap32.pdf",
-      "notes": "Datasheet: Five RP-SMA male connectors (four Wi-Fi data, one sensor). connector_label RP-SMA male; mating null under RP ambiguity (converted gender male would be plug). No direct_fit expected vs typical RP-SMA plug antennas until mating is settled."
+      "notes": "Datasheet: Five RP-SMA male connectors (four Wi-Fi data, one sensor). connector_label kept as RP-SMA male (RP wording ambiguity). Mating jack from AccelTex ATS-02627 (RPSMA Plug, Installation Type Direct Connect) Compatibility listing Mist AP32e: https://www.hubbell.com/acceltex/en/products/2-45-ghz-46-dbi-white-indoor-articulating-rubber-duck-antenna-wrpsma/p/19382997."
     },
     {
       "ap_id": "juniper:ap36m",
@@ -7041,7 +7036,7 @@
                 "family": "rp-sma",
                 "variant": null,
                 "connector_label": "RP-SMA male",
-                "mating": null,
+                "mating": "jack",
                 "orientation": null
               },
               "connector_count": 4,
@@ -7073,7 +7068,7 @@
                 "family": "rp-sma",
                 "variant": null,
                 "connector_label": "RP-SMA male",
-                "mating": null,
+                "mating": "jack",
                 "orientation": null
               },
               "connector_count": 2,
@@ -7109,14 +7104,11 @@
         }
       ],
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.scan-rpsma.connector.mating",
-          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
-        ]
+        "status": "complete",
+        "missing": []
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00150854enw",
-      "notes": "Datasheet: six RP-SMA male connectors (four dual-band client; two dual-band third radio). connector_label RP-SMA male; mating null under RP ambiguity. Explains no direct_fit vs typical RP-SMA plug antennas."
+      "notes": "Datasheet: six RP-SMA male connectors (four dual-band client; two dual-band third radio). connector_label kept as RP-SMA male (RP wording ambiguity). Mating jack from AccelTex ATS-02627 (RPSMA Plug, Installation Type Direct Connect) Compatibility listing Mist AP43e: https://www.hubbell.com/acceltex/en/products/2-45-ghz-46-dbi-white-indoor-articulating-rubber-duck-antenna-wrpsma/p/19382997."
     },
     {
       "ap_id": "juniper:ap45e",
@@ -7574,7 +7566,7 @@
         ]
       },
       "datasheet_url": "https://www.mist.com/wp-content/uploads/AP66-Mist-Installation-Guide-v8.pdf",
-      "notes": "Mist AP66 Installation Guide: 4x N-type connectors for data radios. Per-port band map and gender not stated beyond N-type; modeled as one interchangeable tri-band group pending a clearer map."
+      "notes": "Mist AP66 Installation Guide: 4x N-type connectors for data radios. Per-port band map and gender not stated beyond N-type; modeled as one interchangeable tri-band group pending a clearer map. AccelTex Hubbell Mist AP66E compatibility lists ATS-03478 (N-Style Plug) but it is cable-mounted, not Direct Connect, so mating left null under Plug + Direct Connect rule: https://www.hubbell.com/acceltex/en/compatibility/access-points/mist/ap66e/cl/21105578."
     },
     {
       "ap_id": "linksys:wrt54g",
