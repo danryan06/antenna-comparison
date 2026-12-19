@@ -33315,10 +33315,10 @@
           ]
         },
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
           "type": null,
-          "removable": null
+          "removable": false
         }
       }
     ]
@@ -42997,7 +42997,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
-        "mating": null,
+        "mating": "jack",
         "orientation": null,
         "connector_count": 2,
         "physical_lead_count": 2,
@@ -43092,7 +43092,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
-        "mating": null,
+        "mating": "jack",
         "orientation": null,
         "connector_count": 2,
         "physical_lead_count": 2,
@@ -43234,7 +43234,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
-        "mating": null,
+        "mating": "plug",
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
@@ -43379,7 +43379,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
-        "mating": null,
+        "mating": "plug",
         "orientation": null,
         "connector_count": 6,
         "physical_lead_count": 6,
@@ -43674,7 +43674,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
-        "mating": null,
+        "mating": "plug",
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
@@ -43748,7 +43748,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
-        "mating": null,
+        "mating": "plug",
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
@@ -43817,7 +43817,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": null,
+        "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
@@ -43833,10 +43833,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
+          "included": true,
+          "length_mm": 158,
           "type": null,
-          "removable": null
+          "removable": false
         }
       }
     ]
@@ -44183,7 +44183,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": null,
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-type",
@@ -44199,7 +44199,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -50357,7 +50357,7 @@
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
-        "mating": null,
+        "mating": "plug",
         "orientation": null,
         "connector_count": 1,
         "physical_lead_count": 1,
@@ -55612,7 +55612,9 @@
     },
     "connector": "SMA / config",
     "lead_count": 1,
-    "mount_type": "Direct connector whip",
+    "cable_length": "12 ft (3658 mm)",
+    "cable_type": "Micro Loss 900",
+    "mount_type": "Magnet mount",
     "image_url": "images/mobile-mark/a212405b.jpg",
     "datasheet_urls": [
       {
@@ -55634,7 +55636,30 @@
         "last_checked": "2026-11-22"
       }
     ],
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "pigtail",
+        "connector_family": "tnc",
+        "connector_variant": null,
+        "connector_label": "TNC connector",
+        "mating": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 3658,
+          "type": "Micro Loss 900",
+          "removable": false
+        }
+      }
+    ]
   },
   {
     "antenna_id": "mobile-mark:imag5-2400",

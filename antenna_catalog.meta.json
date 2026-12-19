@@ -4,8 +4,8 @@
   "generated_from": "antenna_data.json",
   "public_artifact": "antenna_catalog.json",
   "entry_count": 679,
-  "source_revision": "590185672ac82803b061bbb26a6412c5793edfcb",
-  "generated_at": "2026-12-19T02:56:15.575Z",
+  "source_revision": "8e9bf82aa7753d0531c101050237f289e7839f9b",
+  "generated_at": "2026-12-19T04:06:24.268Z",
   "public_keys": [
     "antenna_id",
     "vendor",

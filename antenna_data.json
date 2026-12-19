@@ -96,7 +96,8 @@
       "ip_rating": "Taken from AccelTex sheet (IP67; not on Hubbell SPEC).",
       "included_parts": "AccelTex sheet notes articulating wall/pole mount included; Hubbell lists installation type only.",
       "bands": "2.4 / 5 / 6 GHz. Hubbell notes outdoor/connectorized 6 GHz use in the U.S. may require pending FCC equipment-approval updates.",
-      "form": "Hubbell Antenna Type field says Patch; marketing title and OHDP legacy SKU classify as High-density patch."
+      "form": "Hubbell Antenna Type field says Patch; marketing title and OHDP legacy SKU classify as High-density patch.",
+      "mating": "https://hubbellcdn.com/specsheet/ATS-ATS03414-SPEC-EN.pdf (Connector Type RPSMA); https://hubbellcdn.com/specsheet/ATS-OHDP-2456-14-8RPSP-36%20Spec%20Sheet.pdf page 1 (Connector: RPSMA): family-only wording; product/dimension photos and drawings do not show connector ends. Left null."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -1870,7 +1871,8 @@
       "included_parts": "Neither sheet states that mount hardware is included. Installation type is flush mount to wall or articulating mount.",
       "isolation": "Isolation >30 dB is from Hubbell. The AccelTex sheet does not list isolation.",
       "wind_rating": "Taken from Hubbell. AccelTex sheet does not list wind rating.",
-      "operating_temp": "Taken from Hubbell. AccelTex sheet does not list operating temperature."
+      "operating_temp": "Taken from Hubbell. AccelTex sheet does not list operating temperature.",
+      "mating": "https://hubbellcdn.com/specsheet/ATS-ATS02692-SPEC-EN.pdf (Connector Type RPSMA); https://hubbellcdn.com/specsheet/ATS-OHDP-2456-131212-8RPSP-36%20Spec%20Sheet.pdf page 1 (Connector: RPSMA): family-only wording; catalog product photo does not show connector ends. Left null."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -2975,7 +2977,8 @@
       "isolation": "Isolation >30 dB is from Hubbell. The AccelTex sheet does not list isolation.",
       "bands": "2.4 / 5 / 6 GHz. Hubbell notes outdoor/connectorized 6 GHz use in the U.S. may require pending FCC equipment-approval updates.",
       "dimension_image_url": "AccelTex sheet is one page and has no dimension drawing.",
-      "image_url": "Hubbell SPEC product photo is shared across the 19.3 in 12 dBi 8-element family (ATS-02691, ATS-02692, ATS-02693, ATS-03114). AccelTex product photography on this sheet is reused from the straight-DART model (rear label ATS-OHDP-2456-131212-8PDART-ND-36), so those photos were not used. Product photo is the Hubbell SPEC image."
+      "image_url": "Hubbell SPEC product photo is shared across the 19.3 in 12 dBi 8-element family (ATS-02691, ATS-02692, ATS-02693, ATS-03114). AccelTex product photography on this sheet is reused from the straight-DART model (rear label ATS-OHDP-2456-131212-8PDART-ND-36), so those photos were not used. Product photo is the Hubbell SPEC image.",
+      "mating": "https://hubbellcdn.com/specsheet/ATS-ATS03114-SPEC-EN.pdf (Connector Type N-Style); https://hubbellcdn.com/specsheet/ATS-OHDP-2456-131212-8NP-36%20Spec%20Sheet.pdf page 1 (Connector: N-Style): no plug/jack or male/female; product photo does not show connector ends. Left null."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -5179,7 +5182,9 @@
       "weight": "Taken from the AccelTex sheet.",
       "ip_rating": "Taken from the AccelTex sheet (IP66).",
       "indoor_outdoor": "Hubbell Indoor/Outdoor field and the AccelTex environment line say Outdoor. The Hubbell title says Indoor/Outdoor.",
-      "patterns": "Service names in the filenames are the AccelTex headings (Wi-Fi, Cellular/CBRS, GPS). Each plot is one orientation."
+      "patterns": "Service names in the filenames are the AccelTex headings (Wi-Fi, Cellular/CBRS, GPS). Each plot is one orientation.",
+      "mating": "https://hubbellcdn.com/specsheet/ATS-OO-9in1-2832-5SP-4RPSP-18%20Spec%20Sheet.pdf page 1 Mechanical Specifications: \"Connector: 5 SMA (1 GPS & 4 LTE/CBRS) 4 RPSMA (Wi-Fi)\" on one SKU. Sheets do not say plug/jack or show connector ends. Left null on both interfaces.",
+      "connector_options": "https://hubbellcdn.com/specsheet/ATS-ATS01082-SPEC-EN.pdf title \"with SMA and RPSMA\"; AccelTex sheet lists 5 SMA + 4 RPSMA leads on the same antenna (already modeled as separate rf_interfaces wifi / cellular-gps). Not separate orderable connector versions, so connector_options is not used."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -5623,7 +5628,8 @@
       "weight": "Taken from the AccelTex sheet.",
       "ip_rating": "Taken from the AccelTex sheet (IP66).",
       "bands": "Hubbell notes outdoor and connectorized 6 GHz use in the U.S. may require pending FCC equipment-approval updates.",
-      "patterns": "One horizontal plot and one vertical plot, each with 2.4, 5, and 6 GHz traces."
+      "patterns": "One horizontal plot and one vertical plot, each with 2.4, 5, and 6 GHz traces.",
+      "mating": "https://hubbellcdn.com/specsheet/ATS-ATS03115-SPEC-EN.pdf (Connector Type N-Style); https://hubbellcdn.com/specsheet/ATS-OO-2456-466-8NP-36%20Spec%20Sheet.pdf page 1 (Connector: N-Style): no plug/jack or male/female; product photo crops pigtail ends. Left null."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -37362,7 +37368,8 @@
       "gain_dbi": "5 GHz wide-beam mode is 7 dBi (80° azimuth × 25° elevation). Narrow modes (boresight, ±10°, ±20°) are 10 dBi with 25° × 25° beamwidth. Stored 5 GHz gain and beamwidth are the narrow-beam values. 2.4 GHz and IoT are 6 dBi, 70° × 70°.",
       "connector": "RF connection to the mounted Catalyst 9130 is a DART cable. The spec table’s “Connector Type: RJ45 PoE” is the Ethernet passthrough, not the RF port.",
       "operating_temp": "No solar loading: −20 to 60 °C. With solar loading and the solar cover, up to 50 °C. Storage is −40 to 70 °C.",
-      "image_url": "Installation guide has no product photograph (only a Cisco template banner, which was not used)."
+      "image_url": "Installation guide has no product photograph (only a Cisco template banner, which was not used).",
+      "cable": "https://www.cisco.com/c/en/us/td/docs/wireless/antenna/installation/guide/b-ant9104ax_ig/introduction.html Figure 16 Assembly view: \"DART cable connecting the C9130AX AP with the C-ANT9104 Antenna\" (included). Length and cable type are not published in the installation guide. Cisco Wireless RF Reference Guide states integrated cable lengths for C-ANT9101/9102 (2 ft) and C-ANT9103 (1 ft) only, not for C-ANT9104. length_mm and type left null."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -37424,10 +37431,10 @@
           ]
         },
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
           "type": null,
-          "removable": null
+          "removable": false
         }
       }
     ]
@@ -47528,7 +47535,8 @@
       "form": "Outdoor sector; cataloged as Patch. Indoor WS-AI-DQ05120 sibling uses RP-SMA.",
       "gain_dbi": "Typical 5.0 / 4.5 dBi; peak 5.5 / 5.5 dBi. Electrical table column order is scrambled in the PDF text extract — values aligned to frequency rows from the printed table structure.",
       "beamwidth": "5 GHz elevation listed as 80° in outdoor table (indoor sibling lists 65°).",
-      "legacy_sku": "30711"
+      "legacy_sku": "30711",
+      "mating": "https://documentation.extremenetworks.com/wireless/Antenna_Guide/downloads/WiFi6_Antennas_Guide.pdf Table 72 (WS-AO-DQ05120N electrical specs): Connector N-type only (no male/female). Product photo crops the four pigtail ends. Left null."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -48196,7 +48204,8 @@
       "weight": "Guide lists 25.91 g (0.057 lb) for a 200×200 mm panel — likely a datasheet typo; recorded as printed.",
       "pattern_images": "Guide includes a 2.4 GHz pattern figure only (no separate 5 GHz figure in this section).",
       "gain_dbi": "GAIN, typ. 2 × 5 dBi (two ports).",
-      "indoor_outdoor": "Set from the AIO part-number prefix (decode page: AIO = indoor and outdoor), per Dan, 2026-12-16, with the weatherizing note, as for AIO-DD15020-RPSMA. The spec table lists this model as Indoor."
+      "indoor_outdoor": "Set from the AIO part-number prefix (decode page: AIO = indoor and outdoor), per Dan, 2026-12-16, with the weatherizing note, as for AIO-DD15020-RPSMA. The spec table lists this model as Indoor.",
+      "mating": "https://documentation.extremenetworks.com/AIO-DD75060-RPSMA_Antenna_Technical_Specifications.pdf page 1 CONNECTOR: \"2 RP-SMA-J connector ports\" (J = jack)."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -48238,7 +48247,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
-        "mating": null,
+        "mating": "jack",
         "orientation": null,
         "connector_count": 2,
         "physical_lead_count": 2,
@@ -48304,7 +48313,8 @@
       "sku": "Extreme's guide prints both AI0-DD05120-RPSMA (digit zero, in section titles) and AIO-DD05120-RPSMA (letter O, in the compatibility matrix). Stored as AIO-DD05120-RPSMA: the decode page defines AIO as indoor and outdoor, and AI0 isn't a valid prefix. AI0-DD05120-RPSMA kept as legacy_sku.",
       "weight": "Same 25.91 g figure as AI0-DD75060 — recorded as printed; likely typo.",
       "gain_dbi": "GAIN, typ. 2 × 5 dBi.",
-      "indoor_outdoor": "Set from the AIO part-number prefix (decode page: AIO = indoor and outdoor), per Dan, 2026-12-16, with the weatherizing note, as for AIO-DD15020-RPSMA. The spec table lists this model as Indoor."
+      "indoor_outdoor": "Set from the AIO part-number prefix (decode page: AIO = indoor and outdoor), per Dan, 2026-12-16, with the weatherizing note, as for AIO-DD15020-RPSMA. The spec table lists this model as Indoor.",
+      "mating": "https://documentation.extremenetworks.com/AIO-DD05120-RPSMA_Antenna_Technical_Specifications.pdf page 1 CONNECTOR: \"2 RP-SMA-J connector ports\" (J = jack)."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -48346,7 +48356,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
-        "mating": null,
+        "mating": "jack",
         "orientation": null,
         "connector_count": 2,
         "physical_lead_count": 2,
@@ -48397,7 +48407,8 @@
       "beamwidth": "Horizontal 20° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 45°/20°, Vertical 45°/20°. Vertical not stated: the guide does not label the pairs per band.",
       "lead_count": "Install text: 'Attach the 2 cables to the AP' (matches part-number feed D).",
       "indoor_outdoor": "Indoor/Outdoor from the part number (decode page: \"AIO = indoor and outdoor\"), per Dan, 2026-12-16. The guide's spec table says \"Indoor\": \"AIO- Indoor Panel 2, RP-SMA 12 / 15 / N/A 45°/20° 45°/20°\".",
-      "connector": "RP-SMA connectors must be weatherized before outdoor use (Extreme). Decode page: \"Some AIO - indoor and outdoor - antennas have a RP-SMA connector, which has to be weatherized before you use them outdoors.\""
+      "connector": "RP-SMA connectors must be weatherized before outdoor use (Extreme). Decode page: \"Some AIO - indoor and outdoor - antennas have a RP-SMA connector, which has to be weatherized before you use them outdoors.\"",
+      "mating": "https://documentation.extremenetworks.com/AIO-DD15020-RPSMA_Technical_Specification.pdf page 1 CONNECTOR TYPE: \"RP-SMA male\". RP-SMA male/female is ambiguous per AGENTS without plug/jack wording or a connector-end photo. Left null."
     },
     "datasheet_urls": [
       {
@@ -48475,7 +48486,8 @@
       "gain_dbi": "From the guide's spec table row for this model: \"11.1 / 15\" (2.4/5.0/6.0 GHz columns). Part-number gain digits are not used.",
       "beamwidth": "Horizontal 21° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 47°/20°, Vertical 48°/18°. Vertical not stated: the guide does not label the pairs per band.",
       "lead_count": "Install text: 'Attach the 4 cables to the AP' (matches part-number feed Q).",
-      "connector": "RP-SMA connectors must be weatherized before outdoor use (Extreme). Decode page: \"Some AIO - indoor and outdoor - antennas have a RP-SMA connector, which has to be weatherized before you use them outdoors.\""
+      "connector": "RP-SMA connectors must be weatherized before outdoor use (Extreme). Decode page: \"Some AIO - indoor and outdoor - antennas have a RP-SMA connector, which has to be weatherized before you use them outdoors.\"",
+      "mating": "https://documentation.extremenetworks.com/AIO-DQ15021-RPSMA_Antenna_Technical_Specifications.pdf page 1 product photo: coupling nuts on the four RPSMA pigtails = plug."
     },
     "datasheet_urls": [
       {
@@ -48502,7 +48514,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
-        "mating": null,
+        "mating": "plug",
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
@@ -48554,7 +48566,8 @@
       "beamwidth": "Horizontal 20° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 21°/20°, Vertical 20°/16°. Vertical not stated: the guide does not label the pairs per band.",
       "lead_count": "Install text: 'Attach the 4 cables to the AP' (matches part-number feed Q).",
       "connector": "RP-SMA connectors must be weatherized before outdoor use (Extreme). Decode page: \"Some AIO - indoor and outdoor - antennas have a RP-SMA connector, which has to be weatherized before you use them outdoors.\"",
-      "indoor_outdoor": "Indoor/Outdoor from the part number (decode page: \"AIO = indoor and outdoor\"), per Dan, 2026-12-16. The guide's spec table says \"Indoor\": \"AIO-HQ17020 Indoor Panel 4, RP-SMA n/a / 16.4 / 17.0 21°/20° 20°/16°\". The table adds \"(Indoor use. For outdoor use, connectors must be weatherized.)\" and the install steps say \"The AIO-HQ17020 is considered an indoor antenna. If the antenna is deployed outdoor, weatherize the RP-SMA connectors.\""
+      "indoor_outdoor": "Indoor/Outdoor from the part number (decode page: \"AIO = indoor and outdoor\"), per Dan, 2026-12-16. The guide's spec table says \"Indoor\": \"AIO-HQ17020 Indoor Panel 4, RP-SMA n/a / 16.4 / 17.0 21°/20° 20°/16°\". The table adds \"(Indoor use. For outdoor use, connectors must be weatherized.)\" and the install steps say \"The AIO-HQ17020 is considered an indoor antenna. If the antenna is deployed outdoor, weatherize the RP-SMA connectors.\"",
+      "mating": "https://documentation.extremenetworks.com/AIO-HQ17020_Antenna_Technical_Specifications.pdf page 1: \"detachable 1 meter 4-port RP-SMA cable\" / \"1000mm RP-SMA*4\" without plug/jack. Product photo shows coupling nuts at the antenna-side of the detachable harness, which does not settle the AP-facing ends. Left null."
     },
     "datasheet_urls": [
       {
@@ -48634,7 +48647,8 @@
       "source": "Multi-model source: Extreme Wi-Fi 7 Antenna Guide (9039550-00 Rev AC). Values come only from this model's own row in the Antenna Specifications Matrix, its own install section, and the 'Antenna Part Numbers Explained' decode page.",
       "gain_dbi": "From the guide's spec table row for this model: \"6 / 6 / 6\" (2.4/5.0/6.0 GHz columns). Part-number gain digits are not used.",
       "beamwidth": "Horizontal 120° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 120°/120°, Vertical 60°/50°. Vertical not stated: the guide does not label the pairs per band.",
-      "lead_count": "Install text: 'Attach the 6 cables to the AP' (matches part-number feed H)."
+      "lead_count": "Install text: 'Attach the 6 cables to the AP' (matches part-number feed H).",
+      "mating": "https://documentation.extremenetworks.com/AI-TH06120_Antenna_Technical_Specifications.pdf page 1 product photo: coupling nuts on RP-SMA pigtails = plug (PIGTAILS also lists \"1 meter / RP-SMA Male *6\")."
     },
     "datasheet_urls": [
       {
@@ -48661,7 +48675,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
-        "mating": null,
+        "mating": "plug",
         "orientation": null,
         "connector_count": 6,
         "physical_lead_count": 6,
@@ -48714,7 +48728,8 @@
       "source": "Multi-model source: Extreme Wi-Fi 7 Antenna Guide (9039550-00 Rev AC). Values come only from this model's own row in the Antenna Specifications Matrix, its own install section, and the 'Antenna Part Numbers Explained' decode page.",
       "gain_dbi": "From the guide's spec table row for this model: \"7 / 6 / 6\" (2.4/5.0/6.0 GHz columns). Part-number gain digits are not used.",
       "beamwidth": "Horizontal 55° from part number positions 8-10 (decode page: \"055 = 55 degree\"). Conflict: the matrix horizontal pair is 65°/55°, which does not start with 55°; part-number value kept. Matrix pairs for this row: Horizontal 65°/55°, Vertical 65°/65°. Vertical not stated: the guide does not label the pairs per band.",
-      "lead_count": "Install text: 'Attach the 6 cables to the AP' (6 feeds, matches part-number feed H)."
+      "lead_count": "Install text: 'Attach the 6 cables to the AP' (6 feeds, matches part-number feed H).",
+      "mating": "https://documentation.extremenetworks.com/AI-TH08055_Antenna_Technical_Specifications.pdf page 1 PIGTAILS: \"1 meter / RP-SMA Male*6\". RP-SMA male/female is ambiguous per AGENTS without plug/jack wording; datasheet rear photo does not clearly show coupling nuts on the cable ends. Left null."
     },
     "datasheet_urls": [
       {
@@ -48838,7 +48853,8 @@
       "source": "Multi-model source: Extreme Wi-Fi 7 Antenna Guide (9039550-00 Rev AC). Values come only from this model's own row in the Antenna Specifications Matrix, its own install section, and the 'Antenna Part Numbers Explained' decode page.",
       "gain_dbi": "From the guide's spec table row for this model: \"12 / 11.5 / 11.5\" (2.4/5.0/6.0 GHz columns). Part-number gain digits are not used.",
       "beamwidth": "Horizontal 35° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 35°/40°, Vertical 35°/40°. Vertical not stated: the guide does not label the pairs per band.",
-      "lead_count": "Conflict: spec table row says Panel 6 (6 RP-SMA connectors); install text says \"Attach the 4 cables to the AP for the specified frequencies.\" Spec table value (6) used."
+      "lead_count": "Conflict: spec table row says Panel 6 (6 RP-SMA connectors); install text says \"Attach the 4 cables to the AP for the specified frequencies.\" Spec table value (6) used.",
+      "mating": "https://documentation.extremenetworks.com/AI-TH14035_Antenna_Technical_Specifications.pdf page 1: title says 6 port RP-SMA, but PIGTAILS lists \"SMA Female*6\". RP-SMA/SMA female is ambiguous and conflicts with the RP-SMA label; product photo does not settle the free ends. Left null."
     },
     "mount_type": "Mounting bracket to wall or pole"
   },
@@ -48957,7 +48973,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
-        "mating": null,
+        "mating": "plug",
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
@@ -48998,7 +49014,8 @@
       "source": "Multi-model source: Extreme Wi-Fi 7 Antenna Guide (9039550-00 Rev AC). Values come only from this model's own row in the Antenna Specifications Matrix, its own install section, and the 'Antenna Part Numbers Explained' decode page.",
       "gain_dbi": "From the guide's spec table row for this model: \"6 / 6 / 6\" (2.4/5.0/6.0 GHz columns). Part-number gain digits are not used.",
       "beamwidth": "Horizontal 120° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 120°/120°, Vertical 60°/50°. Vertical not stated: the guide does not label the pairs per band.",
-      "lead_count": "Matrix Connectors column gives 4 RP-SMA connectors for this model."
+      "lead_count": "Matrix Connectors column gives 4 RP-SMA connectors for this model.",
+      "mating": "https://documentation.extremenetworks.com/AI-TQ06120_Antenna_Technical_Specifications.pdf page 1 product photo: coupling nuts on RP-SMA pigtails = plug (PIGTAILS also lists \"1 meter / RP-SMA Male*4\")."
     },
     "mount_type": "Mounting bracket to wall or pole"
   },
@@ -49037,7 +49054,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
-        "mating": null,
+        "mating": "plug",
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
@@ -49078,7 +49095,8 @@
       "source": "Multi-model source: Extreme Wi-Fi 7 Antenna Guide (9039550-00 Rev AC). Values come only from this model's own row in the Antenna Specifications Matrix, its own install section, and the 'Antenna Part Numbers Explained' decode page.",
       "gain_dbi": "From the guide's spec table row for this model: \"7 / 6 / 6\" (2.4/5.0/6.0 GHz columns). Part-number gain digits are not used.",
       "beamwidth": "Horizontal 55° from part number positions 8-10 (decode page: \"055 = 55 degree\"). Conflict: the matrix horizontal pair is 65°/55°, which does not start with 55°; part-number value kept. Matrix pairs for this row: Horizontal 65°/55°, Vertical 65°/55°. Vertical not stated: the guide does not label the pairs per band.",
-      "lead_count": "Matrix Connectors column gives 4 RP-SMA connectors for this model."
+      "lead_count": "Matrix Connectors column gives 4 RP-SMA connectors for this model.",
+      "mating": "https://documentation.extremenetworks.com/AI-TQ08055_Antenna_Technical_Specifications.pdf page 1 product photo: coupling nuts on RP-SMA pigtails = plug (PIGTAILS also lists \"1-meter / RP-SMA Male*4\")."
     },
     "mount_type": "Mounting bracket to wall or pole"
   },
@@ -49113,7 +49131,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": null,
+        "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
@@ -49129,10 +49147,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
+          "included": true,
+          "length_mm": 158,
           "type": null,
-          "removable": null
+          "removable": false
         }
       }
     ],
@@ -49159,7 +49177,8 @@
       "gain_dbi": "From the guide's spec table row for this model: \"3 / 5 / 5\" (2.4/5.0/6.0 GHz columns). Part-number gain digits are not used.",
       "beamwidth": "Horizontal 360° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Conflict: matrix pairs are directional and contradict the 360° from the part number (the horizontal pair 65°/55° is the AI-TQ08055 row's). Matrix pairs for this row: Horizontal 65°/55°; Vertical 65°/55° in Tables 9 and 11 and the HTML matrix, but PDF Table 8 (AP4020X) gives \"AI-TS06360 Indoor Dipole 1, RP-SMA 3/5/5 65°/55° 65°/65°\" (vertical 65°/65°). Part-number value kept. Vertical not stated: the guide does not label the pairs per band.",
       "lead_count": "Matrix Connectors column gives 1 RP-SMA connectors for this model.",
-      "mating": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf: Extreme Wi-Fi 7 Antenna Guide install: thread antennas onto AP RP-SMA connectors = plug"
+      "mating": "https://documentation.extremenetworks.com/AI-TS06360_Antenna_Technical_Specifications.pdf page 1 PIGTAILS: \"158 mm RP-SMA PLUG\" = plug.",
+      "cable": "https://documentation.extremenetworks.com/AI-TS06360_Antenna_Technical_Specifications.pdf page 1 TECHNICAL SPECIFICATIONS PIGTAILS: \"158 mm RP-SMA PLUG\" (length_mm 158; type not named). Mating already plug; note also strengthens mating from RP-SMA PLUG."
     }
   },
   {
@@ -49516,7 +49535,8 @@
       "beamwidth": "Horizontal 360° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 360°/360°, Vertical 30°/25°. Vertical not stated: the guide does not label the pairs per band.",
       "form": "Dipole in the guide's table and \"Omni-directional antenna\" in the install section; form Omni per scope-antenna.",
       "mount": "Guide gives no mounting method for this model; mount_type not stated.",
-      "mating": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf: Extreme Wi-Fi 7 Antenna Guide: outdoor antennas typically have a Type N Male connector = plug"
+      "mating": "https://documentation.extremenetworks.com/AIO-TS06360-N_Antenna_Technical_Specifications.pdf page 1 Connector: \"N Male\" (N male = plug); product photo shows coupling nut on the N connector.",
+      "cable": "https://documentation.extremenetworks.com/AIO-TS06360-N_Antenna_Technical_Specifications.pdf page 1: INSTALLATION HARDWARE \"Direct Connection to Access Point\"; no pigtail length or cable type listed. cable.included false; attachment direct."
     },
     "sku": "AIO-TS06360-N",
     "name": "Tri-band indoor/outdoor dipole, N-type",
@@ -49545,7 +49565,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": null,
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-type",
@@ -49561,7 +49581,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -52987,7 +53007,8 @@
       "beamwidth": "Horizontal 60° from product title / page-1 coverage type. Elevation not published.",
       "connector": "Guide says “2 x N-type connectors” without male/female. Sibling D30-2X2 lists N female x2; gender not confirmed here.",
       "frequency_range": "Guide prints “MHz” on the frequency row; interpreted as GHz.",
-      "images": "No product photograph or radiation-pattern figures for this SKU in the XE3-4TN Antenna Guide."
+      "images": "No product photograph or radiation-pattern figures for this SKU in the XE3-4TN Antenna Guide.",
+      "mating": "https://www.cambiumnetworks.com/wp-content/uploads/Cambium_Networks_XE3-4TN_Antenna_Guide.pdf page for ANT-D60-2X2-02: Connector \"2 x N-type connectors\" without male/female. Sibling ANT-D30-2X2-02 lists N female x2 on the same guide; that wording is not on this SKU. Left null."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -56340,7 +56361,8 @@
     "field_notes": {
       "adapter": "CW9174E needs AIR-CAB002-D8-R= or CW-CAB-001-D8-R4; qty 8 (tri-band mode) or 4 (2.4/5 mode).",
       "provenance": "Meraki FAQ lists for CW9174E; RF from FAQ (3/5/5). Not in Cisco vendor catalog rows.",
-      "pattern_orientation": "9174 DS publishes combined plots for O4-R; stored as Horizontal + Vertical."
+      "pattern_orientation": "9174 DS publishes combined plots for O4-R; stored as Horizontal + Vertical.",
+      "mating": "https://documentation.meraki.com/Wireless/Operate_and_Maintain/FAQs/Frequently_Asked_Questions_regarding_Cisco_Meraki_Antennas CW-ANT-T-O4-R product photo: coupling nut on the RP-TNC dipole = plug."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -56356,7 +56378,7 @@
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
-        "mating": null,
+        "mating": "plug",
         "orientation": null,
         "connector_count": 1,
         "physical_lead_count": 1,
@@ -61973,7 +61995,7 @@
     },
     "connector": "SMA / config",
     "lead_count": 1,
-    "mount_type": "Direct connector whip",
+    "mount_type": "Magnet mount",
     "image_url": "images/mobile-mark/a212405b.jpg",
     "datasheet_urls": [
       {
@@ -62000,7 +62022,37 @@
       "product_slug": "a212405b"
     },
     "antenna_id": "mobile-mark:a212405b",
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "pigtail",
+        "connector_family": "tnc",
+        "connector_variant": null,
+        "connector_label": "TNC connector",
+        "mating": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 3658,
+          "type": "Micro Loss 900",
+          "removable": false
+        }
+      }
+    ],
+    "cable_length": "12 ft (3658 mm)",
+    "cable_type": "Micro Loss 900",
+    "field_notes": {
+      "cable": "https://www.mobilemark.com/download/2037/wifi-networks/7442/a212405b-data-sheet.pdf page 1: \"supplied complete with 12 feet of Micro Loss 900 coax and a TNC connector installed.\"",
+      "connector": "https://www.mobilemark.com/download/2037/wifi-networks/7442/a212405b-data-sheet.pdf: \"supplied complete with 12 feet of Micro Loss 900 coax and a TNC connector installed\"; the sheet doesn't say plug or jack, so mating is left null. \"Optional connector terminations are available\" by request only (no order codes).",
+      "mount": "https://www.mobilemark.com/download/2037/wifi-networks/7442/a212405b-data-sheet.pdf: integrated heavy-duty magnet mount with a mylar base."
+    }
   },
   {
     "vendor": "Mobile Mark",
