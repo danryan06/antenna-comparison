@@ -1,7 +1,7 @@
 {
   "schema_name": "antennacomparison.ap-antenna-index",
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-19T03:51:25.060Z",
+  "generated_at": "2026-12-19T04:03:26.687Z",
   "ap_export": {
     "schema_name": "apcomparison.external-antenna-profiles",
     "schema_version": "1.1.0",
@@ -27,8 +27,8 @@
     "requires_cable": 586,
     "requires_adapter": 62,
     "vendor_listed_unverified": 0,
-    "review_required": 620,
-    "incompatible": 54796
+    "review_required": 533,
+    "incompatible": 54883
   },
   "disclaimer": "Compatibility results are best-effort informational guidance, not a manufacturer approval, warranty, installation instruction, regulatory determination, or guarantee of performance. Verify all part numbers, accessories, restrictions, and regional requirements with the manufacturers before purchase or installation.",
   "by_ap": {
@@ -42,13 +42,13 @@
         ]
       },
       "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1320-datasheet-en.pdf",
-      "result_count": 66,
-      "excluded_count": 613,
+      "result_count": 65,
+      "excluded_count": 614,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 613,
+        "AP_PROFILE_INCOMPLETE": 614,
         "CONNECTOR_GENDER_UNKNOWN": 117,
         "PATHS_INSUFFICIENT": 60,
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 53,
         "BAND_MISSING": 17,
         "NMO_MOUNT_REQUIRED": 7
@@ -720,19 +720,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "pctel:pcthpmimo-4-mm",
           "status": "review_required",
           "confidence": "low",
@@ -1312,10 +1299,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1360-datasheet-en.pdf",
-      "result_count": 25,
-      "excluded_count": 654,
+      "result_count": 24,
+      "excluded_count": 655,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_EXACT": 127,
         "PATHS_INSUFFICIENT": 134,
         "CONNECTOR_JUMPER_REQUIRED": 157,
@@ -1777,18 +1764,6 @@
             "BANDS_COVERED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -1800,12 +1775,12 @@
         "missing": []
       },
       "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1540-datasheet-en.pdf",
-      "result_count": 11,
-      "excluded_count": 668,
+      "result_count": 10,
+      "excluded_count": 669,
       "exclusion_reason_counts": {
         "CONNECTOR_EXACT": 165,
         "BAND_MISSING": 137,
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_INSUFFICIENT": 57,
         "CONNECTOR_GENDER_UNKNOWN": 5,
         "CONNECTOR_JUMPER_REQUIRED": 2,
@@ -2000,18 +1975,6 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -2023,10 +1986,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1570-datasheet-en.pdf",
-      "result_count": 10,
-      "excluded_count": 669,
+      "result_count": 9,
+      "excluded_count": 670,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_EXACT": 139,
         "BAND_MISSING": 409,
         "CONNECTOR_JUMPER_REQUIRED": 160,
@@ -2206,18 +2169,6 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -2229,10 +2180,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.alliedtelesis.com/sites/default/files/file/2023-09/ati-tq6702e-gen2-ds.pdf",
-      "result_count": 9,
-      "excluded_count": 670,
+      "result_count": 8,
+      "excluded_count": 671,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_EXACT": 142,
         "PATHS_INSUFFICIENT": 158,
         "CONNECTOR_JUMPER_REQUIRED": 160,
@@ -2391,18 +2342,6 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -2414,10 +2353,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.alliedtelesis.com/sites/default/files/file/2024-05/ati-tq7403-qig.pdf",
-      "result_count": 64,
-      "excluded_count": 615,
+      "result_count": 63,
+      "excluded_count": 616,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 143,
         "PATHS_EXTRA": 116,
         "CONNECTOR_EXACT": 105,
@@ -3601,18 +3540,6 @@
             "CABLE_UNKNOWN"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -3624,12 +3551,12 @@
         "missing": []
       },
       "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-C-230E-Datasheet.pdf",
-      "result_count": 33,
-      "excluded_count": 646,
+      "result_count": 32,
+      "excluded_count": 647,
       "exclusion_reason_counts": {
         "CONNECTOR_EXACT": 143,
         "PATHS_INSUFFICIENT": 129,
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 17,
         "CONNECTOR_GENDER_UNKNOWN": 5,
         "CONNECTOR_JUMPER_REQUIRED": 2,
@@ -4242,18 +4169,6 @@
             "CABLE_UNKNOWN"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -4265,12 +4180,12 @@
         "missing": []
       },
       "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-C-460E-Datasheet.pdf",
-      "result_count": 31,
-      "excluded_count": 648,
+      "result_count": 30,
+      "excluded_count": 649,
       "exclusion_reason_counts": {
         "CONNECTOR_EXACT": 145,
         "BAND_MISSING": 125,
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 17,
         "CONNECTOR_GENDER_UNKNOWN": 5,
         "PATHS_INSUFFICIENT": 27,
@@ -4846,18 +4761,6 @@
             "CABLE_UNKNOWN"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -4869,10 +4772,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-O235E-Datasheet.pdf",
-      "result_count": 25,
-      "excluded_count": 654,
+      "result_count": 24,
+      "excluded_count": 655,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_EXACT": 127,
         "PATHS_INSUFFICIENT": 134,
         "CONNECTOR_JUMPER_REQUIRED": 157,
@@ -5334,18 +5237,6 @@
             "BANDS_COVERED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -5357,10 +5248,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-O-405E-Datasheet.pdf",
-      "result_count": 46,
-      "excluded_count": 633,
+      "result_count": 45,
+      "excluded_count": 634,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_EXACT": 111,
         "BAND_MISSING": 394,
         "CONNECTOR_JUMPER_REQUIRED": 152,
@@ -6216,18 +6107,6 @@
             "BANDS_COVERED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -6239,10 +6118,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.arista.com/assets/data/pdf/Datasheets/Arista-O-435E-Datasheet.pdf",
-      "result_count": 29,
-      "excluded_count": 650,
+      "result_count": 28,
+      "excluded_count": 651,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_EXACT": 124,
         "BAND_MISSING": 409,
         "CONNECTOR_JUMPER_REQUIRED": 156,
@@ -6779,18 +6658,6 @@
             "BANDS_COVERED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -6802,10 +6669,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.arubanetworks.com/assets/ds/DS_AP500Series.pdf",
-      "result_count": 52,
-      "excluded_count": 627,
+      "result_count": 51,
+      "excluded_count": 628,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "CONNECTOR_EXACT": 127,
         "PATHS_EXTRA": 131,
         "CONNECTOR_GENDER_UNKNOWN": 6,
@@ -7777,18 +7644,6 @@
             "CABLE_UNKNOWN"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -7800,10 +7655,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.arubanetworks.com/assets/ds/DS_AP510Series.pdf",
-      "result_count": 117,
-      "excluded_count": 562,
+      "result_count": 116,
+      "excluded_count": 563,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "CONNECTOR_EXACT": 63,
         "PATHS_EXTRA": 53,
         "CONNECTOR_GENDER_UNKNOWN": 5,
@@ -10011,18 +9866,6 @@
             "CABLE_UNKNOWN"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -10034,12 +9877,12 @@
         "missing": []
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00096371enw",
-      "result_count": 33,
-      "excluded_count": 646,
+      "result_count": 32,
+      "excluded_count": 647,
       "exclusion_reason_counts": {
         "CONNECTOR_EXACT": 143,
         "PATHS_INSUFFICIENT": 129,
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 17,
         "CONNECTOR_GENDER_UNKNOWN": 5,
         "CONNECTOR_JUMPER_REQUIRED": 2,
@@ -10652,18 +10495,6 @@
             "CABLE_UNKNOWN"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -10675,10 +10506,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00064816enw",
-      "result_count": 117,
-      "excluded_count": 562,
+      "result_count": 116,
+      "excluded_count": 563,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "CONNECTOR_EXACT": 63,
         "PATHS_EXTRA": 53,
         "CONNECTOR_GENDER_UNKNOWN": 5,
@@ -12886,18 +12717,6 @@
             "CABLE_UNKNOWN"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -12909,10 +12728,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00096370enw",
-      "result_count": 25,
-      "excluded_count": 654,
+      "result_count": 24,
+      "excluded_count": 655,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_EXACT": 127,
         "PATHS_INSUFFICIENT": 134,
         "CONNECTOR_JUMPER_REQUIRED": 157,
@@ -13374,18 +13193,6 @@
             "BANDS_COVERED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -13397,10 +13204,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00121675enw",
-      "result_count": 131,
-      "excluded_count": 548,
+      "result_count": 130,
+      "excluded_count": 549,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 122,
         "PATHS_EXTRA": 33,
         "CONNECTOR_EXACT": 60,
@@ -15837,18 +15644,6 @@
             "CABLE_UNKNOWN"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -15860,12 +15655,12 @@
         "missing": []
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00114648enw",
-      "result_count": 27,
-      "excluded_count": 652,
+      "result_count": 26,
+      "excluded_count": 653,
       "exclusion_reason_counts": {
         "CONNECTOR_EXACT": 147,
         "BAND_MISSING": 105,
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 53,
         "CONNECTOR_GENDER_UNKNOWN": 7,
         "PATHS_INSUFFICIENT": 15,
@@ -16367,18 +16162,6 @@
             "MOUNT_REMOTE"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -16390,12 +16173,12 @@
         "missing": []
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00119145enw",
-      "result_count": 11,
-      "excluded_count": 668,
+      "result_count": 10,
+      "excluded_count": 669,
       "exclusion_reason_counts": {
         "CONNECTOR_EXACT": 165,
         "BAND_MISSING": 131,
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_INSUFFICIENT": 57,
         "CONNECTOR_GENDER_UNKNOWN": 5,
         "CONNECTOR_JUMPER_REQUIRED": 2,
@@ -16590,18 +16373,6 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -16613,10 +16384,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00136588enw",
-      "result_count": 27,
-      "excluded_count": 652,
+      "result_count": 26,
+      "excluded_count": 653,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_EXACT": 126,
         "BAND_MISSING": 394,
         "CONNECTOR_JUMPER_REQUIRED": 156,
@@ -17116,18 +16887,6 @@
             "BANDS_COVERED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -17139,12 +16898,12 @@
         "missing": []
       },
       "datasheet_url": "https://www.arubanetworks.com/assets/ds/DS_AP730Series.pdf",
-      "result_count": 27,
-      "excluded_count": 652,
+      "result_count": 26,
+      "excluded_count": 653,
       "exclusion_reason_counts": {
         "CONNECTOR_EXACT": 147,
         "BAND_MISSING": 105,
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 53,
         "CONNECTOR_GENDER_UNKNOWN": 7,
         "PATHS_INSUFFICIENT": 15,
@@ -17646,18 +17405,6 @@
             "MOUNT_REMOTE"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -17669,12 +17416,12 @@
         "missing": []
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00140933enw.pdf",
-      "result_count": 11,
-      "excluded_count": 668,
+      "result_count": 10,
+      "excluded_count": 669,
       "exclusion_reason_counts": {
         "CONNECTOR_EXACT": 165,
         "BAND_MISSING": 131,
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_INSUFFICIENT": 57,
         "CONNECTOR_GENDER_UNKNOWN": 5,
         "CONNECTOR_JUMPER_REQUIRED": 2,
@@ -17869,18 +17616,6 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -17895,12 +17630,12 @@
         ]
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00147705enw",
-      "result_count": 27,
-      "excluded_count": 652,
+      "result_count": 26,
+      "excluded_count": 653,
       "exclusion_reason_counts": {
         "CONNECTOR_EXACT": 147,
         "BAND_MISSING": 105,
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 53,
         "CONNECTOR_GENDER_UNKNOWN": 7,
         "PATHS_INSUFFICIENT": 15,
@@ -18402,18 +18137,6 @@
             "MOUNT_REMOTE"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -18425,10 +18148,10 @@
         "missing": []
       },
       "datasheet_url": "https://brandcentral.cambiumnetworks.com/m/1605ffefa3814519/original/XE3-4TN-Wi-Fi-6-Outdoor-Access-Point-Data-Sheet.pdf",
-      "result_count": 10,
-      "excluded_count": 669,
+      "result_count": 9,
+      "excluded_count": 670,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_EXACT": 139,
         "BAND_MISSING": 492,
         "CONNECTOR_JUMPER_REQUIRED": 160,
@@ -18608,18 +18331,6 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -18631,10 +18342,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9163e-access-point/nb-06-cat-9163e-series-access-ds-cte-en.html",
-      "result_count": 27,
-      "excluded_count": 652,
+      "result_count": 26,
+      "excluded_count": 653,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_EXACT": 126,
         "BAND_MISSING": 394,
         "CONNECTOR_JUMPER_REQUIRED": 156,
@@ -19134,18 +18845,6 @@
             "BANDS_COVERED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -19157,10 +18856,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.cisco.com/site/us/en/products/collateral/networking/wireless/access-points/wireless-9174-series-access-points-ds.html",
-      "result_count": 22,
-      "excluded_count": 657,
+      "result_count": 21,
+      "excluded_count": 658,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 641,
+        "CONNECTOR_FAMILY_MISMATCH": 642,
         "CONNECTOR_VARIANT_MISMATCH": 5,
         "CONNECTOR_EXACT": 4,
         "BAND_MISSING": 16,
@@ -19565,18 +19264,6 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -19588,10 +19275,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/networking/wireless/access-points/wireless-9177-series-access-points-ds.html",
-      "result_count": 9,
-      "excluded_count": 670,
+      "result_count": 8,
+      "excluded_count": 671,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_EXACT": 142,
         "BAND_MISSING": 409,
         "CONNECTOR_JUMPER_REQUIRED": 160,
@@ -19750,18 +19437,6 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -19773,10 +19448,10 @@
         "missing": []
       },
       "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/CW9179F_Datasheet",
-      "result_count": 131,
-      "excluded_count": 548,
+      "result_count": 130,
+      "excluded_count": 549,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 122,
         "PATHS_EXTRA": 33,
         "CONNECTOR_EXACT": 60,
@@ -22213,18 +21888,6 @@
             "CABLE_UNKNOWN"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -22236,10 +21899,10 @@
         "missing": []
       },
       "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR46E_Datasheet",
-      "result_count": 15,
-      "excluded_count": 664,
+      "result_count": 14,
+      "excluded_count": 665,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 580,
+        "CONNECTOR_FAMILY_MISMATCH": 581,
         "CONNECTOR_EXACT": 77,
         "PATHS_INSUFFICIENT": 57,
         "BAND_MISSING": 45,
@@ -22512,18 +22175,6 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -22535,10 +22186,10 @@
         "missing": []
       },
       "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR76_Datasheet",
-      "result_count": 131,
-      "excluded_count": 548,
+      "result_count": 130,
+      "excluded_count": 549,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 122,
         "PATHS_EXTRA": 33,
         "CONNECTOR_EXACT": 60,
@@ -24973,18 +24624,6 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
         }
@@ -24998,10 +24637,10 @@
         "missing": []
       },
       "datasheet_url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR86_Datasheet",
-      "result_count": 131,
-      "excluded_count": 548,
+      "result_count": 130,
+      "excluded_count": 549,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 122,
         "PATHS_EXTRA": 33,
         "CONNECTOR_EXACT": 60,
@@ -27438,18 +27077,6 @@
             "CABLE_UNKNOWN"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -27461,10 +27088,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/datasheet-c78-741988.html",
-      "result_count": 52,
-      "excluded_count": 627,
+      "result_count": 51,
+      "excluded_count": 628,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 580,
+        "CONNECTOR_FAMILY_MISMATCH": 581,
         "CONNECTOR_EXACT": 42,
         "PATHS_EXTRA": 27,
         "BAND_MISSING": 20,
@@ -28434,18 +28061,6 @@
             "NMO_MOUNT_REQUIRED",
             "MULTI_UNIT",
             "BANDS_COVERED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
         }
@@ -28459,10 +28074,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9120ax-series-access-points/datasheet-c78-742115.html",
-      "result_count": 52,
-      "excluded_count": 627,
+      "result_count": 51,
+      "excluded_count": 628,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 580,
+        "CONNECTOR_FAMILY_MISMATCH": 581,
         "CONNECTOR_EXACT": 42,
         "PATHS_EXTRA": 27,
         "BAND_MISSING": 20,
@@ -29432,18 +29047,6 @@
             "NMO_MOUNT_REQUIRED",
             "MULTI_UNIT",
             "BANDS_COVERED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
         }
@@ -29457,10 +29060,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9120ax-series-access-points/datasheet-c78-742115.html",
-      "result_count": 52,
-      "excluded_count": 627,
+      "result_count": 51,
+      "excluded_count": 628,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 580,
+        "CONNECTOR_FAMILY_MISMATCH": 581,
         "CONNECTOR_EXACT": 42,
         "PATHS_EXTRA": 27,
         "BAND_MISSING": 20,
@@ -30432,18 +30035,6 @@
             "BANDS_COVERED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -30455,10 +30046,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat9124-ser-ap-ds-cte-en.html",
-      "result_count": 25,
-      "excluded_count": 654,
+      "result_count": 24,
+      "excluded_count": 655,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_EXACT": 127,
         "PATHS_INSUFFICIENT": 134,
         "CONNECTOR_JUMPER_REQUIRED": 157,
@@ -30920,18 +30511,6 @@
             "BANDS_COVERED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -30943,10 +30522,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9100ax-access-points/nb-06-cat-9130-ser-ap-ds-cte-en.html",
-      "result_count": 26,
-      "excluded_count": 653,
+      "result_count": 25,
+      "excluded_count": 654,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 641,
+        "CONNECTOR_FAMILY_MISMATCH": 642,
         "CONNECTOR_VARIANT_MISMATCH": 5,
         "NMO_MOUNT_REQUIRED": 7,
         "BAND_MISSING": 8,
@@ -31427,18 +31006,6 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -31450,10 +31017,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9163e-access-point/nb-06-cat-9163e-series-access-ds-cte-en.html",
-      "result_count": 27,
-      "excluded_count": 652,
+      "result_count": 26,
+      "excluded_count": 653,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_EXACT": 126,
         "BAND_MISSING": 394,
         "CONNECTOR_JUMPER_REQUIRED": 156,
@@ -31953,18 +31520,6 @@
             "BANDS_COVERED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -31976,10 +31531,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.cisco.com/site/us/en/products/collateral/networking/wireless/access-points/wireless-9174-series-access-points-ds.html",
-      "result_count": 22,
-      "excluded_count": 657,
+      "result_count": 21,
+      "excluded_count": 658,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 641,
+        "CONNECTOR_FAMILY_MISMATCH": 642,
         "CONNECTOR_VARIANT_MISMATCH": 5,
         "CONNECTOR_EXACT": 4,
         "BAND_MISSING": 16,
@@ -32384,18 +31939,6 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -32407,10 +31950,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/networking/wireless/access-points/wireless-9177-series-access-points-ds.html",
-      "result_count": 9,
-      "excluded_count": 670,
+      "result_count": 8,
+      "excluded_count": 671,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_EXACT": 142,
         "BAND_MISSING": 409,
         "CONNECTOR_JUMPER_REQUIRED": 160,
@@ -32569,18 +32112,6 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -32592,10 +32123,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.cisco.com/c/dam/en/us/products/collateral/wireless/access-points/wireless-9179-series-access-points/wireless-9179f-access-point-ds.pdf",
-      "result_count": 131,
-      "excluded_count": 548,
+      "result_count": 130,
+      "excluded_count": 549,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 122,
         "PATHS_EXTRA": 33,
         "CONNECTOR_EXACT": 60,
@@ -35032,18 +34563,6 @@
             "CABLE_UNKNOWN"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -35055,10 +34574,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/networking/industrial-wireless/catalyst-iw9165-series-ds.html",
-      "result_count": 24,
-      "excluded_count": 655,
+      "result_count": 23,
+      "excluded_count": 656,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_EXACT": 131,
         "BAND_MISSING": 265,
         "CONNECTOR_JUMPER_REQUIRED": 154,
@@ -35497,18 +35016,6 @@
             "BANDS_COVERED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -35520,12 +35027,12 @@
         "missing": []
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/networking/industrial-wireless/catalyst-iw9165-series-ds.html",
-      "result_count": 28,
-      "excluded_count": 651,
+      "result_count": 27,
+      "excluded_count": 652,
       "exclusion_reason_counts": {
         "CONNECTOR_EXACT": 147,
         "BAND_MISSING": 106,
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 53,
         "CONNECTOR_GENDER_UNKNOWN": 6,
         "PATHS_INSUFFICIENT": 15,
@@ -36045,18 +35552,6 @@
             "CABLE_UNKNOWN"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -36068,10 +35563,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-iw9167-series/cat-iw9167e-heavy-duty-ap-ds.html",
-      "result_count": 9,
-      "excluded_count": 670,
+      "result_count": 8,
+      "excluded_count": 671,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_EXACT": 142,
         "BAND_MISSING": 492,
         "CONNECTOR_JUMPER_REQUIRED": 160,
@@ -36228,18 +35723,6 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
         }
@@ -36253,10 +35736,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-iw9167-series/cat-iw9167e-heavy-duty-ap-ds.html",
-      "result_count": 9,
-      "excluded_count": 670,
+      "result_count": 8,
+      "excluded_count": 671,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_EXACT": 142,
         "BAND_MISSING": 492,
         "CONNECTOR_JUMPER_REQUIRED": 160,
@@ -36415,18 +35898,6 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -36438,10 +35909,10 @@
         "missing": []
       },
       "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/683d99cb0cda4cb0b1c7f35275426fb6?v=f22e6320",
-      "result_count": 52,
-      "excluded_count": 627,
+      "result_count": 51,
+      "excluded_count": 628,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "CONNECTOR_EXACT": 127,
         "PATHS_EXTRA": 131,
         "CONNECTOR_GENDER_UNKNOWN": 6,
@@ -37411,18 +36882,6 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
         }
@@ -37436,10 +36895,10 @@
         "missing": []
       },
       "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/ap3020-series-access-points?v=0901f476",
-      "result_count": 52,
-      "excluded_count": 627,
+      "result_count": 51,
+      "excluded_count": 628,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "CONNECTOR_EXACT": 127,
         "PATHS_EXTRA": 131,
         "CONNECTOR_GENDER_UNKNOWN": 6,
@@ -38411,18 +37870,6 @@
             "CABLE_UNKNOWN"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -38434,10 +37881,10 @@
         "missing": []
       },
       "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/4673ef4f4e5142c2831c55f19feef077?v=7295689d",
-      "result_count": 117,
-      "excluded_count": 562,
+      "result_count": 116,
+      "excluded_count": 563,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "CONNECTOR_EXACT": 63,
         "PATHS_EXTRA": 53,
         "CONNECTOR_GENDER_UNKNOWN": 5,
@@ -40645,18 +40092,6 @@
             "CABLE_UNKNOWN"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -40670,10 +40105,10 @@
         ]
       },
       "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/fec04e4f4a9f439c805ae7e8b4e34a4f?v=6f5752c5",
-      "result_count": 117,
-      "excluded_count": 562,
+      "result_count": 116,
+      "excluded_count": 563,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "CONNECTOR_EXACT": 63,
         "PATHS_EXTRA": 53,
         "CONNECTOR_GENDER_UNKNOWN": 5,
@@ -42881,18 +42316,6 @@
             "CABLE_UNKNOWN"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -42906,10 +42329,10 @@
         ]
       },
       "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/6d28f7527fd0462db66e24ad571c6f25?v=3a022810",
-      "result_count": 131,
-      "excluded_count": 548,
+      "result_count": 130,
+      "excluded_count": 549,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 122,
         "PATHS_EXTRA": 33,
         "CONNECTOR_EXACT": 60,
@@ -45346,18 +44769,6 @@
             "CABLE_UNKNOWN"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -45369,12 +44780,12 @@
         "missing": []
       },
       "datasheet_url": "https://documentation.extremenetworks.com/AP4020FX%20Installation%20Guide/Wireless/Wireless_Hardware/ap4020fx_access_point_installation_guide/overview.shtml",
-      "result_count": 16,
-      "excluded_count": 663,
+      "result_count": 15,
+      "excluded_count": 664,
       "exclusion_reason_counts": {
         "CONNECTOR_EXACT": 160,
         "BAND_MISSING": 142,
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 17,
         "CONNECTOR_GENDER_UNKNOWN": 5,
         "PATHS_INSUFFICIENT": 42,
@@ -45664,18 +45075,6 @@
             "CABLE_UNKNOWN"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -45687,12 +45086,12 @@
         "missing": []
       },
       "datasheet_url": "https://documentation.extremenetworks.com/AP4020X%20Installation%20Guide/Wireless/Wireless_Hardware/AP4020X/overview.shtml",
-      "result_count": 66,
-      "excluded_count": 613,
+      "result_count": 65,
+      "excluded_count": 614,
       "exclusion_reason_counts": {
         "CONNECTOR_EXACT": 109,
         "PATHS_INSUFFICIENT": 60,
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 53,
         "CONNECTOR_GENDER_UNKNOWN": 6,
         "CONNECTOR_JUMPER_REQUIRED": 2,
@@ -46934,18 +46333,6 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -46959,10 +46346,10 @@
         ]
       },
       "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/7d50fe82f75041e1a2876b1c9862b02f?v=b19b8e5b",
-      "result_count": 27,
-      "excluded_count": 652,
+      "result_count": 26,
+      "excluded_count": 653,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_EXACT": 126,
         "BAND_MISSING": 477,
         "CONNECTOR_JUMPER_REQUIRED": 156,
@@ -47462,18 +46849,6 @@
             "BANDS_COVERED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -47487,12 +46862,12 @@
         ]
       },
       "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/8575c683463142ea8e0b9685b38e9a28?v=531b8602",
-      "result_count": 33,
-      "excluded_count": 646,
+      "result_count": 32,
+      "excluded_count": 647,
       "exclusion_reason_counts": {
         "CONNECTOR_EXACT": 143,
         "PATHS_INSUFFICIENT": 129,
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 17,
         "CONNECTOR_GENDER_UNKNOWN": 5,
         "CONNECTOR_JUMPER_REQUIRED": 2,
@@ -48105,18 +47480,6 @@
             "CABLE_UNKNOWN"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -48130,10 +47493,10 @@
         ]
       },
       "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/cab28784d77d4f26b9773eda6447f6d6?v=6155180f",
-      "result_count": 9,
-      "excluded_count": 670,
+      "result_count": 8,
+      "excluded_count": 671,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_EXACT": 142,
         "PATHS_INSUFFICIENT": 158,
         "CONNECTOR_JUMPER_REQUIRED": 160,
@@ -48292,18 +47655,6 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -48315,27 +47666,14 @@
         "missing": []
       },
       "datasheet_url": "https://www.extremenetworks.com/products/wi-fi-access-points/universal-aps-indoor/ap5022",
-      "result_count": 1,
-      "excluded_count": 678,
+      "result_count": 0,
+      "excluded_count": 679,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 671,
+        "CONNECTOR_FAMILY_MISMATCH": 672,
         "NMO_MOUNT_REQUIRED": 7,
         "BAND_MISSING": 22
       },
-      "results": [
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
-        }
-      ]
+      "results": []
     },
     "extreme:ap510cx": {
       "ap_id": "extreme:ap510cx",
@@ -48345,12 +47683,12 @@
         "missing": []
       },
       "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/4c2c0bfe364b4cc988a8cc7e048db9a8?v=287c9c21",
-      "result_count": 17,
-      "excluded_count": 662,
+      "result_count": 16,
+      "excluded_count": 663,
       "exclusion_reason_counts": {
         "CONNECTOR_EXACT": 159,
         "PATHS_INSUFFICIENT": 161,
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "CONNECTOR_GENDER_UNKNOWN": 5,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "BAND_MISSING": 17,
@@ -48657,18 +47995,6 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
         }
@@ -48684,12 +48010,12 @@
         ]
       },
       "datasheet_url": "https://extr-p-001.sitecorecontenthub.cloud/api/public/content/cbf82ff0e05c4b29a7dcc8d4fff20f9e?v=665d63d1",
-      "result_count": 17,
-      "excluded_count": 662,
+      "result_count": 16,
+      "excluded_count": 663,
       "exclusion_reason_counts": {
         "CONNECTOR_EXACT": 159,
         "PATHS_INSUFFICIENT": 161,
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "CONNECTOR_GENDER_UNKNOWN": 5,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "BAND_MISSING": 17,
@@ -48996,18 +48322,6 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
         }
@@ -49025,10 +48339,10 @@
         ]
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf",
-      "result_count": 64,
-      "excluded_count": 615,
+      "result_count": 63,
+      "excluded_count": 616,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 143,
         "PATHS_EXTRA": 116,
         "CONNECTOR_EXACT": 105,
@@ -50212,18 +49526,6 @@
             "CABLE_UNKNOWN"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -50235,10 +49537,10 @@
         "missing": []
       },
       "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-231g-233g-qsg",
-      "result_count": 52,
-      "excluded_count": 627,
+      "result_count": 51,
+      "excluded_count": 628,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "CONNECTOR_EXACT": 127,
         "PATHS_EXTRA": 131,
         "CONNECTOR_GENDER_UNKNOWN": 6,
@@ -51210,18 +50512,6 @@
             "CABLE_UNKNOWN"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -51233,12 +50523,12 @@
         "missing": []
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortiap-series.pdf",
-      "result_count": 27,
-      "excluded_count": 652,
+      "result_count": 26,
+      "excluded_count": 653,
       "exclusion_reason_counts": {
         "CONNECTOR_EXACT": 147,
         "BAND_MISSING": 105,
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 53,
         "CONNECTOR_GENDER_UNKNOWN": 7,
         "PATHS_INSUFFICIENT": 15,
@@ -51792,20 +51082,6 @@
           "warning_codes": [
             "MULTI_INTERFACE"
           ]
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
         }
       ]
     },
@@ -51817,10 +51093,10 @@
         "missing": []
       },
       "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-432f-234f-qsg",
-      "result_count": 25,
-      "excluded_count": 654,
+      "result_count": 24,
+      "excluded_count": 655,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_EXACT": 127,
         "PATHS_INSUFFICIENT": 134,
         "CONNECTOR_JUMPER_REQUIRED": 157,
@@ -52282,18 +51558,6 @@
             "BANDS_COVERED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -52307,10 +51571,10 @@
         ]
       },
       "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-432fr-qsg",
-      "result_count": 58,
-      "excluded_count": 621,
+      "result_count": 57,
+      "excluded_count": 622,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 145,
         "PATHS_INSUFFICIENT": 77,
         "PATHS_EXTRA": 33,
@@ -53384,18 +52648,6 @@
             "BANDS_COVERED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -53409,10 +52661,10 @@
         ]
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortiap-series.pdf",
-      "result_count": 131,
-      "excluded_count": 548,
+      "result_count": 130,
+      "excluded_count": 549,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 122,
         "PATHS_EXTRA": 33,
         "CONNECTOR_EXACT": 60,
@@ -56109,20 +55361,6 @@
           "warning_codes": [
             "MULTI_INTERFACE"
           ]
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
         }
       ]
     },
@@ -56136,11 +55374,11 @@
         ]
       },
       "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-431f-433f-qsg",
-      "result_count": 41,
-      "excluded_count": 638,
+      "result_count": 40,
+      "excluded_count": 639,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 638,
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "AP_PROFILE_INCOMPLETE": 639,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "CONNECTOR_EXACT": 140,
         "PATHS_EXTRA": 149,
         "CONNECTOR_GENDER_UNKNOWN": 7,
@@ -56502,19 +55740,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "mobile-mark:pskn3-24-55",
           "status": "review_required",
           "confidence": "low",
@@ -56832,10 +56057,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortiap-series.pdf",
-      "result_count": 117,
-      "excluded_count": 562,
+      "result_count": 116,
+      "excluded_count": 563,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "CONNECTOR_EXACT": 63,
         "PATHS_EXTRA": 53,
         "CONNECTOR_GENDER_UNKNOWN": 5,
@@ -59043,18 +58268,6 @@
             "CABLE_UNKNOWN"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -59066,12 +58279,12 @@
         "missing": []
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortiap-series.pdf",
-      "result_count": 11,
-      "excluded_count": 668,
+      "result_count": 10,
+      "excluded_count": 669,
       "exclusion_reason_counts": {
         "CONNECTOR_EXACT": 165,
         "BAND_MISSING": 131,
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_INSUFFICIENT": 57,
         "CONNECTOR_GENDER_UNKNOWN": 5,
         "CONNECTOR_JUMPER_REQUIRED": 2,
@@ -59286,20 +58499,6 @@
           "warning_codes": [
             "MULTI_INTERFACE"
           ]
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
         }
       ]
     },
@@ -59313,11 +58512,11 @@
         ]
       },
       "datasheet_url": "https://docs.fortinet.com/document/fortiap-u/hardware/fortiap-u432f-u234f-quickstart-guide",
-      "result_count": 324,
-      "excluded_count": 355,
+      "result_count": 323,
+      "excluded_count": 356,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 355,
-        "CONNECTOR_FAMILY_MISMATCH": 355
+        "AP_PROFILE_INCOMPLETE": 356,
+        "CONNECTOR_FAMILY_MISMATCH": 356
       },
       "results": [
         {
@@ -61260,19 +60459,6 @@
             "NMO_MOUNT_REQUIRED",
             "PATH_GROUPS_UNKNOWN",
             "PATHS_INSUFFICIENT"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
         },
@@ -64640,12 +63826,12 @@
         "missing": []
       },
       "datasheet_url": "https://docs.fortinet.com/document/fortiap-u/hardware/fortiap-u431f-u433f-quickstart-guide",
-      "result_count": 2,
-      "excluded_count": 677,
+      "result_count": 1,
+      "excluded_count": 678,
       "exclusion_reason_counts": {
         "CONNECTOR_EXACT": 172,
         "PATHS_INSUFFICIENT": 177,
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "CONNECTOR_GENDER_UNKNOWN": 7,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "BAND_MISSING": 17,
@@ -64670,18 +63856,6 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -64693,12 +63867,12 @@
         "missing": []
       },
       "datasheet_url": "https://h20195.www2.hpe.com/v2/getpdf.aspx/a00156795enw.pdf",
-      "result_count": 27,
-      "excluded_count": 652,
+      "result_count": 26,
+      "excluded_count": 653,
       "exclusion_reason_counts": {
         "CONNECTOR_EXACT": 147,
         "BAND_MISSING": 105,
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 53,
         "CONNECTOR_GENDER_UNKNOWN": 7,
         "PATHS_INSUFFICIENT": 15,
@@ -65200,18 +64374,6 @@
             "MOUNT_REMOTE"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -65223,10 +64385,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.juniper.net/content/dam/www/assets/datasheets/us/en/access-points/ap32.pdf",
-      "result_count": 117,
-      "excluded_count": 562,
+      "result_count": 116,
+      "excluded_count": 563,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "CONNECTOR_EXACT": 63,
         "PATHS_EXTRA": 53,
         "CONNECTOR_GENDER_UNKNOWN": 5,
@@ -67662,20 +66824,6 @@
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": [
             "MULTI_INTERFACE"
@@ -67691,10 +66839,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a50014091enw",
-      "result_count": 9,
-      "excluded_count": 670,
+      "result_count": 8,
+      "excluded_count": 671,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 660,
+        "CONNECTOR_FAMILY_MISMATCH": 661,
         "CONNECTOR_VARIANT_MISMATCH": 5,
         "NMO_MOUNT_REQUIRED": 5,
         "BAND_MISSING": 5
@@ -67869,20 +67017,6 @@
           "warning_codes": [
             "MULTI_INTERFACE"
           ]
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
         }
       ]
     },
@@ -67894,10 +67028,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00150854enw",
-      "result_count": 117,
-      "excluded_count": 562,
+      "result_count": 116,
+      "excluded_count": 563,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "CONNECTOR_EXACT": 63,
         "PATHS_EXTRA": 53,
         "CONNECTOR_GENDER_UNKNOWN": 5,
@@ -70337,20 +69471,6 @@
           "warning_codes": [
             "MULTI_INTERFACE"
           ]
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
         }
       ]
     },
@@ -70362,10 +69482,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.juniper.net/content/dam/www/assets/datasheets/us/en/access-points/ap45-datasheet.pdf",
-      "result_count": 9,
-      "excluded_count": 670,
+      "result_count": 8,
+      "excluded_count": 671,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 660,
+        "CONNECTOR_FAMILY_MISMATCH": 661,
         "CONNECTOR_VARIANT_MISMATCH": 5,
         "NMO_MOUNT_REQUIRED": 5,
         "BAND_MISSING": 5
@@ -70540,20 +69660,6 @@
           "warning_codes": [
             "MULTI_INTERFACE"
           ]
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
         }
       ]
     },
@@ -70565,10 +69671,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.juniper.net/content/dam/www/assets/datasheets/us/en/access-points/ap47-access-point-datasheet.pdf",
-      "result_count": 6,
-      "excluded_count": 673,
+      "result_count": 5,
+      "excluded_count": 674,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 660,
+        "CONNECTOR_FAMILY_MISMATCH": 661,
         "CONNECTOR_VARIANT_MISMATCH": 6,
         "NMO_MOUNT_REQUIRED": 7,
         "BAND_MISSING": 12
@@ -70683,20 +69789,6 @@
           "warning_codes": [
             "MULTI_INTERFACE"
           ]
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
         }
       ]
     },
@@ -70708,10 +69800,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00150787enw",
-      "result_count": 131,
-      "excluded_count": 548,
+      "result_count": 130,
+      "excluded_count": 549,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 122,
         "PATHS_EXTRA": 33,
         "CONNECTOR_EXACT": 60,
@@ -73408,20 +72500,6 @@
           "warning_codes": [
             "MULTI_INTERFACE"
           ]
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
         }
       ]
     },
@@ -73433,10 +72511,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.mist.com/wp-content/uploads/AP66-Mist-Installation-Guide-v8.pdf",
-      "result_count": 46,
-      "excluded_count": 633,
+      "result_count": 45,
+      "excluded_count": 634,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_EXACT": 111,
         "BAND_MISSING": 394,
         "CONNECTOR_JUMPER_REQUIRED": 152,
@@ -74292,18 +73370,6 @@
             "BANDS_COVERED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -74317,30 +73383,16 @@
         ]
       },
       "datasheet_url": "https://docs.meter.com/hardware/access-points/mw09",
-      "result_count": 1,
-      "excluded_count": 678,
+      "result_count": 0,
+      "excluded_count": 679,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 678,
-        "CONNECTOR_FAMILY_MISMATCH": 671,
+        "AP_PROFILE_INCOMPLETE": 679,
+        "CONNECTOR_FAMILY_MISMATCH": 672,
         "NMO_MOUNT_REQUIRED": 7,
         "BAND_MISSING": 5,
         "PATHS_INSUFFICIENT": 2
       },
-      "results": [
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
-        }
-      ]
+      "results": []
     },
     "ruckus:t350se": {
       "ap_id": "ruckus:t350se",
@@ -74350,10 +73402,10 @@
         "missing": []
       },
       "datasheet_url": "https://webresources.ruckuswireless.com/datasheets/t350/ds-ruckus-t350.pdf",
-      "result_count": 64,
-      "excluded_count": 615,
+      "result_count": 63,
+      "excluded_count": 616,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 143,
         "PATHS_EXTRA": 116,
         "CONNECTOR_EXACT": 105,
@@ -75537,18 +74589,6 @@
             "CABLE_UNKNOWN"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -75560,10 +74600,10 @@
         "missing": []
       },
       "datasheet_url": "https://webresources.commscope.com/download/assets/RUCKUS+T750+Data+Sheet/b363d8c63bd511f0b896d2e4a07eb9db",
-      "result_count": 131,
-      "excluded_count": 548,
+      "result_count": 130,
+      "excluded_count": 549,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 122,
         "PATHS_EXTRA": 33,
         "CONNECTOR_EXACT": 60,
@@ -78000,18 +77040,6 @@
             "CABLE_UNKNOWN"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -78025,28 +77053,15 @@
         ]
       },
       "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap603-outdoor/#specifications",
-      "result_count": 3,
-      "excluded_count": 676,
+      "result_count": 2,
+      "excluded_count": 677,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 676,
-        "CONNECTOR_FAMILY_MISMATCH": 671,
+        "AP_PROFILE_INCOMPLETE": 677,
+        "CONNECTOR_FAMILY_MISMATCH": 672,
         "NMO_MOUNT_REQUIRED": 5,
         "BAND_MISSING": 5
       },
       "results": [
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
-        },
         {
           "antenna_id": "te-connectivity:tra24-49003",
           "status": "review_required",
@@ -78095,28 +77110,15 @@
         ]
       },
       "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap625-outdoor-hd/#specifications",
-      "result_count": 3,
-      "excluded_count": 676,
+      "result_count": 2,
+      "excluded_count": 677,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 676,
-        "CONNECTOR_FAMILY_MISMATCH": 671,
+        "AP_PROFILE_INCOMPLETE": 677,
+        "CONNECTOR_FAMILY_MISMATCH": 672,
         "NMO_MOUNT_REQUIRED": 5,
         "BAND_MISSING": 5
       },
       "results": [
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
-        },
         {
           "antenna_id": "te-connectivity:tra24-49003",
           "status": "review_required",
@@ -78163,10 +77165,10 @@
         "missing": []
       },
       "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap668-outdoor-hd/#specifications",
-      "result_count": 131,
-      "excluded_count": 548,
+      "result_count": 130,
+      "excluded_count": 549,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 355,
+        "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 122,
         "PATHS_EXTRA": 33,
         "CONNECTOR_EXACT": 60,
@@ -80603,18 +79605,6 @@
             "CABLE_UNKNOWN"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -80629,11 +79619,11 @@
         ]
       },
       "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap725-outdoor/#specifications",
-      "result_count": 8,
-      "excluded_count": 671,
+      "result_count": 7,
+      "excluded_count": 672,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 671,
-        "CONNECTOR_FAMILY_MISMATCH": 671
+        "AP_PROFILE_INCOMPLETE": 672,
+        "CONNECTOR_FAMILY_MISMATCH": 672
       },
       "results": [
         {
@@ -80647,19 +79637,6 @@
             "AP_PROFILE_INCOMPLETE",
             "NMO_MOUNT_REQUIRED",
             "PATH_GROUPS_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
         },
@@ -80759,28 +79736,15 @@
         ]
       },
       "datasheet_url": "https://static.tp-link.com/upload/product-overview/2026/202605/20260522/Datasheet_EAP775-Outdoor%20v1.pdf",
-      "result_count": 3,
-      "excluded_count": 676,
+      "result_count": 2,
+      "excluded_count": 677,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 676,
-        "CONNECTOR_FAMILY_MISMATCH": 671,
+        "AP_PROFILE_INCOMPLETE": 677,
+        "CONNECTOR_FAMILY_MISMATCH": 672,
         "NMO_MOUNT_REQUIRED": 5,
         "BAND_MISSING": 5
       },
       "results": [
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
-        },
         {
           "antenna_id": "te-connectivity:tra24-49003",
           "status": "review_required",
@@ -80830,11 +79794,11 @@
         ]
       },
       "datasheet_url": "https://techspecs.ui.com/unifi/wifi/u7-industrial",
-      "result_count": 8,
-      "excluded_count": 671,
+      "result_count": 7,
+      "excluded_count": 672,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 671,
-        "CONNECTOR_FAMILY_MISMATCH": 671
+        "AP_PROFILE_INCOMPLETE": 672,
+        "CONNECTOR_FAMILY_MISMATCH": 672
       },
       "results": [
         {
@@ -80848,19 +79812,6 @@
             "AP_PROFILE_INCOMPLETE",
             "NMO_MOUNT_REQUIRED",
             "PATH_GROUPS_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
         },
@@ -80958,10 +79909,10 @@
         "missing": []
       },
       "datasheet_url": "https://techspecs.ui.com/unifi/wifi/u7-outdoor",
-      "result_count": 52,
-      "excluded_count": 627,
+      "result_count": 51,
+      "excluded_count": 628,
       "exclusion_reason_counts": {
-        "CONNECTOR_FAMILY_MISMATCH": 489,
+        "CONNECTOR_FAMILY_MISMATCH": 490,
         "CONNECTOR_EXACT": 127,
         "PATHS_EXTRA": 131,
         "CONNECTOR_GENDER_UNKNOWN": 6,
@@ -81933,18 +80884,6 @@
             "CABLE_UNKNOWN"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "ANTENNA_RF_INTERFACE_MISSING"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -81959,11 +80898,11 @@
         ]
       },
       "datasheet_url": "https://techspecs.ui.com/unifi/wifi/u7-pro-outdoor-us",
-      "result_count": 8,
-      "excluded_count": 671,
+      "result_count": 7,
+      "excluded_count": 672,
       "exclusion_reason_counts": {
-        "AP_PROFILE_INCOMPLETE": 671,
-        "CONNECTOR_FAMILY_MISMATCH": 671
+        "AP_PROFILE_INCOMPLETE": 672,
+        "CONNECTOR_FAMILY_MISMATCH": 672
       },
       "results": [
         {
@@ -81977,19 +80916,6 @@
             "AP_PROFILE_INCOMPLETE",
             "NMO_MOUNT_REQUIRED",
             "PATH_GROUPS_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "mobile-mark:a212405b",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": null,
-          "vendor_listed": false,
-          "evidence": [],
-          "reason_codes": [
-            "AP_PROFILE_INCOMPLETE",
-            "ANTENNA_RF_INTERFACE_MISSING"
           ],
           "warning_codes": []
         },

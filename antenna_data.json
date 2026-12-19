@@ -61995,7 +61995,7 @@
     },
     "connector": "SMA / config",
     "lead_count": 1,
-    "mount_type": "Direct connector whip",
+    "mount_type": "Magnet mount",
     "image_url": "images/mobile-mark/a212405b.jpg",
     "datasheet_urls": [
       {
@@ -62022,12 +62022,36 @@
       "product_slug": "a212405b"
     },
     "antenna_id": "mobile-mark:a212405b",
-    "rf_interfaces": [],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "pigtail",
+        "connector_family": "tnc",
+        "connector_variant": null,
+        "connector_label": "TNC connector",
+        "mating": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": true,
+          "length_mm": 3658,
+          "type": "Micro Loss 900",
+          "removable": false
+        }
+      }
+    ],
     "cable_length": "12 ft (3658 mm)",
     "cable_type": "Micro Loss 900",
     "field_notes": {
       "cable": "https://www.mobilemark.com/download/2037/wifi-networks/7442/a212405b-data-sheet.pdf page 1: \"supplied complete with 12 feet of Micro Loss 900 coax and a TNC connector installed.\"",
-      "connector": "https://www.mobilemark.com/download/2037/wifi-networks/7442/a212405b-data-sheet.pdf page 1: ships with a TNC connector installed; \"Optional connector terminations are available.\" Sheet names no order codes for the optional terminations, so rf_interfaces left empty (no connector_options)."
+      "connector": "https://www.mobilemark.com/download/2037/wifi-networks/7442/a212405b-data-sheet.pdf: \"supplied complete with 12 feet of Micro Loss 900 coax and a TNC connector installed\"; the sheet doesn't say plug or jack, so mating is left null. \"Optional connector terminations are available\" by request only (no order codes).",
+      "mount": "https://www.mobilemark.com/download/2037/wifi-networks/7442/a212405b-data-sheet.pdf: integrated heavy-duty magnet mount with a mylar base."
     }
   },
   {
