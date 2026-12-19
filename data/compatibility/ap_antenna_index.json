@@ -1,7 +1,7 @@
 {
   "schema_name": "antennacomparison.ap-antenna-index",
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-19T02:56:15.913Z",
+  "generated_at": "2026-12-19T03:51:25.060Z",
   "ap_export": {
     "schema_name": "apcomparison.external-antenna-profiles",
     "schema_version": "1.1.0",
@@ -23,11 +23,11 @@
   },
   "antenna_count": 679,
   "status_counts": {
-    "direct_fit": 2933,
-    "requires_cable": 562,
+    "direct_fit": 3009,
+    "requires_cable": 586,
     "requires_adapter": 62,
     "vendor_listed_unverified": 0,
-    "review_required": 720,
+    "review_required": 620,
     "incompatible": 54796
   },
   "disclaimer": "Compatibility results are best-effort informational guidance, not a manufacturer approval, warranty, installation instruction, regulatory determination, or guarantee of performance. Verify all part numbers, accessories, restrictions, and regional requirements with the manufacturers before purchase or installation.",
@@ -506,7 +506,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "LEADS_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -525,7 +525,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "LEADS_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -544,7 +544,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "LEADS_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -1803,11 +1803,12 @@
       "result_count": 11,
       "excluded_count": 668,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 161,
+        "CONNECTOR_EXACT": 165,
         "BAND_MISSING": 137,
         "CONNECTOR_FAMILY_MISMATCH": 489,
         "PATHS_INSUFFICIENT": 57,
-        "CONNECTOR_GENDER_UNKNOWN": 11,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7,
         "PATHS_EXTRA": 1
       },
@@ -2636,6 +2637,25 @@
         },
         {
           "antenna_id": "cisco:cw-ant-t-d3-n",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "MOUNT_DIRECT"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-ts06360-n",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 2,
@@ -3583,25 +3603,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:aio-ts06360-n",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "mobile-mark:a212405b",
           "status": "review_required",
           "confidence": "low",
@@ -3626,11 +3627,12 @@
       "result_count": 33,
       "excluded_count": 646,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 140,
+        "CONNECTOR_EXACT": 143,
         "PATHS_INSUFFICIENT": 129,
         "CONNECTOR_FAMILY_MISMATCH": 489,
         "PATHS_EXTRA": 17,
-        "CONNECTOR_GENDER_UNKNOWN": 10,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_JUMPER_REQUIRED": 2,
         "BAND_MISSING": 28,
         "NMO_MOUNT_REQUIRED": 7
       },
@@ -3959,6 +3961,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:ai-th06120",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "fortinet:fant-06abgn-0606-o-r",
           "status": "direct_fit",
           "confidence": "medium",
@@ -4187,24 +4208,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai-th06120",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:ai-th08055",
           "status": "review_required",
           "confidence": "low",
@@ -4265,12 +4268,13 @@
       "result_count": 31,
       "excluded_count": 648,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 142,
+        "CONNECTOR_EXACT": 145,
         "BAND_MISSING": 125,
         "CONNECTOR_FAMILY_MISMATCH": 489,
         "PATHS_EXTRA": 17,
-        "CONNECTOR_GENDER_UNKNOWN": 10,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "PATHS_INSUFFICIENT": 27,
+        "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7
       },
       "results": [
@@ -4598,6 +4602,44 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:ai-th06120",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-ts06360",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 6,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "fortinet:fant-06beax-1313-d-r",
           "status": "direct_fit",
           "confidence": "medium",
@@ -4770,24 +4812,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai-th06120",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:ai-th08055",
           "status": "review_required",
           "confidence": "low",
@@ -4818,25 +4842,6 @@
           "reason_codes": [
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai-ts06360",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 6,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
           ],
@@ -5631,6 +5636,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:aio-ts06360-n",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "MOUNT_DIRECT"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "meraki:cw-ant-d1-ns-00",
           "status": "direct_fit",
           "confidence": "medium",
@@ -6194,25 +6218,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:aio-ts06360-n",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "mobile-mark:a212405b",
           "status": "review_required",
           "confidence": "low",
@@ -6495,6 +6500,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:aio-ts06360-n",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 6,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "MOUNT_DIRECT"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "meraki:cw-ant-o1-ns-00",
           "status": "direct_fit",
           "confidence": "medium",
@@ -6757,25 +6781,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:aio-ts06360-n",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 6,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "mobile-mark:a212405b",
           "status": "review_required",
           "confidence": "low",
@@ -6801,9 +6806,9 @@
       "excluded_count": 627,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 489,
-        "CONNECTOR_EXACT": 123,
+        "CONNECTOR_EXACT": 127,
         "PATHS_EXTRA": 131,
-        "CONNECTOR_GENDER_UNKNOWN": 10,
+        "CONNECTOR_GENDER_UNKNOWN": 6,
         "NMO_MOUNT_REQUIRED": 5,
         "BAND_MISSING": 7
       },
@@ -7227,6 +7232,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:ai-ts06360",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "extreme:ml-2452-apa2-01",
           "status": "direct_fit",
           "confidence": "medium",
@@ -7647,6 +7671,42 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:ai0-dd05120-rpsma",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "PATHS_EXACT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai0-dd75060-rpsma",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "PATHS_EXACT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "pctel:mcmi24583rpsma",
           "status": "requires_cable",
           "confidence": "medium",
@@ -7701,62 +7761,7 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai-ts06360",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai0-dd05120-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:aio-dd15020-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai0-dd75060-rpsma",
           "status": "review_required",
           "confidence": "low",
           "units_required": 1,
@@ -7799,9 +7804,9 @@
       "excluded_count": 562,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 489,
-        "CONNECTOR_EXACT": 62,
+        "CONNECTOR_EXACT": 63,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 6,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "PATHS_INSUFFICIENT": 9,
         "BAND_MISSING": 11,
         "NMO_MOUNT_REQUIRED": 5
@@ -8640,6 +8645,82 @@
             "MULTI_UNIT",
             "BANDS_COVERED",
             "MOUNT_DIRECT"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq06120",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq08055",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-ts06360",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-dq15021-rpsma",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -9786,6 +9867,42 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:ai0-dd05120-rpsma",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "MULTI_UNIT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai0-dd75060-rpsma",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "MULTI_UNIT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "pctel:mcmi24583rpsma",
           "status": "requires_cable",
           "confidence": "medium",
@@ -9878,79 +9995,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai-tq06120",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai-tq08055",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai-ts06360",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai0-dd05120-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:aio-dd15020-rpsma",
           "status": "review_required",
           "confidence": "low",
@@ -9963,42 +10007,6 @@
           "reason_codes": [
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai0-dd75060-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:aio-dq15021-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
           ],
@@ -10029,11 +10037,12 @@
       "result_count": 33,
       "excluded_count": 646,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 140,
+        "CONNECTOR_EXACT": 143,
         "PATHS_INSUFFICIENT": 129,
         "CONNECTOR_FAMILY_MISMATCH": 489,
         "PATHS_EXTRA": 17,
-        "CONNECTOR_GENDER_UNKNOWN": 10,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_JUMPER_REQUIRED": 2,
         "BAND_MISSING": 11,
         "NMO_MOUNT_REQUIRED": 7
       },
@@ -10362,6 +10371,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:ai-th06120",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "fortinet:fant-06abgn-0606-o-r",
           "status": "direct_fit",
           "confidence": "medium",
@@ -10590,24 +10618,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai-th06120",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:ai-th08055",
           "status": "review_required",
           "confidence": "low",
@@ -10669,9 +10679,9 @@
       "excluded_count": 562,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 489,
-        "CONNECTOR_EXACT": 62,
+        "CONNECTOR_EXACT": 63,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 6,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "PATHS_INSUFFICIENT": 9,
         "BAND_MISSING": 11,
         "NMO_MOUNT_REQUIRED": 5
@@ -11510,6 +11520,82 @@
             "MULTI_UNIT",
             "BANDS_COVERED",
             "MOUNT_DIRECT"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq06120",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq08055",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-ts06360",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-dq15021-rpsma",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -12656,6 +12742,42 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:ai0-dd05120-rpsma",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "MULTI_UNIT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai0-dd75060-rpsma",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "MULTI_UNIT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "pctel:mcmi24583rpsma",
           "status": "requires_cable",
           "confidence": "medium",
@@ -12748,79 +12870,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai-tq06120",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai-tq08055",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai-ts06360",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai0-dd05120-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:aio-dd15020-rpsma",
           "status": "review_required",
           "confidence": "low",
@@ -12833,42 +12882,6 @@
           "reason_codes": [
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai0-dd75060-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:aio-dq15021-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
           ],
@@ -13964,6 +13977,25 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-ts06360-n",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "MOUNT_DIRECT"
           ],
           "warning_codes": []
         },
@@ -15789,25 +15821,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:aio-ts06360-n",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:ws-ao-dq05120n",
           "status": "review_required",
           "confidence": "low",
@@ -15850,12 +15863,13 @@
       "result_count": 27,
       "excluded_count": 652,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 145,
+        "CONNECTOR_EXACT": 147,
         "BAND_MISSING": 105,
         "CONNECTOR_FAMILY_MISMATCH": 489,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 11,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "PATHS_INSUFFICIENT": 15,
+        "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7
       },
       "results": [
@@ -16046,6 +16060,44 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq06120",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq08055",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -16317,42 +16369,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai-tq06120",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai-tq08055",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "mobile-mark:a212405b",
           "status": "review_required",
           "confidence": "low",
@@ -16377,11 +16393,12 @@
       "result_count": 11,
       "excluded_count": 668,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 161,
+        "CONNECTOR_EXACT": 165,
         "BAND_MISSING": 131,
         "CONNECTOR_FAMILY_MISMATCH": 489,
         "PATHS_INSUFFICIENT": 57,
-        "CONNECTOR_GENDER_UNKNOWN": 11,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7,
         "PATHS_EXTRA": 1
       },
@@ -17125,12 +17142,13 @@
       "result_count": 27,
       "excluded_count": 652,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 145,
+        "CONNECTOR_EXACT": 147,
         "BAND_MISSING": 105,
         "CONNECTOR_FAMILY_MISMATCH": 489,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 11,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "PATHS_INSUFFICIENT": 15,
+        "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7
       },
       "results": [
@@ -17321,6 +17339,44 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq06120",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq08055",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -17592,42 +17648,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai-tq06120",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai-tq08055",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "mobile-mark:a212405b",
           "status": "review_required",
           "confidence": "low",
@@ -17652,11 +17672,12 @@
       "result_count": 11,
       "excluded_count": 668,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 161,
+        "CONNECTOR_EXACT": 165,
         "BAND_MISSING": 131,
         "CONNECTOR_FAMILY_MISMATCH": 489,
         "PATHS_INSUFFICIENT": 57,
-        "CONNECTOR_GENDER_UNKNOWN": 11,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7,
         "PATHS_EXTRA": 1
       },
@@ -17877,12 +17898,13 @@
       "result_count": 27,
       "excluded_count": 652,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 145,
+        "CONNECTOR_EXACT": 147,
         "BAND_MISSING": 105,
         "CONNECTOR_FAMILY_MISMATCH": 489,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 11,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "PATHS_INSUFFICIENT": 15,
+        "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7
       },
       "results": [
@@ -18073,6 +18095,44 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq06120",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq08055",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -18340,42 +18400,6 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "MOUNT_REMOTE"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai-tq06120",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai-tq08055",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         },
@@ -20333,6 +20357,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:aio-ts06360-n",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "MOUNT_DIRECT"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "extreme:ml-2452-hpa6-01",
           "status": "direct_fit",
           "confidence": "medium",
@@ -22154,25 +22197,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:aio-ts06360-n",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:ws-ao-dq05120n",
           "status": "review_required",
           "confidence": "low",
@@ -22216,10 +22240,9 @@
       "excluded_count": 664,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 580,
-        "CONNECTOR_EXACT": 76,
+        "CONNECTOR_EXACT": 77,
         "PATHS_INSUFFICIENT": 57,
         "BAND_MISSING": 45,
-        "CONNECTOR_GENDER_UNKNOWN": 1,
         "NMO_MOUNT_REQUIRED": 7,
         "PATHS_EXTRA": 7
       },
@@ -23096,6 +23119,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:aio-ts06360-n",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "MOUNT_DIRECT"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "extreme:ml-2452-hpa6-01",
           "status": "direct_fit",
           "confidence": "medium",
@@ -24910,25 +24952,6 @@
           ],
           "reason_codes": [
             "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:aio-ts06360-n",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -25559,6 +25582,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:aio-ts06360-n",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "MOUNT_DIRECT"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "extreme:ml-2452-hpa6-01",
           "status": "direct_fit",
           "confidence": "medium",
@@ -27380,25 +27422,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:aio-ts06360-n",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:ws-ao-dq05120n",
           "status": "review_required",
           "confidence": "low",
@@ -27905,6 +27928,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "meraki:cw-ant-t-o4-r",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "MOUNT_DIRECT"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "meraki:ma-ant-3-a1",
           "status": "direct_fit",
           "confidence": "medium",
@@ -28392,24 +28434,6 @@
             "NMO_MOUNT_REQUIRED",
             "MULTI_UNIT",
             "BANDS_COVERED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "meraki:cw-ant-t-o4-r",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         },
@@ -28902,6 +28926,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "meraki:cw-ant-t-o4-r",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "MOUNT_DIRECT"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "meraki:ma-ant-3-a1",
           "status": "direct_fit",
           "confidence": "medium",
@@ -29389,24 +29432,6 @@
             "NMO_MOUNT_REQUIRED",
             "MULTI_UNIT",
             "BANDS_COVERED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "meraki:cw-ant-t-o4-r",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         },
@@ -29899,6 +29924,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "meraki:cw-ant-t-o4-r",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "MOUNT_DIRECT"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "meraki:ma-ant-3-a1",
           "status": "direct_fit",
           "confidence": "medium",
@@ -30386,24 +30430,6 @@
             "NMO_MOUNT_REQUIRED",
             "MULTI_UNIT",
             "BANDS_COVERED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "meraki:cw-ant-t-o4-r",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         },
@@ -31289,6 +31315,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "cisco:c-ant9104",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "meraki:cw-ant-t-d2-d8",
           "status": "direct_fit",
           "confidence": "medium",
@@ -31380,25 +31425,6 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "cisco:c-ant9104",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         },
@@ -33150,6 +33176,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:aio-ts06360-n",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "MOUNT_DIRECT"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "extreme:ml-2452-hpa6-01",
           "status": "direct_fit",
           "confidence": "medium",
@@ -34971,25 +35016,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:aio-ts06360-n",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:ws-ao-dq05120n",
           "status": "review_required",
           "confidence": "low",
@@ -35100,6 +35126,25 @@
         },
         {
           "antenna_id": "cisco:cw-ant-t-d3-n",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "MOUNT_DIRECT"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-ts06360-n",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 2,
@@ -35454,25 +35499,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:aio-ts06360-n",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "mobile-mark:a212405b",
           "status": "review_required",
           "confidence": "low",
@@ -35497,12 +35523,13 @@
       "result_count": 28,
       "excluded_count": 651,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 145,
+        "CONNECTOR_EXACT": 147,
         "BAND_MISSING": 106,
         "CONNECTOR_FAMILY_MISMATCH": 489,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 10,
+        "CONNECTOR_GENDER_UNKNOWN": 6,
         "PATHS_INSUFFICIENT": 15,
+        "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7
       },
       "results": [
@@ -35693,6 +35720,44 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq06120",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq08055",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -35960,42 +36025,6 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "MOUNT_REMOTE"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai-tq06120",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai-tq08055",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         },
@@ -36413,9 +36442,9 @@
       "excluded_count": 627,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 489,
-        "CONNECTOR_EXACT": 123,
+        "CONNECTOR_EXACT": 127,
         "PATHS_EXTRA": 131,
-        "CONNECTOR_GENDER_UNKNOWN": 10,
+        "CONNECTOR_GENDER_UNKNOWN": 6,
         "NMO_MOUNT_REQUIRED": 5,
         "BAND_MISSING": 7
       },
@@ -36835,6 +36864,25 @@
             "MULTI_UNIT",
             "BANDS_COVERED",
             "MOUNT_DIRECT"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-ts06360",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -37259,6 +37307,42 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:ai0-dd05120-rpsma",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "PATHS_EXACT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai0-dd75060-rpsma",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "PATHS_EXACT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "pctel:mcmi24583rpsma",
           "status": "requires_cable",
           "confidence": "medium",
@@ -37313,62 +37397,7 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai-ts06360",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai0-dd05120-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:aio-dd15020-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai0-dd75060-rpsma",
           "status": "review_required",
           "confidence": "low",
           "units_required": 1,
@@ -37411,9 +37440,9 @@
       "excluded_count": 627,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 489,
-        "CONNECTOR_EXACT": 123,
+        "CONNECTOR_EXACT": 127,
         "PATHS_EXTRA": 131,
-        "CONNECTOR_GENDER_UNKNOWN": 10,
+        "CONNECTOR_GENDER_UNKNOWN": 6,
         "NMO_MOUNT_REQUIRED": 5,
         "BAND_MISSING": 7
       },
@@ -37833,6 +37862,25 @@
             "MULTI_UNIT",
             "BANDS_COVERED",
             "MOUNT_DIRECT"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-ts06360",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -38257,6 +38305,42 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:ai0-dd05120-rpsma",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "PATHS_EXACT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai0-dd75060-rpsma",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "PATHS_EXACT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "pctel:mcmi24583rpsma",
           "status": "requires_cable",
           "confidence": "medium",
@@ -38311,62 +38395,7 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai-ts06360",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai0-dd05120-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:aio-dd15020-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai0-dd75060-rpsma",
           "status": "review_required",
           "confidence": "low",
           "units_required": 1,
@@ -38409,9 +38438,9 @@
       "excluded_count": 562,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 489,
-        "CONNECTOR_EXACT": 62,
+        "CONNECTOR_EXACT": 63,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 6,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "PATHS_INSUFFICIENT": 9,
         "BAND_MISSING": 11,
         "NMO_MOUNT_REQUIRED": 5
@@ -39250,6 +39279,82 @@
             "MULTI_UNIT",
             "BANDS_COVERED",
             "MOUNT_DIRECT"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq06120",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq08055",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-ts06360",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-dq15021-rpsma",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -40396,6 +40501,42 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:ai0-dd05120-rpsma",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "MULTI_UNIT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai0-dd75060-rpsma",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "MULTI_UNIT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "pctel:mcmi24583rpsma",
           "status": "requires_cable",
           "confidence": "medium",
@@ -40488,79 +40629,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai-tq06120",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai-tq08055",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai-ts06360",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai0-dd05120-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:aio-dd15020-rpsma",
           "status": "review_required",
           "confidence": "low",
@@ -40573,42 +40641,6 @@
           "reason_codes": [
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai0-dd75060-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:aio-dq15021-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
           ],
@@ -40642,9 +40674,9 @@
       "excluded_count": 562,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 489,
-        "CONNECTOR_EXACT": 62,
+        "CONNECTOR_EXACT": 63,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 6,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "PATHS_INSUFFICIENT": 9,
         "BAND_MISSING": 22,
         "NMO_MOUNT_REQUIRED": 5
@@ -41487,6 +41519,82 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:ai-tq06120",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq08055",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-ts06360",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-dq15021-rpsma",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "extreme:ml-2452-apa2-01",
           "status": "direct_fit",
           "confidence": "medium",
@@ -42629,6 +42737,42 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:ai0-dd05120-rpsma",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "MULTI_UNIT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai0-dd75060-rpsma",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "MULTI_UNIT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "pctel:mcmi24583rpsma",
           "status": "requires_cable",
           "confidence": "medium",
@@ -42721,79 +42865,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai-tq06120",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai-tq08055",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai-ts06360",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai0-dd05120-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:aio-dd15020-rpsma",
           "status": "review_required",
           "confidence": "low",
@@ -42806,42 +42877,6 @@
           "reason_codes": [
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai0-dd75060-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:aio-dq15021-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
           ],
@@ -43451,6 +43486,25 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-ts06360-n",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "MOUNT_DIRECT"
           ],
           "warning_codes": []
         },
@@ -45276,25 +45330,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:aio-ts06360-n",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:ws-ao-dq05120n",
           "status": "review_required",
           "confidence": "low",
@@ -45337,12 +45372,13 @@
       "result_count": 16,
       "excluded_count": 663,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 157,
+        "CONNECTOR_EXACT": 160,
         "BAND_MISSING": 142,
         "CONNECTOR_FAMILY_MISMATCH": 489,
         "PATHS_EXTRA": 17,
-        "CONNECTOR_GENDER_UNKNOWN": 10,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "PATHS_INSUFFICIENT": 42,
+        "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7
       },
       "results": [
@@ -45518,6 +45554,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:ai-th06120",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "fortinet:fant-06beax-1313-d-r",
           "status": "direct_fit",
           "confidence": "medium",
@@ -45571,24 +45626,6 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai-th06120",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         },
@@ -45653,11 +45690,12 @@
       "result_count": 66,
       "excluded_count": 613,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 108,
+        "CONNECTOR_EXACT": 109,
         "PATHS_INSUFFICIENT": 60,
         "CONNECTOR_FAMILY_MISMATCH": 489,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 9,
+        "CONNECTOR_GENDER_UNKNOWN": 6,
+        "CONNECTOR_JUMPER_REQUIRED": 2,
         "BAND_MISSING": 28,
         "NMO_MOUNT_REQUIRED": 7
       },
@@ -46077,6 +46115,63 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq06120",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq08055",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-dq15021-rpsma",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -46841,60 +46936,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai-tq06120",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai-tq08055",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:aio-dq15021-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "mobile-mark:a212405b",
           "status": "review_required",
           "confidence": "low",
@@ -47449,11 +47490,12 @@
       "result_count": 33,
       "excluded_count": 646,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 140,
+        "CONNECTOR_EXACT": 143,
         "PATHS_INSUFFICIENT": 129,
         "CONNECTOR_FAMILY_MISMATCH": 489,
         "PATHS_EXTRA": 17,
-        "CONNECTOR_GENDER_UNKNOWN": 10,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_JUMPER_REQUIRED": 2,
         "BAND_MISSING": 17,
         "NMO_MOUNT_REQUIRED": 7
       },
@@ -47782,6 +47824,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:ai-th06120",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "fortinet:fant-06abgn-0606-o-r",
           "status": "direct_fit",
           "confidence": "medium",
@@ -48006,24 +48067,6 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai-th06120",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         },
@@ -48305,10 +48348,11 @@
       "result_count": 17,
       "excluded_count": 662,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 155,
+        "CONNECTOR_EXACT": 159,
         "PATHS_INSUFFICIENT": 161,
         "CONNECTOR_FAMILY_MISMATCH": 489,
-        "CONNECTOR_GENDER_UNKNOWN": 11,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_JUMPER_REQUIRED": 2,
         "BAND_MISSING": 17,
         "NMO_MOUNT_REQUIRED": 7,
         "PATHS_EXTRA": 1
@@ -48643,10 +48687,11 @@
       "result_count": 17,
       "excluded_count": 662,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 155,
+        "CONNECTOR_EXACT": 159,
         "PATHS_INSUFFICIENT": 161,
         "CONNECTOR_FAMILY_MISMATCH": 489,
-        "CONNECTOR_GENDER_UNKNOWN": 11,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_JUMPER_REQUIRED": 2,
         "BAND_MISSING": 17,
         "NMO_MOUNT_REQUIRED": 7,
         "PATHS_EXTRA": 1
@@ -49203,6 +49248,25 @@
         },
         {
           "antenna_id": "cisco:cw-ant-t-d3-n",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "MOUNT_DIRECT"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-ts06360-n",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 2,
@@ -50150,25 +50214,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:aio-ts06360-n",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "mobile-mark:a212405b",
           "status": "review_required",
           "confidence": "low",
@@ -50194,9 +50239,9 @@
       "excluded_count": 627,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 489,
-        "CONNECTOR_EXACT": 123,
+        "CONNECTOR_EXACT": 127,
         "PATHS_EXTRA": 131,
-        "CONNECTOR_GENDER_UNKNOWN": 10,
+        "CONNECTOR_GENDER_UNKNOWN": 6,
         "NMO_MOUNT_REQUIRED": 5,
         "BAND_MISSING": 7
       },
@@ -50616,6 +50661,25 @@
             "MULTI_UNIT",
             "BANDS_COVERED",
             "MOUNT_DIRECT"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-ts06360",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -51040,6 +51104,42 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:ai0-dd05120-rpsma",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "PATHS_EXACT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai0-dd75060-rpsma",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "PATHS_EXACT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "pctel:mcmi24583rpsma",
           "status": "requires_cable",
           "confidence": "medium",
@@ -51094,62 +51194,7 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai-ts06360",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai0-dd05120-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:aio-dd15020-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai0-dd75060-rpsma",
           "status": "review_required",
           "confidence": "low",
           "units_required": 1,
@@ -51191,12 +51236,13 @@
       "result_count": 27,
       "excluded_count": 652,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 145,
+        "CONNECTOR_EXACT": 147,
         "BAND_MISSING": 105,
         "CONNECTOR_FAMILY_MISMATCH": 489,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 11,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "PATHS_INSUFFICIENT": 15,
+        "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7
       },
       "results": [
@@ -51405,6 +51451,48 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:ai-tq06120",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:ai-tq08055",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
           ],
           "warning_codes": [
             "MULTI_INTERFACE"
@@ -51700,46 +51788,6 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "MOUNT_REMOTE"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ai-tq06120",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ai-tq08055",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
           ],
           "warning_codes": [
             "MULTI_INTERFACE"
@@ -52501,6 +52549,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:aio-ts06360-n",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 5,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "MOUNT_DIRECT"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "extreme:ml-2452-hpag4a6-01",
           "status": "direct_fit",
           "confidence": "medium",
@@ -53319,25 +53386,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:aio-ts06360-n",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 5,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "mobile-mark:a212405b",
           "status": "review_required",
           "confidence": "low",
@@ -53999,6 +54047,27 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "LEADS_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:aio-ts06360-n",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "MOUNT_DIRECT"
           ],
           "warning_codes": [
             "MULTI_INTERFACE"
@@ -56022,27 +56091,6 @@
           ]
         },
         {
-          "antenna_id": "extreme:aio-ts06360-n",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
           "antenna_id": "extreme:ws-ao-dq05120n",
           "status": "review_required",
           "confidence": "low",
@@ -56093,9 +56141,10 @@
       "exclusion_reason_counts": {
         "AP_PROFILE_INCOMPLETE": 638,
         "CONNECTOR_FAMILY_MISMATCH": 489,
-        "CONNECTOR_EXACT": 136,
+        "CONNECTOR_EXACT": 140,
         "PATHS_EXTRA": 149,
-        "CONNECTOR_GENDER_UNKNOWN": 13
+        "CONNECTOR_GENDER_UNKNOWN": 7,
+        "CONNECTOR_JUMPER_REQUIRED": 2
       },
       "results": [
         {
@@ -56383,7 +56432,7 @@
             "AP_PROFILE_INCOMPLETE",
             "CONNECTOR_EXACT",
             "PATH_GROUPS_UNKNOWN",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -56787,9 +56836,9 @@
       "excluded_count": 562,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 489,
-        "CONNECTOR_EXACT": 62,
+        "CONNECTOR_EXACT": 63,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 6,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "PATHS_INSUFFICIENT": 9,
         "BAND_MISSING": 11,
         "NMO_MOUNT_REQUIRED": 5
@@ -57632,6 +57681,82 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:ai-tq06120",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq08055",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-ts06360",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-dq15021-rpsma",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "extreme:ml-2452-apa2-01",
           "status": "direct_fit",
           "confidence": "medium",
@@ -58774,6 +58899,42 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:ai0-dd05120-rpsma",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "MULTI_UNIT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai0-dd75060-rpsma",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "MULTI_UNIT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "pctel:mcmi24583rpsma",
           "status": "requires_cable",
           "confidence": "medium",
@@ -58866,79 +59027,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai-tq06120",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai-tq08055",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai-ts06360",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai0-dd05120-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:aio-dd15020-rpsma",
           "status": "review_required",
           "confidence": "low",
@@ -58951,42 +59039,6 @@
           "reason_codes": [
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai0-dd75060-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:aio-dq15021-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
           ],
@@ -59017,11 +59069,12 @@
       "result_count": 11,
       "excluded_count": 668,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 161,
+        "CONNECTOR_EXACT": 165,
         "BAND_MISSING": 131,
         "CONNECTOR_FAMILY_MISMATCH": 489,
         "PATHS_INSUFFICIENT": 57,
-        "CONNECTOR_GENDER_UNKNOWN": 11,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7,
         "PATHS_EXTRA": 1
       },
@@ -60769,7 +60822,7 @@
             "CONNECTOR_EXACT",
             "PATH_GROUPS_UNKNOWN",
             "PATHS_INSUFFICIENT",
-            "CABLE_UNKNOWN"
+            "MOUNT_DIRECT"
           ],
           "warning_codes": []
         },
@@ -64590,10 +64643,11 @@
       "result_count": 2,
       "excluded_count": 677,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 168,
+        "CONNECTOR_EXACT": 172,
         "PATHS_INSUFFICIENT": 177,
         "CONNECTOR_FAMILY_MISMATCH": 489,
-        "CONNECTOR_GENDER_UNKNOWN": 13,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
+        "CONNECTOR_JUMPER_REQUIRED": 2,
         "BAND_MISSING": 17,
         "NMO_MOUNT_REQUIRED": 7
       },
@@ -64642,12 +64696,13 @@
       "result_count": 27,
       "excluded_count": 652,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 145,
+        "CONNECTOR_EXACT": 147,
         "BAND_MISSING": 105,
         "CONNECTOR_FAMILY_MISMATCH": 489,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 11,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "PATHS_INSUFFICIENT": 15,
+        "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7
       },
       "results": [
@@ -64838,6 +64893,44 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq06120",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-tq08055",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -65109,42 +65202,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai-tq06120",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai-tq08055",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "mobile-mark:a212405b",
           "status": "review_required",
           "confidence": "low",
@@ -65170,9 +65227,9 @@
       "excluded_count": 562,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 489,
-        "CONNECTOR_EXACT": 62,
+        "CONNECTOR_EXACT": 63,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 6,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "PATHS_INSUFFICIENT": 9,
         "BAND_MISSING": 11,
         "NMO_MOUNT_REQUIRED": 5
@@ -66097,6 +66154,90 @@
             "MULTI_UNIT",
             "BANDS_COVERED",
             "MOUNT_DIRECT"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:ai-tq06120",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:ai-tq08055",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:ai-ts06360",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:aio-dq15021-rpsma",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
           ],
           "warning_codes": [
             "MULTI_INTERFACE"
@@ -67365,6 +67506,46 @@
           ]
         },
         {
+          "antenna_id": "extreme:ai0-dd05120-rpsma",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "MULTI_UNIT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:ai0-dd75060-rpsma",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "MULTI_UNIT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
           "antenna_id": "pctel:mcmi24583rpsma",
           "status": "requires_cable",
           "confidence": "medium",
@@ -67467,87 +67648,6 @@
           ]
         },
         {
-          "antenna_id": "extreme:ai-tq06120",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ai-tq08055",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ai-ts06360",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ai0-dd05120-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
           "antenna_id": "extreme:aio-dd15020-rpsma",
           "status": "review_required",
           "confidence": "low",
@@ -67560,46 +67660,6 @@
           "reason_codes": [
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ai0-dd75060-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:aio-dq15021-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
           ],
@@ -67838,9 +67898,9 @@
       "excluded_count": 562,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 489,
-        "CONNECTOR_EXACT": 62,
+        "CONNECTOR_EXACT": 63,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 6,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "PATHS_INSUFFICIENT": 9,
         "BAND_MISSING": 11,
         "NMO_MOUNT_REQUIRED": 5
@@ -68765,6 +68825,90 @@
             "MULTI_UNIT",
             "BANDS_COVERED",
             "MOUNT_DIRECT"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:ai-tq06120",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:ai-tq08055",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:ai-ts06360",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:aio-dq15021-rpsma",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "LEADS_INCLUDED"
           ],
           "warning_codes": [
             "MULTI_INTERFACE"
@@ -70033,6 +70177,46 @@
           ]
         },
         {
+          "antenna_id": "extreme:ai0-dd05120-rpsma",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "MULTI_UNIT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "extreme:ai0-dd75060-rpsma",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "MULTI_UNIT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
           "antenna_id": "pctel:mcmi24583rpsma",
           "status": "requires_cable",
           "confidence": "medium",
@@ -70135,87 +70319,6 @@
           ]
         },
         {
-          "antenna_id": "extreme:ai-tq06120",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ai-tq08055",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ai-ts06360",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ai0-dd05120-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
           "antenna_id": "extreme:aio-dd15020-rpsma",
           "status": "review_required",
           "confidence": "low",
@@ -70228,46 +70331,6 @@
           "reason_codes": [
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:ai0-dd75060-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "extreme:aio-dq15021-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
           ],
@@ -71289,6 +71352,27 @@
           ]
         },
         {
+          "antenna_id": "extreme:aio-ts06360-n",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "MOUNT_DIRECT"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
           "antenna_id": "extreme:ml-2452-hpa6-01",
           "status": "direct_fit",
           "confidence": "medium",
@@ -73306,27 +73390,6 @@
           ]
         },
         {
-          "antenna_id": "extreme:aio-ts06360-n",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
           "antenna_id": "extreme:ws-ao-dq05120n",
           "status": "review_required",
           "confidence": "low",
@@ -73645,6 +73708,25 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "LEADS_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-ts06360-n",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "MOUNT_DIRECT"
           ],
           "warning_codes": []
         },
@@ -74212,25 +74294,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:aio-ts06360-n",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "mobile-mark:a212405b",
           "status": "review_required",
           "confidence": "low",
@@ -74510,6 +74573,25 @@
         },
         {
           "antenna_id": "cisco:cw-ant-t-d3-n",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "MOUNT_DIRECT"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:aio-ts06360-n",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 2,
@@ -75451,25 +75533,6 @@
           "reason_codes": [
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:aio-ts06360-n",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
           ],
@@ -76081,6 +76144,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:aio-ts06360-n",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "MOUNT_DIRECT"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "extreme:ml-2452-hpa6-01",
           "status": "direct_fit",
           "confidence": "medium",
@@ -77895,25 +77977,6 @@
           ],
           "reason_codes": [
             "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:aio-ts06360-n",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
             "MULTI_UNIT",
             "BANDS_COVERED",
             "CABLE_UNKNOWN"
@@ -78684,6 +78747,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:aio-ts06360-n",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "MOUNT_DIRECT"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "extreme:ml-2452-hpa6-01",
           "status": "direct_fit",
           "confidence": "medium",
@@ -80505,25 +80587,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:aio-ts06360-n",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:ws-ao-dq05120n",
           "status": "review_required",
           "confidence": "low",
@@ -80899,9 +80962,9 @@
       "excluded_count": 627,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 489,
-        "CONNECTOR_EXACT": 123,
+        "CONNECTOR_EXACT": 127,
         "PATHS_EXTRA": 131,
-        "CONNECTOR_GENDER_UNKNOWN": 10,
+        "CONNECTOR_GENDER_UNKNOWN": 6,
         "NMO_MOUNT_REQUIRED": 5,
         "BAND_MISSING": 7
       },
@@ -81321,6 +81384,25 @@
             "MULTI_UNIT",
             "BANDS_COVERED",
             "MOUNT_DIRECT"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai-ts06360",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -81745,6 +81827,42 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "extreme:ai0-dd05120-rpsma",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "PATHS_EXACT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "extreme:ai0-dd75060-rpsma",
+          "status": "requires_cable",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands",
+            "connector"
+          ],
+          "reason_codes": [
+            "CONNECTOR_JUMPER_REQUIRED",
+            "PATHS_EXACT",
+            "BANDS_COVERED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "pctel:mcmi24583rpsma",
           "status": "requires_cable",
           "confidence": "medium",
@@ -81799,62 +81917,7 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "extreme:ai-ts06360",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai0-dd05120-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:aio-dd15020-rpsma",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "extreme:ai0-dd75060-rpsma",
           "status": "review_required",
           "confidence": "low",
           "units_required": 1,
