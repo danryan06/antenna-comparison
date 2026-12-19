@@ -118,4 +118,11 @@ assert.ok(/id="search-understood"/.test(html));
 assert.ok(run('RP-SMA').some(e => e.antenna_id === 'mobile-mark:pskn4-w6e'));
 assert.ok(run('SMA').some(e => e.antenna_id === 'mobile-mark:pskn4-w6e'));
 
+// A bare AP model works like "for an AP-734".
+reads('patch antenna AP-734', ['Patch / directional', 'Direct fit for Aruba AP-734'], index);
+reads('patch AP734', ['Patch / directional', 'Direct fit for Aruba AP-734'], index);
+assert.ok(S.needsApIndex('patch antenna AP-734'));
+assert.ok(S.needsApIndex('CW9163E'));
+assert.ok(!S.needsApIndex('8 dBi dual-band patch'));
+
 console.log('Plain-language search tests passed.');
