@@ -445,7 +445,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-Style Plug",
@@ -460,7 +460,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -3034,7 +3034,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-Style Plug",
@@ -3049,7 +3049,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -3137,7 +3137,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Plug",
@@ -3152,7 +3152,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -3249,7 +3249,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Plug",
@@ -3264,7 +3264,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -3361,7 +3361,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Plug",
@@ -3376,7 +3376,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -3888,7 +3888,7 @@
     "weight": "0.22 lb (0.1 kg)",
     "ip_rating": "IP66",
     "radome": "ABS",
-    "mount_type": null,
+    "mount_type": "Integrated connector (outdoor stick)",
     "included_parts": [],
     "wind_rating": null,
     "vswr": "\u22642",
@@ -3932,7 +3932,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-Style Plug",
@@ -3947,7 +3947,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -4736,7 +4736,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Plug",
@@ -4751,7 +4751,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -5072,7 +5072,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-Style Plug",
@@ -5088,10 +5088,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
+          "included": true,
+          "length_mm": 910,
           "type": "ATS-200",
-          "removable": null
+          "removable": false
         }
       }
     ]
@@ -5181,7 +5181,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Plug",
@@ -5197,10 +5197,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
+          "included": true,
+          "length_mm": 910,
           "type": "ATS-200",
-          "removable": null
+          "removable": false
         }
       }
     ]
@@ -5284,7 +5284,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-Style Plug",
@@ -5300,10 +5300,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
+          "included": true,
+          "length_mm": 914,
           "type": "ATS-200",
-          "removable": null
+          "removable": false
         }
       }
     ]
@@ -5387,7 +5387,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Plug",
@@ -5403,10 +5403,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
+          "included": true,
+          "length_mm": 914,
           "type": "ATS-200",
-          "removable": null
+          "removable": false
         }
       }
     ]
@@ -5490,7 +5490,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RPTNC Plug",
@@ -5506,10 +5506,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
+          "included": true,
+          "length_mm": 914,
           "type": "ATS-200",
-          "removable": null
+          "removable": false
         }
       }
     ]
@@ -5599,7 +5599,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-Style Plug",
@@ -5615,7 +5615,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -5708,7 +5708,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-Style Plug",
@@ -5724,7 +5724,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -5817,7 +5817,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Plug",
@@ -5833,7 +5833,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -5926,7 +5926,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Plug",
@@ -5942,7 +5942,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -6254,7 +6254,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Plug",
@@ -6269,7 +6269,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -21328,7 +21328,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -21343,7 +21343,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -22180,7 +22180,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -22195,7 +22195,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -22280,7 +22280,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -22295,7 +22295,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -22380,7 +22380,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RPTNC Male",
@@ -22395,7 +22395,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -22439,7 +22439,7 @@
     "weight": null,
     "ip_rating": null,
     "radome": null,
-    "mount_type": null,
+    "mount_type": "Pipe Mount, Stainless Steel Fasteners",
     "included_parts": [],
     "wind_rating": null,
     "vswr": null,
@@ -22488,7 +22488,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -22503,10 +22503,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
-          "type": null,
-          "removable": null
+          "included": true,
+          "length_mm": 4572,
+          "type": "TWS-195",
+          "removable": false
         }
       }
     ]
@@ -24187,7 +24187,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -24202,7 +24202,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -24294,7 +24294,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RPTNC Male",
@@ -24309,7 +24309,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -24394,7 +24394,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -24409,7 +24409,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -24494,7 +24494,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Plug",
@@ -24509,7 +24509,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -24728,7 +24728,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-Male",
@@ -24744,7 +24744,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -25228,7 +25228,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -26104,7 +26104,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-Male",
@@ -26120,7 +26120,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -26867,7 +26867,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -26883,7 +26883,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -27011,7 +27011,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -27134,7 +27134,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -27344,7 +27344,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "tnc",
         "connector_variant": null,
         "connector_label": "TNC Male",
@@ -27358,7 +27358,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -27449,7 +27449,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -27463,7 +27463,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -28802,7 +28802,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -28818,7 +28818,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -28919,7 +28919,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -28935,7 +28935,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -29295,7 +29295,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Male",
@@ -29309,7 +29309,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -30822,7 +30822,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
@@ -30837,7 +30837,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -30920,7 +30920,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
@@ -30935,7 +30935,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -31018,7 +31018,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
@@ -31033,7 +31033,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -31116,7 +31116,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
@@ -31131,7 +31131,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -31217,7 +31217,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
@@ -31232,7 +31232,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -31318,7 +31318,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
@@ -31333,7 +31333,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -33484,7 +33484,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -33498,7 +33498,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -33572,7 +33572,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -33586,7 +33586,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -33902,7 +33902,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -33917,7 +33917,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -33995,7 +33995,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -34010,7 +34010,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -34088,7 +34088,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -34103,7 +34103,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -34181,7 +34181,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -34196,7 +34196,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -34274,7 +34274,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -34289,7 +34289,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -34653,7 +34653,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -34667,7 +34667,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -34763,7 +34763,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -34779,7 +34779,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -35808,7 +35808,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
@@ -35822,7 +35822,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -35901,7 +35901,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
@@ -35915,7 +35915,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -36421,7 +36421,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -36437,7 +36437,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -36552,7 +36552,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -36568,7 +36568,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -37601,7 +37601,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -37616,7 +37616,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -37827,7 +37827,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -37842,7 +37842,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -37933,7 +37933,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -37948,7 +37948,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -38039,7 +38039,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -38054,7 +38054,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -38145,7 +38145,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -38160,7 +38160,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -38251,7 +38251,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -38266,7 +38266,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -38573,7 +38573,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -38588,7 +38588,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -39129,7 +39129,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -39143,7 +39143,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -39438,7 +39438,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -39452,7 +39452,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -39537,7 +39537,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -39551,7 +39551,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -39959,7 +39959,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -39973,7 +39973,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -40058,7 +40058,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -40072,7 +40072,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -40157,7 +40157,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -40171,7 +40171,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -40455,7 +40455,7 @@
     "weight": "1.32 lb (0.6 kg)",
     "ip_rating": null,
     "radome": "PC-ABS",
-    "mount_type": "Ceiling mount",
+    "mount_type": "Ceiling",
     "included_parts": [],
     "wind_rating": null,
     "vswr": "2:1",
@@ -40498,7 +40498,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
@@ -40513,10 +40513,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
           "type": "RG316",
-          "removable": null
+          "removable": false
         }
       }
     ]
@@ -40597,7 +40597,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
@@ -40612,9 +40612,9 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
-          "type": "RG-178",
+          "type": null,
           "removable": null
         }
       }
@@ -40696,7 +40696,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
@@ -40711,9 +40711,9 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
-          "type": "RG-178",
+          "type": null,
           "removable": null
         }
       }
@@ -40902,7 +40902,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-type",
@@ -40917,9 +40917,9 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
-          "type": "RG-178",
+          "type": null,
           "removable": null
         }
       }
@@ -40961,7 +40961,7 @@
     "weight": "0.31 lb (0.14 kg)",
     "ip_rating": null,
     "radome": "Polycarbonate (PC) plastic",
-    "mount_type": "Direct attach; pole mount with pole mounting kit",
+    "mount_type": "Direct attach; Pole attach using the pole mounting kit",
     "included_parts": [],
     "wind_rating": "134 mph",
     "vswr": "2 (2.4\u20132.5 and 5.1\u20135.9 GHz)",
@@ -40997,7 +40997,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-type",
@@ -41012,7 +41012,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -41056,7 +41056,7 @@
     "weight": "0.33 lb (0.15 kg)",
     "ip_rating": null,
     "radome": "Polycarbonate (PC)",
-    "mount_type": "Direct mount; pole mount with pole mount kit",
+    "mount_type": "Direct mount; Pole mount using pole mount kit",
     "included_parts": [],
     "wind_rating": "134 mph",
     "vswr": "2 (2.4\u20132.5); 2.3 (4.9\u20135.1); 2 (5.1\u20135.9)",
@@ -41096,7 +41096,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-type",
@@ -41111,7 +41111,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -41195,7 +41195,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
@@ -41210,10 +41210,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
           "type": "RG-58",
-          "removable": null
+          "removable": false
         }
       }
     ]
@@ -41855,7 +41855,7 @@
     "weight": "1.00 lb (0.45 kg)",
     "ip_rating": null,
     "radome": null,
-    "mount_type": "Wall or pipe mount",
+    "mount_type": "Wall mount or pipe mount",
     "included_parts": [],
     "wind_rating": null,
     "vswr": "1.5 typical / 2.0 maximum",
@@ -41909,7 +41909,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -42003,7 +42003,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -42464,7 +42464,7 @@
     "weight": "1.00 lb (0.45 kg)",
     "ip_rating": null,
     "radome": null,
-    "mount_type": "Wall or pipe mount",
+    "mount_type": "Wall mount or pipe mount",
     "included_parts": [],
     "wind_rating": null,
     "vswr": "1.5 typical / 2.0 maximum",
@@ -42518,7 +42518,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -42903,7 +42903,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
@@ -42918,7 +42918,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -47072,7 +47072,7 @@
     "weight": "75 g",
     "ip_rating": null,
     "radome": null,
-    "mount_type": "Direct to N-type port / cable (N male plug)",
+    "mount_type": "Direct to N-type port (N male plug)",
     "included_parts": [],
     "wind_rating": null,
     "vswr": "2.0:1",
@@ -47128,7 +47128,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -47144,7 +47144,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -53114,7 +53114,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -53130,10 +53130,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
           "type": "RF-195",
-          "removable": null
+          "removable": false
         }
       }
     ]
@@ -53203,7 +53203,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -53219,10 +53219,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
           "type": "RF-195",
-          "removable": null
+          "removable": false
         }
       }
     ]
@@ -53289,7 +53289,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -53305,10 +53305,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
-          "type": null,
-          "removable": null
+          "type": "RF-195",
+          "removable": false
         }
       }
     ]
@@ -53374,7 +53374,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -53390,10 +53390,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
           "type": "LMR-195FR",
-          "removable": null
+          "removable": false
         }
       }
     ]
@@ -53459,7 +53459,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -53475,10 +53475,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
           "type": "LMR-195FR",
-          "removable": null
+          "removable": false
         }
       }
     ]
@@ -53640,7 +53640,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -53656,10 +53656,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
-          "type": null,
-          "removable": null
+          "type": "LMR-100",
+          "removable": false
         }
       }
     ]
@@ -53805,7 +53805,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -53821,10 +53821,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
-          "type": null,
-          "removable": null
+          "included": true,
+          "length_mm": 305,
+          "type": "LMR100",
+          "removable": false
         }
       }
     ]
@@ -53883,7 +53883,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -53899,10 +53899,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
-          "type": null,
-          "removable": null
+          "type": "RG-316",
+          "removable": false
         }
       }
     ]
@@ -54180,7 +54180,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "Reverse-TNC",
@@ -54194,7 +54194,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -54353,7 +54353,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -54367,10 +54367,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
-          "type": null,
-          "removable": null
+          "type": "RG-58",
+          "removable": false
         }
       }
     ]
@@ -54497,7 +54497,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -54511,10 +54511,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
-          "type": null,
-          "removable": null
+          "type": "RF-195",
+          "removable": false
         }
       }
     ]
@@ -54650,7 +54650,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -54665,10 +54665,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
           "type": null,
-          "removable": null
+          "removable": false
         }
       }
     ]
@@ -54877,7 +54877,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -54891,10 +54891,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
-          "type": null,
-          "removable": null
+          "type": "RG-58",
+          "removable": false
         }
       }
     ]
@@ -54955,7 +54955,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -54970,10 +54970,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
-          "type": null,
-          "removable": null
+          "type": "RF-195",
+          "removable": false
         }
       }
     ]
@@ -55025,7 +55025,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -55039,10 +55039,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
-          "type": null,
-          "removable": null
+          "type": "RF-195",
+          "removable": false
         }
       }
     ]
@@ -55176,7 +55176,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -55191,10 +55191,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
-          "type": null,
-          "removable": null
+          "type": "RG-174",
+          "removable": false
         }
       }
     ]
@@ -55493,7 +55493,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -55507,10 +55507,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
-          "type": null,
-          "removable": null
+          "included": true,
+          "length_mm": 3048,
+          "type": "LL-195",
+          "removable": false
         }
       }
     ]
@@ -55568,7 +55568,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -55582,10 +55582,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
-          "type": null,
-          "removable": null
+          "type": "RG-58",
+          "removable": false
         }
       }
     ]
@@ -58951,7 +58951,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Male",
@@ -58967,7 +58967,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -59031,7 +59031,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -59047,7 +59047,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -59482,7 +59482,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -59497,7 +59497,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -59562,7 +59562,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -59577,7 +59577,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -59877,7 +59877,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -60077,7 +60077,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -60277,7 +60277,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -60477,7 +60477,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -60777,7 +60777,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -60977,7 +60977,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -61177,7 +61177,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -61369,7 +61369,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -61561,7 +61561,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -61919,7 +61919,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -61994,7 +61994,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -62008,7 +62008,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -62232,7 +62232,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -62248,7 +62248,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -62527,7 +62527,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -62542,7 +62542,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -62625,7 +62625,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -62640,7 +62640,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -62720,7 +62720,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -62734,7 +62734,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -62808,7 +62808,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -62823,7 +62823,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -62987,7 +62987,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -63002,7 +63002,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -63077,7 +63077,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -63092,7 +63092,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -63157,7 +63157,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -63172,7 +63172,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -63320,7 +63320,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -63336,7 +63336,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -63421,7 +63421,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Male",
@@ -63436,7 +63436,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -63521,7 +63521,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -63536,7 +63536,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -64445,7 +64445,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
@@ -64460,7 +64460,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -64546,7 +64546,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -64561,7 +64561,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -64642,7 +64642,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
@@ -64658,7 +64658,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -67974,7 +67974,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Plug",
@@ -67990,7 +67990,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -68029,7 +68029,7 @@
     "polarization": "Linear",
     "dimensions": "132 \u00d7 \u230024 mm",
     "ip_rating": "IP67",
-    "mount_type": "Connector mount",
+    "mount_type": "Connector Mount",
     "operating_temp": "-30 to +70 \u00b0C",
     "image_url": "images/te-connectivity/ant-5gw-ipw2-np.jpg",
     "datasheet_urls": [
@@ -68049,7 +68049,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Plug",
@@ -68065,7 +68065,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -68124,7 +68124,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Plug",
@@ -68140,7 +68140,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -68845,7 +68845,7 @@
     "polarization": "Linear",
     "dimensions": "297x\u00d832mm",
     "ip_rating": "IP67",
-    "mount_type": "Pole/Mast",
+    "mount_type": "Pole/Mast Mount",
     "vswr": "1.7 (Max)",
     "operating_temp": "-30\u02daC to +70\u02daC",
     "datasheet_urls": [
@@ -68865,7 +68865,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": null,
+        "attachment": "bulkhead",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-Type male",
@@ -68879,7 +68879,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -68973,7 +68973,7 @@
     "polarization": "Linear",
     "dimensions": "328x\u00d844.5mm",
     "ip_rating": "IP67",
-    "mount_type": "Pole/Mast",
+    "mount_type": "Pole/Mast Mount",
     "vswr": "2.0 (Max)",
     "operating_temp": "-30\u02daC to +70\u02daC",
     "datasheet_urls": [
@@ -68993,7 +68993,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": null,
+        "attachment": "bulkhead",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-Type male",
@@ -69007,7 +69007,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -69936,7 +69936,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": null,
+        "attachment": "pigtail",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-Type Male",
@@ -69951,10 +69951,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
-          "type": null,
-          "removable": null
+          "included": true,
+          "length_mm": 3000,
+          "type": "RG-58",
+          "removable": false
         }
       }
     ]
@@ -70003,7 +70003,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": null,
+        "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA plug",
@@ -70018,10 +70018,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
-          "type": null,
-          "removable": null
+          "included": true,
+          "length_mm": 5180,
+          "type": "RG-58",
+          "removable": false
         }
       }
     ]
@@ -70070,7 +70070,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": null,
+        "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA plug",
@@ -70085,10 +70085,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
-          "type": null,
-          "removable": null
+          "included": true,
+          "length_mm": 5180,
+          "type": "RG-58",
+          "removable": false
         }
       }
     ]

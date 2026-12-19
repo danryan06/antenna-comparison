@@ -495,7 +495,8 @@
     "field_notes": {
       "gain_dbi": "Hubbell marketing/electrical list 3/7 dBi; AccelTex sheet title sometimes says 2/3.5 dBi — primary uses Hubbell 3/7.",
       "ip_rating": "AccelTex sheet lists both Ingress Protection Outdoor IP65 and IP Rating IP66; primary uses IP66.",
-      "weight": "Taken from AccelTex sheet."
+      "weight": "Taken from AccelTex sheet.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct-connect / integrated connector (outdoor stick)). No included pigtail. Cited: https://hubbellcdn.com/specsheet/ATS-ATS01038-SPEC-EN.pdf; https://hubbellcdn.com/specsheet/ATS-OO-245-37-1NP-IC-W%20Spec%20Sheet.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -514,7 +515,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-Style Plug",
@@ -529,7 +530,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -3521,7 +3522,8 @@
       "radome": "Not stated on either sheet.",
       "operating_temp": "Not stated on either sheet.",
       "wind_rating": "Not stated on either sheet.",
-      "cable_length": "Direct connect; no cable."
+      "cable_length": "Direct connect; no cable.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct connect to radio; articulates 90°). No included pigtail. Cited: https://hubbellcdn.com/specsheet/ATS-ATS00851-SPEC-EN.pdf; https://hubbellcdn.com/specsheet/ATS-ID90RD-245-23-1NP-IC-W%20Spec%20Sheet.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -3541,7 +3543,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-Style Plug",
@@ -3556,7 +3558,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -3646,7 +3648,8 @@
       "weight": "Not stated on either sheet.",
       "patterns": "Each AccelTex plot overlays H-plane and V-plane at 2.45 GHz or 5.5 GHz.",
       "operating_temp": "Not stated on either sheet.",
-      "wind_rating": "Not stated on either sheet."
+      "wind_rating": "Not stated on either sheet.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct connect to radio; articulates 90°). No included pigtail. Cited: https://hubbellcdn.com/specsheet/ATS-ATS00852-SPEC-EN.pdf; https://hubbellcdn.com/specsheet/ATS-ID90RD-245-23-1RPSP-IC-W%20Spec%20Sheet.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -3665,7 +3668,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Plug",
@@ -3680,7 +3683,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -3782,7 +3785,8 @@
       "patterns": "AccelTex pages show H-plane and E-plane at 2.4, 2.45, and 2.5 GHz, then at 4.9, 5.4, and 5.8 GHz. E-plane cuts are stored as vertical.",
       "weight": "Not stated on either sheet.",
       "operating_temp": "Not stated on either sheet.",
-      "wind_rating": "Not stated on either sheet."
+      "wind_rating": "Not stated on either sheet.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct connect to radio). No included pigtail. Cited: https://hubbellcdn.com/specsheet/ATS-ATS00855-SPEC-EN.pdf; https://hubbellcdn.com/specsheet/ATS-IDSD-245-23-1RPSP-IC%20Spec%20Sheet.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -3804,7 +3808,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Plug",
@@ -3819,7 +3823,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -3920,7 +3924,8 @@
       "patterns": "Same H-plane / E-plane grid as ATS-00855 (2.4, 2.45, 2.5 GHz and 4.9, 5.4, 5.8 GHz). E-plane cuts are stored as vertical.",
       "weight": "Not stated on either sheet.",
       "operating_temp": "Not stated on either sheet.",
-      "wind_rating": "Not stated on either sheet."
+      "wind_rating": "Not stated on either sheet.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct connect to radio). No included pigtail. Cited: https://hubbellcdn.com/specsheet/ATS-ATS00856-SPEC-EN.pdf; https://hubbellcdn.com/specsheet/ATS-IDSD-245-23-1RPSP-IC-L%20Spec%20Sheet.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -3943,7 +3948,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Plug",
@@ -3958,7 +3963,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -4518,7 +4523,7 @@
     "weight": "0.22 lb (0.1 kg)",
     "ip_rating": "IP66",
     "radome": "ABS",
-    "mount_type": null,
+    "mount_type": "Integrated connector (outdoor stick)",
     "included_parts": [],
     "wind_rating": null,
     "vswr": "≤2",
@@ -4569,7 +4574,8 @@
       "mount_type": "Hubbell SPEC does not list an installation type.",
       "wind_rating": "Not stated on either sheet.",
       "cable_length": "No cable listed. Single N-Style plug element.",
-      "patterns": "AccelTex shows one horizontal plot and one vertical plot, each with 2.4 GHz and 5 GHz traces."
+      "patterns": "AccelTex shows one horizontal plot and one vertical plot, each with 2.4 GHz and 5 GHz traces.",
+      "cable_mount": "AccelTex legacy ATS-OO-245-57-1NP-IC-W (IC = integrated connector); Hubbell/AccelTex sheets show N-Style connector with no cable leads. Cited: https://hubbellcdn.com/specsheet/ATS-ATS01057-SPEC-EN.pdf; https://hubbellcdn.com/specsheet/ATS-OO-245-57-1NP-IC-W%20Spec%20Sheet.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -4588,7 +4594,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-Style Plug",
@@ -4603,7 +4609,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -5478,7 +5484,8 @@
       "weight": "Not stated on either sheet.",
       "radome": "Not stated on either sheet.",
       "operating_temp": "Not stated on either sheet.",
-      "wind_rating": "Not stated on either sheet."
+      "wind_rating": "Not stated on either sheet.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct connect; articulates 90°). No included pigtail. Cited: https://hubbellcdn.com/specsheet/ATS-ATS02627-SPEC-EN.pdf; https://hubbellcdn.com/specsheet/ATS-ID90RD-245-46-1RPSP-IC-W%20Spec%20Sheet.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -5501,7 +5508,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Plug",
@@ -5516,7 +5523,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -5890,7 +5897,8 @@
       "bands": "Hubbell notes outdoor and connectorized 6 GHz use in the U.S. may require pending FCC equipment-approval updates.",
       "dimensions": "Hubbell lists Height 3.13 in and Width 5.7 in. Length is not listed.",
       "mount_type": "Stated in the Hubbell description and features. Black is available on request.",
-      "pattern_images": "AccelTex Spec Sheet ATS-OO-2456-466-4NP-36 (hubbellcdn; linked from Hubbell product page p/19383183), page 1: separate Horizontal and Vertical polar plots with 2.4/5/6 GHz traces overlaid on each plot."
+      "pattern_images": "AccelTex Spec Sheet ATS-OO-2456-466-4NP-36 (hubbellcdn; linked from Hubbell product page p/19383183), page 1: separate Horizontal and Vertical polar plots with 2.4/5/6 GHz traces overlaid on each plot.",
+      "cable_mount": "Datasheet/entry lists attached cable/leads (ATS-200), length_mm=910. Cited: https://hubbellcdn.com/specsheet/ATS-ATS03478-SPEC-EN.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -5909,7 +5917,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-Style Plug",
@@ -5925,10 +5933,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
+          "included": true,
+          "length_mm": 910,
           "type": "ATS-200",
-          "removable": null
+          "removable": false
         }
       }
     ]
@@ -6027,7 +6035,8 @@
       "lead_count": "The Hubbell SPEC has no Number of Leads field; the AccelTex spec sheet states Number of Leads: 4, matching the product title.",
       "bands": "Hubbell notes outdoor and connectorized 6 GHz use in the U.S. may require pending FCC equipment-approval updates.",
       "dimensions": "Hubbell lists Height 3.13 in and Width 5.7 in. Length is not listed.",
-      "pattern_images": "AccelTex Spec Sheet ATS-OO-2456-466-4RPSP-36 (hubbellcdn; linked from Hubbell product page p/19383186), page 1: separate Horizontal and Vertical polar plots with 2.4/5/6 GHz traces overlaid on each plot."
+      "pattern_images": "AccelTex Spec Sheet ATS-OO-2456-466-4RPSP-36 (hubbellcdn; linked from Hubbell product page p/19383186), page 1: separate Horizontal and Vertical polar plots with 2.4/5/6 GHz traces overlaid on each plot.",
+      "cable_mount": "Datasheet/entry lists attached cable/leads (ATS-200), length_mm=910. Cited: https://hubbellcdn.com/specsheet/ATS-ATS03561-SPEC-EN.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -6043,7 +6052,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Plug",
@@ -6059,10 +6068,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
+          "included": true,
+          "length_mm": 910,
           "type": "ATS-200",
-          "removable": null
+          "removable": false
         }
       }
     ]
@@ -6156,7 +6165,8 @@
       "bands": "Hubbell notes outdoor and connectorized 6 GHz use in the U.S. may require pending FCC equipment-approval updates.",
       "beamwidth": "Hubbell lists one vertical beamwidth, 70°, and horizontal 360°, rather than a per-band split.",
       "mount_type": "Description says integrated flush mount only. It does not mention a wall/pole kit.",
-      "pattern_images": "AccelTex Spec Sheet ATS-OO-2456-344-4NP-36 (hubbellcdn; linked from Hubbell product page p/19383209), page 1: separate Vertical (left) and Horizontal (right) polar plots titled ATS-OO-2456-344-4***-36, with 2.4/5/6 GHz traces overlaid on each plot. Page 2 is dimensions only."
+      "pattern_images": "AccelTex Spec Sheet ATS-OO-2456-344-4NP-36 (hubbellcdn; linked from Hubbell product page p/19383209), page 1: separate Vertical (left) and Horizontal (right) polar plots titled ATS-OO-2456-344-4***-36, with 2.4/5/6 GHz traces overlaid on each plot. Page 2 is dimensions only.",
+      "cable_mount": "Datasheet/entry lists attached cable/leads (ATS-200), length_mm=914. Cited: https://hubbellcdn.com/specsheet/ATS-ATS03775-SPEC-EN.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -6175,7 +6185,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-Style Plug",
@@ -6191,10 +6201,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
+          "included": true,
+          "length_mm": 914,
           "type": "ATS-200",
-          "removable": null
+          "removable": false
         }
       }
     ]
@@ -6287,7 +6297,8 @@
       "lead_count": "The Hubbell SPEC has no Number of Leads field; the AccelTex spec sheet states Number of Leads: 4, matching the product title.",
       "bands": "Hubbell notes outdoor and connectorized 6 GHz use in the U.S. may require pending FCC equipment-approval updates.",
       "beamwidth": "Hubbell lists one vertical beamwidth, 70°, and horizontal 360°.",
-      "pattern_images": "AccelTex Spec Sheet ATS-OO-2456-344-4RPSP-36 (hubbellcdn; linked from Hubbell product page p/19383222), page 1: separate Vertical (left) and Horizontal (right) polar plots titled ATS-OO-2456-344-4***-36, with 2.4/5/6 GHz traces overlaid on each plot. Page 2 is dimensions only."
+      "pattern_images": "AccelTex Spec Sheet ATS-OO-2456-344-4RPSP-36 (hubbellcdn; linked from Hubbell product page p/19383222), page 1: separate Vertical (left) and Horizontal (right) polar plots titled ATS-OO-2456-344-4***-36, with 2.4/5/6 GHz traces overlaid on each plot. Page 2 is dimensions only.",
+      "cable_mount": "Datasheet/entry lists attached cable/leads (ATS-200), length_mm=914. Cited: https://hubbellcdn.com/specsheet/ATS-ATS03776-SPEC-EN.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -6303,7 +6314,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Plug",
@@ -6319,10 +6330,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
+          "included": true,
+          "length_mm": 914,
           "type": "ATS-200",
-          "removable": null
+          "removable": false
         }
       }
     ]
@@ -6415,7 +6426,8 @@
       "lead_count": "The Hubbell SPEC has no Number of Leads field; the AccelTex spec sheet states Number of Leads: 4, matching the product title.",
       "bands": "Hubbell notes outdoor and connectorized 6 GHz use in the U.S. may require pending FCC equipment-approval updates.",
       "beamwidth": "Hubbell lists one vertical beamwidth, 70°, and horizontal 360°.",
-      "pattern_images": "AccelTex Spec Sheet ATS-OO-2456-344-4RPTP-36 (hubbellcdn; linked from Hubbell product page p/19383240), page 1: separate Vertical (left) and Horizontal (right) polar plots titled ATS-OO-2456-344-4***-36, with 2.4/5/6 GHz traces overlaid on each plot. Page 2 is dimensions only."
+      "pattern_images": "AccelTex Spec Sheet ATS-OO-2456-344-4RPTP-36 (hubbellcdn; linked from Hubbell product page p/19383240), page 1: separate Vertical (left) and Horizontal (right) polar plots titled ATS-OO-2456-344-4***-36, with 2.4/5/6 GHz traces overlaid on each plot. Page 2 is dimensions only.",
+      "cable_mount": "Datasheet/entry lists attached cable/leads (ATS-200), length_mm=914. Cited: https://hubbellcdn.com/specsheet/ATS-ATS03788-SPEC-EN.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -6429,7 +6441,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RPTNC Plug",
@@ -6445,10 +6457,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
+          "included": true,
+          "length_mm": 914,
           "type": "ATS-200",
-          "removable": null
+          "removable": false
         }
       }
     ]
@@ -6549,7 +6561,8 @@
       "beamwidth": "Hubbell lists one vertical beamwidth, 60°, and horizontal 360°. AccelTex agrees.",
       "legacy_sheet": "Former-catalog URL 404s. The AccelTex-format sheet is ATS-04004_Spec_Sheet.pdf and states former number ATS-OO-2456-577-1NP-IC-G.",
       "color": "Hubbell title and features say gray.",
-      "patterns": "Left plot is vertical and right plot is horizontal. Each trace set is 2.4, 5, and 6 GHz."
+      "patterns": "Left plot is vertical and right plot is horizontal. Each trace set is 2.4, 5, and 6 GHz.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct connect (cable type N/A)). No included pigtail. Cited: https://hubbellcdn.com/specsheet/ATS-ATS04004-SPEC-EN.pdf; https://hubbellcdn.com/specsheet/ATS-04004_Spec_Sheet.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -6567,7 +6580,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-Style Plug",
@@ -6583,7 +6596,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -6686,7 +6699,8 @@
       "beamwidth": "Hubbell lists one vertical beamwidth, 60°, and horizontal 360°.",
       "legacy_sheet": "Former-catalog URL 404s. The AccelTex-format sheet is ATS-04010_Spec_Sheet.pdf and states former number ATS-OO-2456-577-1NP-IC-W.",
       "color": "Hubbell title says white.",
-      "patterns": "Left plot is vertical and right plot is horizontal, with 2.4, 5, and 6 GHz traces."
+      "patterns": "Left plot is vertical and right plot is horizontal, with 2.4, 5, and 6 GHz traces.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct connect (cable type N/A)). No included pigtail. Cited: https://hubbellcdn.com/specsheet/ATS-ATS04010-SPEC-EN.pdf; https://hubbellcdn.com/specsheet/ATS-04010_Spec_Sheet.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -6704,7 +6718,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-Style Plug",
@@ -6720,7 +6734,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -6822,7 +6836,8 @@
       "dimensions": "Hubbell lists 4.2 × 0.4 × 4.2 in (height and length are both 4.2 in). AccelTex text lists 4.2 in × ⌀ 0.4 in (108 × 10 mm). The drawing shows 108±2 mm overall, 82.5±2 mm body, and Ø10.0 mm, with a 90° knuckle.",
       "beamwidth": "Hubbell lists one vertical beamwidth, 100°, and horizontal 360°.",
       "legacy_sheet": "Former-catalog URL 404s. The AccelTex-format sheet is ATS-04011_Spec_Sheet.pdf and states former number ATS-ID90RD-2456-233-1RPSP-IC-W.",
-      "patterns": "Left plot is vertical and right plot is horizontal, with 2.4, 5, and 6 GHz traces."
+      "patterns": "Left plot is vertical and right plot is horizontal, with 2.4, 5, and 6 GHz traces.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct connect; articulates 90°). No included pigtail. Cited: https://hubbellcdn.com/specsheet/ATS-ATS04011-SPEC-EN.pdf; https://hubbellcdn.com/specsheet/ATS-04011_Spec_Sheet.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -6844,7 +6859,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Plug",
@@ -6860,7 +6875,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -6963,7 +6978,8 @@
       "dimensions": "Hubbell lists 4.9 × 0.94 × 4.9 in. AccelTex text lists 4.9 in × ⌀ 0.94 in (125 × ⌀ 24 mm).",
       "beamwidth": "Hubbell lists one vertical beamwidth, 100°, and horizontal 360°.",
       "legacy_sheet": "Former-catalog URL 404s. The AccelTex-format sheet is ATS-04012_Spec_Sheet.pdf and states former number ATS-ID90RD-2456-456-1RPSP-IC-W.",
-      "patterns": "Left plot is vertical and right plot is horizontal, with 2.4, 5, and 6 GHz traces."
+      "patterns": "Left plot is vertical and right plot is horizontal, with 2.4, 5, and 6 GHz traces.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct connect). No included pigtail. Cited: https://hubbellcdn.com/specsheet/ATS-ATS04012-SPEC-EN.pdf; https://hubbellcdn.com/specsheet/ATS-04012_Spec_Sheet.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -6985,7 +7001,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Plug",
@@ -7001,7 +7017,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -7381,7 +7397,8 @@
       "vswr": "Taken from AccelTex sheet (< 2.0:1).",
       "form": "Hubbell Antenna Type field says Omni; product type is Patch Antenna and the catalog title is a patch. Catalog form is Patch.",
       "front_to_back": "AccelTex sheet lists front-to-back ratio < 10 dB.",
-      "pattern_images": "AccelTex sheet shows one plot per band and does not label horizontal vs vertical. Files are named by band only so an orientation is not assigned. Filenames updated to include horizontal-vertical because the AccelTex sheet overlays both planes on one plot without separate H/V figures."
+      "pattern_images": "AccelTex sheet shows one plot per band and does not label horizontal vs vertical. Files are named by band only so an orientation is not assigned. Filenames updated to include horizontal-vertical because the AccelTex sheet overlays both planes on one plot without separate H/V figures.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct Connect to Radio). No included pigtail. Cited: https://hubbellcdn.com/specsheet/ATS-ATS00690-SPEC-EN.pdf; https://hubbellcdn.com/specsheet/ATS-DCP-245-68-1RPSP-IC_Spec%20Sheet.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -7404,7 +7421,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Plug",
@@ -7419,7 +7436,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -24292,7 +24309,8 @@
     "field_notes": {
       "sku": "Primary identifier is the Ventev manufacturer part number M6040070O10007B (how Ventev refers to its antennas); Ventev/Tessco SKU 247147 kept in legacy_sku as a searchable alias.",
       "pattern_images": "Dynamic per-figure pymupdf crops; near-zero top pad; short edge ≥~1000px; H/V from nearby H/E-plane labels when present.",
-      "gain_dbi": "2026-11-22 first-party Ventev correction (audit high confidence)"
+      "gain_dbi": "2026-11-22 first-party Ventev correction (audit high confidence)",
+      "cable_mount": "Ventev SPEC 247147: N-Style Plug on outdoor omni stick; no cable or remote mount listed. Treated as direct body plug. Cited: https://ventevinfra.com/wp-content/uploads/247147_2.4_5GHz-4_7dBi-Wi-Fi-Omnidirectional-Antenna-with-1-N-Style-Connector.pdf; https://ventevinfra.com/product/2-4-5-ghz-4-7-dbi-wi-fi-omnidirectional-antenna-with-1-n-male-connector/. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -24305,7 +24323,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -24320,7 +24338,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -25221,7 +25239,8 @@
       "sku": "Primary identifier is the Ventev manufacturer part number M7040070O10007G (how Ventev refers to its antennas); Ventev/Tessco SKU 222152 kept in legacy_sku as a searchable alias.",
       "pattern_images": "Dynamic per-figure pymupdf crops; near-zero top pad; short edge ≥~1000px; H/V from nearby H/E-plane labels when present.",
       "qc_hv": "QC: sheet overlays H+V on one polar chart → one image per band, caption Horizontal/Vertical (no fake split).",
-      "gain_dbi": "2026-11-22 first-party Ventev correction (audit high confidence)"
+      "gain_dbi": "2026-11-22 first-party Ventev correction (audit high confidence)",
+      "cable_mount": "Ventev SPEC 222152: Mounting Style Direct to Access Point; includes a direct N Male connector; no cable. Cited: https://ventevinfra.com/wp-content/uploads/vsepcs_222152FiberglassAnt_110322.pdf; https://ventevinfra.com/product/2-4-5-ghz-4-7-dbi-wi-fi-omni-antenna-grey-with-1-n-male-connector/. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -25234,7 +25253,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -25249,7 +25268,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -25333,7 +25352,8 @@
       "sku": "Primary identifier is the Ventev manufacturer part number M7060080O10007G (how Ventev refers to its antennas); Ventev/Tessco SKU 242142 kept in legacy_sku as a searchable alias.",
       "pattern_images": "Dynamic per-figure pymupdf crops; near-zero top pad; short edge ≥~1000px; H/V from nearby H/E-plane labels when present.",
       "gain_dbi": "2026-11-22 first-party Ventev correction (audit high confidence)",
-      "operating_temp": "Cleared table-header/implausible fragment; no safe first-party value (2026-11-22 audit)"
+      "operating_temp": "Cleared table-header/implausible fragment; no safe first-party value (2026-11-22 audit)",
+      "cable_mount": "Ventev SPEC 242142: Mounting Style Direct to Access Point (AP); includes a direct N-Style Plug; no cable. Cited: https://ventevinfra.com/wp-content/uploads/242142_2.4_5GHz-6_8dBi-Wi-Fi-Omni-Antenna-Grey-with-1-N-Style-Connector.pdf; https://ventevinfra.com/product/2-4-5-ghz-6-8-dbi-wi-fi-omni-antenna-grey-with-1-n-male-connector/. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -25346,7 +25366,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -25361,7 +25381,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -25446,7 +25466,8 @@
       "pattern_images": "2.4 GHz crop excludes overlapping specs-table column (x≥225); 5 GHz is full 3-view strip. Combined H+V filenames.",
       "gain_dbi": "2026-11-22 first-party Ventev correction (audit high confidence)",
       "lead_count": "2026-11-22 first-party Ventev correction (audit high confidence)",
-      "radome": "Cleared table-header fragment; no safe first-party value (2026-11-22 audit)"
+      "radome": "Cleared table-header fragment; no safe first-party value (2026-11-22 audit)",
+      "cable_mount": "Ventev SPEC 278465 rubber duck RPTNC Plug; no cable. Direct connector mount. Cited: https://ventevinfra.com/wp-content/uploads/278465_2.4-5-GHz-Dual-Band-Rubber-Duck-With-RPTNC-Plug-Connector-03062020.pdf; https://ventevinfra.com/product/2-4-5-ghz-wi-fi-omni-rubber-duck-with-rptnc-male-connector/. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -25459,7 +25480,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RPTNC Male",
@@ -25474,7 +25495,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -25517,7 +25538,7 @@
     "weight": null,
     "ip_rating": null,
     "radome": null,
-    "mount_type": null,
+    "mount_type": "Pipe Mount, Stainless Steel Fasteners",
     "included_parts": [],
     "wind_rating": null,
     "vswr": null,
@@ -25565,7 +25586,8 @@
     "field_notes": {
       "sku": "Primary identifier is the Ventev manufacturer part number V10082-HRE-NEB (how Ventev refers to its antennas); Ventev/Tessco SKU 517784 kept in legacy_sku as a searchable alias.",
       "pattern_images": "Dynamic per-figure pymupdf crops; near-zero top pad; short edge ≥~1000px; H/V from nearby H/E-plane labels when present.",
-      "dimensions": "Cleared non-dimension fragment (2026-11-22 audit)"
+      "dimensions": "Cleared non-dimension fragment (2026-11-22 audit)",
+      "cable_mount": "Ventev SPEC 517784 Guardrail: Cable 15 ft of TWS-195; 4x RPSMA; Pipe Mount. Cited: https://ventevinfra.com/wp-content/uploads/517784_2.4_5GHz-3dBi-Guardrail-Antenna-with-4-RPSMA-Connectors.pdf; https://ventevinfra.com/product/2-4-5ghz-3dbi-wi-fi-guardrail-antenna-with-4-rpsma-connectors/. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -25578,7 +25600,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -25593,10 +25615,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
-          "type": null,
-          "removable": null
+          "included": true,
+          "length_mm": 4572,
+          "type": "TWS-195",
+          "removable": false
         }
       }
     ]
@@ -27443,7 +27465,8 @@
     "field_notes": {
       "sku": "Primary identifier is the Ventev manufacturer part number TWS244950-RPSMA-W (how Ventev refers to its antennas); Ventev/Tessco SKU 500865 kept in legacy_sku as a searchable alias.",
       "pattern_images": "Datasheet/product sheet does not include radiation pattern plots.",
-      "gain_dbi": "2026-11-22 first-party Ventev correction (audit high confidence)"
+      "gain_dbi": "2026-11-22 first-party Ventev correction (audit high confidence)",
+      "cable_mount": "Ventev SPEC 500865 rubber duck RPSMA Male; no cable. Direct connector mount. Cited: https://ventevinfra.com/wp-content/uploads/vspec_500865rubberduckant_011023.pdf; https://ventevinfra.com/product/2-4-5ghz-3-5-6dbi-wi-fi-omni-antenna-with-1-rpsma-connector/. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -27456,7 +27479,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -27471,7 +27494,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -27562,7 +27585,8 @@
     "field_notes": {
       "sku": "Primary identifier is the Ventev manufacturer part number TWS-5000W (how Ventev refers to its antennas); Ventev/Tessco SKU 569625 kept in legacy_sku as a searchable alias.",
       "pattern_images": "Dynamic per-figure pymupdf crops; near-zero top pad; short edge ≥~1000px; H/V from nearby H/E-plane labels when present.",
-      "gain_dbi": "2026-11-22 first-party Ventev correction (audit high confidence)"
+      "gain_dbi": "2026-11-22 first-party Ventev correction (audit high confidence)",
+      "cable_mount": "Ventev SPEC 569625 omni RPTNC Male; no cable. Direct connector mount. Cited: https://ventevinfra.com/wp-content/uploads/vspecs_569625_WiFiOmniAntenna_091024.pdf; https://ventevinfra.com/product/2-4-5ghz-2-3dbi-w-fi-omni-antenna-with-1-rptnc-connector/. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -27574,7 +27598,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RPTNC Male",
@@ -27589,7 +27613,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -27671,7 +27695,8 @@
     ],
     "field_notes": {
       "sku": "Primary identifier is the Ventev manufacturer part number M7020030R10020B (how Ventev refers to its antennas); Ventev/Tessco SKU 363318 kept in legacy_sku as a searchable alias.",
-      "pattern_images": "Re-extracted with wide-plot / grid heuristics; H/V in filenames."
+      "pattern_images": "Re-extracted with wide-plot / grid heuristics; H/V in filenames.",
+      "cable_mount": "Ventev SPEC 363318 rubber duck RPSMA Plug; no cable. Direct connector mount. Cited: https://ventevinfra.com/wp-content/uploads/363318_2.4_5GHz-2dBi-Wi-Fi-Omni-Rubber-Duck-Antenna-1.pdf; https://ventevinfra.com/product/2-4-5ghz-2-3dbi-wi-fi-omni-antenna-with-1-rptnc-connector-3/. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -27684,7 +27709,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -27699,7 +27724,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -27782,7 +27807,8 @@
     "field_notes": {
       "sku": "Primary identifier is the Ventev manufacturer part number M7020030MR10007 (how Ventev refers to its antennas); Ventev/Tessco SKU 593861 kept in legacy_sku as a searchable alias.",
       "pattern_images": "Dynamic per-figure pymupdf crops; near-zero top pad; short edge ≥~1000px; H/V from nearby H/E-plane labels when present.",
-      "radome": "Cleared table-header fragment; no safe first-party value (2026-11-22 audit)"
+      "radome": "Cleared table-header fragment; no safe first-party value (2026-11-22 audit)",
+      "cable_mount": "Ventev SPEC 593861 non-articulating rubber duck N Plug; no cable. Direct connector mount. Cited: https://ventevinfra.com/wp-content/uploads/593861.pdf; https://ventevinfra.com/product/2-4-5ghz-2-3dbi-wi-fi-omni-antenna-with-1-n-plug-connector/. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -27795,7 +27821,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Plug",
@@ -27810,7 +27836,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -28045,7 +28071,8 @@
       "gain_dbi": "Gain from datasheet '4/7' mapped onto bands ['2.4', '5', '6'].",
       "radome": "Cleared SKU erroneously stored as radome (2026-11-22 audit)",
       "dimensions": "From the 612235 sheet (25 diameter x 200 mm; checked by Dan 2026-12-18, since text extraction drops its diameter symbol and a digit). Ventev's 607966 sheet for M7040070O10007B lists 0.98 diameter x 8.27 in (210 mm); the 612235 sheet governs for this SKU.",
-      "rf_interfaces_counts": "Ventev SPEC https://ventevinfra.com/wp-content/uploads/612235-1.pdf: \"RF Connector N-Male\" (singular); Direct Plug into Access Point."
+      "rf_interfaces_counts": "Ventev SPEC https://ventevinfra.com/wp-content/uploads/612235-1.pdf: \"RF Connector N-Male\" (singular); Direct Plug into Access Point.",
+      "cable_mount": "Ventev SPEC 612235: Mounting Options Direct Plug into Access Point; N-Male; no cable. Cited: https://ventevinfra.com/wp-content/uploads/612235-1.pdf; https://ventevinfra.com/product/2400-2500-5150-7125mhz4-7dbi-omnidirectionalantenna/. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -28056,7 +28083,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-Male",
@@ -28072,7 +28099,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -28569,7 +28596,9 @@
     ],
     "field_notes": {
       "sku": "Primary identifier is the Ventev manufacturer part number M7060060D4D3607AP (how Ventev refers to its antennas); Ventev/Tessco SKU 611963 kept in legacy_sku as a searchable alias. 2026-11-23: Ventev product page lists MFG Part Number M7060060D4D3607AP for SKU 611963 (notes previously had 607480's M7060060D4D3620AP).",
-      "wind_rating": "2026-11-22 first-party Ventev correction (audit high confidence)"
+      "wind_rating": "2026-11-22 first-party Ventev correction (audit high confidence)",
+      "cable_mount": "Ventev SPEC 611963 Atto Patch: 4x N Male on body; Wall/Mast/Pole; no cable listed. Cited: https://ventevinfra.com/wp-content/uploads/611963-Spec-Sheet.pdf; https://ventevinfra.com/product/terrawave-2-4-5-6-ghz-5-dbi-atto-patch-antenna-with-4-n-male-connectors/. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Wall/mast/pole mount with body plugs; needs extension cables to the AP."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -28596,7 +28625,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -29534,7 +29563,8 @@
       "sku": "Primary identifier is the Ventev manufacturer part number M7040070O10007B (how Ventev refers to its antennas); Ventev/Tessco SKU 607966 kept in legacy_sku as a searchable alias.",
       "form": "Inventory classified Patch; datasheet/name indicate Omni — using Omni.",
       "gain_dbi": "Gain from datasheet '4/7' mapped onto bands ['2.4', '5', '6'].",
-      "rf_interfaces_counts": "Ventev SPEC https://ventevinfra.com/wp-content/uploads/vspecs_607966_2400-7125OmniAntWBoot_121924.pdf: \"RF Connector N-Male\" (singular); Direct Plug into Access Point."
+      "rf_interfaces_counts": "Ventev SPEC https://ventevinfra.com/wp-content/uploads/vspecs_607966_2400-7125OmniAntWBoot_121924.pdf: \"RF Connector N-Male\" (singular); Direct Plug into Access Point.",
+      "cable_mount": "Ventev SPEC 607966: Mounting Options Direct Plug into Access Point; N-Male; no cable. Cited: https://ventevinfra.com/wp-content/uploads/vspecs_607966_2400-7125OmniAntWBoot_121924.pdf; https://ventevinfra.com/product/2400-2500-5150-7125-mhz-4-7-dbi-omnidirectional-antenna-w-boot/. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -29545,7 +29575,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-Male",
@@ -29561,7 +29591,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -30356,7 +30386,8 @@
     "field_notes": {
       "sku": "Primary identifier is the Ventev manufacturer part number M7030040O10002T (how Ventev refers to its antennas); Ventev/Tessco SKU 605253 kept in legacy_sku as a searchable alias.",
       "gain_dbi": "Gain from datasheet '3/4/3.5' mapped onto bands ['2.4', '5', '6'].",
-      "indoor_outdoor": "2026-11-23 datasheet checked: no indoor/outdoor line, IP rating or weatherproof wording. Left unset."
+      "indoor_outdoor": "2026-11-23 datasheet checked: no indoor/outdoor line, IP rating or weatherproof wording. Left unset.",
+      "cable_mount": "Ventev SPEC 605253: includes a direct RPSMA Male connector; no cable. Cited: https://ventevinfra.com/wp-content/uploads/vspec_605253_WiFiTriBandOmniAntenna_061424.pdf; https://ventevinfra.com/product/24-5-6-ghz-3-4-35-dbi-wi-fi-tri-band-omni-antenna-with-rpsma-male-connector/. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -30367,7 +30398,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -30383,7 +30414,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -30493,7 +30524,9 @@
     ],
     "field_notes": {
       "sku": "Primary identifier is the Ventev manufacturer part number M7060060D4D3602AP (how Ventev refers to its antennas); Ventev/Tessco SKU 607481 kept in legacy_sku as a searchable alias.",
-      "wind_rating": "2026-11-22 first-party Ventev correction (audit high confidence)"
+      "wind_rating": "2026-11-22 first-party Ventev correction (audit high confidence)",
+      "cable_mount": "Ventev SPEC 607481 Atto Patch: 4x RPTNC Male on body; Wall/Mast/Pole; no cable listed. Cited: https://ventevinfra.com/wp-content/uploads/607481-Spec-Sheet-fix.pdf; https://ventevinfra.com/product/2-4-5-6-ghz-5-dbi-atto-patch-antenna-with-4-rptnc-male-connectors/. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Wall/mast/pole mount with body plugs; needs extension cables to the AP."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -30520,7 +30553,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -30626,7 +30659,9 @@
     "field_notes": {
       "sku": "Primary identifier is the Ventev manufacturer part number M7060060D4D3620AP (how Ventev refers to its antennas); Ventev/Tessco SKU 607480 kept in legacy_sku as a searchable alias.",
       "polarization": "2026-11-22 first-party Ventev correction (audit high confidence)",
-      "wind_rating": "2026-11-22 first-party Ventev correction (audit high confidence)"
+      "wind_rating": "2026-11-22 first-party Ventev correction (audit high confidence)",
+      "cable_mount": "Ventev SPEC 607480 Atto Patch: 4x RPSMA Male on body; Wall/Mast/Pole; no cable listed. Cited: https://ventevinfra.com/wp-content/uploads/607480-Spec-Sheet.pdf; https://ventevinfra.com/product/2-4-5-6-ghz-5-dbi-atto-patch-antenna-with-4-rpsma-male-connectors/. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Wall/mast/pole mount with body plugs; needs extension cables to the AP."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -30653,7 +30688,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -30877,7 +30912,8 @@
       "connector": "2026-11-22 first-party Ventev correction (audit high confidence)",
       "bands": "2026-11-23 datasheet: 617-960/1400-2700/3300-6000 MHz. 2.4 GHz is inside 1400-2700; 5 GHz inside 3300-6000; 6 GHz not covered (range ends at 6000 MHz).",
       "beamwidth": "2026-11-23 datasheet: H 360°, V '90°/70°/50°' read positionally against the three ranges (2.4 -> 70°, 5 -> 50°). The sheet does not label them by range.",
-      "indoor_outdoor": "2026-11-23 datasheet: Application 'Indoor'."
+      "indoor_outdoor": "2026-11-23 datasheet: Application 'Indoor'.",
+      "cable_mount": "Ventev SPEC rubber duck (257749/607655/607656): tilt/swivel terminal antenna; SMA/N/TNC Male options; no cable. Cited: https://ventevinfra.com/wp-content/uploads/vspec_257749_607655_607656_RubberDuckAntennas_030124.pdf; https://ventevinfra.com/product/617-6000-mhz-1-5-3-dbi-wi-fi-lte-cbrs-rubber-duck-antenna-with-1-tnc-male-connector/. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -30888,7 +30924,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "tnc",
         "connector_variant": null,
         "connector_label": "TNC Male",
@@ -30902,7 +30938,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -30995,7 +31031,8 @@
       "connector": "2026-11-22 first-party Ventev correction (audit high confidence)",
       "bands": "2026-11-23 datasheet: 617-960/1400-2700/3300-6000 MHz. 2.4 GHz is inside 1400-2700; 5 GHz inside 3300-6000; 6 GHz not covered (range ends at 6000 MHz).",
       "beamwidth": "2026-11-23 datasheet: H 360°, V '90°/70°/50°' read positionally against the three ranges (2.4 -> 70°, 5 -> 50°). The sheet does not label them by range.",
-      "indoor_outdoor": "2026-11-23 datasheet: Application 'Indoor'."
+      "indoor_outdoor": "2026-11-23 datasheet: Application 'Indoor'.",
+      "cable_mount": "Ventev SPEC rubber duck (257749/607655/607656): tilt/swivel terminal antenna; SMA/N/TNC Male options; no cable. Cited: https://ventevinfra.com/wp-content/uploads/vspec_257749_607655_607656_RubberDuckAntennas_030124.pdf; https://ventevinfra.com/product/617-6000-mhz-1-5-3-dbi-wi-fi-lte-cbrs-rubber-duck-antenna-with-1-n-male-connector/. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -31006,7 +31043,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -31020,7 +31057,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -32455,7 +32492,8 @@
     "field_notes": {
       "sku": "Primary identifier is the Ventev manufacturer part number M7050070MO1D10007G (how Ventev refers to its antennas); Ventev/Tessco SKU 606999 kept in legacy_sku as a searchable alias.",
       "gain_dbi": "Gain from datasheet '4/7/7' mapped onto bands ['2.4', '5', '6'].",
-      "wind_rating": "2026-11-22 first-party Ventev correction (audit high confidence)"
+      "wind_rating": "2026-11-22 first-party Ventev correction (audit high confidence)",
+      "cable_mount": "Ventev SPEC 606999/607002: includes a direct N Male connector; fiberglass outdoor omni; no cable listed. Cited: https://ventevinfra.com/wp-content/uploads/vspec_606999_607002_TriBandOutdoorOmniAntenna_062824.pdf; https://ventevinfra.com/product/2-4-5-6-ghz-4-7-7-dbi-grey-omni-antenna-with-n-male-connector/. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -32466,7 +32504,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -32482,7 +32520,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -32582,7 +32620,8 @@
     "field_notes": {
       "sku": "Primary identifier is the Ventev manufacturer part number M7050070MO1D10007 (how Ventev refers to its antennas); Ventev/Tessco SKU 607002 kept in legacy_sku as a searchable alias. 2026-11-23: Ventev product page lists M7050070MO1D10007 for SKU 607002 (white); the G suffix is 606999 (gray).",
       "gain_dbi": "Gain from datasheet '4/7/7' mapped onto bands ['2.4', '5', '6'].",
-      "wind_rating": "2026-11-22 first-party Ventev correction (audit high confidence)"
+      "wind_rating": "2026-11-22 first-party Ventev correction (audit high confidence)",
+      "cable_mount": "Ventev SPEC 606999/607002: includes a direct N Male connector; fiberglass outdoor omni; no cable listed. Cited: https://ventevinfra.com/wp-content/uploads/vspec_606999_607002_TriBandOutdoorOmniAntenna_062824.pdf; https://ventevinfra.com/product/2-4-5-6-ghz-4-7-7-dbi-white-omni-antenna-with-n-male-connector/. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -32593,7 +32632,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -32609,7 +32648,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -32991,7 +33030,8 @@
       "connector": "2026-11-22 first-party Ventev correction (audit high confidence)",
       "bands": "2026-11-23 datasheet: 617-960/1400-2700/3300-6000 MHz. 2.4 GHz is inside 1400-2700; 5 GHz inside 3300-6000; 6 GHz not covered (range ends at 6000 MHz).",
       "beamwidth": "2026-11-23 datasheet: H 360°, V '90°/70°/50°' read positionally against the three ranges (2.4 -> 70°, 5 -> 50°). The sheet does not label them by range.",
-      "indoor_outdoor": "2026-11-23 datasheet: Application 'Indoor'."
+      "indoor_outdoor": "2026-11-23 datasheet: Application 'Indoor'.",
+      "cable_mount": "Ventev SPEC rubber duck (257749/607655/607656): tilt/swivel terminal antenna; SMA/N/TNC Male options; no cable. Cited: https://ventevinfra.com/wp-content/uploads/vspec_257749_607655_607656_RubberDuckAntennas_030124.pdf; https://ventevinfra.com/product/617-6000-mhz-1-5-3-dbi-wi-fi-lte-cbrs-rubber-duck-antenna-with-1-sma-male-connector/. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -33002,7 +33042,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Male",
@@ -33016,7 +33056,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -34651,7 +34691,8 @@
     "field_notes": {
       "operating_temp": "Datasheet operating range is −4° to 140°F. Storage is −40°F to 185°F.",
       "beamwidth": "Azimuth is omnidirectional (not given a degree value). Elevation 3 dB beamwidth is 63° at 2.4 GHz and 39° at 5 GHz.",
-      "radome": "Electrically the same antenna; radome color is the only physical difference among DB/DG/DW. DW-RS adds self-identifying circuitry."
+      "radome": "Electrically the same antenna; radome color is the only physical difference among DB/DG/DW. DW-RS adds self-identifying circuitry.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct to the AP RP-TNC port, 90° articulation). No included pigtail. Cited: https://www.cisco.com/c/en/us/td/docs/wireless/antenna/installation/guide/ant2524.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -34666,7 +34707,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
@@ -34681,7 +34722,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -34762,7 +34803,8 @@
     "field_notes": {
       "operating_temp": "Datasheet operating range is −4° to 140°F. Storage is −40°F to 185°F.",
       "beamwidth": "Azimuth is omnidirectional (not given a degree value). Elevation 3 dB beamwidth is 63° at 2.4 GHz and 39° at 5 GHz.",
-      "radome": "Electrically the same antenna; radome color is the only physical difference among DB/DG/DW. DW-RS adds self-identifying circuitry."
+      "radome": "Electrically the same antenna; radome color is the only physical difference among DB/DG/DW. DW-RS adds self-identifying circuitry.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct to the AP RP-TNC port, 90° articulation). No included pigtail. Cited: https://www.cisco.com/c/en/us/td/docs/wireless/antenna/installation/guide/ant2524.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -34777,7 +34819,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
@@ -34792,7 +34834,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -34873,7 +34915,8 @@
     "field_notes": {
       "operating_temp": "Datasheet operating range is −4° to 140°F. Storage is −40°F to 185°F.",
       "beamwidth": "Azimuth is omnidirectional (not given a degree value). Elevation 3 dB beamwidth is 63° at 2.4 GHz and 39° at 5 GHz.",
-      "radome": "Electrically the same antenna; radome color is the only physical difference among DB/DG/DW. DW-RS adds self-identifying circuitry."
+      "radome": "Electrically the same antenna; radome color is the only physical difference among DB/DG/DW. DW-RS adds self-identifying circuitry.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct to the AP RP-TNC port, 90° articulation). No included pigtail. Cited: https://www.cisco.com/c/en/us/td/docs/wireless/antenna/installation/guide/ant2524.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -34888,7 +34931,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
@@ -34903,7 +34946,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -34985,7 +35028,8 @@
       "operating_temp": "Datasheet operating range is −4° to 140°F. Storage is −40°F to 185°F.",
       "beamwidth": "Azimuth is omnidirectional (not given a degree value). Elevation 3 dB beamwidth is 63° at 2.4 GHz and 39° at 5 GHz.",
       "radome": "Electrically the same antenna; radome color is the only physical difference among DB/DG/DW. DW-RS adds self-identifying circuitry.",
-      "self_identifying": "EEPROM self-identification. Same RF and patterns as AIR-ANT2524DW-R. Supported on Catalyst 9800 with IOS-XE 17.4.1 or later."
+      "self_identifying": "EEPROM self-identification. Same RF and patterns as AIR-ANT2524DW-R. Supported on Catalyst 9800 with IOS-XE 17.4.1 or later.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct to the AP RP-TNC port, 90° articulation). No included pigtail. Cited: https://www.cisco.com/c/en/us/td/docs/wireless/antenna/installation/guide/ant2524.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -35000,7 +35044,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
@@ -35015,7 +35059,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -35100,7 +35144,8 @@
       "isolation": "Datasheet lists port-to-port isolation on this single-lead dipole. Stored as published; treat as a datasheet figure, not a multi-lead isolation spec.",
       "beamwidth": "Elevation plane beamwidth is published. Azimuth is omnidirectional.",
       "mount_type": "Does not articulate, unlike AIR-ANT2524Dx-R.",
-      "image_url": "Installation guide has no product photograph (only a Cisco template banner, which was not used)."
+      "image_url": "Installation guide has no product photograph (only a Cisco template banner, which was not used).",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct to the AP RP-TNC port (non-articulating)). No included pigtail. Cited: https://www.cisco.com/c/en/us/td/docs/wireless/antenna/installation/guide/ant2535sdwr.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -35114,7 +35159,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
@@ -35129,7 +35174,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -35215,7 +35260,8 @@
       "beamwidth": "Elevation plane beamwidth is published. Azimuth is omnidirectional.",
       "mount_type": "Does not articulate, unlike AIR-ANT2524Dx-R.",
       "self_identifying": "Self-identifying variant. Same RF as AIR-ANT2535SDW-R.",
-      "image_url": "Installation guide has no product photograph (only a Cisco template banner, which was not used)."
+      "image_url": "Installation guide has no product photograph (only a Cisco template banner, which was not used).",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct to the AP RP-TNC port (non-articulating)). No included pigtail. Cited: https://www.cisco.com/c/en/us/td/docs/wireless/antenna/installation/guide/ant2535sdwr.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -35229,7 +35275,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
@@ -35244,7 +35290,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -37558,7 +37604,8 @@
     "field_notes": {
       "dimensions": "Spec prints diameter as 1.0 in. (14.5 cm). 1.0 in is 2.54 cm, so the metric parenthetical is inconsistent and was not copied.",
       "operating_temp": "Datasheet range is −22°F to 158°F.",
-      "image_url": "Installation guide has no product photograph (only a Cisco template banner, which was not used)."
+      "image_url": "Installation guide has no product photograph (only a Cisco template banner, which was not used).",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct mount to the access point N port). No included pigtail. Cited: https://www.cisco.com/c/en/us/td/docs/wireless/antenna/installation/guide/ant2450v.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -37572,7 +37619,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -37586,7 +37633,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -37658,7 +37705,8 @@
     "field_notes": {
       "beamwidth": "The spec table says horizontal half-power beamwidth is 10° and vertical is omnidirectional. The azimuth figure is a full circle and the elevation figure is the narrow multi-lobe cut, which matches a vertical colinear omni. Stored beamwidth follows the figures (horizontal 360°, vertical 10°).",
       "operating_temp": "Datasheet range is −22 to 158°F. Weight is not listed.",
-      "image_url": "Installation guide has no product photograph (only a Cisco template banner, which was not used)."
+      "image_url": "Installation guide has no product photograph (only a Cisco template banner, which was not used).",
+      "cable_mount": "Corrected: Direct mount to the access point N port with no datasheet cable length/type; treated as direct body plug, not pigtail. Cited: https://www.cisco.com/c/en/us/td/docs/wireless/antenna/installation/guide/ant2480v.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -37672,7 +37720,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -37686,7 +37734,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -38023,7 +38071,8 @@
     "field_notes": {
       "ip_rating": "Ingress is listed as IP66, IP67. IP67 stored as the rating; both appear on the sheet.",
       "gain_dbi": "5 GHz gain cell is specified at 5250–5875 MHz (7 dBi), not the full 5150 MHz edge.",
-      "image_url": "Installation guide has no product photograph (only a Cisco template banner, which was not used)."
+      "image_url": "Installation guide has no product photograph (only a Cisco template banner, which was not used).",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct mount to the access point N port). No included pigtail. Cited: https://www.cisco.com/c/en/us/td/docs/wireless/antenna/installation/guide/ant2547vn.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -38037,7 +38086,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -38052,7 +38101,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -38128,7 +38177,8 @@
     "field_notes": {
       "radome": "Gray radome. RF matches AIR-ANT2547V-N. NS adds self-identification.",
       "ip_rating": "Sheet lists IP66, IP67.",
-      "image_url": "Installation guide has no product photograph (only a Cisco template banner, which was not used)."
+      "image_url": "Installation guide has no product photograph (only a Cisco template banner, which was not used).",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct mount to the access point N port). No included pigtail. Cited: https://www.cisco.com/c/en/us/td/docs/wireless/antenna/installation/guide/ant2547vgn.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -38142,7 +38192,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -38157,7 +38207,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -38234,7 +38284,8 @@
       "radome": "Gray radome. RF matches AIR-ANT2547V-N. NS adds self-identification.",
       "ip_rating": "Sheet lists IP66, IP67.",
       "self_identifying": "Self-identifying gray omni. Patterns are the SIA plots in the VG/NS guide.",
-      "image_url": "Installation guide has no product photograph (only a Cisco template banner, which was not used)."
+      "image_url": "Installation guide has no product photograph (only a Cisco template banner, which was not used).",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct mount to the access point N port). No included pigtail. Cited: https://www.cisco.com/c/en/us/td/docs/wireless/antenna/installation/guide/ant2547vgn.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -38248,7 +38299,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -38263,7 +38314,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -38338,7 +38389,8 @@
     ],
     "field_notes": {
       "beamwidth": "Azimuth plane ripple is 2 dB maximum. Azimuth 3 dB beamwidth is omnidirectional.",
-      "image_url": "Installation guide has no product photograph (only a Cisco template banner, which was not used)."
+      "image_url": "Installation guide has no product photograph (only a Cisco template banner, which was not used).",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct mount to the access point N port). No included pigtail. Cited: https://www.cisco.com/c/en/us/td/docs/wireless/antenna/installation/guide/ant2568vgn.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -38352,7 +38404,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -38367,7 +38419,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -38443,7 +38495,8 @@
     "field_notes": {
       "beamwidth": "Azimuth plane ripple is 2 dB maximum. Azimuth 3 dB beamwidth is omnidirectional.",
       "self_identifying": "Self-identifying variant. SIA patterns used when the guide publishes them separately.",
-      "image_url": "Installation guide has no product photograph (only a Cisco template banner, which was not used)."
+      "image_url": "Installation guide has no product photograph (only a Cisco template banner, which was not used).",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct mount to the access point N port). No included pigtail. Cited: https://www.cisco.com/c/en/us/td/docs/wireless/antenna/installation/guide/ant2568vgn.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -38457,7 +38510,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -38472,7 +38525,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -38872,7 +38925,8 @@
     ],
     "field_notes": {
       "gain_dbi": "7 dBi at 4.9–5.0 GHz and 8 dBi at 5.4–5.85 GHz. Stored value is the upper-band peak.",
-      "image_url": "Installation guide has no product photograph (only a Cisco template banner, which was not used)."
+      "image_url": "Installation guide has no product photograph (only a Cisco template banner, which was not used).",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct mount to the access point N port). No included pigtail. Cited: https://www.cisco.com/c/en/us/td/docs/wireless/antenna/installation/guide/ant5180v.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -38886,7 +38940,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -38900,7 +38954,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -38994,7 +39048,8 @@
     "field_notes": {
       "beamwidth": "Stored beamwidth is the V-pol 3 dB cut. H-pol azimuth is 144° (2.4 GHz) and 150° (5/6 GHz); H-pol elevation is 34° and 33°. The sheet also lists a 2.4 GHz average azimuth beamwidth of 118°.",
       "ip_rating": "Environment rating is listed as both IP66 and IP67.",
-      "gain_dbi": "6 dBi at 2400–2500 MHz, 7.5 dBi at 5150–5900 MHz and at 6000–7125 MHz."
+      "gain_dbi": "6 dBi at 2400–2500 MHz, 7.5 dBi at 5150–5900 MHz and at 6000–7125 MHz.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Articulating joint, ±90° from the N-connector axis). No included pigtail. Cited: https://www.cisco.com/c/en/us/td/docs/wireless/antenna/installation/guide/cw-ant-t-d3-n/b-CW-ANT-T-D3-N-ig.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -39008,7 +39063,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -39024,7 +39079,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -40176,7 +40231,8 @@
     "field_notes": {
       "gain_dbi": "Overview calls it a 2.2 dBi dipole; the spec table peak gain is 2 dBi.",
       "name": "White articulated dipole. Do not connect to 5 GHz ports (blue dot).",
-      "image_url": "Installation guide has no product photograph (only a Cisco template banner, which was not used)."
+      "image_url": "Installation guide has no product photograph (only a Cisco template banner, which was not used).",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct to the AP RP-TNC port, articulating). No included pigtail. Cited: https://www.cisco.com/c/en/us/td/docs/wireless/antenna/installation/guide/2422dw.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -40190,7 +40246,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
@@ -40204,7 +40260,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -40282,7 +40338,8 @@
       "mount_type": "The gray AIR-ANT2422DG-R guide says the antenna is fixed and does not articulate. The white AIR-ANT2422DW-R does articulate.",
       "gain_dbi": "Overview calls it a 2.2 dBi dipole; the spec table peak gain is 2 dBi.",
       "image_url": "Product drawing from the gray dipole installation guide.",
-      "pattern_images": "E-plane stored as vertical and H-plane as horizontal, from the gray dipole guide. The white AIR-ANT2422DW-R plots are not reused."
+      "pattern_images": "E-plane stored as vertical and H-plane as horizontal, from the gray dipole guide. The white AIR-ANT2422DW-R plots are not reused.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct to the AP RP-TNC port (fixed, does not articulate)). No included pigtail. Cited: https://www.cisco.com/c/en/us/td/docs/wireless/antenna/installation/guide/an2422dg.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -40296,7 +40353,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
@@ -40310,7 +40367,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -40869,7 +40926,8 @@
     ],
     "field_notes": {
       "gain_dbi": "Peak gains. The 6 GHz line on the sheet is printed “6 dB”; the column is peak gain, so this entry uses 6 dBi.",
-      "bands": "Distinct 6 GHz range is 5.900–7.150 GHz. Single element; an AP-514 uses four of these on its four RP-SMA ports."
+      "bands": "Distinct 6 GHz range is 5.900–7.150 GHz. Single element; an AP-514 uses four of these on its four RP-SMA ports.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Articulating direct mount to the AP). No included pigtail. Cited: https://assets.ext.hpe.com/is/content/hpedam/a00134289enw. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -40883,7 +40941,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -40899,7 +40957,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -41012,7 +41070,8 @@
     ],
     "field_notes": {
       "gain_dbi": "Peak gains. Maximum input power is 1 W.",
-      "bands": "6 GHz range starts at 5.925 GHz. Listed for AP-514; four antennas cover the four RP-SMA ports."
+      "bands": "6 GHz range starts at 5.925 GHz. Listed for AP-514; four antennas cover the four RP-SMA ports.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Articulating direct mount to the AP). No included pigtail. Cited: https://assets.ext.hpe.com/is/content/hpedam/a00134290enw. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -41025,7 +41084,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -41041,7 +41100,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -42148,7 +42207,8 @@
     ],
     "field_notes": {
       "gain_dbi": "Minimum gain, not peak. 4.9–6.0 GHz is the legacy 5 GHz band on this sheet, not a separate 6 GHz range.",
-      "pattern_images": "The sheet shows one vertical plot and one horizontal plot with no frequency in the caption."
+      "pattern_images": "The sheet shows one vertical plot and one horizontal plot with no frequency in the caption.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct attach to the AP). No included pigtail. Cited: https://assets.ext.hpe.com/is/content/hpedam/a00144079enw. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -42159,7 +42219,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -42174,7 +42234,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -42397,7 +42457,8 @@
     "field_notes": {
       "gain_dbi": "Body electrical table is 3.8 / 5.8 dBi and matches the JW006A ordering line. The sheet headline says tri-band; only 2.4 GHz and 5 GHz are specified.",
       "pattern_images": "Datasheet plots elevation/azimuth at 2450, 5150, 5500, and 5750 MHz. Catalog keeps one representative 2.4 GHz H/V and one mid-band 5 GHz H/V (5500 MHz) so the gallery does not repeat near-identical 5 GHz tiles under the same band caption.",
-      "sku": "Off-white AP-ANT-1B. The white AP-ANT-1W is a separate orderable SKU on the same sheet."
+      "sku": "Off-white AP-ANT-1B. The white AP-ANT-1W is a separate orderable SKU on the same sheet.",
+      "cable_mount": "Corrected: Articulating direct mount to the AP with no datasheet cable length/type; treated as direct body plug, not pigtail. Cited: https://cdn.blueally.com/securewirelessworks/datasheets/antenna/ds_ap-ant-1.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -42408,7 +42469,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -42423,7 +42484,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -42512,7 +42573,8 @@
     ],
     "field_notes": {
       "gain_dbi": "JW009A ordering line and the 510 Series ordering guide say 4 / 6 dBi. The shared body table on the same sheet says 3.8 / 5.8 dBi. The headline says tri-band; only 2.4 GHz and 5 GHz are specified.",
-      "pattern_images": "Datasheet plots elevation/azimuth at 2450, 5150, 5500, and 5750 MHz. Catalog keeps one representative 2.4 GHz H/V and one mid-band 5 GHz H/V (5500 MHz) so the gallery does not repeat near-identical 5 GHz tiles under the same band caption."
+      "pattern_images": "Datasheet plots elevation/azimuth at 2450, 5150, 5500, and 5750 MHz. Catalog keeps one representative 2.4 GHz H/V and one mid-band 5 GHz H/V (5500 MHz) so the gallery does not repeat near-identical 5 GHz tiles under the same band caption.",
+      "cable_mount": "Corrected: Articulating direct mount to the AP with no datasheet cable length/type; treated as direct body plug, not pigtail. Cited: https://cdn.blueally.com/securewirelessworks/datasheets/antenna/ds_ap-ant-1.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -42525,7 +42587,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -42540,7 +42602,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -42629,7 +42691,8 @@
     ],
     "field_notes": {
       "gain_dbi": "Lower than AP-ANT-1B because of the built-in high-pass cellular filter. Attenuation is >30 dB at 806–960 MHz, >35 dB at 1710–2025 MHz, >45 dB at 1805–1990 MHz, and >25 dB at 2110–2170 MHz.",
-      "sources": "No current HPE document id or public PDF URL was found for the Aruba AP-ANT-1F data sheet, Rev 04-03-12, which supplied the figures. Linked public source is the Aruba antenna product line matrix (Matrix_Antennas_120213), which lists AP-ANT-1F gain/beamwidth/dimensions."
+      "sources": "No current HPE document id or public PDF URL was found for the Aruba AP-ANT-1F data sheet, Rev 04-03-12, which supplied the figures. Linked public source is the Aruba antenna product line matrix (Matrix_Antennas_120213), which lists AP-ANT-1F gain/beamwidth/dimensions.",
+      "cable_mount": "Corrected: Articulating direct mount to the AP with no datasheet cable length/type; treated as direct body plug, not pigtail. Cited: https://www.corporatearmor.com/documents/Aruba_Networks_Antennas_Matrix.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -42639,7 +42702,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -42654,7 +42717,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -42743,7 +42806,8 @@
     ],
     "field_notes": {
       "beamwidth": "E-plane 80° and H-plane 360° are not split by band on the sheet.",
-      "sku": "Classic-color AP-ANT-20A. The white AP-ANT-20W is a separate orderable SKU on the same sheet. The 510 Series ordering guide lists only the white JW011A."
+      "sku": "Classic-color AP-ANT-20A. The white AP-ANT-20W is a separate orderable SKU on the same sheet. The 510 Series ordering guide lists only the white JW011A.",
+      "cable_mount": "Corrected: Articulating direct mount to the AP with no datasheet cable length/type; treated as direct body plug, not pigtail. Cited: https://cdn.blueally.com/securewirelessworks/datasheets/antenna/ds_ap-ant-20.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -42753,7 +42817,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -42768,7 +42832,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -42857,7 +42921,8 @@
     ],
     "field_notes": {
       "beamwidth": "E-plane 80° and H-plane 360° are not split by band. Same electrical table as AP-ANT-20A.",
-      "sku": "White AP-ANT-20W. The data sheet order code is AP-ANT-20W; the 510 Series ordering guide lists JW011A."
+      "sku": "White AP-ANT-20W. The data sheet order code is AP-ANT-20W; the 510 Series ordering guide lists JW011A.",
+      "cable_mount": "Corrected: Articulating direct mount to the AP with no datasheet cable length/type; treated as direct body plug, not pigtail. Cited: https://cdn.blueally.com/securewirelessworks/datasheets/antenna/ds_ap-ant-20.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -42870,7 +42935,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -42885,7 +42950,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -43206,7 +43271,8 @@
     ],
     "field_notes": {
       "gain_dbi": "Minimum gain. 4.9–6.0 GHz is the legacy 5 GHz band. Three antennas per kit.",
-      "pattern_images": "One vertical plot and one horizontal plot, with no frequency in the caption. The plane label sits above the plot on this one-page sheet."
+      "pattern_images": "One vertical plot and one horizontal plot, with no frequency in the caption. The plane label sits above the plot on this one-page sheet.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct attach to the AP). No included pigtail. Cited: https://cdn.blueally.com/securewirelessworks/datasheets/antenna/ds_ap-ant-32.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -43216,7 +43282,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -43231,7 +43297,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -43808,7 +43874,9 @@
       }
     ],
     "field_notes": {
-      "beamwidth": "Elevation differs by element: 30° Vpol and 25° Hpol. Azimuth is 360° for both. RF cables are not included. Vpol maximum input power is 50 W; Hpol is 10 W."
+      "beamwidth": "Elevation differs by element: 30° Vpol and 25° Hpol. Azimuth is 360° for both. RF cables are not included. Vpol maximum input power is 50 W; Hpol is 10 W.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct mount or pole mount). No included pigtail. Cited: https://assets.ext.hpe.com/is/content/hpedam/a00144082enw. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Datasheet lists direct mount and also pole/mast/wall mount for a body plug; pole/remote path needs an extension cable."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -43819,7 +43887,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -43833,7 +43901,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -44142,7 +44210,9 @@
     ],
     "field_notes": {
       "sku": "The opening paragraph names ANT-2x2-2005. The title, frequency range, and ordering table are ANT-2x2-5005 / JW026A.",
-      "beamwidth": "Elevation is 29° Vpol and 33° Hpol. The 2026 accessories guide repeats the 2005 name on the 4.9–5.875 GHz line."
+      "beamwidth": "Elevation is 29° Vpol and 33° Hpol. The 2026 accessories guide repeats the 2005 name on the 4.9–5.875 GHz line.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct mount or pole mount). No included pigtail. Cited: https://assets.ext.hpe.com/is/content/hpedam/a00144084enw. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Datasheet lists direct mount and also pole/mast/wall mount for a body plug; pole/remote path needs an extension cable."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -44153,7 +44223,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -44167,7 +44237,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -44249,7 +44319,9 @@
       }
     ],
     "field_notes": {
-      "beamwidth": "Elevation is 8° Vpol and 9.5° Hpol. RF cables are not included."
+      "beamwidth": "Elevation is 8° Vpol and 9.5° Hpol. RF cables are not included.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct mount or pole mount). No included pigtail. Cited: https://assets.ext.hpe.com/is/content/hpedam/a00144085enw. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Datasheet lists direct mount and also pole/mast/wall mount for a body plug; pole/remote path needs an extension cable."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -44260,7 +44332,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -44274,7 +44346,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -44704,7 +44776,9 @@
       }
     ],
     "field_notes": {
-      "beamwidth": "Elevation is 30° on each Vpol element and 25° on the Hpol element. Two Vpol and one Hpol. RF cables are not included."
+      "beamwidth": "Elevation is 30° on each Vpol element and 25° on the Hpol element. Two Vpol and one Hpol. RF cables are not included.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct mount or pole mount). No included pigtail. Cited: https://cdn.blueally.com/securewirelessworks/datasheets/antenna/ds_ant-3x3-2005.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Datasheet lists direct mount and also pole/mast/wall mount for a body plug; pole/remote path needs an extension cable."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -44714,7 +44788,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -44728,7 +44802,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -44810,7 +44884,9 @@
       }
     ],
     "field_notes": {
-      "beamwidth": "Elevation is 29° Vpol and 33° Hpol. Two Vpol and one Hpol. RF cables are not included."
+      "beamwidth": "Elevation is 29° Vpol and 33° Hpol. Two Vpol and one Hpol. RF cables are not included.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct mount or pole mount). No included pigtail. Cited: https://cdn.blueally.com/securewirelessworks/datasheets/antenna/ds_ant-3x3-5005.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Datasheet lists direct mount and also pole/mast/wall mount for a body plug; pole/remote path needs an extension cable."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -44820,7 +44896,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -44834,7 +44910,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -44916,7 +44992,9 @@
       }
     ],
     "field_notes": {
-      "beamwidth": "Elevation is 8° Vpol and 9.5° Hpol. Two Vpol and one Hpol. RF cables are not included."
+      "beamwidth": "Elevation is 8° Vpol and 9.5° Hpol. Two Vpol and one Hpol. RF cables are not included.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct mount or pole mount). No included pigtail. Cited: https://cdn.blueally.com/securewirelessworks/datasheets/antenna/ds_ant-3x3-5010.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Datasheet lists direct mount and also pole/mast/wall mount for a body plug; pole/remote path needs an extension cable."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -44926,7 +45004,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -44940,7 +45018,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -45211,7 +45289,7 @@
     "weight": "1.32 lb (0.6 kg)",
     "ip_rating": null,
     "radome": "PC-ABS",
-    "mount_type": "Ceiling mount",
+    "mount_type": "Ceiling",
     "included_parts": [],
     "wind_rating": null,
     "vswr": "2:1",
@@ -45254,7 +45332,8 @@
     "field_notes": {
       "name_typo": "Guide body once says AI-PD04360S; part number tables and section title use AI-DP04360S.",
       "gain_dbi": "Stored typical gain (2 / 4 dBi). Peak gain in the guide is 3.7 / 4.2 dBi.",
-      "lead_count": "Described as a 5-port down-tilt panel omni."
+      "lead_count": "Described as a 5-port down-tilt panel omni.",
+      "cable_mount": "Extreme Wi-Fi 6 Antennas Guide Table 17: Cable RG316; Mounting method Ceiling; RP-SMA plug. Length not stated. Cited: https://documentation.extremenetworks.com/wireless/Antenna_Guide/downloads/WiFi6_Antennas_Guide.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -45297,7 +45376,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
@@ -45312,10 +45391,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
           "type": "RG316",
-          "removable": null
+          "removable": false
         }
       }
     ]
@@ -45369,7 +45448,8 @@
     "field_notes": {
       "gain_dbi": "Typical gain from electrical table: 2.73 dBi at 2.4 GHz; 5 GHz typical varies by sub-band (4.19 / 4.64 / 4.95 dBi) — stored 4.6 as mid-band typical. Peak ~3.04 / 4.96 dBi. Country matrix marketing line cites 3.2/4.9 dBi.",
       "radome": "Color twin of the other APA2 SKU; RF identical. This row is the black orderable.",
-      "image_url": "Guide product figure is a dimensioned line drawing (shared by both colors)."
+      "image_url": "Guide product figure is a dimensioned line drawing (shared by both colors).",
+      "cable_mount": "Extreme Wi-Fi 6 Antennas Guide Table 20: Cable RG-178 with Mounting method Direct-attach. RG-178 is dipole construction, not a pigtail; cable.included false. Cited: https://documentation.extremenetworks.com/wireless/Antenna_Guide/downloads/WiFi6_Antennas_Guide.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -45414,7 +45494,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
@@ -45429,9 +45509,9 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
-          "type": "RG-178",
+          "type": null,
           "removable": null
         }
       }
@@ -45486,7 +45566,8 @@
     "field_notes": {
       "gain_dbi": "Typical gain from electrical table: 2.73 dBi at 2.4 GHz; 5 GHz typical varies by sub-band (4.19 / 4.64 / 4.95 dBi) — stored 4.6 as mid-band typical. Peak ~3.04 / 4.96 dBi. Country matrix marketing line cites 3.2/4.9 dBi.",
       "radome": "Color twin of the other APA2 SKU; RF identical. This row is the white orderable.",
-      "image_url": "Guide product figure is a dimensioned line drawing (shared by both colors)."
+      "image_url": "Guide product figure is a dimensioned line drawing (shared by both colors).",
+      "cable_mount": "Extreme Wi-Fi 6 Antennas Guide Table 20: Cable RG-178 with Mounting method Direct-attach. RG-178 is dipole construction, not a pigtail; cable.included false. Cited: https://documentation.extremenetworks.com/wireless/Antenna_Guide/downloads/WiFi6_Antennas_Guide.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -45531,7 +45612,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
@@ -45546,9 +45627,9 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
-          "type": "RG-178",
+          "type": null,
           "removable": null
         }
       }
@@ -45722,7 +45803,8 @@
     "field_notes": {
       "gain_dbi": "Stored typical gain. Peak gain in guide is 5.3 / 6.1 dBi.",
       "lead_count": "Described as a four-feed dual-band outdoor antenna.",
-      "indoor_outdoor": "Outdoor-rated; outdoor AP matrix lists AP460e / AP360e. Indoor AP matrix marks no checkmarks for this SKU."
+      "indoor_outdoor": "Outdoor-rated; outdoor AP matrix lists AP460e / AP360e. Indoor AP matrix marks no checkmarks for this SKU.",
+      "cable_mount": "Extreme Wi-Fi 6 Antennas Guide Table 26: Cable RG-178; Mounting method Direct attach. Treated as construction cable, not pigtail. Cited: https://documentation.extremenetworks.com/wireless/Antenna_Guide/downloads/WiFi6_Antennas_Guide.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -45761,7 +45843,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-type",
@@ -45776,9 +45858,9 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
-          "type": "RG-178",
+          "type": null,
           "removable": null
         }
       }
@@ -45793,7 +45875,7 @@
     "weight": "0.31 lb (0.14 kg)",
     "ip_rating": null,
     "radome": "Polycarbonate (PC) plastic",
-    "mount_type": "Direct attach; pole mount with pole mounting kit",
+    "mount_type": "Direct attach; Pole attach using the pole mounting kit",
     "included_parts": [],
     "wind_rating": "134 mph",
     "vswr": "2 (2.4–2.5 and 5.1–5.9 GHz)",
@@ -45829,7 +45911,9 @@
     "field_notes": {
       "gain_dbi": "Typical gain 3.0 / 6.0 dBi; peak 4.0 / 7.3 dBi.",
       "pattern_images": "Guide radiation-patterns page has no figure number; combined Az/El plots for 2.45 and 5.50 GHz on one page.",
-      "operating_temp": "Mechanical table lists storage only (−40 to +80 °C)."
+      "operating_temp": "Mechanical table lists storage only (−40 to +80 °C).",
+      "cable_mount": "Extreme Wi-Fi 6 Antennas Guide Table 29: Cable N/A; Direct attach or pole with kit. Cited: https://documentation.extremenetworks.com/wireless/Antenna_Guide/downloads/WiFi6_Antennas_Guide.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Guide also describes pole install when the body N connector cannot reach the AP; that path needs an extension."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -45873,7 +45957,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-type",
@@ -45888,7 +45972,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -45905,7 +45989,7 @@
     "weight": "0.33 lb (0.15 kg)",
     "ip_rating": null,
     "radome": "Polycarbonate (PC)",
-    "mount_type": "Direct mount; pole mount with pole mount kit",
+    "mount_type": "Direct mount; Pole mount using pole mount kit",
     "included_parts": [],
     "wind_rating": "134 mph",
     "vswr": "2 (2.4–2.5); 2.3 (4.9–5.1); 2 (5.1–5.9)",
@@ -45944,7 +46028,9 @@
     ],
     "field_notes": {
       "gain_dbi": "Typical 4.0 dBi at 2.4 GHz; at 5 GHz stored 7.5 dBi (5.1–5.9 typical). Guide also lists 6.9 dBi typical for 4.9–5.1 GHz. Peak 4.7 / 7.1 / 8.0 dBi.",
-      "beamwidth": "Elevation at 5 GHz stored as 15° (5.1–5.9). Guide lists 17° for 4.9–5.1 GHz."
+      "beamwidth": "Elevation at 5 GHz stored as 15° (5.1–5.9). Guide lists 17° for 4.9–5.1 GHz.",
+      "cable_mount": "Extreme Wi-Fi 6 Antennas Guide Table 32: Direct mount or pole mount kit; no cable row (integrated base connector). Cited: https://documentation.extremenetworks.com/wireless/Antenna_Guide/downloads/WiFi6_Antennas_Guide.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Guide also describes pole install when the body connector cannot reach the AP; that path needs an extension."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -45986,7 +46072,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-type",
@@ -46001,7 +46087,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -46059,7 +46145,8 @@
       "form": "Guide calls it a patch array; electrical table lists azimuth as omnidirectionality — cataloged as Omni (ceiling).",
       "gain_dbi": "Typical 3 / 4 dBi; peak 4 / 5 dBi.",
       "dimensions": "Mechanical table omits dimensions in this guide.",
-      "indoor_outdoor": "Explicitly not outdoor rated."
+      "indoor_outdoor": "Explicitly not outdoor rated.",
+      "cable_mount": "Extreme Wi-Fi 6 Antennas Guide Table 35: Cable RG-58; Mounting method Ceiling mount; RP-SMA plug. Length not stated on the sheet (not inferred from SKU). Cited: https://documentation.extremenetworks.com/wireless/Antenna_Guide/downloads/WiFi6_Antennas_Guide.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -46100,7 +46187,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
@@ -46115,10 +46202,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
           "type": "RG-58",
-          "removable": null
+          "removable": false
         }
       }
     ]
@@ -46825,7 +46912,7 @@
     "weight": "1.00 lb (0.45 kg)",
     "ip_rating": null,
     "radome": null,
-    "mount_type": "Wall or pipe mount",
+    "mount_type": "Wall mount or pipe mount",
     "included_parts": [],
     "wind_rating": null,
     "vswr": "1.5 typical / 2.0 maximum",
@@ -46865,7 +46952,9 @@
     "field_notes": {
       "form": "Sector; cataloged as Patch.",
       "gain_dbi": "Typical 3 dBi; peak 4 dBi.",
-      "legacy_sku": "30703. One continued electrical table header OCR/print shows WS-AI-5Q0460 (missing 0) — SKU is WS-AI-5Q04060."
+      "legacy_sku": "30703. One continued electrical table header OCR/print shows WS-AI-5Q0460 (missing 0) — SKU is WS-AI-5Q04060.",
+      "cable_mount": "Extreme Wi-Fi 6 Antennas Guide Table 56/57: Wall/pipe mount; RP-SMA plug; no Cable row. Cited: https://documentation.extremenetworks.com/wireless/Antenna_Guide/downloads/WiFi6_Antennas_Guide.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Wall/pipe mount with body RP-SMA plugs; needs extension cables to the AP."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -46914,7 +47003,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -46971,7 +47060,9 @@
     "field_notes": {
       "form": "Sector; cataloged as Patch. 2.4 GHz only.",
       "gain_dbi": "Typical 4 dBi; peak 5 dBi.",
-      "legacy_sku": "30704"
+      "legacy_sku": "30704",
+      "cable_mount": "Extreme Wi-Fi 6 Antennas Guide Table 59/60: Wall or pipe mount; RP-SMA plug; no Cable row. Cited: https://documentation.extremenetworks.com/wireless/Antenna_Guide/downloads/WiFi6_Antennas_Guide.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Wall/pipe mount with body RP-SMA plugs; needs extension cables to the AP."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -47019,7 +47110,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -47508,7 +47599,7 @@
     "weight": "1.00 lb (0.45 kg)",
     "ip_rating": null,
     "radome": null,
-    "mount_type": "Wall or pipe mount",
+    "mount_type": "Wall mount or pipe mount",
     "included_parts": [],
     "wind_rating": null,
     "vswr": "1.5 typical / 2.0 maximum",
@@ -47548,7 +47639,9 @@
     "field_notes": {
       "form": "Sector; cataloged as Patch.",
       "gain_dbi": "Typical 3 dBi; peak 4 dBi.",
-      "legacy_sku": "30712"
+      "legacy_sku": "30712",
+      "cable_mount": "Extreme Wi-Fi 6 Antennas Guide Table 74/75: Wall/pipe mount; N-type plug; no Cable row. Cited: https://documentation.extremenetworks.com/wireless/Antenna_Guide/downloads/WiFi6_Antennas_Guide.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Wall/pipe mount with body N plugs; needs extension cables to the AP."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -47596,7 +47689,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -47997,7 +48090,8 @@
       "connector": "Physical-properties table says SMA plug; SKU and AP3000X ports are RP-SMA — stored RP-SMA.",
       "beamwidth": "Azimuth treated as omnidirectional; elevation beamwidth not tabulated.",
       "included": "Two units ship with AP3000X; guide says they need not be ordered separately.",
-      "beamwidth_vertical": "Elevation beamwidth not published; stored as Not specified."
+      "beamwidth_vertical": "Elevation beamwidth not published; stored as Not specified.",
+      "cable_mount": "Extreme Wi-Fi 6 Antennas Guide: dipole with SMA plug connector; no cable listed. Cited: https://documentation.extremenetworks.com/wireless/Antenna_Guide/downloads/WiFi6_Antennas_Guide.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -48035,7 +48129,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
@@ -48050,7 +48144,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -52598,7 +52692,7 @@
     "weight": "75 g",
     "ip_rating": null,
     "radome": null,
-    "mount_type": "Direct to N-type port / cable (N male plug)",
+    "mount_type": "Direct to N-type port (N male plug)",
     "included_parts": [],
     "wind_rating": null,
     "vswr": "2.0:1",
@@ -52655,7 +52749,8 @@
       "gain_dbi": "Antenna Guide electrical table lists Peak Gain 4.4 / 5.5 / 5.5 dBi. XE3-4TN AP data sheet ordering line summarizes as “5 dBi”. Stored peak values from the Antenna Guide.",
       "image_url": "No product photograph in the Antenna Guide; primary image is the mechanical drawing (also used as dimension_image).",
       "beamwidth": "Omnidirectional azimuth assumed 360°. Elevation beamwidth is not published.",
-      "frequency_range": "Guide frequency row is labeled only as band names (2.4 / 5 / 6 GHz), not exact MHz limits. Mechanical drawing is marked “Wi-Fi 7”."
+      "frequency_range": "Guide frequency row is labeled only as band names (2.4 / 5 / 6 GHz), not exact MHz limits. Mechanical drawing is marked “Wi-Fi 7”.",
+      "cable_mount": "Cambium XE3-4TN Antenna Guide: ANT-OM-1X1-05 N type plug; cables per AP marked none (-); no pigtail. Cited: https://www.cambiumnetworks.com/wp-content/uploads/Cambium_Networks_XE3-4TN_Antenna_Guide.pdf; https://brandcentral.cambiumnetworks.com/m/1605ffefa3814519/original/XE3-4TN-Wi-Fi-6-Outdoor-Access-Point-Data-Sheet.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -52671,7 +52766,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -52687,7 +52782,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -59175,7 +59270,8 @@
       }
     ],
     "field_notes": {
-      "gain_dbi": "SMD-W series sheet lists 4 dBi peak across 2.4-2.5 & 4.9-7.2 GHz."
+      "gain_dbi": "SMD-W series sheet lists 4 dBi peak across 2.4-2.5 & 4.9-7.2 GHz.",
+      "cable_mount": "Datasheet/entry lists attached cable/leads (RF-195), length not stated. Cited: https://www.mobilemark.com/download/2037/wifi-networks/7470/smd-w-msmd-w-spec-sheet.pdf; https://www.mobilemark.com/product/smd-w-2-cable/. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -59185,7 +59281,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -59201,10 +59297,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
           "type": "RF-195",
-          "removable": null
+          "removable": false
         }
       }
     ]
@@ -59278,7 +59374,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -59294,13 +59390,16 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
           "type": "RF-195",
-          "removable": null
+          "removable": false
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "Datasheet/entry lists attached cable/leads (RF-195), length not stated. Cited: https://www.mobilemark.com/download/2037/wifi-networks/7470/smd-w-msmd-w-spec-sheet.pdf; https://www.mobilemark.com/product/smd-w-3-cable/. FILL A plug cable/mount verification 2026-12-18."
+    }
   },
   {
     "vendor": "Mobile Mark",
@@ -59368,7 +59467,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -59384,13 +59483,16 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
-          "type": null,
-          "removable": null
+          "type": "RF-195",
+          "removable": false
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "Mobile Mark SMD-W series sheet: standard Low Loss RF-195 with SMA; cable length is orderable (not fixed on sheet). Cited: https://www.mobilemark.com/download/2037/wifi-networks/7470/smd-w-msmd-w-spec-sheet.pdf; https://www.mobilemark.com/product/smd-w-hv/. FILL A plug cable/mount verification 2026-12-18."
+    }
   },
   {
     "vendor": "Mobile Mark",
@@ -59450,7 +59552,8 @@
       }
     ],
     "field_notes": {
-      "gain_dbi": "CMD-W sheet lists 4 dBi peak across 2.4-2.7 & 4.9-7.2 GHz."
+      "gain_dbi": "CMD-W sheet lists 4 dBi peak across 2.4-2.7 & 4.9-7.2 GHz.",
+      "cable_mount": "Datasheet/entry lists attached cable/leads (LMR-195FR), length not stated. Cited: https://www.mobilemark.com/download/2037/wifi-networks/7447/cmd-w-2-and-3-cable-spec-sheet.pdf; https://www.mobilemark.com/product/cmd-w-2-cable/. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -59460,7 +59563,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -59476,10 +59579,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
           "type": "LMR-195FR",
-          "removable": null
+          "removable": false
         }
       }
     ]
@@ -59549,7 +59652,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -59565,13 +59668,16 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
           "type": "LMR-195FR",
-          "removable": null
+          "removable": false
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "Datasheet/entry lists attached cable/leads (LMR-195FR), length not stated. Cited: https://www.mobilemark.com/download/2037/wifi-networks/7447/cmd-w-2-and-3-cable-spec-sheet.pdf; https://www.mobilemark.com/product/cmd-w-3-cable/. FILL A plug cable/mount verification 2026-12-18."
+    }
   },
   {
     "vendor": "Mobile Mark",
@@ -59731,7 +59837,8 @@
       }
     ],
     "field_notes": {
-      "variant": "Rail-qualified NXD-W derivative; electricals aligned to NXD-W series sheet."
+      "variant": "Rail-qualified NXD-W derivative; electricals aligned to NXD-W series sheet.",
+      "cable_mount": "Datasheet/entry lists attached cable/leads (LMR-100), length not stated. Cited: https://www.mobilemark.com/download/2035/specialty-networks/11384/pr-nxd-w-spec-sheet.pdf; https://www.mobilemark.com/product/pr-nxd-w-passenger-rail/. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -59741,7 +59848,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -59757,10 +59864,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
-          "type": null,
-          "removable": null
+          "type": "LMR-100",
+          "removable": false
         }
       }
     ]
@@ -59910,7 +60017,8 @@
       }
     ],
     "field_notes": {
-      "lead_count": "Five Wi-Fi leads; GNSS lead excluded from lead_count."
+      "lead_count": "Five Wi-Fi leads; GNSS lead excluded from lead_count.",
+      "cable_mount": "Datasheet/entry lists attached cable/leads (LMR100), length_mm=305. Cited: https://www.mobilemark.com/download/2033/gps-gnss-multiband/18414/smg505-7c2c-b-12-tech-sheet.pdf; https://www.mobilemark.com/product/smg505-5x-wifi-6e-7-1x-gnss/. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -59920,7 +60028,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -59936,10 +60044,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
-          "type": null,
-          "removable": null
+          "included": true,
+          "length_mm": 305,
+          "type": "LMR100",
+          "removable": false
         }
       }
     ]
@@ -59995,7 +60103,8 @@
       }
     ],
     "field_notes": {
-      "lead_count": "Four Wi-Fi leads; GNSS present on platform."
+      "lead_count": "Four Wi-Fi leads; GNSS present on platform.",
+      "cable_mount": "Datasheet/entry lists attached cable/leads (RG-316), length not stated. Cited: https://www.mobilemark.com/download/2033/gps-gnss-multiband/15334/smhg-w5-spec-sheet.pdf; https://www.mobilemark.com/product/smhg-w5/. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -60005,7 +60114,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -60021,10 +60130,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
-          "type": null,
-          "removable": null
+          "type": "RG-316",
+          "removable": false
         }
       }
     ]
@@ -60325,7 +60434,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "Reverse-TNC",
@@ -60339,13 +60448,16 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct connector fixed-straight). No included pigtail. Cited: https://www.mobilemark.com/download/2032/cellular-iot-m2m/7271/pskn3-2400-pskn3-3500-psn3-2400-pskn3-24-55s-spec-sheet.pdf; https://www.mobilemark.com/product/psn3-2400rt/. FILL A plug cable/mount verification 2026-12-18."
+    }
   },
   {
     "vendor": "Mobile Mark",
@@ -60510,7 +60622,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -60524,13 +60636,16 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
-          "type": null,
-          "removable": null
+          "type": "RG-58",
+          "removable": false
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "Datasheet/entry lists attached cable/leads (RG-58), length not stated. Cited: https://www.mobilemark.com/download/2032/cellular-iot-m2m/7276/rm3-2400-dn-mgrm3-2400-rm-whf-rm-whf-dn-mgrm-whf-spec-sheet.pdf; https://www.mobilemark.com/product/rm3-2400/. FILL A plug cable/mount verification 2026-12-18."
+    }
   },
   {
     "vendor": "Mobile Mark",
@@ -60662,7 +60777,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -60676,13 +60791,16 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
-          "type": null,
-          "removable": null
+          "type": "RF-195",
+          "removable": false
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "Datasheet/entry lists attached cable/leads (RF-195), length not stated. Cited: https://www.mobilemark.com/download/2037/wifi-networks/7468/rm3-5500-dn-rm-whf-dm2-5250-dm2-5725-dm2-5500-dm2-2400-5500-spec-sheet.pdf; https://www.mobilemark.com/product/rm3-5500/. FILL A plug cable/mount verification 2026-12-18."
+    }
   },
   {
     "vendor": "Mobile Mark",
@@ -60823,7 +60941,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -60838,13 +60956,16 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
           "type": null,
-          "removable": null
+          "removable": false
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "Mobile Mark RM-WHF sheet: Cable Length in inches is orderable; SMA Plug; stud mount. Length/type not fixed on sheet. Cited: https://www.mobilemark.com/download/2032/cellular-iot-m2m/9103/rm-whf-spec-sheet.pdf; https://www.mobilemark.com/product/rm-whf/. FILL A plug cable/mount verification 2026-12-18."
+    }
   },
   {
     "vendor": "Mobile Mark",
@@ -61062,7 +61183,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -61076,13 +61197,16 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
-          "type": null,
-          "removable": null
+          "type": "RG-58",
+          "removable": false
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "Datasheet/entry lists attached cable/leads (RG-58), length not stated. Cited: https://www.mobilemark.com/download/2037/wifi-networks/7446/dm2-2400-dm2-2400-5500-mgd-2400-5500-spec-sheet.pdf; https://www.mobilemark.com/product/dm2-2400/. FILL A plug cable/mount verification 2026-12-18."
+    }
   },
   {
     "vendor": "Mobile Mark",
@@ -61144,7 +61268,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -61159,13 +61283,16 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
-          "type": null,
-          "removable": null
+          "type": "RF-195",
+          "removable": false
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "Datasheet/entry lists attached cable/leads (RF-195), length not stated. Cited: https://www.mobilemark.com/download/2037/wifi-networks/7468/rm3-5500-dn-rm-whf-dm2-5250-dm2-5725-dm2-5500-dm2-2400-5500-spec-sheet.pdf; https://www.mobilemark.com/product/dm2-2400-5500/. FILL A plug cable/mount verification 2026-12-18."
+    }
   },
   {
     "vendor": "Mobile Mark",
@@ -61218,7 +61345,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -61232,13 +61359,16 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
-          "type": null,
-          "removable": null
+          "type": "RF-195",
+          "removable": false
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "Datasheet/entry lists attached cable/leads (RF-195), length not stated. Cited: https://www.mobilemark.com/download/2037/wifi-networks/7468/rm3-5500-dn-rm-whf-dm2-5250-dm2-5725-dm2-5500-dm2-2400-5500-spec-sheet.pdf; https://www.mobilemark.com/product/dm2-5500/. FILL A plug cable/mount verification 2026-12-18."
+    }
   },
   {
     "vendor": "Mobile Mark",
@@ -61377,7 +61507,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -61392,13 +61522,16 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
-          "type": null,
-          "removable": null
+          "type": "RG-174",
+          "removable": false
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "Datasheet/entry lists attached cable/leads (RG-174), length not stated. Cited: https://www.mobilemark.com/download/2037/wifi-networks/7445/cvl-2400-5500-spec-sheet.pdf; https://www.mobilemark.com/product/cvl-2400-5500/. FILL A plug cable/mount verification 2026-12-18."
+    }
   },
   {
     "vendor": "Mobile Mark",
@@ -61714,7 +61847,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -61728,13 +61861,16 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
-          "type": null,
-          "removable": null
+          "included": true,
+          "length_mm": 3048,
+          "type": "LL-195",
+          "removable": false
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "Mobile Mark IMAG5-2400 sheet: Cable 10 feet (3 meters) of LL-195; SMA Plug standard. Cited: https://www.mobilemark.com/download/2037/wifi-networks/7454/mgd-2400-5500-imag5-2400-spec-sheet.pdf; https://www.mobilemark.com/product/imag5-2400/. FILL A plug cable/mount verification 2026-12-18."
+    }
   },
   {
     "vendor": "Mobile Mark",
@@ -61793,7 +61929,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Plug",
@@ -61807,13 +61943,16 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
-          "type": null,
-          "removable": null
+          "type": "RG-58",
+          "removable": false
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "Datasheet/entry lists attached cable/leads (RG-58), length not stated. Cited: https://www.mobilemark.com/download/2037/wifi-networks/7466/rm3-2400-dn-mgrm3-2400-rm-whf-rm-whf-dn-mgrm-whf-spec-sheet-2.pdf; https://www.mobilemark.com/product/mgrm3-2400/. FILL A plug cable/mount verification 2026-12-18."
+    }
   },
   {
     "vendor": "Mobile Mark",
@@ -65371,7 +65510,8 @@
     "images": [],
     "pattern_images": [],
     "field_notes": {
-      "gain_dbi": "Catalog uses ground-plane peak gains (5.5/4.5/4.5 dBi); free-space gains are lower on the datasheet."
+      "gain_dbi": "Catalog uses ground-plane peak gains (5.5/4.5/4.5 dBi); free-space gains are lower on the datasheet.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Terminal swivel (direct connector mount)). No included pigtail. Cited: https://pctel.com/datasheets/wifi-6e-7-terminal-tri-band-antenna.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "maintainer": "PCTEL first-party datasheet mine 2026-11-22"
@@ -65427,7 +65567,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Male",
@@ -65443,7 +65583,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -65457,7 +65597,8 @@
     "images": [],
     "pattern_images": [],
     "field_notes": {
-      "gain_dbi": "Catalog uses ground-plane peak gains (5.5/4.5/4.5 dBi); free-space gains are lower on the datasheet."
+      "gain_dbi": "Catalog uses ground-plane peak gains (5.5/4.5/4.5 dBi); free-space gains are lower on the datasheet.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Terminal swivel (direct connector mount)). No included pigtail. Cited: https://pctel.com/datasheets/wifi-6e-7-terminal-tri-band-antenna.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "maintainer": "PCTEL first-party datasheet mine 2026-11-22"
@@ -65513,7 +65654,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -65529,7 +65670,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -65934,7 +66075,9 @@
     ],
     "pattern_images": [],
     "field_notes": {
-      "name": "Black radome variant"
+      "name": "Black radome variant",
+      "cable_mount": "PCTEL sheet: integral N Male at base for direct mount; no included pigtail. Entry mount: Direct mount; BAM-1009 sold separately Cited: https://pctel.com/datasheets/dual-band-high-performance-omnidirectional-wifi-antennas.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Optional mast mount path needs a separate N-female bulkhead cable assembly (per PCTEL sheet)."
     },
     "internal_notes": {
       "maintainer": "PCTEL first-party datasheet mine 2026-11-22"
@@ -65991,7 +66134,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -66006,7 +66149,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -66074,7 +66217,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -66089,13 +66232,16 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "PCTEL sheet: integral N Male at base for direct mount; no included pigtail. Entry mount: Direct mount Cited: https://pctel.com/datasheets/omnidirectional-low-profile-ground-plane-independent-dual-band-wi-fi-antenna.pdf. FILL A plug cable/mount verification 2026-12-18."
+    }
   },
   {
     "vendor": "PCTEL",
@@ -66398,13 +66544,17 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "Remote mount (BAM1009 or BAM1011-HCA mast mounts sold separately) with plug on body; no included cable on datasheet. Cited: https://pctel.com/datasheets/venu-heavy-duty-omnidirectional-base-station-boa-antenna-series.pdf; https://pctel.com/wp-content/uploads/2020/06/BOA-Series-2.4-GHz-Patterns.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Mast/wall/ceiling/surface mount with a body connector; needs an extension cable to the AP."
+    }
   },
   {
     "vendor": "PCTEL",
@@ -66604,13 +66754,17 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "Remote mount (BAM1009 or BAM1011-HCA mast mounts sold separately) with plug on body; no included cable on datasheet. Cited: https://pctel.com/datasheets/venu-heavy-duty-omnidirectional-base-station-boa-antenna-series.pdf; https://pctel.com/wp-content/uploads/2020/06/BOA-Series-2.4-GHz-Patterns.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Mast/wall/ceiling/surface mount with a body connector; needs an extension cable to the AP."
+    }
   },
   {
     "vendor": "PCTEL",
@@ -66810,13 +66964,17 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "Remote mount (BAM1009 or BAM1011-HCA mast mounts sold separately) with plug on body; no included cable on datasheet. Cited: https://pctel.com/datasheets/venu-heavy-duty-omnidirectional-base-station-boa-antenna-series.pdf; https://pctel.com/wp-content/uploads/2020/06/BOA-Series-2.4-GHz-Patterns.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Mast/wall/ceiling/surface mount with a body connector; needs an extension cable to the AP."
+    }
   },
   {
     "vendor": "PCTEL",
@@ -67016,13 +67174,17 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "Remote mount (BAM1009 or BAM1011-HCA mast mounts sold separately) with plug on body; no included cable on datasheet. Cited: https://pctel.com/datasheets/venu-heavy-duty-omnidirectional-base-station-boa-antenna-series.pdf; https://pctel.com/wp-content/uploads/2020/06/BOA-Series-2.4-GHz-Patterns.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Mast/wall/ceiling/surface mount with a body connector; needs an extension cable to the AP."
+    }
   },
   {
     "vendor": "PCTEL",
@@ -67325,13 +67487,17 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "Remote mount (BAM1009 or BAM1011-HCA mast mounts sold separately) with plug on body; no included cable on datasheet. Cited: https://pctel.com/datasheets/venu-heavy-duty-omnidirectional-base-station-boa-antenna-series.pdf; https://pctel.com/wp-content/uploads/2020/06/BOA-Series-5-GHz-Patterns.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Mast/wall/ceiling/surface mount with a body connector; needs an extension cable to the AP."
+    }
   },
   {
     "vendor": "PCTEL",
@@ -67531,13 +67697,17 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "Remote mount (BAM1009 or BAM1011-HCA mast mounts sold separately) with plug on body; no included cable on datasheet. Cited: https://pctel.com/datasheets/venu-heavy-duty-omnidirectional-base-station-boa-antenna-series.pdf; https://pctel.com/wp-content/uploads/2020/06/BOA-Series-5-GHz-Patterns.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Mast/wall/ceiling/surface mount with a body connector; needs an extension cable to the AP."
+    }
   },
   {
     "vendor": "PCTEL",
@@ -67737,13 +67907,17 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "Remote mount (BAM1009 or BAM1011-HCA mast mounts sold separately) with plug on body; no included cable on datasheet. Cited: https://pctel.com/datasheets/venu-heavy-duty-omnidirectional-base-station-boa-antenna-series.pdf; https://pctel.com/wp-content/uploads/2020/06/BOA-Series-5-GHz-Patterns.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Mast/wall/ceiling/surface mount with a body connector; needs an extension cable to the AP."
+    }
   },
   {
     "vendor": "PCTEL",
@@ -67935,13 +68109,17 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "Remote mount (BAM1009 or BAM1011-HCA mast mounts sold separately) with plug on body; no included cable on datasheet. Cited: https://pctel.com/datasheets/venu-horizontally-polarized-omnidirectional-base-station-boah-antenna-series.pdf; https://pctel.com/wp-content/uploads/2020/06/BOAH-Series-Patterns.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Mast/wall/ceiling/surface mount with a body connector; needs an extension cable to the AP."
+    }
   },
   {
     "vendor": "PCTEL",
@@ -68133,13 +68311,17 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "Remote mount (BAM1009 or BAM1011-HCA mast mounts sold separately) with plug on body; no included cable on datasheet. Cited: https://pctel.com/datasheets/venu-horizontally-polarized-omnidirectional-base-station-boah-antenna-series.pdf; https://pctel.com/wp-content/uploads/2020/06/BOAH-Series-Patterns.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Mast/wall/ceiling/surface mount with a body connector; needs an extension cable to the AP."
+    }
   },
   {
     "vendor": "PCTEL",
@@ -68510,13 +68692,17 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "Remote mount (Ceiling screw mount (plastic screws included)) with plug on body; no included cable on datasheet. Cited: https://pctel.com/datasheets/miniature-ceiling-mount-dual-band-antenna.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Mast/wall/ceiling/surface mount with a body connector; needs an extension cable to the AP."
+    }
   },
   {
     "vendor": "PCTEL",
@@ -68588,7 +68774,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -68602,13 +68788,16 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "PCTEL sheet: integral N Male at base for direct mount; no included pigtail. Entry mount: Direct mount Cited: https://pctel.com/datasheets/venu-high-performance-omnidirectional-antenna.pdf; https://pctel.com/wp-content/uploads/2020/06/MHO24007NMIP-Patterns.pdf. FILL A plug cable/mount verification 2026-12-18."
+    }
   },
   {
     "vendor": "PCTEL",
@@ -68778,7 +68967,9 @@
     ],
     "field_notes": {
       "gain_dbi": "7 GHz column peak gain 7.5 dBi folded into 6 GHz catalog band as 7 dBi typical mid-UNII-5/7.",
-      "pattern_images": "Pattern order from datasheet radiation pages; azimuth→Horizontal, elevation→Vertical."
+      "pattern_images": "Pattern order from datasheet radiation pages; azimuth→Horizontal, elevation→Vertical.",
+      "cable_mount": "PCTEL sheet: integral N Male at base for direct mount; no included pigtail. Entry mount: Direct mount; BAM1009 sold separately Cited: https://pctel.com/datasheets/triband-omnidirectional-antenna-mho245607-series-web.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Optional mast mount path needs a separate N-female bulkhead cable assembly (per PCTEL sheet)."
     },
     "internal_notes": {
       "maintainer": "PCTEL first-party datasheet mine 2026-11-22"
@@ -68840,7 +69031,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -68856,7 +69047,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -69098,7 +69289,9 @@
     ],
     "field_notes": {
       "gain_dbi": "Datasheet lists peak gain 6 dBi across 4.9/5/6/7 GHz columns.",
-      "pattern_images": "Azimuth labeled Horizontal; elevation labeled Vertical."
+      "pattern_images": "Azimuth labeled Horizontal; elevation labeled Vertical.",
+      "cable_mount": "PCTEL sheet: integral N Male at base for direct mount; no included pigtail. Entry mount: Direct mount; BAM-1009 sold separately Cited: https://pctel.com/datasheets/horizontally-polarized-omnidirectional-wi-fi-antennas.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Optional mast mount path needs a separate N-female bulkhead cable assembly (per PCTEL sheet)."
     },
     "internal_notes": {
       "maintainer": "PCTEL first-party datasheet mine 2026-11-22"
@@ -69156,7 +69349,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -69171,7 +69364,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -69203,7 +69396,9 @@
     ],
     "field_notes": {
       "gain_dbi": "Peak gain columns: 5 dBi (4.9), 6 dBi (5), 7 dBi (6), 7 dBi (7). Catalog uses 5→6 and 6→7.",
-      "pattern_images": "Azimuth labeled Horizontal; elevation labeled Vertical."
+      "pattern_images": "Azimuth labeled Horizontal; elevation labeled Vertical.",
+      "cable_mount": "PCTEL sheet: integral N Male at base for direct mount; no included pigtail. Entry mount: Direct mount; BAM-1009 sold separately Cited: https://pctel.com/datasheets/vertically-polarized-omnidirectional-wi-fi-antennas.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Optional mast mount path needs a separate N-female bulkhead cable assembly (per PCTEL sheet)."
     },
     "internal_notes": {
       "maintainer": "PCTEL first-party datasheet mine 2026-11-22"
@@ -69261,7 +69456,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -69276,7 +69471,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -69359,7 +69554,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -69373,13 +69568,16 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "PCTEL sheet: integral N Male at base for direct mount; no included pigtail. Entry mount: Direct mount Cited: https://pctel.com/datasheets/venu-slender-high-performance-omnidirectional-antenna.pdf; https://pctel.com/wp-content/uploads/2020/06/MHO58009NMIP-Patterns.pdf. FILL A plug cable/mount verification 2026-12-18."
+    }
   },
   {
     "vendor": "PCTEL",
@@ -69450,7 +69648,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -69465,13 +69663,17 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "PCTEL sheet: integral N Male at base for direct mount; no included pigtail. Entry mount: Direct mount; BAM-1009 sold separately Cited: https://pctel.com/datasheets/dual-band-high-performance-omnidirectional-wifi-antennas.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Optional mast mount path needs a separate N-female bulkhead cable assembly (per PCTEL sheet)."
+    }
   },
   {
     "vendor": "PCTEL",
@@ -69635,7 +69837,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -69650,13 +69852,17 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "PCTEL sheet: integral N Male at base for direct mount; no included pigtail. Entry mount: Direct mount; BAM-1009 sold separately Cited: https://pctel.com/datasheets/dual-band-high-performance-omnidirectional-wifi-antennas.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Optional mast mount path needs a separate N-female bulkhead cable assembly (per PCTEL sheet)."
+    }
   },
   {
     "vendor": "PCTEL",
@@ -69728,7 +69934,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -69743,13 +69949,17 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "PCTEL sheet: integral N Male at base for direct mount; no included pigtail. Entry mount: Direct mount; BAM-1009 sold separately Cited: https://pctel.com/datasheets/venu-dual-band-high-performance-omnidirectional-antennas.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Optional mast mount path needs a separate N-female bulkhead cable assembly (per PCTEL sheet)."
+    }
   },
   {
     "vendor": "PCTEL",
@@ -69811,7 +70021,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -69826,13 +70036,16 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "PCTEL sheet: integral N Male at base for direct mount; no included pigtail. Entry mount: Direct mount Cited: https://pctel.com/datasheets/omnidirectional-low-profile-ground-plane-independent-dual-band-wi-fi-antenna.pdf. FILL A plug cable/mount verification 2026-12-18."
+    }
   },
   {
     "vendor": "PCTEL",
@@ -69928,7 +70141,9 @@
     "images": [],
     "pattern_images": [],
     "field_notes": {
-      "gain_dbi": "Datasheet lists 5 dBi / 7 dBi across 2.4 and 4.94–7.125 GHz rows."
+      "gain_dbi": "Datasheet lists 5 dBi / 7 dBi across 2.4 and 4.94–7.125 GHz rows.",
+      "cable_mount": "PCTEL sheet: integral N Male at base for direct mount; no included pigtail. Entry mount: Direct mount; BAM-1009 sold separately Cited: https://pctel.com/datasheets/tri-band-wifi-sealed-omnidirectional-mhotb-antennas.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Optional mast mount path needs a separate N-female bulkhead cable assembly (per PCTEL sheet)."
     },
     "internal_notes": {
       "maintainer": "PCTEL first-party datasheet mine 2026-11-22"
@@ -69986,7 +70201,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Male",
@@ -70002,7 +70217,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -70034,7 +70249,8 @@
       }
     ],
     "field_notes": {
-      "bands": "MPAMB700MSMA cellular model on same datasheet excluded."
+      "bands": "MPAMB700MSMA cellular model on same datasheet excluded.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct access point mount (0–90° blade)). No included pigtail. Cited: https://pctel.com/datasheets/portable-omnidirectional-antennas-mpamb-series.pdf; https://pctel.com/wp-content/uploads/2020/06/MPAMB24495804-Patterns.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "maintainer": "PCTEL first-party datasheet mine 2026-11-22"
@@ -70093,7 +70309,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA Male",
@@ -70108,7 +70324,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -70140,7 +70356,8 @@
       }
     ],
     "field_notes": {
-      "bands": "MPAMB700MSMA cellular model on same datasheet excluded."
+      "bands": "MPAMB700MSMA cellular model on same datasheet excluded.",
+      "cable_mount": "Mount/datasheet indicates direct connect (Direct access point mount (0–90° blade)). No included pigtail. Cited: https://pctel.com/datasheets/portable-omnidirectional-antennas-mpamb-series.pdf; https://pctel.com/wp-content/uploads/2020/06/MPAMB24495804-Patterns.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "maintainer": "PCTEL first-party datasheet mine 2026-11-22"
@@ -70199,7 +70416,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -70214,7 +70431,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -71176,7 +71393,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
@@ -71191,13 +71408,16 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "PCTEL datasheet: Built directly on an RPTNC plug; Mount Direct Access Point Mount; no cable. Cited: https://pctel.com/datasheets/low-profile-access-point-antenna-for-broadband-wireless.pdf; https://pctel.com/wp-content/uploads/2020/06/PCTMI2458-RPC-Patterns.pdf. FILL A plug cable/mount verification 2026-12-18."
+    }
   },
   {
     "vendor": "PCTEL",
@@ -71280,7 +71500,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA Male",
@@ -71295,13 +71515,16 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "PCTEL datasheet: built directly on RP-TNC or RP-SMA plug; Mount Direct Access Point Mount; no cable. Cited: https://pctel.com/datasheets/pctmi-very-low-profile-access-point-antenna.pdf; https://pctel.com/wp-content/uploads/2020/06/PCTMI2458-RPC-Patterns.pdf. FILL A plug cable/mount verification 2026-12-18."
+    }
   },
   {
     "vendor": "PCTEL",
@@ -71322,7 +71545,8 @@
       }
     ],
     "field_notes": {
-      "gain_dbi": "Peak gain columns include 4 dBi at 6.875–7.125 GHz; catalog 6 GHz uses 3 dBi (5.925–6.875)."
+      "gain_dbi": "Peak gain columns include 4 dBi at 6.875–7.125 GHz; catalog 6 GHz uses 3 dBi (5.925–6.875).",
+      "cable_mount": "PCTEL datasheet family: low-profile AP antenna built on plug connector; Direct access point mount; no cable. Cited: https://pctel.com/datasheets/low-profile-tri-band-wifi-access-point-antenna.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "internal_notes": {
       "maintainer": "PCTEL first-party datasheet mine 2026-11-22"
@@ -71382,7 +71606,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
@@ -71398,7 +71622,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -74787,7 +75011,10 @@
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_included": "Cited TE catalog lacks this SKU string (nearby PDM24519 is a different panel). FILL A 2026-12-18."
+    }
   },
   {
     "vendor": "TE Connectivity",
@@ -74917,7 +75144,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Plug",
@@ -74933,13 +75160,16 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "TE Antenna Catalog: Mounting Type Connector mount; Termination N Plug; no cable length. Cited: https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf. FILL A plug cable/mount verification 2026-12-18."
+    }
   },
   {
     "vendor": "TE Connectivity",
@@ -74970,7 +75200,7 @@
     "lead_count": 1,
     "polarization": "Linear",
     "dimensions": "132 × ⌀24 mm",
-    "mount_type": "Connector mount",
+    "mount_type": "Connector Mount",
     "sources": [
       {
         "label": "TE Connectivity Antenna Catalog",
@@ -74995,7 +75225,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Plug",
@@ -75011,13 +75241,16 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "TE Antenna Catalog: Mounting Type Connector Mount; Termination N Plug; no cable length. Cited: https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf. FILL A plug cable/mount verification 2026-12-18."
+    }
   },
   {
     "vendor": "TE Connectivity",
@@ -75073,7 +75306,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N Plug",
@@ -75089,13 +75322,16 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_mount": "TE Antenna Catalog: Mounting Type Connector mount; Termination N-Type Plug; no cable length. Cited: https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf. FILL A plug cable/mount verification 2026-12-18."
+    }
   },
   {
     "vendor": "TE Connectivity",
@@ -75375,7 +75611,10 @@
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "cable_included": "Cited TE catalog has OC51505-FNF but not OC515010H-FNM. FILL A 2026-12-18."
+    }
   },
   {
     "vendor": "TE Connectivity",
@@ -75844,14 +76083,14 @@
     "connector": "N-Type male",
     "polarization": "Linear",
     "dimensions": "297xØ32mm",
-    "mount_type": "Pole/Mast",
+    "mount_type": "Pole/Mast Mount",
     "vswr": "1.7 (Max)",
     "operating_temp": "-30˚C to +70˚C",
     "ip_rating": "IP67",
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": null,
+        "attachment": "bulkhead",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-Type male",
@@ -75865,7 +76104,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -75876,7 +76115,9 @@
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
       "termination": "Catalog block lists both N-Type female and N-Type male under one spec table (OC24005-FNF / OC24005-FNM).",
-      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.146): OC24005-* block lists Termination* \"N-Type female / N-Type male\" as gender options for one outdoor dipole baton; FNM is the male variant."
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.146): OC24005-* block lists Termination* \"N-Type female / N-Type male\" as gender options for one outdoor dipole baton; FNM is the male variant.",
+      "cable_mount": "TE Antenna Catalog OC24005-FNM: Pole/Mast Mount; N-Type male termination on body; no cable on this SKU. Cited: https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Pole/mast mount with body N-male; needs a plug-to-jack extension to the AP."
     },
     "sources": [
       {
@@ -75984,14 +76225,14 @@
     "connector": "N-Type male",
     "polarization": "Linear",
     "dimensions": "328xØ44.5mm",
-    "mount_type": "Pole/Mast",
+    "mount_type": "Pole/Mast Mount",
     "vswr": "2.0 (Max)",
     "operating_temp": "-30˚C to +70˚C",
     "ip_rating": "IP67",
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": null,
+        "attachment": "bulkhead",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-Type male",
@@ -76005,7 +76246,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -76016,7 +76257,9 @@
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
       "termination": "Catalog block lists both N-Type female and N-Type male under one spec table (OC24006-FNF / OC24006-FNM).",
-      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.147): OC24006-* block lists Termination \"N-Type female / N-Type male\" as gender options for one outdoor dipole baton; FNM is the male variant."
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.147): OC24006-* block lists Termination \"N-Type female / N-Type male\" as gender options for one outdoor dipole baton; FNM is the male variant.",
+      "cable_mount": "TE Antenna Catalog OC24006-FNM: Pole/Mast Mount; N-Type male termination on body; no cable on this SKU. Cited: https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "cable_mount_contradiction": "Pole/mast mount with body N-male; needs a plug-to-jack extension to the AP."
     },
     "sources": [
       {
@@ -77036,7 +77279,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": null,
+        "attachment": "pigtail",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-Type Male",
@@ -77051,10 +77294,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
-          "type": null,
-          "removable": null
+          "included": true,
+          "length_mm": 3000,
+          "type": "RG-58",
+          "removable": false
         }
       }
     ],
@@ -77064,7 +77307,8 @@
       "bands": "Band labels 2.4 and 5 are derived from the listed frequency ranges 2400-2500 and 4900-5850 MHz.",
       "cable_length": "Catalog lists 'Cable Length* 5180mm 3000mm' for the shared block with no per-part mapping, so cable length is not stated here.",
       "spec block": "One spec block is shared by VLQ24593BN4N-300F (N-Type male), VLQ24593BN4N-518B (black, RP-SMA) and VLQ24593WN4N-518BA (white, RP-SMA); each has its own part number.",
-      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.144): VLQ24593BN4N-* / VLQ24593WN4N-518BA overview: \"Dual Band 4-port MiMO Monopole Dome\"; Cable Length* listed (pigtails)."
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.144): VLQ24593BN4N-* / VLQ24593WN4N-518BA overview: \"Dual Band 4-port MiMO Monopole Dome\"; Cable Length* listed (pigtails).",
+      "cable_mount": "TE Antenna Catalog VLQ24593BN4N-300F: Cable Length 3000mm; Cable Type RG-58; Panel w. Screw. Cited: https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "sources": [
       {
@@ -77111,7 +77355,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": null,
+        "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA plug",
@@ -77126,10 +77370,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
-          "type": null,
-          "removable": null
+          "included": true,
+          "length_mm": 5180,
+          "type": "RG-58",
+          "removable": false
         }
       }
     ],
@@ -77139,7 +77383,8 @@
       "bands": "Band labels 2.4 and 5 are derived from the listed frequency ranges 2400-2500 and 4900-5850 MHz.",
       "cable_length": "Catalog lists 'Cable Length* 5180mm 3000mm' for the shared block with no per-part mapping, so cable length is not stated here.",
       "spec block": "One spec block is shared by VLQ24593BN4N-300F (N-Type male), VLQ24593BN4N-518B (black, RP-SMA) and VLQ24593WN4N-518BA (white, RP-SMA); each has its own part number.",
-      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.144): VLQ24593BN4N-* / VLQ24593WN4N-518BA overview: \"Dual Band 4-port MiMO Monopole Dome\"; Cable Length* listed (pigtails)."
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.144): VLQ24593BN4N-* / VLQ24593WN4N-518BA overview: \"Dual Band 4-port MiMO Monopole Dome\"; Cable Length* listed (pigtails).",
+      "cable_mount": "TE Antenna Catalog VLQ24593BN4N-518B: Cable Length 5180mm; Cable Type RG-58; Panel w. Screw. Cited: https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "sources": [
       {
@@ -77186,7 +77431,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": null,
+        "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA plug",
@@ -77201,10 +77446,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
-          "type": null,
-          "removable": null
+          "included": true,
+          "length_mm": 5180,
+          "type": "RG-58",
+          "removable": false
         }
       }
     ],
@@ -77214,7 +77459,8 @@
       "bands": "Band labels 2.4 and 5 are derived from the listed frequency ranges 2400-2500 and 4900-5850 MHz.",
       "cable_length": "Catalog lists 'Cable Length* 5180mm 3000mm' for the shared block with no per-part mapping, so cable length is not stated here.",
       "spec block": "One spec block is shared by VLQ24593BN4N-300F (N-Type male), VLQ24593BN4N-518B (black, RP-SMA) and VLQ24593WN4N-518BA (white, RP-SMA); each has its own part number.",
-      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.144): VLQ24593BN4N-* / VLQ24593WN4N-518BA overview: \"Dual Band 4-port MiMO Monopole Dome\"; Cable Length* listed (pigtails)."
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.144): VLQ24593BN4N-* / VLQ24593WN4N-518BA overview: \"Dual Band 4-port MiMO Monopole Dome\"; Cable Length* listed (pigtails).",
+      "cable_mount": "TE Antenna Catalog VLQ24593WN4N-518BA: Cable Length 5180mm; Cable Type RG-58; Panel w. Screw. Cited: https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf. FILL A plug cable/mount verification 2026-12-18."
     },
     "sources": [
       {

@@ -394,9 +394,28 @@ console.log('compatibility matcher tests');
     ]
   });
   const r = matcher.matchAntennaToAp(ant, makeAp());
-  assert.strictEqual(r.status, 'review_required');
-  assert.ok(r.reasons.some(x => x.code === 'CABLE_REQUIRED' || x.code === 'ACCESSORY_UNMODELED'));
-  pass('cable-required without curated SKU stays review_required');
+  assert.strictEqual(r.status, 'requires_cable');
+  assert.ok(r.reasons.some(x => x.code === 'MOUNT_REMOTE'));
+  pass('plug on the body with no cable (sourced) requires an extension cable');
+}
+
+{
+  // Sourced direct plug with no pigtail screws onto the AP.
+  const ant = makeAntenna({
+    rf_interfaces: [
+      Object.assign({}, makeAntenna().rf_interfaces[0], {
+        cable: { included: false, length_mm: null, type: null, removable: null },
+        attachment: 'direct',
+        connector_count: 1,
+        physical_lead_count: 1,
+        rf_path_count: 1
+      })
+    ]
+  });
+  const r = matcher.matchAntennaToAp(ant, makeAp());
+  assert.strictEqual(r.status, 'direct_fit');
+  assert.ok(r.reasons.some(x => x.code === 'MOUNT_DIRECT'));
+  pass('direct attachment with cable.included false is a direct fit');
 }
 
 {
