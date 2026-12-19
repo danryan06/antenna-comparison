@@ -1,7 +1,7 @@
 {
   "schema_name": "antennacomparison.ap-antenna-index",
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-19T04:06:24.690Z",
+  "generated_at": "2026-12-19T04:49:55.486Z",
   "ap_export": {
     "schema_name": "apcomparison.external-antenna-profiles",
     "schema_version": "1.1.0",
@@ -23,11 +23,11 @@
   },
   "antenna_count": 679,
   "status_counts": {
-    "direct_fit": 3103,
+    "direct_fit": 3117,
     "requires_cable": 591,
     "requires_adapter": 68,
     "vendor_listed_unverified": 0,
-    "review_required": 158,
+    "review_required": 144,
     "incompatible": 55153
   },
   "disclaimer": "Compatibility results are best-effort informational guidance, not a manufacturer approval, warranty, installation instruction, regulatory determination, or guarantee of performance. Verify all part numbers, accessories, restrictions, and regional requirements with the manufacturers before purchase or installation.",
@@ -1303,11 +1303,11 @@
       "excluded_count": 655,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 356,
-        "CONNECTOR_EXACT": 127,
+        "CONNECTOR_EXACT": 128,
         "PATHS_INSUFFICIENT": 134,
         "CONNECTOR_JUMPER_REQUIRED": 157,
         "PATHS_EXTRA": 9,
-        "CONNECTOR_GENDER_UNKNOWN": 8,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "BAND_MISSING": 156,
         "NMO_MOUNT_REQUIRED": 7
       },
@@ -1778,11 +1778,11 @@
       "result_count": 10,
       "excluded_count": 669,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 165,
+        "CONNECTOR_EXACT": 166,
         "BAND_MISSING": 137,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_INSUFFICIENT": 57,
-        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_GENDER_UNKNOWN": 4,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7,
         "PATHS_EXTRA": 1
@@ -1990,12 +1990,12 @@
       "excluded_count": 670,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 356,
-        "CONNECTOR_EXACT": 139,
+        "CONNECTOR_EXACT": 140,
         "BAND_MISSING": 409,
         "CONNECTOR_JUMPER_REQUIRED": 160,
         "PATHS_INSUFFICIENT": 45,
         "PATHS_EXTRA": 9,
-        "CONNECTOR_GENDER_UNKNOWN": 8,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "NMO_MOUNT_REQUIRED": 7
       },
       "results": [
@@ -2213,6 +2213,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "acceltex-hubbell:ats-03115",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "acceltex-hubbell:ats-03117",
           "status": "direct_fit",
           "confidence": "medium",
@@ -2324,24 +2343,6 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "acceltex-hubbell:ats-03115",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -2359,8 +2360,8 @@
         "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 143,
         "PATHS_EXTRA": 116,
-        "CONNECTOR_EXACT": 105,
-        "CONNECTOR_GENDER_UNKNOWN": 7,
+        "CONNECTOR_EXACT": 106,
+        "CONNECTOR_GENDER_UNKNOWN": 6,
         "BAND_MISSING": 144,
         "NMO_MOUNT_REQUIRED": 5
       },
@@ -3537,7 +3538,8 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_REQUIRED",
+            "ACCESSORY_UNMODELED"
           ],
           "warning_codes": []
         }
@@ -3554,11 +3556,11 @@
       "result_count": 32,
       "excluded_count": 647,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 143,
+        "CONNECTOR_EXACT": 144,
         "PATHS_INSUFFICIENT": 129,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 17,
-        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_GENDER_UNKNOWN": 4,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "BAND_MISSING": 28,
         "NMO_MOUNT_REQUIRED": 7
@@ -4148,7 +4150,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -4166,7 +4168,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
@@ -4183,11 +4185,11 @@
       "result_count": 30,
       "excluded_count": 649,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 145,
+        "CONNECTOR_EXACT": 146,
         "BAND_MISSING": 125,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 17,
-        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_GENDER_UNKNOWN": 4,
         "PATHS_INSUFFICIENT": 27,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7
@@ -4740,7 +4742,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -4758,7 +4760,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
@@ -4776,11 +4778,11 @@
       "excluded_count": 655,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 356,
-        "CONNECTOR_EXACT": 127,
+        "CONNECTOR_EXACT": 128,
         "PATHS_INSUFFICIENT": 134,
         "CONNECTOR_JUMPER_REQUIRED": 157,
         "PATHS_EXTRA": 9,
-        "CONNECTOR_GENDER_UNKNOWN": 8,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "BAND_MISSING": 229,
         "NMO_MOUNT_REQUIRED": 7
       },
@@ -5252,11 +5254,11 @@
       "excluded_count": 634,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 356,
-        "CONNECTOR_EXACT": 111,
+        "CONNECTOR_EXACT": 112,
         "BAND_MISSING": 394,
         "CONNECTOR_JUMPER_REQUIRED": 152,
         "PATHS_EXTRA": 33,
-        "CONNECTOR_GENDER_UNKNOWN": 8,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "NMO_MOUNT_REQUIRED": 7
       },
       "results": [
@@ -6122,12 +6124,12 @@
       "excluded_count": 651,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 356,
-        "CONNECTOR_EXACT": 124,
+        "CONNECTOR_EXACT": 125,
         "BAND_MISSING": 409,
         "CONNECTOR_JUMPER_REQUIRED": 156,
         "PATHS_INSUFFICIENT": 26,
         "PATHS_EXTRA": 9,
-        "CONNECTOR_GENDER_UNKNOWN": 8,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "NMO_MOUNT_REQUIRED": 7
       },
       "results": [
@@ -6673,9 +6675,9 @@
       "excluded_count": 628,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_EXACT": 127,
+        "CONNECTOR_EXACT": 128,
         "PATHS_EXTRA": 131,
-        "CONNECTOR_GENDER_UNKNOWN": 6,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "NMO_MOUNT_REQUIRED": 5,
         "BAND_MISSING": 7
       },
@@ -7641,7 +7643,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
@@ -7745,6 +7747,25 @@
         },
         {
           "antenna_id": "acceltex-hubbell:ats-01047",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-01082",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -9832,24 +9853,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "acceltex-hubbell:ats-01082",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:aio-dd15020-rpsma",
           "status": "review_required",
           "confidence": "low",
@@ -9863,7 +9866,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
@@ -9880,11 +9883,11 @@
       "result_count": 32,
       "excluded_count": 647,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 143,
+        "CONNECTOR_EXACT": 144,
         "PATHS_INSUFFICIENT": 129,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 17,
-        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_GENDER_UNKNOWN": 4,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "BAND_MISSING": 11,
         "NMO_MOUNT_REQUIRED": 7
@@ -10474,7 +10477,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -10492,7 +10495,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
@@ -10596,6 +10599,25 @@
         },
         {
           "antenna_id": "acceltex-hubbell:ats-01047",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-01082",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -12683,24 +12705,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "acceltex-hubbell:ats-01082",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:aio-dd15020-rpsma",
           "status": "review_required",
           "confidence": "low",
@@ -12714,7 +12718,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
@@ -12732,11 +12736,11 @@
       "excluded_count": 655,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 356,
-        "CONNECTOR_EXACT": 127,
+        "CONNECTOR_EXACT": 128,
         "PATHS_INSUFFICIENT": 134,
         "CONNECTOR_JUMPER_REQUIRED": 157,
         "PATHS_EXTRA": 9,
-        "CONNECTOR_GENDER_UNKNOWN": 8,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "BAND_MISSING": 156,
         "NMO_MOUNT_REQUIRED": 7
       },
@@ -13210,8 +13214,8 @@
         "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 122,
         "PATHS_EXTRA": 33,
-        "CONNECTOR_EXACT": 60,
-        "CONNECTOR_GENDER_UNKNOWN": 6,
+        "CONNECTOR_EXACT": 61,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "BAND_MISSING": 156,
         "PATHS_INSUFFICIENT": 4,
         "NMO_MOUNT_REQUIRED": 5
@@ -15623,7 +15627,8 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_REQUIRED",
+            "ACCESSORY_UNMODELED"
           ],
           "warning_codes": []
         },
@@ -15641,7 +15646,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
@@ -15658,11 +15663,11 @@
       "result_count": 26,
       "excluded_count": 653,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 147,
+        "CONNECTOR_EXACT": 148,
         "BAND_MISSING": 105,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 7,
+        "CONNECTOR_GENDER_UNKNOWN": 6,
         "PATHS_INSUFFICIENT": 15,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7
@@ -16176,11 +16181,11 @@
       "result_count": 10,
       "excluded_count": 669,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 165,
+        "CONNECTOR_EXACT": 166,
         "BAND_MISSING": 131,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_INSUFFICIENT": 57,
-        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_GENDER_UNKNOWN": 4,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7,
         "PATHS_EXTRA": 1
@@ -16388,11 +16393,11 @@
       "excluded_count": 653,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 356,
-        "CONNECTOR_EXACT": 126,
+        "CONNECTOR_EXACT": 127,
         "BAND_MISSING": 394,
         "CONNECTOR_JUMPER_REQUIRED": 156,
         "PATHS_EXTRA": 33,
-        "CONNECTOR_GENDER_UNKNOWN": 8,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "PATHS_INSUFFICIENT": 19,
         "NMO_MOUNT_REQUIRED": 7
       },
@@ -16901,11 +16906,11 @@
       "result_count": 26,
       "excluded_count": 653,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 147,
+        "CONNECTOR_EXACT": 148,
         "BAND_MISSING": 105,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 7,
+        "CONNECTOR_GENDER_UNKNOWN": 6,
         "PATHS_INSUFFICIENT": 15,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7
@@ -17419,11 +17424,11 @@
       "result_count": 10,
       "excluded_count": 669,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 165,
+        "CONNECTOR_EXACT": 166,
         "BAND_MISSING": 131,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_INSUFFICIENT": 57,
-        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_GENDER_UNKNOWN": 4,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7,
         "PATHS_EXTRA": 1
@@ -17633,11 +17638,11 @@
       "result_count": 26,
       "excluded_count": 653,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 147,
+        "CONNECTOR_EXACT": 148,
         "BAND_MISSING": 105,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 7,
+        "CONNECTOR_GENDER_UNKNOWN": 6,
         "PATHS_INSUFFICIENT": 15,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7
@@ -18152,12 +18157,12 @@
       "excluded_count": 670,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 356,
-        "CONNECTOR_EXACT": 139,
+        "CONNECTOR_EXACT": 140,
         "BAND_MISSING": 492,
         "CONNECTOR_JUMPER_REQUIRED": 160,
         "PATHS_INSUFFICIENT": 45,
         "PATHS_EXTRA": 9,
-        "CONNECTOR_GENDER_UNKNOWN": 8,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "NMO_MOUNT_REQUIRED": 7
       },
       "results": [
@@ -18346,11 +18351,11 @@
       "excluded_count": 653,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 356,
-        "CONNECTOR_EXACT": 126,
+        "CONNECTOR_EXACT": 127,
         "BAND_MISSING": 394,
         "CONNECTOR_JUMPER_REQUIRED": 156,
         "PATHS_EXTRA": 33,
-        "CONNECTOR_GENDER_UNKNOWN": 8,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "PATHS_INSUFFICIENT": 19,
         "NMO_MOUNT_REQUIRED": 7
       },
@@ -19308,6 +19313,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "acceltex-hubbell:ats-03115",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "acceltex-hubbell:ats-03117",
           "status": "direct_fit",
           "confidence": "medium",
@@ -19419,24 +19443,6 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "acceltex-hubbell:ats-03115",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -19454,8 +19460,8 @@
         "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 122,
         "PATHS_EXTRA": 33,
-        "CONNECTOR_EXACT": 60,
-        "CONNECTOR_GENDER_UNKNOWN": 6,
+        "CONNECTOR_EXACT": 61,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "BAND_MISSING": 156,
         "PATHS_INSUFFICIENT": 4,
         "NMO_MOUNT_REQUIRED": 5
@@ -21867,7 +21873,8 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_REQUIRED",
+            "ACCESSORY_UNMODELED"
           ],
           "warning_codes": []
         },
@@ -21885,7 +21892,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
@@ -22192,8 +22199,8 @@
         "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 122,
         "PATHS_EXTRA": 33,
-        "CONNECTOR_EXACT": 60,
-        "CONNECTOR_GENDER_UNKNOWN": 6,
+        "CONNECTOR_EXACT": 61,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "BAND_MISSING": 156,
         "PATHS_INSUFFICIENT": 4,
         "NMO_MOUNT_REQUIRED": 5
@@ -24605,7 +24612,8 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_REQUIRED",
+            "ACCESSORY_UNMODELED"
           ],
           "warning_codes": []
         },
@@ -24623,7 +24631,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
@@ -24643,8 +24651,8 @@
         "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 122,
         "PATHS_EXTRA": 33,
-        "CONNECTOR_EXACT": 60,
-        "CONNECTOR_GENDER_UNKNOWN": 6,
+        "CONNECTOR_EXACT": 61,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "BAND_MISSING": 156,
         "PATHS_INSUFFICIENT": 4,
         "NMO_MOUNT_REQUIRED": 5
@@ -27056,7 +27064,8 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_REQUIRED",
+            "ACCESSORY_UNMODELED"
           ],
           "warning_codes": []
         },
@@ -27074,7 +27083,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
@@ -30050,11 +30059,11 @@
       "excluded_count": 655,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 356,
-        "CONNECTOR_EXACT": 127,
+        "CONNECTOR_EXACT": 128,
         "PATHS_INSUFFICIENT": 134,
         "CONNECTOR_JUMPER_REQUIRED": 157,
         "PATHS_EXTRA": 9,
-        "CONNECTOR_GENDER_UNKNOWN": 8,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "BAND_MISSING": 239,
         "NMO_MOUNT_REQUIRED": 7
       },
@@ -31021,11 +31030,11 @@
       "excluded_count": 653,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 356,
-        "CONNECTOR_EXACT": 126,
+        "CONNECTOR_EXACT": 127,
         "BAND_MISSING": 394,
         "CONNECTOR_JUMPER_REQUIRED": 156,
         "PATHS_EXTRA": 33,
-        "CONNECTOR_GENDER_UNKNOWN": 8,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "PATHS_INSUFFICIENT": 19,
         "NMO_MOUNT_REQUIRED": 7
       },
@@ -31983,6 +31992,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "acceltex-hubbell:ats-03115",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "acceltex-hubbell:ats-03117",
           "status": "direct_fit",
           "confidence": "medium",
@@ -32094,24 +32122,6 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "acceltex-hubbell:ats-03115",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -32129,8 +32139,8 @@
         "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 122,
         "PATHS_EXTRA": 33,
-        "CONNECTOR_EXACT": 60,
-        "CONNECTOR_GENDER_UNKNOWN": 6,
+        "CONNECTOR_EXACT": 61,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "BAND_MISSING": 156,
         "PATHS_INSUFFICIENT": 4,
         "NMO_MOUNT_REQUIRED": 5
@@ -34542,7 +34552,8 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_REQUIRED",
+            "ACCESSORY_UNMODELED"
           ],
           "warning_codes": []
         },
@@ -34560,7 +34571,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
@@ -34578,11 +34589,11 @@
       "excluded_count": 656,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 356,
-        "CONNECTOR_EXACT": 131,
+        "CONNECTOR_EXACT": 132,
         "BAND_MISSING": 265,
         "CONNECTOR_JUMPER_REQUIRED": 154,
         "PATHS_EXTRA": 116,
-        "CONNECTOR_GENDER_UNKNOWN": 8,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "NMO_MOUNT_REQUIRED": 7
       },
       "results": [
@@ -35030,11 +35041,11 @@
       "result_count": 27,
       "excluded_count": 652,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 147,
+        "CONNECTOR_EXACT": 148,
         "BAND_MISSING": 106,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 6,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "PATHS_INSUFFICIENT": 15,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7
@@ -35549,7 +35560,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
@@ -35578,6 +35589,25 @@
       "results": [
         {
           "antenna_id": "acceltex-hubbell:ats-03113",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-03115",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -35692,24 +35722,6 @@
         },
         {
           "antenna_id": "acceltex-hubbell:ats-03114",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "acceltex-hubbell:ats-03115",
           "status": "review_required",
           "confidence": "low",
           "units_required": 1,
@@ -35769,6 +35781,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "acceltex-hubbell:ats-03115",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "acceltex-hubbell:ats-03117",
           "status": "direct_fit",
           "confidence": "medium",
@@ -35880,24 +35911,6 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "acceltex-hubbell:ats-03115",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -35913,9 +35926,9 @@
       "excluded_count": 628,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_EXACT": 127,
+        "CONNECTOR_EXACT": 128,
         "PATHS_EXTRA": 131,
-        "CONNECTOR_GENDER_UNKNOWN": 6,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "NMO_MOUNT_REQUIRED": 5,
         "BAND_MISSING": 7
       },
@@ -36881,7 +36894,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
@@ -36899,9 +36912,9 @@
       "excluded_count": 628,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_EXACT": 127,
+        "CONNECTOR_EXACT": 128,
         "PATHS_EXTRA": 131,
-        "CONNECTOR_GENDER_UNKNOWN": 6,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "NMO_MOUNT_REQUIRED": 5,
         "BAND_MISSING": 7
       },
@@ -37867,7 +37880,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
@@ -37971,6 +37984,25 @@
         },
         {
           "antenna_id": "acceltex-hubbell:ats-01047",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-01082",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -40058,24 +40090,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "acceltex-hubbell:ats-01082",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:aio-dd15020-rpsma",
           "status": "review_required",
           "confidence": "low",
@@ -40089,7 +40103,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
@@ -40213,6 +40227,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "acceltex-hubbell:ats-01082",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "acceltex-hubbell:ats-01087",
           "status": "direct_fit",
           "confidence": "medium",
@@ -42282,24 +42315,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "acceltex-hubbell:ats-01082",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:aio-dd15020-rpsma",
           "status": "review_required",
           "confidence": "low",
@@ -42313,7 +42328,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
@@ -42335,8 +42350,8 @@
         "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 122,
         "PATHS_EXTRA": 33,
-        "CONNECTOR_EXACT": 60,
-        "CONNECTOR_GENDER_UNKNOWN": 6,
+        "CONNECTOR_EXACT": 61,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "BAND_MISSING": 312,
         "PATHS_INSUFFICIENT": 4,
         "NMO_MOUNT_REQUIRED": 5
@@ -44748,7 +44763,8 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_REQUIRED",
+            "ACCESSORY_UNMODELED"
           ],
           "warning_codes": []
         },
@@ -44766,7 +44782,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
@@ -44783,11 +44799,11 @@
       "result_count": 15,
       "excluded_count": 664,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 160,
+        "CONNECTOR_EXACT": 161,
         "BAND_MISSING": 142,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 17,
-        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_GENDER_UNKNOWN": 4,
         "PATHS_INSUFFICIENT": 42,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7
@@ -45054,7 +45070,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -45072,7 +45088,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
@@ -45101,6 +45117,25 @@
       "results": [
         {
           "antenna_id": "acceltex-hubbell:ats-01047",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-01082",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -46315,24 +46350,6 @@
             "MOUNT_REMOTE"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "acceltex-hubbell:ats-01082",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -46350,11 +46367,11 @@
       "excluded_count": 653,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 356,
-        "CONNECTOR_EXACT": 126,
+        "CONNECTOR_EXACT": 127,
         "BAND_MISSING": 477,
         "CONNECTOR_JUMPER_REQUIRED": 156,
         "PATHS_EXTRA": 33,
-        "CONNECTOR_GENDER_UNKNOWN": 8,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "PATHS_INSUFFICIENT": 19,
         "NMO_MOUNT_REQUIRED": 7
       },
@@ -46865,11 +46882,11 @@
       "result_count": 32,
       "excluded_count": 647,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 143,
+        "CONNECTOR_EXACT": 144,
         "PATHS_INSUFFICIENT": 129,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 17,
-        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_GENDER_UNKNOWN": 4,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "BAND_MISSING": 17,
         "NMO_MOUNT_REQUIRED": 7
@@ -47459,7 +47476,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         },
@@ -47477,7 +47494,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
@@ -47508,6 +47525,25 @@
       "results": [
         {
           "antenna_id": "acceltex-hubbell:ats-03113",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-03115",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -47637,24 +47673,6 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
-        },
-        {
-          "antenna_id": "acceltex-hubbell:ats-03115",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
         }
       ]
     },
@@ -47686,10 +47704,10 @@
       "result_count": 16,
       "excluded_count": 663,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 159,
+        "CONNECTOR_EXACT": 160,
         "PATHS_INSUFFICIENT": 161,
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_GENDER_UNKNOWN": 4,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "BAND_MISSING": 17,
         "NMO_MOUNT_REQUIRED": 7,
@@ -48013,10 +48031,10 @@
       "result_count": 16,
       "excluded_count": 663,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 159,
+        "CONNECTOR_EXACT": 160,
         "PATHS_INSUFFICIENT": 161,
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_GENDER_UNKNOWN": 4,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "BAND_MISSING": 17,
         "NMO_MOUNT_REQUIRED": 7,
@@ -48345,8 +48363,8 @@
         "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 143,
         "PATHS_EXTRA": 116,
-        "CONNECTOR_EXACT": 105,
-        "CONNECTOR_GENDER_UNKNOWN": 7,
+        "CONNECTOR_EXACT": 106,
+        "CONNECTOR_GENDER_UNKNOWN": 6,
         "BAND_MISSING": 144,
         "NMO_MOUNT_REQUIRED": 5
       },
@@ -49523,7 +49541,8 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_REQUIRED",
+            "ACCESSORY_UNMODELED"
           ],
           "warning_codes": []
         }
@@ -49541,9 +49560,9 @@
       "excluded_count": 628,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_EXACT": 127,
+        "CONNECTOR_EXACT": 128,
         "PATHS_EXTRA": 131,
-        "CONNECTOR_GENDER_UNKNOWN": 6,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "NMO_MOUNT_REQUIRED": 5,
         "BAND_MISSING": 7
       },
@@ -50509,7 +50528,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
@@ -50526,11 +50545,11 @@
       "result_count": 26,
       "excluded_count": 653,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 147,
+        "CONNECTOR_EXACT": 148,
         "BAND_MISSING": 105,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 7,
+        "CONNECTOR_GENDER_UNKNOWN": 6,
         "PATHS_INSUFFICIENT": 15,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7
@@ -51097,11 +51116,11 @@
       "excluded_count": 655,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 356,
-        "CONNECTOR_EXACT": 127,
+        "CONNECTOR_EXACT": 128,
         "PATHS_INSUFFICIENT": 134,
         "CONNECTOR_JUMPER_REQUIRED": 157,
         "PATHS_EXTRA": 9,
-        "CONNECTOR_GENDER_UNKNOWN": 8,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "BAND_MISSING": 229,
         "NMO_MOUNT_REQUIRED": 7
       },
@@ -51578,8 +51597,8 @@
         "CONNECTOR_JUMPER_REQUIRED": 145,
         "PATHS_INSUFFICIENT": 77,
         "PATHS_EXTRA": 33,
-        "CONNECTOR_EXACT": 108,
-        "CONNECTOR_GENDER_UNKNOWN": 8,
+        "CONNECTOR_EXACT": 109,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "BAND_MISSING": 156,
         "NMO_MOUNT_REQUIRED": 5
       },
@@ -52667,8 +52686,8 @@
         "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 122,
         "PATHS_EXTRA": 33,
-        "CONNECTOR_EXACT": 60,
-        "CONNECTOR_GENDER_UNKNOWN": 6,
+        "CONNECTOR_EXACT": 61,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "BAND_MISSING": 156,
         "PATHS_INSUFFICIENT": 4,
         "NMO_MOUNT_REQUIRED": 5
@@ -55336,7 +55355,8 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_REQUIRED",
+            "ACCESSORY_UNMODELED"
           ],
           "warning_codes": [
             "MULTI_INTERFACE"
@@ -55356,7 +55376,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": [
             "MULTI_INTERFACE"
@@ -55376,10 +55396,10 @@
       "excluded_count": 642,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_EXACT": 138,
+        "CONNECTOR_EXACT": 139,
         "PATHS_EXTRA": 49,
         "PATHS_INSUFFICIENT": 92,
-        "CONNECTOR_GENDER_UNKNOWN": 7,
+        "CONNECTOR_GENDER_UNKNOWN": 6,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "BAND_MISSING": 22,
         "NMO_MOUNT_REQUIRED": 5
@@ -56205,6 +56225,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "acceltex-hubbell:ats-01082",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "acceltex-hubbell:ats-01087",
           "status": "direct_fit",
           "confidence": "medium",
@@ -58274,24 +58313,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "acceltex-hubbell:ats-01082",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "extreme:aio-dd15020-rpsma",
           "status": "review_required",
           "confidence": "low",
@@ -58305,7 +58326,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
@@ -58322,11 +58343,11 @@
       "result_count": 10,
       "excluded_count": 669,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 165,
+        "CONNECTOR_EXACT": 166,
         "BAND_MISSING": 131,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_INSUFFICIENT": 57,
-        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_GENDER_UNKNOWN": 4,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7,
         "PATHS_EXTRA": 1
@@ -58554,10 +58575,10 @@
       "excluded_count": 678,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 356,
-        "CONNECTOR_EXACT": 147,
+        "CONNECTOR_EXACT": 148,
         "PATHS_INSUFFICIENT": 166,
         "CONNECTOR_JUMPER_REQUIRED": 160,
-        "CONNECTOR_GENDER_UNKNOWN": 8,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "BAND_MISSING": 239,
         "NMO_MOUNT_REQUIRED": 7
       },
@@ -58594,10 +58615,10 @@
       "result_count": 1,
       "excluded_count": 678,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 172,
+        "CONNECTOR_EXACT": 173,
         "PATHS_INSUFFICIENT": 177,
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_GENDER_UNKNOWN": 7,
+        "CONNECTOR_GENDER_UNKNOWN": 6,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "BAND_MISSING": 17,
         "NMO_MOUNT_REQUIRED": 7
@@ -58635,11 +58656,11 @@
       "result_count": 26,
       "excluded_count": 653,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 147,
+        "CONNECTOR_EXACT": 148,
         "BAND_MISSING": 105,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 7,
+        "CONNECTOR_GENDER_UNKNOWN": 6,
         "PATHS_INSUFFICIENT": 15,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7
@@ -59268,6 +59289,27 @@
           ]
         },
         {
+          "antenna_id": "acceltex-hubbell:ats-01082",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
           "antenna_id": "acceltex-hubbell:ats-01087",
           "status": "direct_fit",
           "confidence": "medium",
@@ -61555,26 +61597,6 @@
           ]
         },
         {
-          "antenna_id": "acceltex-hubbell:ats-01082",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
           "antenna_id": "extreme:aio-dd15020-rpsma",
           "status": "review_required",
           "confidence": "low",
@@ -61588,7 +61610,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": [
             "MULTI_INTERFACE"
@@ -61911,6 +61933,27 @@
           ]
         },
         {
+          "antenna_id": "acceltex-hubbell:ats-01082",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
           "antenna_id": "acceltex-hubbell:ats-01087",
           "status": "direct_fit",
           "confidence": "medium",
@@ -64198,26 +64241,6 @@
           ]
         },
         {
-          "antenna_id": "acceltex-hubbell:ats-01082",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
           "antenna_id": "extreme:aio-dd15020-rpsma",
           "status": "review_required",
           "confidence": "low",
@@ -64231,7 +64254,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": [
             "MULTI_INTERFACE"
@@ -64571,8 +64594,8 @@
         "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 122,
         "PATHS_EXTRA": 33,
-        "CONNECTOR_EXACT": 60,
-        "CONNECTOR_GENDER_UNKNOWN": 6,
+        "CONNECTOR_EXACT": 61,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "BAND_MISSING": 156,
         "PATHS_INSUFFICIENT": 4,
         "NMO_MOUNT_REQUIRED": 5
@@ -67240,7 +67263,8 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_REQUIRED",
+            "ACCESSORY_UNMODELED"
           ],
           "warning_codes": [
             "MULTI_INTERFACE"
@@ -67260,7 +67284,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": [
             "MULTI_INTERFACE"
@@ -67280,11 +67304,11 @@
       "excluded_count": 634,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 356,
-        "CONNECTOR_EXACT": 111,
+        "CONNECTOR_EXACT": 112,
         "BAND_MISSING": 394,
         "CONNECTOR_JUMPER_REQUIRED": 152,
         "PATHS_EXTRA": 33,
-        "CONNECTOR_GENDER_UNKNOWN": 8,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "NMO_MOUNT_REQUIRED": 7
       },
       "results": [
@@ -68173,8 +68197,8 @@
         "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 143,
         "PATHS_EXTRA": 116,
-        "CONNECTOR_EXACT": 105,
-        "CONNECTOR_GENDER_UNKNOWN": 7,
+        "CONNECTOR_EXACT": 106,
+        "CONNECTOR_GENDER_UNKNOWN": 6,
         "BAND_MISSING": 144,
         "NMO_MOUNT_REQUIRED": 5
       },
@@ -69351,7 +69375,8 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_REQUIRED",
+            "ACCESSORY_UNMODELED"
           ],
           "warning_codes": []
         }
@@ -69371,8 +69396,8 @@
         "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 122,
         "PATHS_EXTRA": 33,
-        "CONNECTOR_EXACT": 60,
-        "CONNECTOR_GENDER_UNKNOWN": 6,
+        "CONNECTOR_EXACT": 61,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "BAND_MISSING": 156,
         "PATHS_INSUFFICIENT": 4,
         "NMO_MOUNT_REQUIRED": 5
@@ -71784,7 +71809,8 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_REQUIRED",
+            "ACCESSORY_UNMODELED"
           ],
           "warning_codes": []
         },
@@ -71802,7 +71828,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
@@ -71936,8 +71962,8 @@
         "CONNECTOR_FAMILY_MISMATCH": 356,
         "CONNECTOR_JUMPER_REQUIRED": 122,
         "PATHS_EXTRA": 33,
-        "CONNECTOR_EXACT": 60,
-        "CONNECTOR_GENDER_UNKNOWN": 6,
+        "CONNECTOR_EXACT": 61,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "BAND_MISSING": 156,
         "PATHS_INSUFFICIENT": 4,
         "NMO_MOUNT_REQUIRED": 5
@@ -74349,7 +74375,8 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_REQUIRED",
+            "ACCESSORY_UNMODELED"
           ],
           "warning_codes": []
         },
@@ -74367,7 +74394,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
@@ -74784,7 +74811,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "MOUNT_DIRECT"
           ],
           "warning_codes": []
         }
@@ -74920,9 +74947,9 @@
       "excluded_count": 628,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_EXACT": 127,
+        "CONNECTOR_EXACT": 128,
         "PATHS_EXTRA": 131,
-        "CONNECTOR_GENDER_UNKNOWN": 6,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "NMO_MOUNT_REQUIRED": 5,
         "BAND_MISSING": 7
       },
@@ -75888,7 +75915,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
@@ -75906,9 +75933,9 @@
       "excluded_count": 628,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_EXACT": 127,
+        "CONNECTOR_EXACT": 128,
         "PATHS_EXTRA": 131,
-        "CONNECTOR_GENDER_UNKNOWN": 6,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "NMO_MOUNT_REQUIRED": 5,
         "BAND_MISSING": 7
       },
@@ -76874,7 +76901,7 @@
             "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
-            "CABLE_UNKNOWN"
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }

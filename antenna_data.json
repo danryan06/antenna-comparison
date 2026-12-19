@@ -72,6 +72,10 @@
       {
         "label": "Hubbell SPEC (ATS-ATS03414-SPEC-EN)",
         "url": "https://hubbellcdn.com/specsheet/ATS-ATS03414-SPEC-EN.pdf"
+      },
+      {
+        "label": "Hubbell product page ATS-03414",
+        "url": "https://www.hubbell.com/hubbell/en/products/2-456ghz-14dbi-8element-indooroutdoor-high-density-patch-antenna-with-rpsma/p/19383172"
       }
     ],
     "sources": [
@@ -85,6 +89,11 @@
         "id": "ATS-OHDP-2456-14-8RPSP-36_Spec_Sheet",
         "url": null,
         "note": "Legacy AccelTex PDF provided as project sample; public URL not linked yet"
+      },
+      {
+        "label": "Hubbell product page ATS-03414",
+        "id": "hubbell-ats-03414",
+        "url": "https://www.hubbell.com/hubbell/en/products/2-456ghz-14dbi-8element-indooroutdoor-high-density-patch-antenna-with-rpsma/p/19383172"
       }
     ],
     "field_notes": {
@@ -97,7 +106,7 @@
       "included_parts": "AccelTex sheet notes articulating wall/pole mount included; Hubbell lists installation type only.",
       "bands": "2.4 / 5 / 6 GHz. Hubbell notes outdoor/connectorized 6 GHz use in the U.S. may require pending FCC equipment-approval updates.",
       "form": "Hubbell Antenna Type field says Patch; marketing title and OHDP legacy SKU classify as High-density patch.",
-      "mating": "https://hubbellcdn.com/specsheet/ATS-ATS03414-SPEC-EN.pdf (Connector Type RPSMA); https://hubbellcdn.com/specsheet/ATS-OHDP-2456-14-8RPSP-36%20Spec%20Sheet.pdf page 1 (Connector: RPSMA): family-only wording; product/dimension photos and drawings do not show connector ends. Left null."
+      "mating": "https://hubbellcdn.com/specsheet/ATS-ATS03414-SPEC-EN.pdf Connector Type \"RPSMA\"; https://hubbellcdn.com/specsheet/ATS-OHDP-2456-14-8RPSP-36%20Spec%20Sheet.pdf page 1 Connector: \"RPSMA\"; https://www.hubbell.com/hubbell/en/products/2-456ghz-14dbi-8element-indooroutdoor-high-density-patch-antenna-with-rpsma/p/19383172 General and Configuration Connector Type \"RPSMA\", and the description says \"8 RPSMA connectors\". Product photo https://hubbellcdn.com/prodimage515/ATS-OHDP-14-8RPSP-36__515.webp shows the front radome only. No plug/jack wording and no readable connector ends. Left null."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -1845,6 +1854,10 @@
       {
         "label": "AccelTex Spec Sheet ATS-OHDP-2456-131212-8RPSP-36",
         "url": "https://hubbellcdn.com/specsheet/ATS-OHDP-2456-131212-8RPSP-36%20Spec%20Sheet.pdf"
+      },
+      {
+        "label": "Hubbell product page ATS-02692",
+        "url": "https://www.hubbell.com/hubbell/en/products/2-456ghz-12dbi-8element-indooroutdoor-high-density-patch-antenna-with-rpsma/p/19383038"
       }
     ],
     "sources": [
@@ -1857,6 +1870,11 @@
         "label": "AccelTex Spec Sheet ATS-OHDP-2456-131212-8RPSP-36",
         "id": "ATS-OHDP-2456-131212-8RPSP-36_Spec_Sheet",
         "url": "https://hubbellcdn.com/specsheet/ATS-OHDP-2456-131212-8RPSP-36%20Spec%20Sheet.pdf"
+      },
+      {
+        "label": "Hubbell product page ATS-02692",
+        "id": "hubbell-ats-02692",
+        "url": "https://www.hubbell.com/hubbell/en/products/2-456ghz-12dbi-8element-indooroutdoor-high-density-patch-antenna-with-rpsma/p/19383038"
       }
     ],
     "field_notes": {
@@ -1872,7 +1890,7 @@
       "isolation": "Isolation >30 dB is from Hubbell. The AccelTex sheet does not list isolation.",
       "wind_rating": "Taken from Hubbell. AccelTex sheet does not list wind rating.",
       "operating_temp": "Taken from Hubbell. AccelTex sheet does not list operating temperature.",
-      "mating": "https://hubbellcdn.com/specsheet/ATS-ATS02692-SPEC-EN.pdf (Connector Type RPSMA); https://hubbellcdn.com/specsheet/ATS-OHDP-2456-131212-8RPSP-36%20Spec%20Sheet.pdf page 1 (Connector: RPSMA): family-only wording; catalog product photo does not show connector ends. Left null."
+      "mating": "https://hubbellcdn.com/specsheet/ATS-ATS02692-SPEC-EN.pdf Connector Type \"RPSMA\"; https://hubbellcdn.com/specsheet/ATS-OHDP-2456-131212-8RPSP-36%20Spec%20Sheet.pdf page 1 Connector: \"RPSMA\"; https://www.hubbell.com/hubbell/en/products/2-456ghz-12dbi-8element-indooroutdoor-high-density-patch-antenna-with-rpsma/p/19383038 General and Configuration Connector Type \"RPSMA\", and the description says \"8 RPSMA connectors\". Product photo https://hubbellcdn.com/prodimage515/1_ATS-OHDP-2456-131212-8RPSP-36-1_515.webp shows one cable leaving the bottom; the connector end is cropped. No plug/jack wording. Left null."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -2952,6 +2970,10 @@
       {
         "label": "AccelTex Spec Sheet ATS-OHDP-2456-131212-8NP-36",
         "url": "https://hubbellcdn.com/specsheet/ATS-OHDP-2456-131212-8NP-36%20Spec%20Sheet.pdf"
+      },
+      {
+        "label": "Hubbell product page ATS-03114",
+        "url": "https://www.hubbell.com/hubbell/en/products/2-456ghz-12dbi-8-element-indooroutdoor-high-density-patch-antenna-w-n-style/p/19383146"
       }
     ],
     "sources": [
@@ -2964,6 +2986,11 @@
         "label": "AccelTex Spec Sheet ATS-OHDP-2456-131212-8NP-36",
         "id": "ATS-OHDP-2456-131212-8NP-36_Spec_Sheet",
         "url": "https://hubbellcdn.com/specsheet/ATS-OHDP-2456-131212-8NP-36%20Spec%20Sheet.pdf"
+      },
+      {
+        "label": "Hubbell product page ATS-03114",
+        "id": "hubbell-ats-03114",
+        "url": "https://www.hubbell.com/hubbell/en/products/2-456ghz-12dbi-8-element-indooroutdoor-high-density-patch-antenna-w-n-style/p/19383146"
       }
     ],
     "field_notes": {
@@ -2978,7 +3005,7 @@
       "bands": "2.4 / 5 / 6 GHz. Hubbell notes outdoor/connectorized 6 GHz use in the U.S. may require pending FCC equipment-approval updates.",
       "dimension_image_url": "AccelTex sheet is one page and has no dimension drawing.",
       "image_url": "Hubbell SPEC product photo is shared across the 19.3 in 12 dBi 8-element family (ATS-02691, ATS-02692, ATS-02693, ATS-03114). AccelTex product photography on this sheet is reused from the straight-DART model (rear label ATS-OHDP-2456-131212-8PDART-ND-36), so those photos were not used. Product photo is the Hubbell SPEC image.",
-      "mating": "https://hubbellcdn.com/specsheet/ATS-ATS03114-SPEC-EN.pdf (Connector Type N-Style); https://hubbellcdn.com/specsheet/ATS-OHDP-2456-131212-8NP-36%20Spec%20Sheet.pdf page 1 (Connector: N-Style): no plug/jack or male/female; product photo does not show connector ends. Left null."
+      "mating": "https://hubbellcdn.com/specsheet/ATS-ATS03114-SPEC-EN.pdf Connector Type \"N-Style\"; https://hubbellcdn.com/specsheet/ATS-OHDP-2456-131212-8NP-36%20Spec%20Sheet.pdf page 1 Connector: \"N-Style\"; https://www.hubbell.com/hubbell/en/products/2-456ghz-12dbi-8-element-indooroutdoor-high-density-patch-antenna-w-n-style/p/19383146 General and Configuration Connector Type \"N-Style\", and the description says \"8 N-Style connectors\". Product photo https://hubbellcdn.com/prodimage515/1_ATS-OHDP-2456-131212-8NP-36-1_515.webp crops the cable end. A sibling product page that says N-Style Plug was not copied onto this SKU. No male/female or plug/jack wording. Left null."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -5155,6 +5182,10 @@
       {
         "label": "AccelTex Spec Sheet ATS-OO-9in1-2832-5SP-4RPSP-18",
         "url": "https://hubbellcdn.com/specsheet/ATS-OO-9in1-2832-5SP-4RPSP-18%20Spec%20Sheet.pdf"
+      },
+      {
+        "label": "Hubbell product page ATS-01082",
+        "url": "https://www.hubbell.com/hubbell/en/products/gpsltecbrswifi-9-element-indooroutdoor-omni-antenna-with-sma-and-rpsma/p/19382867"
       }
     ],
     "sources": [
@@ -5167,6 +5198,11 @@
         "label": "AccelTex Spec Sheet ATS-OO-9in1-2832-5SP-4RPSP-18",
         "id": "ATS-OO-9in1-2832-5SP-4RPSP-18_Spec_Sheet",
         "url": "https://hubbellcdn.com/specsheet/ATS-OO-9in1-2832-5SP-4RPSP-18%20Spec%20Sheet.pdf"
+      },
+      {
+        "label": "Hubbell product page ATS-01082",
+        "id": "hubbell-ats-01082",
+        "url": "https://www.hubbell.com/hubbell/en/products/gpsltecbrswifi-9-element-indooroutdoor-omni-antenna-with-sma-and-rpsma/p/19382867"
       }
     ],
     "field_notes": {
@@ -5174,7 +5210,7 @@
       "gain_dbi": "Hubbell lists GPS 25 dBi, LTE 3 dBi, WiFi 2 dBi. AccelTex lists GPS gain as 25 dB (with noise figure <1.5 dB), cellular 3 dBi, and Wi-Fi 2 dBi.",
       "beamwidth": "Hubbell lists horizontal 360° and vertical 90°/70°/90° without assigning the three vertical numbers to GPS, LTE, or Wi-Fi.",
       "vswr": "Hubbell prints <2.0-3.0. AccelTex splits GPS ≤2.0, cellular ≤3.0, and Wi-Fi ≤2.5.",
-      "connector": "Hubbell title says SMA and RPSMA and Number of Leads is 9. AccelTex lists 5 SMA (1 GPS and 4 LTE/CBRS) and 4 RPSMA (Wi-Fi).",
+      "connector": "Hubbell title says SMA and RPSMA and Number of Leads is 9. AccelTex lists 5 SMA (1 GPS and 4 LTE/CBRS) and 4 RPSMA (Wi-Fi). https://www.hubbell.com/hubbell/en/products/gpsltecbrswifi-9-element-indooroutdoor-omni-antenna-with-sma-and-rpsma/p/19382867 General and Configuration Connector Type: \"4 RPSMA Plug, 5 SMA\".",
       "cable_type": "Hubbell lists RG174. AccelTex lists ATS-100. Primary value uses Hubbell.",
       "cable_length": "Hubbell lists 457 mm. AccelTex lists 18 in. 18 in is 457 mm.",
       "dimensions": "AccelTex lists 5.1 in diameter × 2.6 in H. Hubbell lists Length 5.1 in, Height 2.6 in, Width 0 in.",
@@ -5183,8 +5219,8 @@
       "ip_rating": "Taken from the AccelTex sheet (IP66).",
       "indoor_outdoor": "Hubbell Indoor/Outdoor field and the AccelTex environment line say Outdoor. The Hubbell title says Indoor/Outdoor.",
       "patterns": "Service names in the filenames are the AccelTex headings (Wi-Fi, Cellular/CBRS, GPS). Each plot is one orientation.",
-      "mating": "https://hubbellcdn.com/specsheet/ATS-OO-9in1-2832-5SP-4RPSP-18%20Spec%20Sheet.pdf page 1 Mechanical Specifications: \"Connector: 5 SMA (1 GPS & 4 LTE/CBRS) 4 RPSMA (Wi-Fi)\" on one SKU. Sheets do not say plug/jack or show connector ends. Left null on both interfaces.",
-      "connector_options": "https://hubbellcdn.com/specsheet/ATS-ATS01082-SPEC-EN.pdf title \"with SMA and RPSMA\"; AccelTex sheet lists 5 SMA + 4 RPSMA leads on the same antenna (already modeled as separate rf_interfaces wifi / cellular-gps). Not separate orderable connector versions, so connector_options is not used."
+      "mating": "Wi-Fi interface: Hubbell product page Connector Type \"4 RPSMA Plug, 5 SMA\" (https://www.hubbell.com/hubbell/en/products/gpsltecbrswifi-9-element-indooroutdoor-omni-antenna-with-sma-and-rpsma/p/19382867). Plug maps directly, so wifi mating is plug. Cellular/GPS: the same Connector Type line says \"5 SMA\" with no plug/jack or male/female. AccelTex sheet https://hubbellcdn.com/specsheet/ATS-OO-9in1-2832-5SP-4RPSP-18%20Spec%20Sheet.pdf page 1 says \"Connector: 5 SMA (1 GPS & 4 LTE/CBRS) 4 RPSMA (Wi-Fi)\". Product photo https://hubbellcdn.com/prodimage515/ATS-OO-9in1-2832-5SP-4RPSP-18_515.webp crops the leads. Cellular mating left null. One SKU with mixed leads, not separate orderable versions, so connector_options is not used.",
+      "connector_options": "https://hubbellcdn.com/specsheet/ATS-ATS01082-SPEC-EN.pdf title \"with SMA and RPSMA\"; AccelTex sheet lists 5 SMA + 4 RPSMA leads on the same antenna (already modeled as separate rf_interfaces wifi / cellular-gps). Hubbell product page Connector Type \"4 RPSMA Plug, 5 SMA\" is the same single SKU. Not separate orderable connector versions, so connector_options is not used."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -5197,8 +5233,8 @@
         "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
-        "connector_label": "SMA and RPSMA",
-        "mating": null,
+        "connector_label": "RPSMA Plug",
+        "mating": "plug",
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
@@ -5220,7 +5256,7 @@
         "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
-        "connector_label": "SMA and RPSMA",
+        "connector_label": "SMA",
         "mating": null,
         "orientation": null,
         "connector_count": 5,
@@ -5566,7 +5602,7 @@
         "6": "75°"
       }
     },
-    "connector": "N-Style",
+    "connector": "N-STYLE Plug",
     "lead_count": 8,
     "polarization": "Vertical",
     "cable_length": "36 in (910 mm)",
@@ -5608,6 +5644,10 @@
       {
         "label": "AccelTex Spec Sheet ATS-OO-2456-466-8NP-36",
         "url": "https://hubbellcdn.com/specsheet/ATS-OO-2456-466-8NP-36%20Spec%20Sheet.pdf"
+      },
+      {
+        "label": "Hubbell product page ATS-03115",
+        "url": "https://www.hubbell.com/acceltex/en/products/2-456-ghz-466-dbi-8-element-indooroutdoor-omni-antenna-with-n-style/p/19383135"
       }
     ],
     "sources": [
@@ -5620,16 +5660,21 @@
         "label": "AccelTex Spec Sheet ATS-OO-2456-466-8NP-36",
         "id": "ATS-OO-2456-466-8NP-36_Spec_Sheet",
         "url": "https://hubbellcdn.com/specsheet/ATS-OO-2456-466-8NP-36%20Spec%20Sheet.pdf"
+      },
+      {
+        "label": "Hubbell product page ATS-03115",
+        "id": "hubbell-ats-03115",
+        "url": "https://www.hubbell.com/acceltex/en/products/2-456-ghz-466-dbi-8-element-indooroutdoor-omni-antenna-with-n-style/p/19383135"
       }
     ],
     "field_notes": {
-      "connector": "Hubbell Connector Type is N-Style, not N-Style Plug. AccelTex also says N-Style.",
+      "connector": "Hubbell SPEC and AccelTex sheet Connector Type \"N-Style\". https://www.hubbell.com/acceltex/en/products/2-456-ghz-466-dbi-8-element-indooroutdoor-omni-antenna-with-n-style/p/19383135 product description: \"N-STYLE Plug connectors\". Connector Type on that page is still \"N-Style\". Stored label uses the product-page sentence.",
       "dimensions": "AccelTex lists 4.7 in × 2.8 in (119.4 × 71 mm). Hubbell lists Length 4.7 in, Width 2.8 in, Height 0 in. Pole diameter 2 in. Installation hole 1.15 in.",
       "weight": "Taken from the AccelTex sheet.",
       "ip_rating": "Taken from the AccelTex sheet (IP66).",
       "bands": "Hubbell notes outdoor and connectorized 6 GHz use in the U.S. may require pending FCC equipment-approval updates.",
       "patterns": "One horizontal plot and one vertical plot, each with 2.4, 5, and 6 GHz traces.",
-      "mating": "https://hubbellcdn.com/specsheet/ATS-ATS03115-SPEC-EN.pdf (Connector Type N-Style); https://hubbellcdn.com/specsheet/ATS-OO-2456-466-8NP-36%20Spec%20Sheet.pdf page 1 (Connector: N-Style): no plug/jack or male/female; product photo crops pigtail ends. Left null."
+      "mating": "https://www.hubbell.com/acceltex/en/products/2-456-ghz-466-dbi-8-element-indooroutdoor-omni-antenna-with-n-style/p/19383135 description: \"N-STYLE Plug connectors\". Plug maps directly to mating plug. SPEC https://hubbellcdn.com/specsheet/ATS-ATS03115-SPEC-EN.pdf and AccelTex sheet https://hubbellcdn.com/specsheet/ATS-OO-2456-466-8NP-36%20Spec%20Sheet.pdf page 1 say N-Style only. Product photo https://hubbellcdn.com/prodimage515/ATS-OO-2456-466-8NP-36_515.webp crops the pigtail ends."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -5644,8 +5689,8 @@
         "attachment": "pigtail",
         "connector_family": "n",
         "connector_variant": null,
-        "connector_label": "N-Style",
-        "mating": null,
+        "connector_label": "N-STYLE Plug",
+        "mating": "plug",
         "orientation": null,
         "connector_count": 8,
         "physical_lead_count": 8,
@@ -47536,7 +47581,8 @@
       "gain_dbi": "Typical 5.0 / 4.5 dBi; peak 5.5 / 5.5 dBi. Electrical table column order is scrambled in the PDF text extract — values aligned to frequency rows from the printed table structure.",
       "beamwidth": "5 GHz elevation listed as 80° in outdoor table (indoor sibling lists 65°).",
       "legacy_sku": "30711",
-      "mating": "https://documentation.extremenetworks.com/wireless/Antenna_Guide/downloads/WiFi6_Antennas_Guide.pdf Table 72 (WS-AO-DQ05120N electrical specs): Connector N-type only (no male/female). Product photo crops the four pigtail ends. Left null."
+      "mating": "https://documentation.extremenetworks.com/wireless/Antenna_Guide/downloads/WiFi6_Antennas_Guide.pdf page 100 Table 72: Connector \"N-type\" only, no male/female. Figure 75 on the same page and the catalog photo show four white leads leaving the bottom; the connector ends are cropped, so N male versus N female is not readable. Left null.",
+      "cable": "https://documentation.extremenetworks.com/wireless/Antenna_Guide/downloads/WiFi6_Antennas_Guide.pdf page 100 Figure 75 and catalog photo images/extreme/ws-ao-dq05120n.jpg show four leads on the antenna. cable.included true, attachment pigtail. Tables 71, 72, and 73 do not list cable length or type, so those stay null."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -47575,7 +47621,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-type",
@@ -47590,7 +47636,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -47984,9 +48030,11 @@
     "field_notes": {
       "gain_dbi": "Guide lists typical 3±0.5 / 5±0.5 dBi — stored midpoints 3 / 5.",
       "beamwidth": "Azimuth omnidirectional; elevation beamwidth not published in the electrical table.",
-      "connector": "Electrical table says SMA. Target APs (AP305C/CX, AP510C/CX) use RP-SMA ports in this guide — confirm connector gender/polarity on the physical kit.",
+      "connector": "https://documentation.extremenetworks.com/wireless/Antenna_Guide/downloads/WiFi6_Antennas_Guide.pdf page 112 Table 84: Connector \"SMA\". Same page: the kit antennas are \"to be directly attached\" to AP305C/CX and AP510C/CX. Install page 241: \"You can connect the antenna directly onto the access point.\" Family stays sma. AP port polarity was not used to rename the antenna connector. Figure 91 is a line drawing and does not show pin versus socket or threads.",
       "lead_count": "Kit contains eight identical single-lead dipoles; lead_count is 1 for the antenna element. Qty 8 recorded under included_parts.",
-      "beamwidth_vertical": "Elevation beamwidth not published; stored as Not specified."
+      "beamwidth_vertical": "Elevation beamwidth not published; stored as Not specified.",
+      "mating": "Table 84 Connector \"SMA\" with no male/female or plug/jack. Figure 91 line drawing does not settle the connector body. Left null.",
+      "cable": "https://documentation.extremenetworks.com/wireless/Antenna_Guide/downloads/WiFi6_Antennas_Guide.pdf page 112 Table 83 Mounting method \"Direct attach\", and page 241 install: connect the antenna directly onto the access point. No cable is listed. attachment direct, cable.included false."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -48029,7 +48077,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA",
@@ -48044,7 +48092,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -48397,7 +48445,7 @@
         "5": "20°"
       }
     },
-    "connector": "RP-SMA",
+    "connector": "RP-SMA male",
     "lead_count": 2,
     "dimensions": "305 x 305 x 32 mm (12.0 in. x 12.0 in x 1.26 in.)",
     "weight": "1.5 kg (3.31 lb)",
@@ -48408,12 +48456,17 @@
       "lead_count": "Install text: 'Attach the 2 cables to the AP' (matches part-number feed D).",
       "indoor_outdoor": "Indoor/Outdoor from the part number (decode page: \"AIO = indoor and outdoor\"), per Dan, 2026-12-16. The guide's spec table says \"Indoor\": \"AIO- Indoor Panel 2, RP-SMA 12 / 15 / N/A 45°/20° 45°/20°\".",
       "connector": "RP-SMA connectors must be weatherized before outdoor use (Extreme). Decode page: \"Some AIO - indoor and outdoor - antennas have a RP-SMA connector, which has to be weatherized before you use them outdoors.\"",
-      "mating": "https://documentation.extremenetworks.com/AIO-DD15020-RPSMA_Technical_Specification.pdf page 1 CONNECTOR TYPE: \"RP-SMA male\". RP-SMA male/female is ambiguous per AGENTS without plug/jack wording or a connector-end photo. Left null."
+      "mating": "https://documentation.extremenetworks.com/AIO-DD15020-RPSMA_Technical_Specification.pdf page 1 CONNECTOR TYPE: \"RP-SMA male\". Ordering line: two 100-cm RP-SMA cables. RP-SMA male does not settle mating. The sheet product photo is the front face and does not show cable ends. Left null.",
+      "cable": "Same sheet ordering description: \"with two (2) 100-cm (39.3 inch.) RP-SMA cable\". cable.included true, length_mm 1000 (100 cm), attachment pigtail. Cable type and removable are not stated. Wi-Fi 7 install AIO-DD15020-RPSMA: \"Attach the 2 cables to the AP\"."
     },
     "datasheet_urls": [
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AIO-DD15020-RPSMA technical specification (9039602-00 Rev AA)",
+        "url": "https://documentation.extremenetworks.com/AIO-DD15020-RPSMA_Technical_Specification.pdf"
       }
     ],
     "sources": [
@@ -48426,15 +48479,20 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AIO-DD15020-RPSMA technical specification (9039602-00 Rev AA)",
+        "id": "AIO-DD15020-RPSMA_Technical_Specification",
+        "url": "https://documentation.extremenetworks.com/AIO-DD15020-RPSMA_Technical_Specification.pdf"
       }
     ],
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": null,
+        "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
-        "connector_label": "RP-SMA",
+        "connector_label": "RP-SMA male",
         "mating": null,
         "orientation": null,
         "connector_count": 2,
@@ -48446,15 +48504,16 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
+          "included": true,
+          "length_mm": 1000,
           "type": null,
           "removable": null
         }
       }
     ],
     "mount_type": "Mounting bracket to wall or pole",
-    "notes": "RP-SMA connectors must be weatherized before outdoor use (Extreme)."
+    "notes": "RP-SMA connectors must be weatherized before outdoor use (Extreme).",
+    "cable_length": "100 cm"
   },
   {
     "vendor": "Extreme",
@@ -48567,12 +48626,17 @@
       "lead_count": "Install text: 'Attach the 4 cables to the AP' (matches part-number feed Q).",
       "connector": "RP-SMA connectors must be weatherized before outdoor use (Extreme). Decode page: \"Some AIO - indoor and outdoor - antennas have a RP-SMA connector, which has to be weatherized before you use them outdoors.\"",
       "indoor_outdoor": "Indoor/Outdoor from the part number (decode page: \"AIO = indoor and outdoor\"), per Dan, 2026-12-16. The guide's spec table says \"Indoor\": \"AIO-HQ17020 Indoor Panel 4, RP-SMA n/a / 16.4 / 17.0 21°/20° 20°/16°\". The table adds \"(Indoor use. For outdoor use, connectors must be weatherized.)\" and the install steps say \"The AIO-HQ17020 is considered an indoor antenna. If the antenna is deployed outdoor, weatherize the RP-SMA connectors.\"",
-      "mating": "https://documentation.extremenetworks.com/AIO-HQ17020_Antenna_Technical_Specifications.pdf page 1: \"detachable 1 meter 4-port RP-SMA cable\" / \"1000mm RP-SMA*4\" without plug/jack. Product photo shows coupling nuts at the antenna-side of the detachable harness, which does not settle the AP-facing ends. Left null."
+      "mating": "https://documentation.extremenetworks.com/AIO-HQ17020_Antenna_Technical_Specifications.pdf page 1: \"detachable 1 meter 4-port RP-SMA cable\" and \"1000mm RP-SMA*4\", without plug/jack. FCC ID QXO-AP4020FX antenna exhibit https://fccid.io/m/3c3d43d90b603623a2e424407588c498df4d810dfa5ca3ad3290967ef9ae0e7e.pdf PIGTAILS \"1000mm /RP SMA*4\". Page 1 photo shows connectors at the antenna body; the AP-facing cable ends are not shown. Left null.",
+      "cable": "Same Extreme sheet ordering line: \"detachable 1 meter 4-port RP-SMA cable\". cable.included true, length_mm 1000, removable true, attachment pigtail. Cable type is not stated."
     },
     "datasheet_urls": [
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AIO-HQ17020 technical specifications (9039485-00 Rev AB)",
+        "url": "https://documentation.extremenetworks.com/AIO-HQ17020_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -48585,12 +48649,17 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AIO-HQ17020 technical specifications (9039485-00 Rev AB)",
+        "id": "AIO-HQ17020_Antenna_Technical_Specifications",
+        "url": "https://documentation.extremenetworks.com/AIO-HQ17020_Antenna_Technical_Specifications.pdf"
       }
     ],
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": null,
+        "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
@@ -48605,15 +48674,16 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
+          "included": true,
+          "length_mm": 1000,
           "type": null,
-          "removable": null
+          "removable": true
         }
       }
     ],
     "mount_type": "Mounting bracket to wall or pole",
-    "notes": "RP-SMA connectors must be weatherized before outdoor use (Extreme)."
+    "notes": "RP-SMA connectors must be weatherized before outdoor use (Extreme).",
+    "cable_length": "1 m"
   },
   {
     "vendor": "Extreme",
@@ -48720,7 +48790,7 @@
         "6": "55°"
       }
     },
-    "connector": "RP-SMA",
+    "connector": "RP-SMA Male",
     "lead_count": 6,
     "dimensions": "250mm x 250mm x 25mm (9.84in x 9.84in. x 0.98in)",
     "weight": "1.0 kg (2.2 lbs)",
@@ -48729,12 +48799,17 @@
       "gain_dbi": "From the guide's spec table row for this model: \"7 / 6 / 6\" (2.4/5.0/6.0 GHz columns). Part-number gain digits are not used.",
       "beamwidth": "Horizontal 55° from part number positions 8-10 (decode page: \"055 = 55 degree\"). Conflict: the matrix horizontal pair is 65°/55°, which does not start with 55°; part-number value kept. Matrix pairs for this row: Horizontal 65°/55°, Vertical 65°/65°. Vertical not stated: the guide does not label the pairs per band.",
       "lead_count": "Install text: 'Attach the 6 cables to the AP' (6 feeds, matches part-number feed H).",
-      "mating": "https://documentation.extremenetworks.com/AI-TH08055_Antenna_Technical_Specifications.pdf page 1 PIGTAILS: \"1 meter / RP-SMA Male*6\". RP-SMA male/female is ambiguous per AGENTS without plug/jack wording; datasheet rear photo does not clearly show coupling nuts on the cable ends. Left null."
+      "mating": "https://documentation.extremenetworks.com/AI-TH08055_Antenna_Technical_Specifications.pdf page 1: title \"6 port RP-SMA\"; PIGTAILS \"1 meter / RP-SMA Male*6\". RP-SMA male does not settle mating. Page 1 rear photo shows coiled white pigtails; the free ends are not readable. Left null.",
+      "cable": "Same sheet page 1 PIGTAILS: \"1 meter / RP-SMA Male*6\". cable.included true, length_mm 1000, attachment pigtail. Cable type and whether the pigtails detach are not stated. Wi-Fi 7 Antenna Guide install AI-TH08055: \"Attach the 6 cables to the AP\"."
     },
     "datasheet_urls": [
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AI-TH08055 technical specifications (9039454-00 Rev AC)",
+        "url": "https://documentation.extremenetworks.com/AI-TH08055_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -48747,15 +48822,20 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AI-TH08055 technical specifications (9039454-00 Rev AC)",
+        "id": "AI-TH08055_Antenna_Technical_Specifications",
+        "url": "https://documentation.extremenetworks.com/AI-TH08055_Antenna_Technical_Specifications.pdf"
       }
     ],
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": null,
+        "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
-        "connector_label": "RP-SMA",
+        "connector_label": "RP-SMA Male",
         "mating": null,
         "orientation": null,
         "connector_count": 6,
@@ -48768,14 +48848,15 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
+          "included": true,
+          "length_mm": 1000,
           "type": null,
           "removable": null
         }
       }
     ],
-    "mount_type": "Mounting bracket to wall or pole"
+    "mount_type": "Mounting bracket to wall or pole",
+    "cable_length": "1 m"
   },
   {
     "vendor": "Extreme",
@@ -48808,7 +48889,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": null,
+        "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
@@ -48824,7 +48905,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -48835,6 +48916,10 @@
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AI-TH14035 technical specifications (9039459-00 Rev AC)",
+        "url": "https://documentation.extremenetworks.com/AI-TH14035_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -48847,6 +48932,11 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AI-TH14035 technical specifications (9039459-00 Rev AC)",
+        "id": "AI-TH14035_Antenna_Technical_Specifications",
+        "url": "https://documentation.extremenetworks.com/AI-TH14035_Antenna_Technical_Specifications.pdf"
       }
     ],
     "field_notes": {
@@ -48854,7 +48944,9 @@
       "gain_dbi": "From the guide's spec table row for this model: \"12 / 11.5 / 11.5\" (2.4/5.0/6.0 GHz columns). Part-number gain digits are not used.",
       "beamwidth": "Horizontal 35° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 35°/40°, Vertical 35°/40°. Vertical not stated: the guide does not label the pairs per band.",
       "lead_count": "Conflict: spec table row says Panel 6 (6 RP-SMA connectors); install text says \"Attach the 4 cables to the AP for the specified frequencies.\" Spec table value (6) used.",
-      "mating": "https://documentation.extremenetworks.com/AI-TH14035_Antenna_Technical_Specifications.pdf page 1: title says 6 port RP-SMA, but PIGTAILS lists \"SMA Female*6\". RP-SMA/SMA female is ambiguous and conflicts with the RP-SMA label; product photo does not settle the free ends. Left null."
+      "mating": "Same sheet page 1 PIGTAILS: \"SMA Female*6\". The title, ordering line, and Wi-Fi 7 matrix say RP-SMA, so this is treated as an RP-SMA female wording. RP-SMA male/female does not settle mating. Page 1 photo shows black cables at the antenna rear; the AP-facing ends are not readable. Left null.",
+      "connector_family": "Family stays rp-sma. Sheet https://documentation.extremenetworks.com/AI-TH14035_Antenna_Technical_Specifications.pdf page 1 title and ordering line: \"6 port RP-SMA\". Wi-Fi 7 Antenna Guide Antenna Specifications Matrix: AI-TH14035 \"6, RP-SMA\". Install AI-TH14035 page 25: \"Tighten the RP-SMA connectors\". Page 1 PIGTAILS says \"SMA Female*6\", which conflicts with those RP-SMA lines and was not used to change the family.",
+      "cable": "Sheet page 1 lists PIGTAILS and the photo shows leads on the rear. cable.included true, attachment pigtail. The individual sheet does not state cable length or type, so length_mm and type stay null. Wi-Fi 7 install says \"Attach the 4 cables\" while the matrix and lead count are 6; length is still unpublished."
     },
     "mount_type": "Mounting bracket to wall or pole"
   },
@@ -53008,7 +53100,8 @@
       "connector": "Guide says “2 x N-type connectors” without male/female. Sibling D30-2X2 lists N female x2; gender not confirmed here.",
       "frequency_range": "Guide prints “MHz” on the frequency row; interpreted as GHz.",
       "images": "No product photograph or radiation-pattern figures for this SKU in the XE3-4TN Antenna Guide.",
-      "mating": "https://www.cambiumnetworks.com/wp-content/uploads/Cambium_Networks_XE3-4TN_Antenna_Guide.pdf page for ANT-D60-2X2-02: Connector \"2 x N-type connectors\" without male/female. Sibling ANT-D30-2X2-02 lists N female x2 on the same guide; that wording is not on this SKU. Left null."
+      "mating": "https://www.cambiumnetworks.com/wp-content/uploads/Cambium_Networks_XE3-4TN_Antenna_Guide.pdf ANT-D60-2X2-02 Connector row: \"2 x N-type connectors\" without male/female. Sibling ANT-D30-2X2-02 on the same guide lists \"N female x2\"; that wording is not on this SKU and was not copied. https://brandcentral.cambiumnetworks.com/m/1605ffefa3814519/original/XE3-4TN-Wi-Fi-6-Outdoor-Access-Point-Data-Sheet.pdf Antenna Ordering Information: ANT-D60-2X2-02 line says \"cables sold separately\" and does not state connector gender. The guide has no product photo for this SKU. Left null.",
+      "cable": "Data sheet Antenna Ordering Information, ANT-D60-2X2-02: \"With Bracket. cables sold separately.\" cable.included false. Cable length and type are not stated on the antenna row. Separate cable SKUs ANT-CB-10MM-03 and ANT-CB-10MM-04 are 3 m and are not included with the antenna."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -53040,7 +53133,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -76914,8 +77007,9 @@
     "field_notes": {
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
-      "connector": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf: 'Push Pin' termination on an NMO base. NMO antennas screw into an NMO mount whose own cable ends in the radio's connector; they never attach to the AP directly.",
-      "spec block": "One spec block is shared by the white and black variants; each has its own part number."
+      "connector": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf catalog page 131, TRA24003 (White) / TRAB24003 (Black) block: Mounting Type \"NMO Base\", Termination \"Push Pin\". connector_label is the catalog termination wording, not \"NMO mount\". NMO antennas screw into an NMO mount whose own cable ends in the radio's connector; they never attach to the AP directly.",
+      "spec block": "One spec block is shared by the white and black variants; each has its own part number.",
+      "connector_label": "Corrected from \"NMO mount\" to \"Push Pin\". Same catalog page 131 block: Termination Push Pin. The catalog uses NMO Mount for other models; this block does not say NMO mount."
     },
     "sources": [
       {
@@ -76937,7 +77031,7 @@
         "attachment": "bulkhead",
         "connector_family": "nmo",
         "connector_variant": null,
-        "connector_label": "NMO mount",
+        "connector_label": "Push Pin",
         "mating": null,
         "orientation": null,
         "connector_count": 1,
