@@ -482,13 +482,13 @@
   "mobile-mark-smg404": "2026-12-18",
   "mobile-mark-smg505": "2026-12-19",
   "mobile-mark-smhg-w5": "2026-12-19",
-  "mobile-mark-pskn3-24-55": "2026-11-23",
-  "mobile-mark-pskn3-2400s": "2026-11-23",
+  "mobile-mark-pskn3-24-55": "2026-12-19",
+  "mobile-mark-pskn3-2400s": "2026-12-19",
   "mobile-mark-pskn4-2400rt": "2026-12-18",
-  "mobile-mark-pskn4-w6e": "2026-11-23",
+  "mobile-mark-pskn4-w6e": "2026-12-19",
   "mobile-mark-psn3-2400rt": "2026-12-19",
-  "mobile-mark-pstn2-2400-5600": "2026-11-23",
-  "mobile-mark-pstg0-2400": "2026-11-23",
+  "mobile-mark-pstn2-2400-5600": "2026-12-19",
+  "mobile-mark-pstg0-2400": "2026-12-19",
   "mobile-mark-rm3-2400": "2026-12-19",
   "mobile-mark-rm3-2400dn": "2026-12-18",
   "mobile-mark-rm3-5500": "2026-12-19",
@@ -503,7 +503,7 @@
   "mobile-mark-cvl-2400-5500": "2026-12-19",
   "mobile-mark-hd4-2400": "2026-12-18",
   "mobile-mark-bs2400xl3": "2026-12-18",
-  "mobile-mark-a10245b": "2026-11-23",
+  "mobile-mark-a10245b": "2026-12-19",
   "mobile-mark-a212405b": "2026-11-23",
   "mobile-mark-imag5-2400": "2026-12-19",
   "mobile-mark-mgrm3-2400": "2026-12-19",
@@ -663,25 +663,30 @@
   "te-connectivity-oc51505-fnf": "2026-12-18",
   "te-connectivity-od24-7d5": "2026-12-18",
   "te-connectivity-od24m-5": "2026-12-18",
-  "te-connectivity-tra24-49003": "2026-12-12",
+  "te-connectivity-tra24-49003": "2026-12-19",
   "te-connectivity-tra24-49003p": "2026-12-18",
-  "te-connectivity-tra24003": "2026-12-18",
+  "te-connectivity-tra24003": "2026-12-19",
   "te-connectivity-tra24003np": "2026-12-18",
   "te-connectivity-tra24003p": "2026-12-18",
-  "te-connectivity-tra58003": "2026-12-18",
+  "te-connectivity-tra58003": "2026-12-19",
   "te-connectivity-tra58003p": "2026-12-18",
-  "te-connectivity-trab24-49003": "2026-12-12",
+  "te-connectivity-trab24-49003": "2026-12-19",
   "te-connectivity-trab24-49003p": "2026-12-18",
-  "te-connectivity-trab24003": "2026-12-18",
+  "te-connectivity-trab24003": "2026-12-19",
   "te-connectivity-trab24003np": "2026-12-18",
   "te-connectivity-trab24003p": "2026-12-18",
-  "te-connectivity-trab58003": "2026-12-18",
+  "te-connectivity-trab58003": "2026-12-19",
   "te-connectivity-vlq24593bn4n-300f": "2026-12-19",
   "te-connectivity-vlq24593bn4n-518b": "2026-12-19",
   "te-connectivity-vlq24593wn4n-518ba": "2026-12-19",
   "te-connectivity-vmd24493rsm-366": "2026-12-18"
  },
  "changes": [
+  {
+   "date": "2026-12-18",
+   "pr": 94,
+   "title": "Connector versions and NMO antennas (review 1,719 → 720)"
+  },
   {
    "date": "2026-12-18",
    "pr": 92,
@@ -826,11 +831,6 @@
    "date": "2026-11-23",
    "pr": 64,
    "title": "Finder: AP-first layout, Application filter, table that fits, AP Comparison deep links"
-  },
-  {
-   "date": "2026-11-23",
-   "pr": 63,
-   "title": "Make indoor/outdoor a strict install rating; move Warehouse to applications"
   }
  ]
 }
