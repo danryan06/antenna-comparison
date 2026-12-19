@@ -161,8 +161,9 @@
       { re: /\bdart\d*\b|\bocta?l?[\s-]dart\b/g, make: () => ({ kind: 'conn', value: 'dart', label: 'DART' }) },
       { re: /\bn[\s-]?(?:type|style)\b|\btype[\s-]n\b|\bn[\s-](?:male|female|jack|plug|connectors?)\b|\bn(?=[\s-]+(?:male|female|jack|plug))/g,
         make: () => ({ kind: 'conn', value: 'n', label: 'N-type' }) },
-      { re: /\b(?:female|jack)\b/g, make: () => ({ kind: 'gender', value: 'female', label: 'Female (jack)' }) },
-      { re: /\b(?:male|plug)\b/g, make: () => ({ kind: 'gender', value: 'male', label: 'Male (plug)' }) },
+      // Plug or jack (the connector body). "Male"/"female" read the same way here.
+      { re: /\b(?:female|jack)\b/g, make: () => ({ kind: 'mating', value: 'jack', label: 'Jack (female)' }) },
+      { re: /\b(?:male|plug)\b/g, make: () => ({ kind: 'mating', value: 'plug', label: 'Plug (male)' }) },
 
       // Ports / leads: "4-port", "4 ports", "4 leads", "4x4", "single port", "dual port".
       { re: new RegExp(B + '(?<![a-z0-9]-?)\\b(\\d{1,2})' + A + '\\s*-?\\s*(?:ports?|leads?|elements?|connectors?|feeds?|elem)\\b' + A, 'g'),
@@ -230,7 +231,7 @@
     return vals.flatMap(v => String(v).match(/\d+(?:\.\d+)?/g) || []).map(Number);
   }
   const families = e => (e.rf_interfaces || []).map(i => i.connector_family).filter(Boolean);
-  const genders = e => (e.rf_interfaces || []).map(i => i.gender).filter(Boolean);
+  const matings = e => (e.rf_interfaces || []).map(i => i.mating).filter(Boolean);
   const connText = e => String(e.connector || '').toLowerCase();
 
   // Connector family from the RF interfaces, or from the connector text when those are empty.
@@ -245,11 +246,11 @@
     if (fam === 'n') return /^n(?![a-z])|ntype|nstyle|nmale|nfemale|njack|nplug/.test(t);
     return t.includes(fam);
   }
-  function hasGender(e, g) {
-    const gs = genders(e);
-    if (gs.length) return gs.includes(g);
+  function hasMating(e, m) {
+    const ms = matings(e);
+    if (ms.length) return ms.includes(m);
     const t = connText(e);
-    return g === 'female' ? /female|jack/.test(t) : /\bmale|plug/.test(t);
+    return m === 'jack' ? /female|jack/.test(t) : /\bmale|plug/.test(t);
   }
   function envOk(value, selected) {
     const v = String(value || '').toLowerCase();
@@ -291,7 +292,7 @@
     const forms = new Set(by('form').flatMap(c => c.value));
     const envs = by('env').map(c => c.value);
     const conns = by('conn').map(c => c.value);
-    const gendersWanted = by('gender').map(c => c.value);
+    const matingsWanted = by('mating').map(c => c.value);
     const gainsWanted = by('gain').map(c => c.value);
     const beamsWanted = by('beam').map(c => c.value);
     const leads = by('leads').map(c => c.value);
@@ -313,7 +314,7 @@
       if (forms.size && !forms.has(e.form)) return false;
       if (envs.length && !envs.some(v => envOk(e.indoor_outdoor, v))) return false;
       if (conns.length && !conns.some(f => hasConn(e, f))) return false;
-      if (gendersWanted.length && !gendersWanted.some(g => hasGender(e, g))) return false;
+      if (matingsWanted.length && !matingsWanted.some(m => hasMating(e, m))) return false;
       if (gainsWanted.length) {
         const g = gains(e);
         if (!g.length) return false;

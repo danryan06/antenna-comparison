@@ -34,7 +34,7 @@ function makeAp(overrides) {
             connector: {
               family: 'rp-sma',
               variant: null,
-              gender: 'female',
+              mating: 'jack',
               orientation: null
             },
             connector_count: 4,
@@ -74,7 +74,7 @@ function makeAntenna(overrides) {
         attachment: 'pigtail',
         connector_family: 'rp-sma',
         connector_variant: null,
-        gender: 'male',
+        mating: 'plug',
         orientation: null,
         connector_count: 4,
         physical_lead_count: 4,
@@ -115,9 +115,51 @@ console.log('compatibility matcher tests');
 }
 
 {
+  // Matching uses plug/jack only; the datasheet's wording (connector_label) is display. An AP
+  // whose datasheet says "RP-SMA male" (the center pin) but whose port is a jack still fits plugs.
+  const ap = makeAp();
+  ap.antenna_configurations[0].external_interfaces[0].connector.connector_label = 'RP-SMA male';
+  const r = matcher.matchAntennaToAp(makeAntenna(), ap);
+  assert.strictEqual(r.status, 'direct_fit');
+  const jackToJack = makeAntenna({
+    rf_interfaces: [Object.assign({}, makeAntenna().rf_interfaces[0], { mating: 'jack' })]
+  });
+  const r2 = matcher.matchAntennaToAp(jackToJack, makeAp());
+  assert.strictEqual(r2.status, 'requires_cable');
+  assert.ok(r2.reasons.some(x => x.code === 'CONNECTOR_JUMPER_REQUIRED'));
+  assert.ok(!r2.reasons.some(x => x.code === 'CABLE_UNKNOWN'));
+  const jackNoCableFacts = makeAntenna({
+    rf_interfaces: [Object.assign({}, makeAntenna().rf_interfaces[0], {
+      mating: 'jack', cable: { included: null, length_mm: null, type: null, removable: null }
+    })]
+  });
+  assert.strictEqual(matcher.matchAntennaToAp(jackNoCableFacts, makeAp()).status, 'requires_cable');
+  const plugAp = makeAp();
+  plugAp.antenna_configurations[0].external_interfaces[0].connector.mating = 'plug';
+  const r3 = matcher.matchAntennaToAp(makeAntenna(), plugAp);
+  assert.strictEqual(r3.status, 'incompatible');
+  assert.ok(r3.reasons.some(x => x.code === 'CONNECTOR_GENDER_MISMATCH'));
+  pass('plug mates jack whatever the label says; jack to jack needs a jumper; plug to plug does not fit');
+}
+
+{
+  // A gap on another port (BLE here) does not hold up a Wi-Fi match; a gap on the Wi-Fi port does.
+  const apIfaceId = makeAp().antenna_configurations[0].external_interfaces[0].interface_id;
+  const bleGap = makeAp({
+    completeness: { status: 'incomplete', missing: ['antenna_configurations.default.external_interfaces.ble-n.connector.mating'] }
+  });
+  assert.strictEqual(matcher.matchAntennaToAp(makeAntenna(), bleGap).status, 'direct_fit');
+  const wifiGap = makeAp({
+    completeness: { status: 'incomplete', missing: ['antenna_configurations.default.external_interfaces.' + apIfaceId + '.connector.mating'] }
+  });
+  assert.strictEqual(matcher.matchAntennaToAp(makeAntenna(), wifiGap).status, 'review_required');
+  pass('only profile gaps on the matched Wi-Fi port force review');
+}
+
+{
   const ant = makeAntenna({
     rf_interfaces: [
-      Object.assign({}, makeAntenna().rf_interfaces[0], { connector_family: 'n', gender: 'male' })
+      Object.assign({}, makeAntenna().rf_interfaces[0], { connector_family: 'n', mating: 'plug' })
     ]
   });
   const r = matcher.matchAntennaToAp(ant, makeAp());
@@ -149,7 +191,7 @@ console.log('compatibility matcher tests');
     ap_id: 'aruba:ap-734',
     completeness: {
       status: 'incomplete',
-      missing: ['antenna_configurations.default.external_interfaces.wifi-rpsma.connector.gender']
+      missing: ['antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating']
     },
     antenna_configurations: [
       {
@@ -160,7 +202,7 @@ console.log('compatibility matcher tests');
         integrated_antenna_groups: [],
         external_interfaces: [
           Object.assign({}, makeAp().antenna_configurations[0].external_interfaces[0], {
-            connector: { family: 'rp-sma', variant: null, gender: null, orientation: null },
+            connector: { family: 'rp-sma', variant: null, connector_label: 'RP-SMA', mating: null, orientation: null },
             connector_count: 4,
             rf_path_count: 4,
             path_groups: [
@@ -181,14 +223,14 @@ console.log('compatibility matcher tests');
         connector_count: 6,
         physical_lead_count: 6,
         rf_path_count: 6,
-        gender: 'male'
+        mating: 'plug'
       })
     ]
   });
   const r = matcher.matchAntennaToAp(ats01060, ap734);
   assert.strictEqual(r.status, 'incompatible');
   assert.ok(r.reasons.some(x => x.code === 'PATHS_EXTRA'));
-  pass('AP-734 excludes 6-lead ATS-01060 despite incomplete AP gender');
+  pass('AP-734 excludes 6-lead ATS-01060 despite incomplete AP mating');
 }
 
 {
@@ -232,7 +274,7 @@ console.log('compatibility matcher tests');
   const ap = makeAp({
     completeness: {
       status: 'incomplete',
-      missing: ['antenna_configurations.default.external_interfaces.wifi-rpsma.connector.gender']
+      missing: ['antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating']
     },
     antenna_configurations: [
       {
@@ -243,7 +285,7 @@ console.log('compatibility matcher tests');
         integrated_antenna_groups: [],
         external_interfaces: [
           Object.assign({}, makeAp().antenna_configurations[0].external_interfaces[0], {
-            connector: { family: 'rp-sma', variant: null, gender: null, orientation: null }
+            connector: { family: 'rp-sma', variant: null, connector_label: 'RP-SMA', mating: null, orientation: null }
           })
         ]
       }
@@ -252,7 +294,7 @@ console.log('compatibility matcher tests');
   const r = matcher.matchAntennaToAp(makeAntenna(), ap);
   assert.strictEqual(r.status, 'review_required');
   assert.ok(r.reasons.some(x => x.code === 'CONNECTOR_GENDER_UNKNOWN' || x.code === 'AP_PROFILE_INCOMPLETE'));
-  pass('review_required when AP gender missing');
+  pass('review_required when AP plug/jack missing');
 }
 
 {
@@ -263,7 +305,7 @@ console.log('compatibility matcher tests');
     rf_interfaces: []
   });
   const r = matcher.matchAntennaToAp(ant, makeAp({
-    completeness: { status: 'incomplete', missing: ['gender'] }
+    completeness: { status: 'incomplete', missing: ['mating'] }
   }));
   assert.strictEqual(r.status, 'vendor_listed_unverified');
   pass('vendor_listed_unverified when claim exists but RF data incomplete');
@@ -286,7 +328,7 @@ console.log('compatibility matcher tests');
             purpose: 'client_radio',
             requirement: 'required',
             attachment: 'proprietary_multiport',
-            connector: { family: 'dart', variant: 'dart-8', gender: null, orientation: null },
+            connector: { family: 'dart', variant: 'dart-8', connector_label: null, mating: null, orientation: null },
             connector_count: 1,
             rf_path_count: 8,
             path_groups: [
@@ -309,7 +351,7 @@ console.log('compatibility matcher tests');
         attachment: 'proprietary_multiport',
         connector_family: 'dart',
         connector_variant: 'octal-straight',
-        gender: null,
+        mating: null,
         orientation: 'straight',
         connector_count: 1,
         physical_lead_count: 1,
@@ -322,6 +364,24 @@ console.log('compatibility matcher tests');
   const r = matcher.matchAntennaToAp(ant, dartAp);
   assert.strictEqual(r.status, 'direct_fit');
   pass('proprietary DART variant alias matches for direct_fit');
+}
+
+{
+  // Blank cable facts on a plug antenna: leads, then mount wording, then form decide.
+  const blank = { included: null, length_mm: null, type: null, removable: null };
+  const oneLead = { connector_count: 1, physical_lead_count: 1, rf_path_count: 1, cable: blank, attachment: 'bulkhead' };
+  const base = makeAntenna().rf_interfaces[0];
+  const withLeads = makeAntenna({ cable_type: 'ATS-200', rf_interfaces: [Object.assign({}, base, { cable: blank, attachment: 'bulkhead' })] });
+  const leadsResult = matcher.matchAntennaToAp(withLeads, makeAp());
+  assert.strictEqual(leadsResult.status, 'direct_fit');
+  assert.ok(leadsResult.reasons.some(x => x.code === 'LEADS_INCLUDED'));
+  const dipole = makeAntenna({ lead_count: 1, form: 'Omni', mount_type: 'Direct connect to radio', rf_interfaces: [Object.assign({}, base, oneLead)] });
+  assert.ok(matcher.matchAntennaToAp(dipole, makeAp()).reasons.some(x => x.code === 'MOUNT_DIRECT'));
+  const mastOmni = makeAntenna({ lead_count: 1, form: 'Omni', mount_type: 'Pole/mast', rf_interfaces: [Object.assign({}, base, oneLead)] });
+  const mastResult = matcher.matchAntennaToAp(mastOmni, makeAp());
+  assert.ok(mastResult.reasons.some(x => x.code === 'MOUNT_REMOTE'));
+  assert.notStrictEqual(mastResult.status, 'direct_fit');
+  pass('plug antenna with blank cable facts: leads, mount wording, then form decide');
 }
 
 {

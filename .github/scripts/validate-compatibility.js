@@ -16,9 +16,17 @@ const FAMILIES = new Set([
   'rp-sma', 'sma', 'rp-tnc', 'tnc', 'n', 'qn', 'dart', 'mpc', 'msoc',
   'juniper-pin-block', 'vendor-proprietary'
 ]);
-const GENDERS = new Set(['male', 'female']);
+const MATINGS = new Set(['plug', 'jack']);
 const ATTACHMENTS = new Set(['pigtail', 'direct', 'bulkhead', 'proprietary_multiport', 'breakout']);
 const CLAIMS = new Set(['vendor_listed', 'inferred']);
+
+// A dipole or whip that screws onto an AP is a plug. One recorded as a jack is usually a data
+// error, so it must be checked against the datasheet and listed in jack-antenna-reviews.json.
+const DIRECT_ATTACH_NAME = /\b(dipole|whip|articulat\w*|rubber duck|stub)\b/i;
+const jackReviewsPath = path.join(__dirname, '../../data/compatibility/jack-antenna-reviews.json');
+const JACK_REVIEWED = fs.existsSync(jackReviewsPath)
+  ? new Set(Object.keys(JSON.parse(fs.readFileSync(jackReviewsPath, 'utf8')).reviewed || {}))
+  : new Set();
 
 let exitCode = 0;
 function fail(msg) {
@@ -99,8 +107,20 @@ data.forEach((entry, index) => {
     if (iface.connector_family && !FAMILIES.has(iface.connector_family)) {
       fail(where + ': unknown connector_family ' + iface.connector_family);
     }
-    if (iface.gender != null && !GENDERS.has(iface.gender)) {
-      fail(where + ': invalid gender');
+    if (iface.mating != null && !MATINGS.has(iface.mating)) {
+      fail(where + ': invalid mating (plug or jack)');
+    }
+    if (iface.mating === 'jack' && DIRECT_ATTACH_NAME.test(String(entry.name || '')) &&
+        !JACK_REVIEWED.has(entry.antenna_id)) {
+      fail(where + ': "' + entry.name + '" is recorded as a jack, but dipoles and whips that attach ' +
+        'directly are plugs. Check the datasheet; if it really is a jack, add ' + entry.antenna_id +
+        ' with its source to data/compatibility/jack-antenna-reviews.json');
+    }
+    if ('gender' in iface) {
+      fail(where + ': gender is replaced by mating (plug/jack) and connector_label (the datasheet wording)');
+    }
+    if (iface.connector_label != null && (typeof iface.connector_label !== 'string' || !iface.connector_label.trim())) {
+      fail(where + ': connector_label must be the datasheet wording or null');
     }
     if (iface.attachment && !ATTACHMENTS.has(iface.attachment)) {
       fail(where + ': invalid attachment');

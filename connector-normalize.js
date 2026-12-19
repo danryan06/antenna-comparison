@@ -63,7 +63,9 @@
       attachment: cable.included ? 'pigtail' : 'bulkhead',
       connector_family: null,
       connector_variant: null,
-      gender: null,
+      // The datasheet's own wording, for display; mating (plug/jack) is what matching uses.
+      connector_label: entry && entry.connector ? String(entry.connector).trim() : null,
+      mating: null,
       orientation: null,
       connector_count: null,
       physical_lead_count: entry.lead_count == null ? null : Number(entry.lead_count),
@@ -72,6 +74,13 @@
       path_bands: null,
       cable: cable
     }, overrides || {});
+  }
+
+  // Plug or jack from the connector wording. "Female"/"jack" first, since "female" contains "male".
+  function matingFromText(text) {
+    if (/female|jack/.test(text)) return 'jack';
+    if (/male|plug/.test(text)) return 'plug';
+    return null;
   }
 
   function normalizeConnectorText(raw) {
@@ -137,7 +146,7 @@
         attachment: 'proprietary_multiport',
         connector_family: 'dart',
         connector_variant: variant,
-        gender: null,
+        mating: null,
         orientation: orientation,
         connector_count: 1,
         physical_lead_count: entry.lead_count == null ? 1 : Number(entry.lead_count),
@@ -149,11 +158,11 @@
 
     // --- QN ---
     if (/\bqn\b/.test(text)) {
-      var qnGender = /female|jack/.test(text) ? 'female' : (/male|plug/.test(text) ? 'male' : null);
+      var qnMating = matingFromText(text);
       return interfaceBase(entry, {
         connector_family: 'qn',
         connector_variant: null,
-        gender: qnGender,
+        mating: qnMating,
         connector_count: entry.lead_count || 1,
         rf_path_count: entry.lead_count || 1
       });
@@ -161,14 +170,14 @@
 
     // --- RP-TNC ---
     if (/rp[\s-]?tnc|rptnc/.test(text)) {
-      var tncGender = /female|jack/.test(text) ? 'female' : (/male|plug/.test(text) ? 'male' : null);
+      var tncMating = matingFromText(text);
       var tncOrient = /right[\s-]*angle|ra\b/.test(text) ? 'right-angle' : null;
       var tncCount = entry.lead_count || null;
       var countMatch = text.match(/\(x(\d+)\)/);
       if (countMatch) tncCount = Number(countMatch[1]);
       return interfaceBase(entry, {
         connector_family: 'rp-tnc',
-        gender: tncGender,
+        mating: tncMating,
         orientation: tncOrient,
         connector_count: tncCount,
         rf_path_count: tncCount
@@ -177,10 +186,10 @@
 
     // --- RP-SMA ---
     if (/rp[\s-]?sma|rpsma/.test(text) && !/\bsma\b/.test(text.replace(/rp[\s-]?sma|rpsma/g, ''))) {
-      var smaGender = /female|jack/.test(text) ? 'female' : (/male|plug/.test(text) ? 'male' : null);
+      var smaMating = matingFromText(text);
       return interfaceBase(entry, {
         connector_family: 'rp-sma',
-        gender: smaGender,
+        mating: smaMating,
         connector_count: entry.lead_count || null,
         rf_path_count: entry.lead_count || null
       });
@@ -188,10 +197,10 @@
 
     // --- standard SMA (not RP) ---
     if (/\bsma\b/.test(text) && !/rp[\s-]?sma|rpsma/.test(text)) {
-      var stdSmaGender = /female|jack/.test(text) ? 'female' : (/male|plug/.test(text) ? 'male' : null);
+      var stdSmaMating = matingFromText(text);
       return interfaceBase(entry, {
         connector_family: 'sma',
-        gender: stdSmaGender,
+        mating: stdSmaMating,
         connector_count: entry.lead_count || null,
         rf_path_count: entry.lead_count || null
       });
@@ -199,10 +208,10 @@
 
     // --- TNC (not RP) ---
     if (/\btnc\b/.test(text) && !/rp[\s-]?tnc|rptnc/.test(text)) {
-      var stdTncGender = /female|jack/.test(text) ? 'female' : (/male|plug/.test(text) ? 'male' : null);
+      var stdTncMating = matingFromText(text);
       return interfaceBase(entry, {
         connector_family: 'tnc',
-        gender: stdTncGender,
+        mating: stdTncMating,
         connector_count: entry.lead_count || null,
         rf_path_count: entry.lead_count || null
       });
@@ -220,7 +229,7 @@
       text.indexOf('n-female') === 0 ||
       /^n\b/.test(text)
     ) {
-      var nGender = /female|jack/.test(text) ? 'female' : (/male|plug/.test(text) ? 'male' : null);
+      var nMating = matingFromText(text);
       var nCount = entry.lead_count || null;
       var nCountMatch = text.match(/\(x(\d+)\)/);
       if (nCountMatch) nCount = Number(nCountMatch[1]);
@@ -228,7 +237,7 @@
       return interfaceBase(entry, {
         attachment: bulkhead ? 'bulkhead' : (parseCable(entry).included ? 'pigtail' : 'bulkhead'),
         connector_family: 'n',
-        gender: nGender,
+        mating: nMating,
         connector_count: nCount,
         rf_path_count: nCount
       });

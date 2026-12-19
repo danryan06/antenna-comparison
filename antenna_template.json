@@ -25,7 +25,7 @@
       "6": "20°"
     }
   },
-  "connector": "RPSMA",
+  "connector": "RP-SMA plug",
   "lead_count": 8,
   "polarization": "4 Vertical, 4 Horizontal",
   "cable_length": "36 in (910 mm)",
@@ -36,7 +36,8 @@
       "attachment": "pigtail",
       "connector_family": "rp-sma",
       "connector_variant": null,
-      "gender": "male",
+      "connector_label": "RP-SMA plug",
+      "mating": "plug",
       "orientation": null,
       "connector_count": 8,
       "physical_lead_count": 8,
