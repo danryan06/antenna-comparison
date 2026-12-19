@@ -1,7 +1,7 @@
 {
   "schema_name": "antennacomparison.ap-antenna-index",
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-19T02:11:59.282Z",
+  "generated_at": "2026-12-19T02:48:58.845Z",
   "ap_export": {
     "schema_name": "apcomparison.external-antenna-profiles",
     "schema_version": "1.1.0",
