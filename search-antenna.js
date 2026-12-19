@@ -87,7 +87,9 @@
         .map(ap => '(?:' + core.reEsc(ap.vendor.toLowerCase()).replace(/\s|-/g, '[\\s-]*') + '[\\s-]+)?' +
           ap.model.toLowerCase().replace(/[\s-]/g, '').split('').map(c => core.reEsc(c)).join('[\\s-]?'))
         .join('|');
-      const apRe = new RegExp('\\b(?:for|fits?|fitting|fit\\s+(?:on|to)|compatible\\s+with|works?\\s+with|to\\s+fit|goes?\\s+(?:on|with)|on)\\s+(?:an?\\s+|the\\s+|my\\s+)?(' + apAlt + ')(?![a-z0-9])', 'g');
+      // The lead-in is optional: "patch antenna AP-734" means the same as "patch antenna for an
+      // AP-734". Only models in the index match, and antenna SKUs are claimed earlier.
+      const apRe = new RegExp('(?:\\b(?:for|fits?|fitting|fit\\s+(?:on|to)|compatible\\s+with|works?\\s+with|to\\s+fit|goes?\\s+(?:on|with)|on)\\s+(?:an?\\s+|the\\s+|my\\s+)?)?\\b(' + apAlt + ')(?![a-z0-9])', 'g');
       out.push({ re: apRe, make: m => {
         const typed = m[1].replace(/[\s-]/g, '');
         const ap = apList.find(a => typed.endsWith(a.model.toLowerCase().replace(/[\s-]/g, '')));
@@ -193,8 +195,12 @@
   }
 
   // Does the text ask which antennas fit an AP? Then the page should load the index first.
+  // Also true for anything shaped like a model number (AP-734, CW9163E, 9120AXP), since a bare
+  // AP model counts too.
   function needsApIndex(text) {
-    return /\b(?:for|fits?|fitting|compatible|works?\s+with|to\s+fit|goes?\s+(?:on|with)|on)\s+(?:an?\s+|the\s+|my\s+)?[a-z-]*[\s-]*[a-z]*[\s-]*\d/i.test(String(text || ''));
+    const t = String(text || '');
+    return /\b(?:for|fits?|fitting|compatible|works?\s+with|to\s+fit|goes?\s+(?:on|with)|on)\s+(?:an?\s+|the\s+|my\s+)?[a-z-]*[\s-]*[a-z]*[\s-]*\d/i.test(t) ||
+      /[a-z][\s-]?\d{2,}|\d{3,}[a-z]/i.test(t);
   }
 
   // The compatibility index as a short AP list for the rules.
