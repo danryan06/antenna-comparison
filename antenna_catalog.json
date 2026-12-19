@@ -74,6 +74,10 @@
       {
         "label": "Hubbell SPEC (ATS-ATS03414-SPEC-EN)",
         "url": "https://hubbellcdn.com/specsheet/ATS-ATS03414-SPEC-EN.pdf"
+      },
+      {
+        "label": "Hubbell product page ATS-03414",
+        "url": "https://www.hubbell.com/hubbell/en/products/2-456ghz-14dbi-8element-indooroutdoor-high-density-patch-antenna-with-rpsma/p/19383172"
       }
     ],
     "sources": [
@@ -87,6 +91,11 @@
         "id": "ATS-OHDP-2456-14-8RPSP-36_Spec_Sheet",
         "url": null,
         "note": "Legacy AccelTex PDF provided as project sample; public URL not linked yet"
+      },
+      {
+        "label": "Hubbell product page ATS-03414",
+        "id": "hubbell-ats-03414",
+        "url": "https://www.hubbell.com/hubbell/en/products/2-456ghz-14dbi-8element-indooroutdoor-high-density-patch-antenna-with-rpsma/p/19383172"
       }
     ],
     "rf_interfaces": [
@@ -1617,6 +1626,10 @@
       {
         "label": "AccelTex Spec Sheet ATS-OHDP-2456-131212-8RPSP-36",
         "url": "https://hubbellcdn.com/specsheet/ATS-OHDP-2456-131212-8RPSP-36%20Spec%20Sheet.pdf"
+      },
+      {
+        "label": "Hubbell product page ATS-02692",
+        "url": "https://www.hubbell.com/hubbell/en/products/2-456ghz-12dbi-8element-indooroutdoor-high-density-patch-antenna-with-rpsma/p/19383038"
       }
     ],
     "sources": [
@@ -1629,6 +1642,11 @@
         "label": "AccelTex Spec Sheet ATS-OHDP-2456-131212-8RPSP-36",
         "id": "ATS-OHDP-2456-131212-8RPSP-36_Spec_Sheet",
         "url": "https://hubbellcdn.com/specsheet/ATS-OHDP-2456-131212-8RPSP-36%20Spec%20Sheet.pdf"
+      },
+      {
+        "label": "Hubbell product page ATS-02692",
+        "id": "hubbell-ats-02692",
+        "url": "https://www.hubbell.com/hubbell/en/products/2-456ghz-12dbi-8element-indooroutdoor-high-density-patch-antenna-with-rpsma/p/19383038"
       }
     ],
     "rf_interfaces": [
@@ -2554,6 +2572,10 @@
       {
         "label": "AccelTex Spec Sheet ATS-OHDP-2456-131212-8NP-36",
         "url": "https://hubbellcdn.com/specsheet/ATS-OHDP-2456-131212-8NP-36%20Spec%20Sheet.pdf"
+      },
+      {
+        "label": "Hubbell product page ATS-03114",
+        "url": "https://www.hubbell.com/hubbell/en/products/2-456ghz-12dbi-8-element-indooroutdoor-high-density-patch-antenna-w-n-style/p/19383146"
       }
     ],
     "sources": [
@@ -2566,6 +2588,11 @@
         "label": "AccelTex Spec Sheet ATS-OHDP-2456-131212-8NP-36",
         "id": "ATS-OHDP-2456-131212-8NP-36_Spec_Sheet",
         "url": "https://hubbellcdn.com/specsheet/ATS-OHDP-2456-131212-8NP-36%20Spec%20Sheet.pdf"
+      },
+      {
+        "label": "Hubbell product page ATS-03114",
+        "id": "hubbell-ats-03114",
+        "url": "https://www.hubbell.com/hubbell/en/products/2-456ghz-12dbi-8-element-indooroutdoor-high-density-patch-antenna-w-n-style/p/19383146"
       }
     ],
     "rf_interfaces": [
@@ -4444,6 +4471,10 @@
       {
         "label": "AccelTex Spec Sheet ATS-OO-9in1-2832-5SP-4RPSP-18",
         "url": "https://hubbellcdn.com/specsheet/ATS-OO-9in1-2832-5SP-4RPSP-18%20Spec%20Sheet.pdf"
+      },
+      {
+        "label": "Hubbell product page ATS-01082",
+        "url": "https://www.hubbell.com/hubbell/en/products/gpsltecbrswifi-9-element-indooroutdoor-omni-antenna-with-sma-and-rpsma/p/19382867"
       }
     ],
     "sources": [
@@ -4456,6 +4487,11 @@
         "label": "AccelTex Spec Sheet ATS-OO-9in1-2832-5SP-4RPSP-18",
         "id": "ATS-OO-9in1-2832-5SP-4RPSP-18_Spec_Sheet",
         "url": "https://hubbellcdn.com/specsheet/ATS-OO-9in1-2832-5SP-4RPSP-18%20Spec%20Sheet.pdf"
+      },
+      {
+        "label": "Hubbell product page ATS-01082",
+        "id": "hubbell-ats-01082",
+        "url": "https://www.hubbell.com/hubbell/en/products/gpsltecbrswifi-9-element-indooroutdoor-omni-antenna-with-sma-and-rpsma/p/19382867"
       }
     ],
     "rf_interfaces": [
@@ -4464,8 +4500,8 @@
         "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
-        "connector_label": "SMA and RPSMA",
-        "mating": null,
+        "connector_label": "RPSMA Plug",
+        "mating": "plug",
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
@@ -4487,7 +4523,7 @@
         "attachment": "pigtail",
         "connector_family": "sma",
         "connector_variant": null,
-        "connector_label": "SMA and RPSMA",
+        "connector_label": "SMA",
         "mating": null,
         "orientation": null,
         "connector_count": 5,
@@ -4790,7 +4826,7 @@
         "6": "75\u00b0"
       }
     },
-    "connector": "N-Style",
+    "connector": "N-STYLE Plug",
     "lead_count": 8,
     "polarization": "Vertical",
     "cable_length": "36 in (910 mm)",
@@ -4832,6 +4868,10 @@
       {
         "label": "AccelTex Spec Sheet ATS-OO-2456-466-8NP-36",
         "url": "https://hubbellcdn.com/specsheet/ATS-OO-2456-466-8NP-36%20Spec%20Sheet.pdf"
+      },
+      {
+        "label": "Hubbell product page ATS-03115",
+        "url": "https://www.hubbell.com/acceltex/en/products/2-456-ghz-466-dbi-8-element-indooroutdoor-omni-antenna-with-n-style/p/19383135"
       }
     ],
     "sources": [
@@ -4844,6 +4884,11 @@
         "label": "AccelTex Spec Sheet ATS-OO-2456-466-8NP-36",
         "id": "ATS-OO-2456-466-8NP-36_Spec_Sheet",
         "url": "https://hubbellcdn.com/specsheet/ATS-OO-2456-466-8NP-36%20Spec%20Sheet.pdf"
+      },
+      {
+        "label": "Hubbell product page ATS-03115",
+        "id": "hubbell-ats-03115",
+        "url": "https://www.hubbell.com/acceltex/en/products/2-456-ghz-466-dbi-8-element-indooroutdoor-omni-antenna-with-n-style/p/19383135"
       }
     ],
     "rf_interfaces": [
@@ -4852,8 +4897,8 @@
         "attachment": "pigtail",
         "connector_family": "n",
         "connector_variant": null,
-        "connector_label": "N-Style",
-        "mating": null,
+        "connector_label": "N-STYLE Plug",
+        "mating": "plug",
         "orientation": null,
         "connector_count": 8,
         "physical_lead_count": 8,
@@ -42409,7 +42454,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "pigtail",
         "connector_family": "n",
         "connector_variant": null,
         "connector_label": "N-type",
@@ -42424,7 +42469,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -42809,7 +42854,7 @@
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": "bulkhead",
+        "attachment": "direct",
         "connector_family": "sma",
         "connector_variant": null,
         "connector_label": "SMA",
@@ -42824,7 +42869,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -43133,8 +43178,9 @@
         "5": "20\u00b0"
       }
     },
-    "connector": "RP-SMA",
+    "connector": "RP-SMA male",
     "lead_count": 2,
+    "cable_length": "100 cm",
     "dimensions": "305 x 305 x 32 mm (12.0 in. x 12.0 in x 1.26 in.)",
     "weight": "1.5 kg (3.31 lb)",
     "mount_type": "Mounting bracket to wall or pole",
@@ -43142,6 +43188,10 @@
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AIO-DD15020-RPSMA technical specification (9039602-00 Rev AA)",
+        "url": "https://documentation.extremenetworks.com/AIO-DD15020-RPSMA_Technical_Specification.pdf"
       }
     ],
     "sources": [
@@ -43154,16 +43204,21 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AIO-DD15020-RPSMA technical specification (9039602-00 Rev AA)",
+        "id": "AIO-DD15020-RPSMA_Technical_Specification",
+        "url": "https://documentation.extremenetworks.com/AIO-DD15020-RPSMA_Technical_Specification.pdf"
       }
     ],
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": null,
+        "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
-        "connector_label": "RP-SMA",
-        "mating": null,
+        "connector_label": "RP-SMA male",
+        "mating": "plug",
         "orientation": null,
         "connector_count": 2,
         "physical_lead_count": 2,
@@ -43174,8 +43229,8 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
+          "included": true,
+          "length_mm": 1000,
           "type": null,
           "removable": null
         }
@@ -43278,12 +43333,17 @@
     "connector": "RP-SMA",
     "lead_count": 4,
     "polarization": "Dual polarized",
+    "cable_length": "1 m",
     "dimensions": "290mm x 185mm x 50 mm (11.41 inches x 7.28 inches x 1.96 inches)",
     "mount_type": "Mounting bracket to wall or pole",
     "datasheet_urls": [
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AIO-HQ17020 technical specifications (9039485-00 Rev AB)",
+        "url": "https://documentation.extremenetworks.com/AIO-HQ17020_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -43296,12 +43356,17 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AIO-HQ17020 technical specifications (9039485-00 Rev AB)",
+        "id": "AIO-HQ17020_Antenna_Technical_Specifications",
+        "url": "https://documentation.extremenetworks.com/AIO-HQ17020_Antenna_Technical_Specifications.pdf"
       }
     ],
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": null,
+        "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
@@ -43316,10 +43381,10 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
+          "included": true,
+          "length_mm": 1000,
           "type": null,
-          "removable": null
+          "removable": true
         }
       }
     ],
@@ -43423,8 +43488,9 @@
         "6": "55\u00b0"
       }
     },
-    "connector": "RP-SMA",
+    "connector": "RP-SMA Male",
     "lead_count": 6,
+    "cable_length": "1 m",
     "dimensions": "250mm x 250mm x 25mm (9.84in x 9.84in. x 0.98in)",
     "weight": "1.0 kg (2.2 lbs)",
     "mount_type": "Mounting bracket to wall or pole",
@@ -43432,6 +43498,10 @@
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AI-TH08055 technical specifications (9039454-00 Rev AC)",
+        "url": "https://documentation.extremenetworks.com/AI-TH08055_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -43444,16 +43514,21 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AI-TH08055 technical specifications (9039454-00 Rev AC)",
+        "id": "AI-TH08055_Antenna_Technical_Specifications",
+        "url": "https://documentation.extremenetworks.com/AI-TH08055_Antenna_Technical_Specifications.pdf"
       }
     ],
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": null,
+        "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
-        "connector_label": "RP-SMA",
-        "mating": null,
+        "connector_label": "RP-SMA Male",
+        "mating": "plug",
         "orientation": null,
         "connector_count": 6,
         "physical_lead_count": 6,
@@ -43465,8 +43540,8 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
-          "length_mm": null,
+          "included": true,
+          "length_mm": 1000,
           "type": null,
           "removable": null
         }
@@ -43506,6 +43581,10 @@
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AI-TH14035 technical specifications (9039459-00 Rev AC)",
+        "url": "https://documentation.extremenetworks.com/AI-TH14035_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -43518,12 +43597,17 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AI-TH14035 technical specifications (9039459-00 Rev AC)",
+        "id": "AI-TH14035_Antenna_Technical_Specifications",
+        "url": "https://documentation.extremenetworks.com/AI-TH14035_Antenna_Technical_Specifications.pdf"
       }
     ],
     "rf_interfaces": [
       {
         "interface_id": "main",
-        "attachment": null,
+        "attachment": "pigtail",
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA",
@@ -43539,7 +43623,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": true,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -47346,7 +47430,7 @@
         ],
         "path_bands": null,
         "cable": {
-          "included": null,
+          "included": false,
           "length_mm": null,
           "type": null,
           "removable": null
@@ -65358,7 +65442,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA",
-        "mating": "plug",
+        "mating": null,
         "orientation": null,
         "connector_count": 2,
         "physical_lead_count": 2,
@@ -69598,7 +69682,7 @@
         "attachment": "bulkhead",
         "connector_family": "nmo",
         "connector_variant": null,
-        "connector_label": "NMO mount",
+        "connector_label": "Push Pin",
         "mating": null,
         "orientation": null,
         "connector_count": 1,
