@@ -14265,7 +14265,8 @@
       "gain_dbi": "Electrical table lists 6/6/6 dBi; marketing title says 7 dBi.",
       "weight": "Taken from AccelTex sheet.",
       "ip_rating": "Taken from AccelTex sheet (IP66).",
-      "bands": "Hubbell notes outdoor/connectorized 6 GHz use in the U.S. may require pending FCC equipment-approval updates."
+      "bands": "Hubbell notes outdoor/connectorized 6 GHz use in the U.S. may require pending FCC equipment-approval updates.",
+      "mating": "https://hubbellcdn.com/specsheet/ATS-OP-2456-7-8RPSP-36%20Spec%20Sheet.pdf: AccelTex ATS-OP-2456-7-8RPSP-36 sheet product photo: coupling nut on antenna = plug"
     },
     "internal_notes": {
       "compatible_aps": [
@@ -28304,7 +28305,8 @@
     "field_notes": {
       "sku": "Primary identifier is the Ventev manufacturer part number M6120120MP1D43607 (how Ventev refers to its antennas); Ventev/Tessco SKU 610816 kept in legacy_sku as a searchable alias.",
       "weight": "2026-11-22 first-party Ventev correction (audit high confidence)",
-      "frequency_range": "2026-11-22 first-party Ventev correction (audit high confidence)"
+      "frequency_range": "2026-11-22 first-party Ventev correction (audit high confidence)",
+      "mating": "https://ventevinfra.com/wp-content/uploads/vspecs_610816_2400-6000MHzDirectionalAnt_022025.pdf: Ventev SPEC 610816 product drawing: coupling nut on RPSMA pigtails = plug"
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -30754,7 +30756,8 @@
       "sku": "Primary identifier is the Ventev manufacturer part number M7080080P1D43620 (how Ventev refers to its antennas); Ventev/Tessco SKU 607902 kept in legacy_sku as a searchable alias.",
       "qc": "Batch2 QC: fixed wrong crops / overlay-vs-split captions (Horizontal/Vertical only for true overlays).",
       "indoor_outdoor": "2026-11-23 maintainer rule: the datasheet names only a warehouse application and no install environment, so Indoor.",
-      "applications": "2026-11-23 datasheet: 'ideal for warehouse deployments', 'concise coverage for aisles'."
+      "applications": "2026-11-23 datasheet: 'ideal for warehouse deployments', 'concise coverage for aisles'.",
+      "mating": "https://ventevinfra.com/wp-content/uploads/vspec_607902_DirectionalAntenna_030824.pdf: Ventev SPEC 607902 product photo: coupling nut on RPSMA pigtails = plug"
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -48821,7 +48824,8 @@
       "source": "Multi-model source: Extreme Wi-Fi 7 Antenna Guide (9039550-00 Rev AC). Values come only from this model's own row in the Antenna Specifications Matrix, its own install section, and the 'Antenna Part Numbers Explained' decode page.",
       "gain_dbi": "From the guide's spec table row for this model: \"4.4 / 5.2 / 4.7\" (2.4/5.0/6.0 GHz columns). Part-number gain digits are not used.",
       "beamwidth": "Horizontal 360° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 21°/20°, Vertical 20°/16°. Conflict: the matrix pairs are directional (Tables 9 and 11 and the HTML matrix) and match the AIO-HQ17020 row, which contradicts the 360° from the part number; part-number value kept. Vertical not stated: the guide does not label the pairs per band.",
-      "lead_count": "Matrix Connectors column gives 5 RP-SMA connectors for this model."
+      "lead_count": "Matrix Connectors column gives 5 RP-SMA connectors for this model.",
+      "mating": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf: Extreme Wi-Fi 7 Antenna Guide install: thread antennas onto AP RP-SMA connectors = plug"
     }
   },
   {
@@ -49060,7 +49064,8 @@
       "source": "Multi-model source: Extreme Wi-Fi 7 Antenna Guide (9039550-00 Rev AC). Values come only from this model's own row in the Antenna Specifications Matrix, its own install section, and the 'Antenna Part Numbers Explained' decode page.",
       "gain_dbi": "From the guide's spec table row for this model: \"3 / 5 / 5\" (2.4/5.0/6.0 GHz columns). Part-number gain digits are not used.",
       "beamwidth": "Horizontal 360° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Conflict: matrix pairs are directional and contradict the 360° from the part number (the horizontal pair 65°/55° is the AI-TQ08055 row's). Matrix pairs for this row: Horizontal 65°/55°; Vertical 65°/55° in Tables 9 and 11 and the HTML matrix, but PDF Table 8 (AP4020X) gives \"AI-TS06360 Indoor Dipole 1, RP-SMA 3/5/5 65°/55° 65°/65°\" (vertical 65°/65°). Part-number value kept. Vertical not stated: the guide does not label the pairs per band.",
-      "lead_count": "Matrix Connectors column gives 1 RP-SMA connectors for this model."
+      "lead_count": "Matrix Connectors column gives 1 RP-SMA connectors for this model.",
+      "mating": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf: Extreme Wi-Fi 7 Antenna Guide install: thread antennas onto AP RP-SMA connectors = plug"
     }
   },
   {
@@ -49093,7 +49098,8 @@
       "gain_dbi": "From the guide's spec table row for this model (Table 10): \"n/a / 16.4 / 17.0\" (2.4/5.0/6.0 GHz columns); 2.4 GHz is n/a, so gain_dbi holds 5 GHz 16.4 and 6 GHz 17.0. Part-number gain digits are not used.",
       "beamwidth": "Horizontal 20° from part number positions 8-10 (decode page: \"020 = 20 degree\"). Conflict: the matrix horizontal pair is 21°/20°, which does not start with 20°; part-number value kept. Matrix pairs for this row: Horizontal 21°/20°, Vertical 20°/16°. Vertical not stated: the guide does not label the pairs per band.",
       "lead_count": "Install text: 'Attach the 4 cables to the AP' (matches part-number feed Q).",
-      "connector": "N-type per spec table (Table 10 AP4060X, 'Panel 4, N-type'). This is the -N part; AIO-HQ17020 (no -N) is not this entry."
+      "connector": "N-type per spec table (Table 10 AP4060X, 'Panel 4, N-type'). This is the -N part; AIO-HQ17020 (no -N) is not this entry.",
+      "mating": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf: Extreme Wi-Fi 7 Antenna Guide: outdoor antennas typically have a Type N Male connector = plug"
     },
     "datasheet_urls": [
       {
@@ -49169,7 +49175,8 @@
       "beamwidth": "Horizontal 120° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 120°/120°, Vertical 60°/50°. Vertical not stated: the guide does not label the pairs per band.",
       "form": "Vertical panel antenna per install section; cataloged as Patch.",
       "mount": "Ships with a mounting bracket (\"It ships with a mounting bracket.\"); bracket to wall or pole per install step 3.",
-      "connector": "Conflict: spec table (Table 10) says \"Panel 4, N-type\" and the -N part number decodes to N-type, but install step 5 says \"Tighten the RP-SMA connectors to 5 inch-pounds\". N-type used (spec table plus part-number decode)."
+      "connector": "Conflict: spec table (Table 10) says \"Panel 4, N-type\" and the -N part number decodes to N-type, but install step 5 says \"Tighten the RP-SMA connectors to 5 inch-pounds\". N-type used (spec table plus part-number decode).",
+      "mating": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf: Extreme Wi-Fi 7 Antenna Guide: outdoor antennas typically have a Type N Male connector = plug"
     },
     "sku": "AIO-TQ06120-N",
     "name": "Tri-band indoor/outdoor panel, N-type",
@@ -49249,7 +49256,8 @@
       "gain_dbi": "From the guide's spec table row for this model: \"7 / 6 / 6\" (2.4/5.0/6.0 GHz columns). Part-number gain digits are not used.",
       "beamwidth": "Horizontal 55° from part number positions 8-10 (decode page: \"055 = 55 degree\"). Conflict: the matrix horizontal pair is 65°/55°, which does not start with 55°; part-number value kept. Matrix pairs for this row: Horizontal 65°/55°, Vertical 65°/55°. Vertical not stated: the guide does not label the pairs per band.",
       "form": "Panel: \"AIO-TQ08055-N is a dual polarized panel antenna.\" Cataloged as Patch.",
-      "mount": "Ships with a mounting bracket (\"It ships with a mounting bracket.\"); bracket to wall or pole per install step 3."
+      "mount": "Ships with a mounting bracket (\"It ships with a mounting bracket.\"); bracket to wall or pole per install step 3.",
+      "mating": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf: Extreme Wi-Fi 7 Antenna Guide: outdoor antennas typically have a Type N Male connector = plug"
     },
     "sku": "AIO-TQ08055-N",
     "name": "Tri-band indoor/outdoor panel, N-type",
@@ -49331,7 +49339,8 @@
       "gain_dbi": "From the guide's spec table row for this model: \"12 / 11.5 / 11.5\" (2.4/5.0/6.0 GHz columns). Part-number gain digits are not used.",
       "beamwidth": "Horizontal 35° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 35°/40°, Vertical 35°/40°. Vertical not stated: the guide does not label the pairs per band.",
       "form": "Dual polarized panel per install section; cataloged as Patch.",
-      "mount": "Ships with a mounting bracket (\"It ships with a mounting bracket.\"); bracket to wall or pole per install step 3."
+      "mount": "Ships with a mounting bracket (\"It ships with a mounting bracket.\"); bracket to wall or pole per install step 3.",
+      "mating": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf: Extreme Wi-Fi 7 Antenna Guide: outdoor antennas typically have a Type N Male connector = plug"
     },
     "sku": "AIO-TQ14035-N",
     "name": "Tri-band indoor/outdoor panel, N-type",
@@ -49412,7 +49421,8 @@
       "gain_dbi": "From the guide's spec table row for this model: \"5 / 5.5 / 5.5\" (2.4/5.0/6.0 GHz columns). Part-number gain digits are not used.",
       "beamwidth": "Horizontal 360° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 360°/360°, Vertical 30°/25°. Vertical not stated: the guide does not label the pairs per band.",
       "form": "Dipole in the guide's table and \"Omni-directional antenna\" in the install section; form Omni per scope-antenna.",
-      "mount": "Guide gives no mounting method for this model; mount_type not stated."
+      "mount": "Guide gives no mounting method for this model; mount_type not stated.",
+      "mating": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf: Extreme Wi-Fi 7 Antenna Guide: outdoor antennas typically have a Type N Male connector = plug"
     },
     "sku": "AIO-TS06360-N",
     "name": "Tri-band indoor/outdoor dipole, N-type",
@@ -53280,7 +53290,8 @@
     ],
     "field_notes": {
       "packaging": "Sold as a set of two single-port omnis; lead_count is per antenna element.",
-      "compatible_aps_on_sheet": "Datasheet lists MR62/66/72/74/84; FAQ also lists MR76/86."
+      "compatible_aps_on_sheet": "Datasheet lists MR62/66/72/74/84; FAQ also lists MR76/86.",
+      "mating": "https://documentation.meraki.com/@api/deki/files/30624/MA-ANT-20.png: Meraki Antenna FAQ product photo MA-ANT-20: coupling nut on antenna = plug"
     },
     "internal_notes": {
       "compatible_aps": [
@@ -53403,7 +53414,8 @@
     ],
     "field_notes": {
       "form": "Meraki datasheet calls this a sector; catalog form is Patch (no Sector type).",
-      "beamwidth": "Vertical HPBW from Meraki antenna FAQ outdoor table; datasheet listed horizontal only."
+      "beamwidth": "Vertical HPBW from Meraki antenna FAQ outdoor table; datasheet listed horizontal only.",
+      "mating": "https://documentation.meraki.com/Wireless/Operate_and_Maintain/FAQs/Frequently_Asked_Questions_regarding_Cisco_Meraki_Antennas: Meraki Antenna FAQ: outdoor antennas screw into AP N mounts; pigtails with N connectors = plug"
     },
     "internal_notes": {
       "compatible_aps": [
@@ -53522,7 +53534,8 @@
     ],
     "field_notes": {
       "form": "Meraki datasheet calls this a sector; catalog form is Patch (no Sector type).",
-      "beamwidth": "Vertical HPBW from Meraki antenna FAQ outdoor table; datasheet listed horizontal only."
+      "beamwidth": "Vertical HPBW from Meraki antenna FAQ outdoor table; datasheet listed horizontal only.",
+      "mating": "https://documentation.meraki.com/Wireless/Operate_and_Maintain/FAQs/Frequently_Asked_Questions_regarding_Cisco_Meraki_Antennas: Meraki Antenna FAQ: outdoor antennas screw into AP N mounts; pigtails with N connectors = plug"
     },
     "internal_notes": {
       "compatible_aps": [
@@ -53657,7 +53670,8 @@
       "form": "Meraki datasheet calls this a sector; catalog form is Patch (no Sector type).",
       "datasheet_type": "Datasheet electrical line says antenna type sector; marketing name and FAQ classify as Patch.",
       "dimensions": "Datasheet depth printed as 1.8 mm; FAQ/table use 1.6 in — stored 1.6 in (40 mm) from FAQ weights/measures to match other outdoor panels.",
-      "beamwidth": "Horizontal from datasheet; vertical from FAQ outdoor table."
+      "beamwidth": "Horizontal from datasheet; vertical from FAQ outdoor table.",
+      "mating": "https://documentation.meraki.com/Wireless/Operate_and_Maintain/FAQs/Frequently_Asked_Questions_regarding_Cisco_Meraki_Antennas: Meraki Antenna FAQ: outdoor antennas screw into AP N mounts; pigtails with N connectors = plug"
     },
     "internal_notes": {
       "compatible_aps": [
@@ -53781,7 +53795,8 @@
       }
     ],
     "field_notes": {
-      "form": "Meraki datasheet calls this a sector; catalog form is Patch (no Sector type)."
+      "form": "Meraki datasheet calls this a sector; catalog form is Patch (no Sector type).",
+      "mating": "https://documentation.meraki.com/Wireless/Operate_and_Maintain/FAQs/Frequently_Asked_Questions_regarding_Cisco_Meraki_Antennas: Meraki Antenna FAQ: outdoor antennas screw into AP N mounts; pigtails with N connectors = plug"
     },
     "internal_notes": {
       "compatible_aps": [
@@ -53899,7 +53914,8 @@
       }
     ],
     "field_notes": {
-      "pack_variants": "Same RF design as other MA-ANT-3-A* orderables; separate SKU for pack/port count."
+      "pack_variants": "Same RF design as other MA-ANT-3-A* orderables; separate SKU for pack/port count.",
+      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-A.pdf: Meraki MA-ANT-3-A datasheet photo: dipole connector housing screws onto AP RP-TNC = plug"
     },
     "internal_notes": {
       "compatible_aps": [
@@ -54016,7 +54032,8 @@
       }
     ],
     "field_notes": {
-      "pack_variants": "Same RF design as other MA-ANT-3-A* orderables; separate SKU for pack/port count."
+      "pack_variants": "Same RF design as other MA-ANT-3-A* orderables; separate SKU for pack/port count.",
+      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-A.pdf: Meraki MA-ANT-3-A datasheet photo: dipole connector housing screws onto AP RP-TNC = plug"
     },
     "internal_notes": {
       "compatible_aps": [
@@ -54131,7 +54148,8 @@
       }
     ],
     "field_notes": {
-      "pack_variants": "Same RF design as other MA-ANT-3-A* orderables; separate SKU for pack/port count."
+      "pack_variants": "Same RF design as other MA-ANT-3-A* orderables; separate SKU for pack/port count.",
+      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-A.pdf: Meraki MA-ANT-3-A datasheet photo: dipole connector housing screws onto AP RP-TNC = plug"
     },
     "internal_notes": {
       "compatible_aps": [
@@ -54247,7 +54265,8 @@
       }
     ],
     "field_notes": {
-      "pack_variants": "Same RF design as other MA-ANT-3-B* orderables; separate SKU for pack/port count."
+      "pack_variants": "Same RF design as other MA-ANT-3-B* orderables; separate SKU for pack/port count.",
+      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-B.pdf: Meraki MA-ANT-3-B datasheet photo: knurled coupling nut on antenna = plug"
     },
     "internal_notes": {
       "compatible_aps": [
@@ -54364,7 +54383,8 @@
       }
     ],
     "field_notes": {
-      "pack_variants": "Same RF design as other MA-ANT-3-B* orderables; separate SKU for pack/port count."
+      "pack_variants": "Same RF design as other MA-ANT-3-B* orderables; separate SKU for pack/port count.",
+      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-B.pdf: Meraki MA-ANT-3-B datasheet photo: knurled coupling nut on antenna = plug"
     },
     "internal_notes": {
       "compatible_aps": [
@@ -54479,7 +54499,8 @@
       }
     ],
     "field_notes": {
-      "pack_variants": "Same RF design as other MA-ANT-3-B* orderables; separate SKU for pack/port count."
+      "pack_variants": "Same RF design as other MA-ANT-3-B* orderables; separate SKU for pack/port count.",
+      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-B.pdf: Meraki MA-ANT-3-B datasheet photo: knurled coupling nut on antenna = plug"
     },
     "internal_notes": {
       "compatible_aps": [
@@ -54603,7 +54624,8 @@
       }
     ],
     "field_notes": {
-      "pack_variants": "Same RF design as other MA-ANT-3-C* orderables; separate SKU for pack/port count."
+      "pack_variants": "Same RF design as other MA-ANT-3-C* orderables; separate SKU for pack/port count.",
+      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-C.pdf: Meraki MA-ANT-3-C datasheet photo: coupling nut on RP-TNC pigtails = plug"
     },
     "internal_notes": {
       "compatible_aps": [
@@ -54726,7 +54748,8 @@
       }
     ],
     "field_notes": {
-      "pack_variants": "Same RF design as other MA-ANT-3-C* orderables; separate SKU for pack/port count."
+      "pack_variants": "Same RF design as other MA-ANT-3-C* orderables; separate SKU for pack/port count.",
+      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-C.pdf: Meraki MA-ANT-3-C datasheet photo: coupling nut on RP-TNC pigtails = plug"
     },
     "internal_notes": {
       "compatible_aps": [
@@ -54853,7 +54876,8 @@
     "field_notes": {
       "gain": "Datasheet lists 2.9/3.7 dBi; FAQ outdoor/indoor table shows 2.4/3.7 for D6 — prefer datasheet.",
       "beamwidth": "Vertical HPBW centered at ±45° downtilt per datasheet.",
-      "pack_variants": "Same RF design as other MA-ANT-3-D* orderables; separate SKU for pack/port count."
+      "pack_variants": "Same RF design as other MA-ANT-3-D* orderables; separate SKU for pack/port count.",
+      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-D.pdf: Meraki MA-ANT-3-D datasheet photo: knurled coupling nut on pigtails = plug"
     },
     "internal_notes": {
       "compatible_aps": [
@@ -54978,7 +55002,8 @@
     "field_notes": {
       "gain": "Datasheet lists 2.9/3.7 dBi; FAQ outdoor/indoor table shows 2.4/3.7 for D6 — prefer datasheet.",
       "beamwidth": "Vertical HPBW centered at ±45° downtilt per datasheet.",
-      "pack_variants": "Same RF design as other MA-ANT-3-D* orderables; separate SKU for pack/port count."
+      "pack_variants": "Same RF design as other MA-ANT-3-D* orderables; separate SKU for pack/port count.",
+      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-D.pdf: Meraki MA-ANT-3-D datasheet photo: knurled coupling nut on pigtails = plug"
     },
     "internal_notes": {
       "compatible_aps": [
@@ -55103,7 +55128,8 @@
       }
     ],
     "field_notes": {
-      "pack_variants": "Same RF design as other MA-ANT-3-E* orderables; separate SKU for pack/port count."
+      "pack_variants": "Same RF design as other MA-ANT-3-E* orderables; separate SKU for pack/port count.",
+      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-E.pdf: Meraki MA-ANT-3-E datasheet photo: knurled coupling nut on pigtails = plug"
     },
     "internal_notes": {
       "compatible_aps": [
@@ -55226,7 +55252,8 @@
       }
     ],
     "field_notes": {
-      "pack_variants": "Same RF design as other MA-ANT-3-E* orderables; separate SKU for pack/port count."
+      "pack_variants": "Same RF design as other MA-ANT-3-E* orderables; separate SKU for pack/port count.",
+      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-E.pdf: Meraki MA-ANT-3-E datasheet photo: knurled coupling nut on pigtails = plug"
     },
     "internal_notes": {
       "compatible_aps": [
@@ -55352,7 +55379,8 @@
     ],
     "field_notes": {
       "form": "30°×30° narrow patch classified as High-density patch.",
-      "pack_variants": "Same RF design as other MA-ANT-3-F* orderables; separate SKU for pack/port count."
+      "pack_variants": "Same RF design as other MA-ANT-3-F* orderables; separate SKU for pack/port count.",
+      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-F.pdf: Meraki MA-ANT-3-F datasheet photo: knurled coupling nut on pigtails = plug"
     },
     "internal_notes": {
       "compatible_aps": [
@@ -55476,7 +55504,8 @@
     ],
     "field_notes": {
       "form": "30°×30° narrow patch classified as High-density patch.",
-      "pack_variants": "Same RF design as other MA-ANT-3-F* orderables; separate SKU for pack/port count."
+      "pack_variants": "Same RF design as other MA-ANT-3-F* orderables; separate SKU for pack/port count.",
+      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-F.pdf: Meraki MA-ANT-3-F datasheet photo: knurled coupling nut on pigtails = plug"
     },
     "internal_notes": {
       "compatible_aps": [
@@ -55615,7 +55644,8 @@
     "field_notes": {
       "provenance": "Sold on Meraki accessories catalog and listed on Meraki CW9163E datasheet. Not dual-listed under Cisco — CW-ANT-O1-NS-00 absent from Cisco vendor rows on main. Patterns/product photo from shared Catalyst 9163E DS.",
       "gain": "Published as peak gain on Catalyst 9163E / Meraki CW9163E tables.",
-      "packaging": "Sold individually; four required to fully populate CW9163E."
+      "packaging": "Sold individually; four required to fully populate CW9163E.",
+      "mating": "https://documentation.meraki.com/Wireless/Operate_and_Maintain/FAQs/Frequently_Asked_Questions_regarding_Cisco_Meraki_Antennas: Meraki Antenna FAQ product photo CW-ANT-O1-NS-00: coupling nut on antenna = plug"
     },
     "internal_notes": {
       "compatible_aps": [
@@ -55764,7 +55794,8 @@
     "field_notes": {
       "provenance": "Meraki accessories product page + Meraki CW9163E listing. Absent from Cisco vendor catalog rows. Patterns from Catalyst 9163E DS.",
       "gain": "Peak gain per Catalyst/Meraki tables.",
-      "ports": "Two 2.4/5 dual-band ports and two 6 GHz-only ports; color-coded for CW9163E."
+      "ports": "Two 2.4/5 dual-band ports and two 6 GHz-only ports; color-coded for CW9163E.",
+      "mating": "https://documentation.meraki.com/Wireless/Operate_and_Maintain/FAQs/Frequently_Asked_Questions_regarding_Cisco_Meraki_Antennas: Meraki Antenna FAQ product photo CW-ANT-D1-NS-00: coupling nut on N pigtails = plug"
     },
     "internal_notes": {
       "compatible_aps": [
@@ -71811,7 +71842,8 @@
     "field_notes": {
       "polarization": "Chipdip/early revision text said Linear Vertical + omni azimuth; TE A4 / Arrow revision and te.com list Dual Slant ±45°. Primary uses Dual Slant.",
       "operating_temp": "A4/Arrow sheet -50 to +70 °C; earlier Chipdip copy -50 to +65 °C.",
-      "pattern_images": "Datasheet El. Plane 1 (Phi 0°) mapped to Horizontal; El. Plane 2 (Phi 90°) to Vertical."
+      "pattern_images": "Datasheet El. Plane 1 (Phi 0°) mapped to Horizontal; El. Plane 2 (Phi 90°) to Vertical.",
+      "mating": "https://www.te.com/en/product-L000684-03.html: TE L000684-03 product photo: coupling nut on RPSMA pigtails = plug"
     },
     "sku": "L000684-03",
     "legacy_sku": "PSD24716-75RSMM",
@@ -71946,7 +71978,8 @@
     "field_notes": {
       "polarization": "Chipdip/early revision text said Linear Vertical + omni azimuth; TE A4 / Arrow revision and te.com list Dual Slant ±45°. Primary uses Dual Slant.",
       "operating_temp": "A4/Arrow sheet -50 to +70 °C; earlier Chipdip copy -50 to +65 °C.",
-      "pattern_images": "Datasheet El. Plane 1 (Phi 0°) mapped to Horizontal; El. Plane 2 (Phi 90°) to Vertical."
+      "pattern_images": "Datasheet El. Plane 1 (Phi 0°) mapped to Horizontal; El. Plane 2 (Phi 90°) to Vertical.",
+      "mating": "https://www.te.com/en/product-L000684-04.html: TE L000684-04 product photo: coupling nut on RPSMA pigtails = plug"
     },
     "sku": "L000684-04",
     "legacy_sku": "PSQ24716-75RSMM",
@@ -72069,7 +72102,8 @@
     "field_notes": {
       "gain_dbi": "te.com lists Gain (Max) 9.6 dB and drawing title 8 dBi; per-band table not captured from PLP. Used 8/9.6/8 as working values pending full PDF table QC.",
       "beamwidth": "Not published on te.com PLP summary; left null pending datasheet table.",
-      "pattern_images": "Octopart mirror of TE/Laird datasheet radiation-pattern figures (last extracted 2026-11-23). Azimuth→Horizontal, Elevation→Vertical; mid-band frequencies preferred (≈2450/5400 MHz)."
+      "pattern_images": "Octopart mirror of TE/Laird datasheet radiation-pattern figures (last extracted 2026-11-23). Azimuth→Horizontal, Elevation→Vertical; mid-band frequencies preferred (≈2450/5400 MHz).",
+      "mating": "https://www.te.com/en/product-L000962-01.html: TE L000962-01 product photo: coupling nut on RPSMA pigtails = plug"
     },
     "sku": "L000962-01",
     "legacy_sku": "PSD24718-75RSMM",
@@ -72184,7 +72218,8 @@
     "field_notes": {
       "gain_dbi": "te.com lists Gain (Max) 9.6 dB and drawing title 8 dBi; per-band table not captured from PLP. Used 8/9.6/8 as working values pending full PDF table QC.",
       "beamwidth": "Not published on te.com PLP summary; left null pending datasheet table.",
-      "pattern_images": "Octopart mirror of TE/Laird datasheet radiation-pattern figures (last extracted 2026-11-23). Azimuth→Horizontal, Elevation→Vertical; mid-band frequencies preferred (≈2450/5400 MHz)."
+      "pattern_images": "Octopart mirror of TE/Laird datasheet radiation-pattern figures (last extracted 2026-11-23). Azimuth→Horizontal, Elevation→Vertical; mid-band frequencies preferred (≈2450/5400 MHz).",
+      "mating": "https://www.te.com/en/product-L000962-02.html: TE L000962-02 product photo: coupling nut on RPSMA pigtails = plug"
     },
     "sku": "L000962-02",
     "legacy_sku": "PSQ24718-75RSMM",
@@ -74034,7 +74069,8 @@
       "maintainer": "Catalog lists 4-port in one card title but datasheet/config is 3× RP-SMA — lead_count 3 per datasheet."
     },
     "field_notes": {
-      "lead_count": "Catalog marketing line said 4-port; datasheet configuration is 3× RP-SMA. Primary uses datasheet (3)."
+      "lead_count": "Catalog marketing line said 4-port; datasheet configuration is 3× RP-SMA. Primary uses datasheet (3).",
+      "mating": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf: TE Antenna Catalog: Termination RP-SMA plug = plug"
     },
     "image_url": "images/te-connectivity/s24517pt36rsm.jpg",
     "antenna_id": "te-connectivity:s24517pt36rsm",
@@ -74137,7 +74173,10 @@
           "removable": false
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "mating": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf: TE Antenna Catalog: Termination RP-SMA plug = plug"
+    }
   },
   {
     "vendor": "TE Connectivity",
