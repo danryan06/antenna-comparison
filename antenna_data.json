@@ -54144,35 +54144,11 @@
         "id": "meraki-ant-faq",
         "url": "https://documentation.meraki.com/Wireless/Operate_and_Maintain/FAQs/Frequently_Asked_Questions_regarding_Cisco_Meraki_Antennas",
         "last_checked": "2026-11-22"
-      },
-      {
-        "label": "Cisco Meraki MR46E datasheet",
-        "id": "meraki-mr46e-datasheet",
-        "url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR46E_Datasheet",
-        "last_checked": "2026-12-19"
-      },
-      {
-        "label": "Hubbell ATS-03023 product page",
-        "id": "hubbell-ats-03023",
-        "url": "https://www.hubbell.com/hubbell/en/products/2-45-ghz-810-dbi-6-element-indooroutdoor-patch-antenna-with-rptnc-v2/p/14675245",
-        "last_checked": "2026-12-19"
-      },
-      {
-        "label": "Meraki MR42E installation guide",
-        "id": "meraki-mr42e-install",
-        "url": "https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/MR42E_Installation_Guide",
-        "last_checked": "2026-12-19"
-      },
-      {
-        "label": "Meraki MR53E installation guide",
-        "id": "meraki-mr53e-install",
-        "url": "https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/MR53E_Installation_Guide",
-        "last_checked": "2026-12-19"
       }
     ],
     "field_notes": {
       "pack_variants": "Same RF design as other MA-ANT-3-A* orderables; separate SKU for pack/port count.",
-      "mating": "mating set to plug. Meraki MR46E datasheet https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR46E_Datasheet Specifications Antenna lists \"List of compatible antennas: MA-ANT-3-A6/B6/C6/D6/E6/F6\", and Ordering Information lists \"MA-ANT-3-A6: Meraki Dipole Antenna (3.8/5.5 dBi)\" and \"MA-ANT-3-C6: Meraki Panel Omni Antenna\". The MR46E RP-TNC ports are jacks: AccelTex ATS-03023 lists Compatibility Cisco MR46E and Connector Type RPTNC Plug (https://www.hubbell.com/hubbell/en/products/2-45-ghz-810-dbi-6-element-indooroutdoor-patch-antenna-with-rptnc-v2/p/14675245). A Meraki antenna sold for those ports is a plug. The Meraki MA-ANT-3-A datasheet https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-A.pdf is titled \"Datasheet | MA-ANT-3-A5/6\" and lists \"Certified for use with MR42E: MA-ANT-3-A5 (5-pack)\" and \"Certified for use with MR53E: MA-ANT-3-A6 (6-pack)\". That certified-for line does not name the MR46E. The live datasheet URL returned HTTP 504 on 2026-12-19; the text was read from the Internet Archive copy of the same Meraki URL, snapshot 2023-09-27. The A datasheet does not name MA-ANT-3-A1. Meraki MR42E installation guide https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/MR42E_Installation_Guide Attach Antenna lists \"MA-ANT-3-A1/5 (1/5 stands for the quantity of the antennas)\". Meraki MR53E installation guide https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/MR53E_Installation_Guide Attach Antenna lists \"MA-ANT-3-A1/6 (1/6 stands for the quantity of the antennas)\". Meraki antenna FAQ https://documentation.meraki.com/Wireless/Operate_and_Maintain/FAQs/Frequently_Asked_Questions_regarding_Cisco_Meraki_Antennas lists \"MA-ANT-3-A1, Indoor fixed dipole dual-band omni antenna, 1-pack\". Cross-check approved by Dan 2026-12-19."
+      "mating": "mating set back to null. The MA-ANT-3-A datasheet names A5 and A6 only, so A1 stays null."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -54190,7 +54166,7 @@
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
-        "mating": "plug",
+        "mating": null,
         "orientation": null,
         "connector_count": 1,
         "physical_lead_count": 1,

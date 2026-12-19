@@ -48334,30 +48334,6 @@
         "id": "meraki-ant-faq",
         "url": "https://documentation.meraki.com/Wireless/Operate_and_Maintain/FAQs/Frequently_Asked_Questions_regarding_Cisco_Meraki_Antennas",
         "last_checked": "2026-11-22"
-      },
-      {
-        "label": "Cisco Meraki MR46E datasheet",
-        "id": "meraki-mr46e-datasheet",
-        "url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/MR46E_Datasheet",
-        "last_checked": "2026-12-19"
-      },
-      {
-        "label": "Hubbell ATS-03023 product page",
-        "id": "hubbell-ats-03023",
-        "url": "https://www.hubbell.com/hubbell/en/products/2-45-ghz-810-dbi-6-element-indooroutdoor-patch-antenna-with-rptnc-v2/p/14675245",
-        "last_checked": "2026-12-19"
-      },
-      {
-        "label": "Meraki MR42E installation guide",
-        "id": "meraki-mr42e-install",
-        "url": "https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/MR42E_Installation_Guide",
-        "last_checked": "2026-12-19"
-      },
-      {
-        "label": "Meraki MR53E installation guide",
-        "id": "meraki-mr53e-install",
-        "url": "https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/MR53E_Installation_Guide",
-        "last_checked": "2026-12-19"
       }
     ],
     "rf_interfaces": [
@@ -48367,7 +48343,7 @@
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
-        "mating": "plug",
+        "mating": null,
         "orientation": null,
         "connector_count": 1,
         "physical_lead_count": 1,
