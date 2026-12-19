@@ -1,7 +1,7 @@
 {
   "schema_name": "antennacomparison.ap-antenna-index",
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-19T13:26:15.188Z",
+  "generated_at": "2026-12-19T15:46:02.944Z",
   "ap_export": {
     "schema_name": "apcomparison.external-antenna-profiles",
     "schema_version": "1.1.0",
@@ -23,11 +23,11 @@
   },
   "antenna_count": 679,
   "status_counts": {
-    "direct_fit": 3166,
+    "direct_fit": 3089,
     "requires_cable": 594,
     "requires_adapter": 70,
     "vendor_listed_unverified": 0,
-    "review_required": 281,
+    "review_required": 358,
     "incompatible": 54962
   },
   "disclaimer": "Compatibility results are best-effort informational guidance, not a manufacturer approval, warranty, installation instruction, regulatory determination, or guarantee of performance. Verify all part numbers, accessories, restrictions, and regional requirements with the manufacturers before purchase or installation.",
@@ -1778,11 +1778,11 @@
       "result_count": 10,
       "excluded_count": 669,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 167,
+        "CONNECTOR_EXACT": 162,
         "BAND_MISSING": 137,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_INSUFFICIENT": 57,
-        "CONNECTOR_GENDER_UNKNOWN": 3,
+        "CONNECTOR_GENDER_UNKNOWN": 8,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7,
         "PATHS_EXTRA": 1
@@ -1884,25 +1884,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "acceltex-hubbell:ats-02589",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "acceltex-hubbell:ats-02841",
           "status": "direct_fit",
           "confidence": "medium",
@@ -1934,6 +1915,24 @@
           ],
           "reason_codes": [
             "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-02589",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
@@ -3556,11 +3555,11 @@
       "result_count": 32,
       "excluded_count": 647,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 144,
+        "CONNECTOR_EXACT": 138,
         "PATHS_INSUFFICIENT": 129,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 17,
-        "CONNECTOR_GENDER_UNKNOWN": 4,
+        "CONNECTOR_GENDER_UNKNOWN": 10,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "BAND_MISSING": 28,
         "NMO_MOUNT_REQUIRED": 7
@@ -4186,11 +4185,11 @@
       "result_count": 30,
       "excluded_count": 649,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 147,
+        "CONNECTOR_EXACT": 142,
         "BAND_MISSING": 125,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 17,
-        "CONNECTOR_GENDER_UNKNOWN": 3,
+        "CONNECTOR_GENDER_UNKNOWN": 8,
         "PATHS_INSUFFICIENT": 27,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7
@@ -4654,25 +4653,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:l000962-01",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 3,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "ventev:601623",
           "status": "direct_fit",
           "confidence": "medium",
@@ -4749,6 +4729,24 @@
         },
         {
           "antenna_id": "te-connectivity:l000684-03",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 3,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-01",
           "status": "review_required",
           "confidence": "low",
           "units_required": 3,
@@ -6676,9 +6674,9 @@
       "excluded_count": 628,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_EXACT": 129,
+        "CONNECTOR_EXACT": 124,
         "PATHS_EXTRA": 131,
-        "CONNECTOR_GENDER_UNKNOWN": 4,
+        "CONNECTOR_GENDER_UNKNOWN": 9,
         "NMO_MOUNT_REQUIRED": 5,
         "BAND_MISSING": 7
       },
@@ -7427,25 +7425,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:l000962-01",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "te-connectivity:vmd24493rsm-366",
           "status": "direct_fit",
           "confidence": "medium",
@@ -7647,6 +7626,24 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-01",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
         }
       ]
     },
@@ -7662,9 +7659,9 @@
       "excluded_count": 563,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_EXACT": 64,
+        "CONNECTOR_EXACT": 63,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 4,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "PATHS_INSUFFICIENT": 9,
         "BAND_MISSING": 11,
         "NMO_MOUNT_REQUIRED": 5
@@ -9117,63 +9114,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:l000684-04",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "te-connectivity:l000962-01",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "te-connectivity:l000962-02",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "te-connectivity:psq24495-91rsm",
           "status": "direct_fit",
           "confidence": "medium",
@@ -9554,25 +9494,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "ventev:610816",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "ventev:363318",
           "status": "direct_fit",
           "confidence": "medium",
@@ -9650,25 +9571,6 @@
         },
         {
           "antenna_id": "ventev:610822",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:607902",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -9870,6 +9772,96 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000684-04",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-01",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-02",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:610816",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:607902",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
         }
       ]
     },
@@ -9884,11 +9876,11 @@
       "result_count": 32,
       "excluded_count": 647,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 144,
+        "CONNECTOR_EXACT": 138,
         "PATHS_INSUFFICIENT": 129,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 17,
-        "CONNECTOR_GENDER_UNKNOWN": 4,
+        "CONNECTOR_GENDER_UNKNOWN": 10,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "BAND_MISSING": 11,
         "NMO_MOUNT_REQUIRED": 7
@@ -10515,9 +10507,9 @@
       "excluded_count": 563,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_EXACT": 64,
+        "CONNECTOR_EXACT": 63,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 4,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "PATHS_INSUFFICIENT": 9,
         "BAND_MISSING": 11,
         "NMO_MOUNT_REQUIRED": 5
@@ -11970,63 +11962,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:l000684-04",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "te-connectivity:l000962-01",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "te-connectivity:l000962-02",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "te-connectivity:psq24495-91rsm",
           "status": "direct_fit",
           "confidence": "medium",
@@ -12407,25 +12342,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "ventev:610816",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "ventev:363318",
           "status": "direct_fit",
           "confidence": "medium",
@@ -12503,25 +12419,6 @@
         },
         {
           "antenna_id": "ventev:610822",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:607902",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -12719,6 +12616,96 @@
           "reason_codes": [
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000684-04",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-01",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-02",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:610816",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:607902",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
           ],
@@ -15665,11 +15652,11 @@
       "result_count": 26,
       "excluded_count": 653,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 149,
+        "CONNECTOR_EXACT": 147,
         "BAND_MISSING": 105,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "PATHS_INSUFFICIENT": 15,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7
@@ -15923,44 +15910,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:l000684-04",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "te-connectivity:l000962-02",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "ventev:277197",
           "status": "direct_fit",
           "confidence": "medium",
@@ -16037,25 +15986,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "ventev:610816",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "ventev:606460",
           "status": "direct_fit",
           "confidence": "medium",
@@ -16113,25 +16043,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "ventev:607902",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "ventev:ven612069",
           "status": "direct_fit",
           "confidence": "medium",
@@ -16169,6 +16080,78 @@
             "MOUNT_REMOTE"
           ],
           "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000684-04",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-02",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:610816",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:607902",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
         }
       ]
     },
@@ -16183,11 +16166,11 @@
       "result_count": 10,
       "excluded_count": 669,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 167,
+        "CONNECTOR_EXACT": 162,
         "BAND_MISSING": 131,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_INSUFFICIENT": 57,
-        "CONNECTOR_GENDER_UNKNOWN": 3,
+        "CONNECTOR_GENDER_UNKNOWN": 8,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7,
         "PATHS_EXTRA": 1
@@ -16289,25 +16272,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "acceltex-hubbell:ats-02589",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "acceltex-hubbell:ats-02841",
           "status": "direct_fit",
           "confidence": "medium",
@@ -16339,6 +16303,24 @@
           ],
           "reason_codes": [
             "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-02589",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
@@ -16908,11 +16890,11 @@
       "result_count": 26,
       "excluded_count": 653,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 149,
+        "CONNECTOR_EXACT": 147,
         "BAND_MISSING": 105,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "PATHS_INSUFFICIENT": 15,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7
@@ -17166,44 +17148,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:l000684-04",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "te-connectivity:l000962-02",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "ventev:277197",
           "status": "direct_fit",
           "confidence": "medium",
@@ -17280,25 +17224,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "ventev:610816",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "ventev:606460",
           "status": "direct_fit",
           "confidence": "medium",
@@ -17356,25 +17281,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "ventev:607902",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "ventev:ven612069",
           "status": "direct_fit",
           "confidence": "medium",
@@ -17412,6 +17318,78 @@
             "MOUNT_REMOTE"
           ],
           "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000684-04",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-02",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:610816",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:607902",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
         }
       ]
     },
@@ -17426,11 +17404,11 @@
       "result_count": 10,
       "excluded_count": 669,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 167,
+        "CONNECTOR_EXACT": 162,
         "BAND_MISSING": 131,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_INSUFFICIENT": 57,
-        "CONNECTOR_GENDER_UNKNOWN": 3,
+        "CONNECTOR_GENDER_UNKNOWN": 8,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7,
         "PATHS_EXTRA": 1
@@ -17532,25 +17510,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "acceltex-hubbell:ats-02589",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "acceltex-hubbell:ats-02841",
           "status": "direct_fit",
           "confidence": "medium",
@@ -17582,6 +17541,24 @@
           ],
           "reason_codes": [
             "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-02589",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
@@ -17640,11 +17617,11 @@
       "result_count": 26,
       "excluded_count": 653,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 149,
+        "CONNECTOR_EXACT": 147,
         "BAND_MISSING": 105,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "PATHS_INSUFFICIENT": 15,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7
@@ -17898,44 +17875,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:l000684-04",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "te-connectivity:l000962-02",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "ventev:277197",
           "status": "direct_fit",
           "confidence": "medium",
@@ -18012,25 +17951,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "ventev:610816",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "ventev:606460",
           "status": "direct_fit",
           "confidence": "medium",
@@ -18088,25 +18008,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "ventev:607902",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "ventev:ven612069",
           "status": "direct_fit",
           "confidence": "medium",
@@ -18142,6 +18043,78 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "MOUNT_REMOTE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000684-04",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-02",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:610816",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:607902",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
@@ -35043,11 +35016,11 @@
       "result_count": 27,
       "excluded_count": 652,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 149,
+        "CONNECTOR_EXACT": 147,
         "BAND_MISSING": 106,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 4,
+        "CONNECTOR_GENDER_UNKNOWN": 6,
         "PATHS_INSUFFICIENT": 15,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7
@@ -35301,44 +35274,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:l000684-04",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "te-connectivity:l000962-02",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "ventev:277197",
           "status": "direct_fit",
           "confidence": "medium",
@@ -35415,25 +35350,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "ventev:610816",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "ventev:606460",
           "status": "direct_fit",
           "confidence": "medium",
@@ -35473,25 +35389,6 @@
         },
         {
           "antenna_id": "ventev:610822",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:607902",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -35550,6 +35447,78 @@
         },
         {
           "antenna_id": "extreme:aio-hq17020",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000684-04",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-02",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:610816",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:607902",
           "status": "review_required",
           "confidence": "low",
           "units_required": 1,
@@ -35928,9 +35897,9 @@
       "excluded_count": 628,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_EXACT": 129,
+        "CONNECTOR_EXACT": 124,
         "PATHS_EXTRA": 131,
-        "CONNECTOR_GENDER_UNKNOWN": 4,
+        "CONNECTOR_GENDER_UNKNOWN": 9,
         "NMO_MOUNT_REQUIRED": 5,
         "BAND_MISSING": 7
       },
@@ -36679,25 +36648,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:l000962-01",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "te-connectivity:vmd24493rsm-366",
           "status": "direct_fit",
           "confidence": "medium",
@@ -36884,6 +36834,24 @@
         },
         {
           "antenna_id": "te-connectivity:l000684-03",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-01",
           "status": "review_required",
           "confidence": "low",
           "units_required": 1,
@@ -36914,9 +36882,9 @@
       "excluded_count": 628,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_EXACT": 129,
+        "CONNECTOR_EXACT": 124,
         "PATHS_EXTRA": 131,
-        "CONNECTOR_GENDER_UNKNOWN": 4,
+        "CONNECTOR_GENDER_UNKNOWN": 9,
         "NMO_MOUNT_REQUIRED": 5,
         "BAND_MISSING": 7
       },
@@ -37665,25 +37633,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:l000962-01",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "te-connectivity:vmd24493rsm-366",
           "status": "direct_fit",
           "confidence": "medium",
@@ -37885,6 +37834,24 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-01",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
         }
       ]
     },
@@ -37900,9 +37867,9 @@
       "excluded_count": 563,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_EXACT": 64,
+        "CONNECTOR_EXACT": 63,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 4,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "PATHS_INSUFFICIENT": 9,
         "BAND_MISSING": 11,
         "NMO_MOUNT_REQUIRED": 5
@@ -39355,63 +39322,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:l000684-04",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "te-connectivity:l000962-01",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "te-connectivity:l000962-02",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "te-connectivity:psq24495-91rsm",
           "status": "direct_fit",
           "confidence": "medium",
@@ -39792,25 +39702,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "ventev:610816",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "ventev:363318",
           "status": "direct_fit",
           "confidence": "medium",
@@ -39888,25 +39779,6 @@
         },
         {
           "antenna_id": "ventev:610822",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:607902",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -40108,6 +39980,96 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000684-04",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-01",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-02",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:610816",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:607902",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
         }
       ]
     },
@@ -40125,9 +40087,9 @@
       "excluded_count": 563,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_EXACT": 64,
+        "CONNECTOR_EXACT": 63,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 4,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "PATHS_INSUFFICIENT": 9,
         "BAND_MISSING": 22,
         "NMO_MOUNT_REQUIRED": 5
@@ -41580,63 +41542,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:l000684-04",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "te-connectivity:l000962-01",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "te-connectivity:l000962-02",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "te-connectivity:psq24495-91rsm",
           "status": "direct_fit",
           "confidence": "medium",
@@ -42017,25 +41922,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "ventev:610816",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "ventev:363318",
           "status": "direct_fit",
           "confidence": "medium",
@@ -42113,25 +41999,6 @@
         },
         {
           "antenna_id": "ventev:610822",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:607902",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -42329,6 +42196,96 @@
           "reason_codes": [
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000684-04",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-01",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-02",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:610816",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:607902",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
           ],
@@ -44801,11 +44758,11 @@
       "result_count": 15,
       "excluded_count": 664,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 161,
+        "CONNECTOR_EXACT": 155,
         "BAND_MISSING": 142,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 17,
-        "CONNECTOR_GENDER_UNKNOWN": 4,
+        "CONNECTOR_GENDER_UNKNOWN": 10,
         "PATHS_INSUFFICIENT": 42,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7
@@ -45108,11 +45065,11 @@
       "result_count": 65,
       "excluded_count": 614,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 110,
+        "CONNECTOR_EXACT": 108,
         "PATHS_INSUFFICIENT": 60,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "BAND_MISSING": 28,
         "NMO_MOUNT_REQUIRED": 7
@@ -45822,44 +45779,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:l000684-04",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "te-connectivity:l000962-02",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "te-connectivity:psq24495-91rsm",
           "status": "direct_fit",
           "confidence": "medium",
@@ -46202,25 +46121,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "ventev:610816",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "ventev:606460",
           "status": "direct_fit",
           "confidence": "medium",
@@ -46260,25 +46160,6 @@
         },
         {
           "antenna_id": "ventev:610822",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:607902",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -46351,6 +46232,78 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "MOUNT_REMOTE"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000684-04",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-02",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:610816",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:607902",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
           ],
           "warning_codes": []
         }
@@ -46885,11 +46838,11 @@
       "result_count": 32,
       "excluded_count": 647,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 144,
+        "CONNECTOR_EXACT": 138,
         "PATHS_INSUFFICIENT": 129,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 17,
-        "CONNECTOR_GENDER_UNKNOWN": 4,
+        "CONNECTOR_GENDER_UNKNOWN": 10,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "BAND_MISSING": 17,
         "NMO_MOUNT_REQUIRED": 7
@@ -47708,10 +47661,10 @@
       "result_count": 16,
       "excluded_count": 663,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 161,
+        "CONNECTOR_EXACT": 156,
         "PATHS_INSUFFICIENT": 161,
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_GENDER_UNKNOWN": 3,
+        "CONNECTOR_GENDER_UNKNOWN": 8,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "BAND_MISSING": 17,
         "NMO_MOUNT_REQUIRED": 7,
@@ -47815,25 +47768,6 @@
         },
         {
           "antenna_id": "acceltex-hubbell:ats-02473",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "acceltex-hubbell:ats-02589",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -47978,6 +47912,24 @@
           ],
           "reason_codes": [
             "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-02589",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
@@ -48035,10 +47987,10 @@
       "result_count": 16,
       "excluded_count": 663,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 161,
+        "CONNECTOR_EXACT": 156,
         "PATHS_INSUFFICIENT": 161,
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_GENDER_UNKNOWN": 3,
+        "CONNECTOR_GENDER_UNKNOWN": 8,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "BAND_MISSING": 17,
         "NMO_MOUNT_REQUIRED": 7,
@@ -48142,25 +48094,6 @@
         },
         {
           "antenna_id": "acceltex-hubbell:ats-02473",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "acceltex-hubbell:ats-02589",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -48305,6 +48238,24 @@
           ],
           "reason_codes": [
             "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-02589",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
@@ -49564,9 +49515,9 @@
       "excluded_count": 628,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_EXACT": 129,
+        "CONNECTOR_EXACT": 124,
         "PATHS_EXTRA": 131,
-        "CONNECTOR_GENDER_UNKNOWN": 4,
+        "CONNECTOR_GENDER_UNKNOWN": 9,
         "NMO_MOUNT_REQUIRED": 5,
         "BAND_MISSING": 7
       },
@@ -50315,25 +50266,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:l000962-01",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "te-connectivity:vmd24493rsm-366",
           "status": "direct_fit",
           "confidence": "medium",
@@ -50535,6 +50467,24 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-01",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
         }
       ]
     },
@@ -50549,11 +50499,11 @@
       "result_count": 26,
       "excluded_count": 653,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 149,
+        "CONNECTOR_EXACT": 147,
         "BAND_MISSING": 105,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "PATHS_INSUFFICIENT": 15,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7
@@ -50833,48 +50783,6 @@
           ]
         },
         {
-          "antenna_id": "te-connectivity:l000684-04",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "te-connectivity:l000962-02",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
           "antenna_id": "ventev:277197",
           "status": "direct_fit",
           "confidence": "medium",
@@ -50959,27 +50867,6 @@
           ]
         },
         {
-          "antenna_id": "ventev:610816",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
           "antenna_id": "ventev:606460",
           "status": "direct_fit",
           "confidence": "medium",
@@ -51043,27 +50930,6 @@
           ]
         },
         {
-          "antenna_id": "ventev:607902",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
           "antenna_id": "ventev:ven612069",
           "status": "direct_fit",
           "confidence": "medium",
@@ -51101,6 +50967,86 @@
             "PATHS_EXACT",
             "BANDS_COVERED",
             "MOUNT_REMOTE"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "te-connectivity:l000684-04",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-02",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "ventev:610816",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "ventev:607902",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
           ],
           "warning_codes": [
             "MULTI_INTERFACE"
@@ -55400,10 +55346,10 @@
       "excluded_count": 642,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_EXACT": 140,
+        "CONNECTOR_EXACT": 134,
         "PATHS_EXTRA": 49,
         "PATHS_INSUFFICIENT": 92,
-        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_GENDER_UNKNOWN": 11,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "BAND_MISSING": 22,
         "NMO_MOUNT_REQUIRED": 5
@@ -56125,9 +56071,9 @@
       "excluded_count": 563,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_EXACT": 64,
+        "CONNECTOR_EXACT": 63,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 4,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "PATHS_INSUFFICIENT": 9,
         "BAND_MISSING": 11,
         "NMO_MOUNT_REQUIRED": 5
@@ -57580,63 +57526,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:l000684-04",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "te-connectivity:l000962-01",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "te-connectivity:l000962-02",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "te-connectivity:psq24495-91rsm",
           "status": "direct_fit",
           "confidence": "medium",
@@ -58017,25 +57906,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "ventev:610816",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "ventev:363318",
           "status": "direct_fit",
           "confidence": "medium",
@@ -58113,25 +57983,6 @@
         },
         {
           "antenna_id": "ventev:610822",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "ventev:607902",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -58333,6 +58184,96 @@
             "CABLE_INCLUDED"
           ],
           "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000684-04",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-01",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-02",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:610816",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:607902",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
         }
       ]
     },
@@ -58347,11 +58288,11 @@
       "result_count": 10,
       "excluded_count": 669,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 167,
+        "CONNECTOR_EXACT": 162,
         "BAND_MISSING": 131,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_INSUFFICIENT": 57,
-        "CONNECTOR_GENDER_UNKNOWN": 3,
+        "CONNECTOR_GENDER_UNKNOWN": 8,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7,
         "PATHS_EXTRA": 1
@@ -58463,27 +58404,6 @@
           ]
         },
         {
-          "antenna_id": "acceltex-hubbell:ats-02589",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
           "antenna_id": "acceltex-hubbell:ats-02841",
           "status": "direct_fit",
           "confidence": "medium",
@@ -58517,6 +58437,26 @@
           ],
           "reason_codes": [
             "CONNECTOR_EXACT",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "acceltex-hubbell:ats-02589",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
             "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
@@ -58621,10 +58561,10 @@
       "result_count": 1,
       "excluded_count": 678,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 174,
+        "CONNECTOR_EXACT": 168,
         "PATHS_INSUFFICIENT": 177,
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_GENDER_UNKNOWN": 11,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "BAND_MISSING": 17,
         "NMO_MOUNT_REQUIRED": 7
@@ -58662,11 +58602,11 @@
       "result_count": 26,
       "excluded_count": 653,
       "exclusion_reason_counts": {
-        "CONNECTOR_EXACT": 149,
+        "CONNECTOR_EXACT": 147,
         "BAND_MISSING": 105,
         "CONNECTOR_FAMILY_MISMATCH": 490,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 5,
+        "CONNECTOR_GENDER_UNKNOWN": 7,
         "PATHS_INSUFFICIENT": 15,
         "CONNECTOR_JUMPER_REQUIRED": 2,
         "NMO_MOUNT_REQUIRED": 7
@@ -58920,44 +58860,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:l000684-04",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "te-connectivity:l000962-02",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "ventev:277197",
           "status": "direct_fit",
           "confidence": "medium",
@@ -59034,25 +58936,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "ventev:610816",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "ventev:606460",
           "status": "direct_fit",
           "confidence": "medium",
@@ -59110,25 +58993,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "ventev:607902",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "ventev:ven612069",
           "status": "direct_fit",
           "confidence": "medium",
@@ -59166,6 +59030,78 @@
             "MOUNT_REMOTE"
           ],
           "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000684-04",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-02",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:610816",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "ventev:607902",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
         }
       ]
     },
@@ -59181,9 +59117,9 @@
       "excluded_count": 563,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_EXACT": 64,
+        "CONNECTOR_EXACT": 63,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 4,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "PATHS_INSUFFICIENT": 9,
         "BAND_MISSING": 11,
         "NMO_MOUNT_REQUIRED": 5
@@ -60788,69 +60724,6 @@
           ]
         },
         {
-          "antenna_id": "te-connectivity:l000684-04",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "te-connectivity:l000962-01",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "te-connectivity:l000962-02",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
           "antenna_id": "te-connectivity:psq24495-91rsm",
           "status": "direct_fit",
           "confidence": "medium",
@@ -61271,27 +61144,6 @@
           ]
         },
         {
-          "antenna_id": "ventev:610816",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
           "antenna_id": "ventev:363318",
           "status": "direct_fit",
           "confidence": "medium",
@@ -61377,27 +61229,6 @@
         },
         {
           "antenna_id": "ventev:610822",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "ventev:607902",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -61615,6 +61446,106 @@
           "reason_codes": [
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "te-connectivity:l000684-04",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-01",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-02",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "ventev:610816",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "ventev:607902",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
           ],
@@ -61825,9 +61756,9 @@
       "excluded_count": 563,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_EXACT": 64,
+        "CONNECTOR_EXACT": 63,
         "PATHS_EXTRA": 53,
-        "CONNECTOR_GENDER_UNKNOWN": 4,
+        "CONNECTOR_GENDER_UNKNOWN": 5,
         "PATHS_INSUFFICIENT": 9,
         "BAND_MISSING": 11,
         "NMO_MOUNT_REQUIRED": 5
@@ -63432,69 +63363,6 @@
           ]
         },
         {
-          "antenna_id": "te-connectivity:l000684-04",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "te-connectivity:l000962-01",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 2,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "te-connectivity:l000962-02",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
           "antenna_id": "te-connectivity:psq24495-91rsm",
           "status": "direct_fit",
           "confidence": "medium",
@@ -63915,27 +63783,6 @@
           ]
         },
         {
-          "antenna_id": "ventev:610816",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
           "antenna_id": "ventev:363318",
           "status": "direct_fit",
           "confidence": "medium",
@@ -64021,27 +63868,6 @@
         },
         {
           "antenna_id": "ventev:610822",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": [
-            "MULTI_INTERFACE"
-          ]
-        },
-        {
-          "antenna_id": "ventev:607902",
           "status": "direct_fit",
           "confidence": "medium",
           "units_required": 1,
@@ -64259,6 +64085,106 @@
           "reason_codes": [
             "CONNECTOR_GENDER_UNKNOWN",
             "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "te-connectivity:l000684-04",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-01",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 2,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-02",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "ventev:610816",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": [
+            "MULTI_INTERFACE"
+          ]
+        },
+        {
+          "antenna_id": "ventev:607902",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
             "BANDS_COVERED",
             "CABLE_INCLUDED"
           ],
@@ -72844,9 +72770,9 @@
       "excluded_count": 628,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_EXACT": 129,
+        "CONNECTOR_EXACT": 124,
         "PATHS_EXTRA": 131,
-        "CONNECTOR_GENDER_UNKNOWN": 4,
+        "CONNECTOR_GENDER_UNKNOWN": 9,
         "NMO_MOUNT_REQUIRED": 5,
         "BAND_MISSING": 7
       },
@@ -73595,25 +73521,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:l000962-01",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "te-connectivity:vmd24493rsm-366",
           "status": "direct_fit",
           "confidence": "medium",
@@ -73800,6 +73707,24 @@
         },
         {
           "antenna_id": "te-connectivity:l000684-03",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-01",
           "status": "review_required",
           "confidence": "low",
           "units_required": 1,
@@ -76282,9 +76207,9 @@
       "excluded_count": 628,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_EXACT": 129,
+        "CONNECTOR_EXACT": 124,
         "PATHS_EXTRA": 131,
-        "CONNECTOR_GENDER_UNKNOWN": 4,
+        "CONNECTOR_GENDER_UNKNOWN": 9,
         "NMO_MOUNT_REQUIRED": 5,
         "BAND_MISSING": 7
       },
@@ -77033,25 +76958,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:l000962-01",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "te-connectivity:vmd24493rsm-366",
           "status": "direct_fit",
           "confidence": "medium",
@@ -77238,6 +77144,24 @@
         },
         {
           "antenna_id": "te-connectivity:l000684-03",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-01",
           "status": "review_required",
           "confidence": "low",
           "units_required": 1,
@@ -78620,9 +78544,9 @@
       "excluded_count": 628,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 490,
-        "CONNECTOR_EXACT": 129,
+        "CONNECTOR_EXACT": 124,
         "PATHS_EXTRA": 131,
-        "CONNECTOR_GENDER_UNKNOWN": 4,
+        "CONNECTOR_GENDER_UNKNOWN": 9,
         "NMO_MOUNT_REQUIRED": 5,
         "BAND_MISSING": 7
       },
@@ -79371,25 +79295,6 @@
           "warning_codes": []
         },
         {
-          "antenna_id": "te-connectivity:l000962-01",
-          "status": "direct_fit",
-          "confidence": "medium",
-          "units_required": 1,
-          "vendor_listed": false,
-          "evidence": [
-            "connector",
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_EXACT",
-            "PATHS_EXACT",
-            "BANDS_COVERED",
-            "CABLE_INCLUDED"
-          ],
-          "warning_codes": []
-        },
-        {
           "antenna_id": "te-connectivity:vmd24493rsm-366",
           "status": "direct_fit",
           "confidence": "medium",
@@ -79576,6 +79481,24 @@
         },
         {
           "antenna_id": "te-connectivity:l000684-03",
+          "status": "review_required",
+          "confidence": "low",
+          "units_required": 1,
+          "vendor_listed": false,
+          "evidence": [
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_GENDER_UNKNOWN",
+            "PATHS_EXACT",
+            "BANDS_COVERED",
+            "CABLE_INCLUDED"
+          ],
+          "warning_codes": []
+        },
+        {
+          "antenna_id": "te-connectivity:l000962-01",
           "status": "review_required",
           "confidence": "low",
           "units_required": 1,
