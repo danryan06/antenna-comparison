@@ -53962,7 +53962,47 @@
         "last_checked": "2026-11-22"
       }
     ],
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "direct",
+        "connector_family": null,
+        "connector_variant": null,
+        "connector_label": "Rev SMA plug or SMA male",
+        "mating": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": false,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        },
+        "connector_options": [
+          {
+            "order_code": "PSKN3-24/55RS",
+            "connector_family": "rp-sma",
+            "connector_variant": null,
+            "connector_label": "Rev SMA plug",
+            "mating": "plug"
+          },
+          {
+            "order_code": "PSKN3-24/55S",
+            "connector_family": "sma",
+            "connector_variant": null,
+            "connector_label": "SMA male",
+            "mating": "plug"
+          }
+        ]
+      }
+    ]
   },
   {
     "antenna_id": "mobile-mark:pskn3-2400s",
@@ -53984,7 +54024,7 @@
       },
       "vertical": {}
     },
-    "connector": "SMA / RPSMA (config)",
+    "connector": "SMA male",
     "lead_count": 1,
     "mount_type": "Direct connector knuckle-swivel",
     "image_url": "images/mobile-mark/pskn3-2400s.jpg",
@@ -54008,7 +54048,30 @@
         "last_checked": "2026-11-22"
       }
     ],
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "direct",
+        "connector_family": "sma",
+        "connector_variant": null,
+        "connector_label": "SMA male",
+        "mating": "plug",
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": false,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
   },
   {
     "antenna_id": "mobile-mark:pskn4-2400rt",
@@ -54131,7 +54194,48 @@
         "last_checked": "2026-11-22"
       }
     ],
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "direct",
+        "connector_family": null,
+        "connector_variant": null,
+        "connector_label": "Rev Pol SMA plug or SMA plug",
+        "mating": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "2.4",
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": false,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        },
+        "connector_options": [
+          {
+            "order_code": "PSKN4-W6E-RS",
+            "connector_family": "rp-sma",
+            "connector_variant": null,
+            "connector_label": "Rev Pol SMA plug",
+            "mating": "plug"
+          },
+          {
+            "order_code": "PSKN4-W6E-S",
+            "connector_family": "sma",
+            "connector_variant": null,
+            "connector_label": "SMA plug",
+            "mating": "plug"
+          }
+        ]
+      }
+    ]
   },
   {
     "antenna_id": "mobile-mark:psn3-2400rt",
@@ -54225,7 +54329,7 @@
       },
       "vertical": {}
     },
-    "connector": "SMA / TNC (config)",
+    "connector": "N plug (male)",
     "lead_count": 1,
     "mount_type": "Direct connector",
     "image_url": "images/mobile-mark/pstn2-2400-5600.jpg",
@@ -54255,7 +54359,31 @@
         "last_checked": "2026-11-22"
       }
     ],
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "direct",
+        "connector_family": "n",
+        "connector_variant": null,
+        "connector_label": "N Plug (Male)",
+        "mating": "plug",
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": false,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
   },
   {
     "antenna_id": "mobile-mark:pstg0-2400",
@@ -54277,7 +54405,7 @@
       },
       "vertical": {}
     },
-    "connector": "SMA / TNC (config)",
+    "connector": "SMA / RPSMA",
     "lead_count": 1,
     "mount_type": "Direct connector",
     "image_url": "images/mobile-mark/pstg0-2400.jpg",
@@ -54301,7 +54429,46 @@
         "last_checked": "2026-11-22"
       }
     ],
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "direct",
+        "connector_family": null,
+        "connector_variant": null,
+        "connector_label": "Rev Polarity SMA plug or SMA plug (male)",
+        "mating": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": false,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        },
+        "connector_options": [
+          {
+            "order_code": "PSTG0-2400HRS",
+            "connector_family": "rp-sma",
+            "connector_variant": null,
+            "connector_label": "Rev Polarity SMA plug",
+            "mating": "plug"
+          },
+          {
+            "order_code": "PSTG0-2400HS",
+            "connector_family": "sma",
+            "connector_variant": null,
+            "connector_label": "SMA plug (male)",
+            "mating": "plug"
+          }
+        ]
+      }
+    ]
   },
   {
     "antenna_id": "mobile-mark:rm3-2400",
@@ -55398,7 +55565,30 @@
         "last_checked": "2026-11-22"
       }
     ],
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "bulkhead",
+        "connector_family": "nmo",
+        "connector_variant": null,
+        "connector_label": "NMO mount",
+        "mating": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": false,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ]
   },
   {
     "antenna_id": "mobile-mark:a212405b",
@@ -69246,6 +69436,31 @@
         "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
         "last_checked": "2026-12-11"
       }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "bulkhead",
+        "connector_family": "nmo",
+        "connector_variant": null,
+        "connector_label": "NMO mount",
+        "mating": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": false,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
     ]
   },
   {
@@ -69350,6 +69565,30 @@
         "id": "te-connectivity-antenna-catalog",
         "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
         "last_checked": "2026-12-11"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "bulkhead",
+        "connector_family": "nmo",
+        "connector_variant": null,
+        "connector_label": "NMO mount",
+        "mating": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": false,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
       }
     ]
   },
@@ -69516,6 +69755,30 @@
         "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
         "last_checked": "2026-12-11"
       }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "bulkhead",
+        "connector_family": "nmo",
+        "connector_variant": null,
+        "connector_label": "NMO mount",
+        "mating": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": false,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
     ]
   },
   {
@@ -69619,6 +69882,31 @@
         "id": "te-connectivity-antenna-catalog",
         "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
         "last_checked": "2026-12-11"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "bulkhead",
+        "connector_family": "nmo",
+        "connector_variant": null,
+        "connector_label": "NMO mount",
+        "mating": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": false,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
       }
     ]
   },
@@ -69724,6 +70012,30 @@
         "id": "te-connectivity-antenna-catalog",
         "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
         "last_checked": "2026-12-11"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "bulkhead",
+        "connector_family": "nmo",
+        "connector_variant": null,
+        "connector_label": "NMO mount",
+        "mating": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": false,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
       }
     ]
   },
@@ -69889,6 +70201,30 @@
         "id": "te-connectivity-antenna-catalog",
         "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf",
         "last_checked": "2026-12-11"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "bulkhead",
+        "connector_family": "nmo",
+        "connector_variant": null,
+        "connector_label": "NMO mount",
+        "mating": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": false,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
       }
     ]
   },

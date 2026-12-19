@@ -14,7 +14,7 @@ const schemaPath = path.join(root, 'data/compatibility/ap-profiles.schema.json')
 
 const FAMILIES = new Set([
   'rp-sma', 'sma', 'rp-tnc', 'tnc', 'n', 'qn', 'dart', 'mpc', 'msoc',
-  'juniper-pin-block', 'vendor-proprietary'
+  'juniper-pin-block', 'vendor-proprietary', 'nmo'
 ]);
 const MATINGS = new Set(['plug', 'jack']);
 const ATTACHMENTS = new Set(['pigtail', 'direct', 'bulkhead', 'proprietary_multiport', 'breakout']);
@@ -115,6 +115,22 @@ data.forEach((entry, index) => {
       fail(where + ': "' + entry.name + '" is recorded as a jack, but dipoles and whips that attach ' +
         'directly are plugs. Check the datasheet; if it really is a jack, add ' + entry.antenna_id +
         ' with its source to data/compatibility/jack-antenna-reviews.json');
+    }
+    if (iface.connector_options != null) {
+      if (!Array.isArray(iface.connector_options) || iface.connector_options.length < 2) {
+        fail(where + ': connector_options must list two or more orderable versions');
+      } else {
+        if (iface.connector_family || iface.mating) {
+          fail(where + ': with connector_options, leave connector_family and mating null (each version carries its own)');
+        }
+        iface.connector_options.forEach((opt, j) => {
+          const w = where + ' connector_options[' + j + ']';
+          if (!opt.order_code) fail(w + ': missing order_code');
+          if (!opt.connector_label) fail(w + ': missing connector_label');
+          if (!FAMILIES.has(opt.connector_family)) fail(w + ': unknown connector_family ' + opt.connector_family);
+          if (opt.mating != null && !MATINGS.has(opt.mating)) fail(w + ': invalid mating (plug or jack)');
+        });
+      }
     }
     if ('gender' in iface) {
       fail(where + ': gender is replaced by mating (plug/jack) and connector_label (the datasheet wording)');

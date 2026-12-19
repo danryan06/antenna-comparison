@@ -159,6 +159,11 @@
     return FAMILY_NAMES[family] || String(family || '').toUpperCase();
   }
 
+  // "an N-type plug", "an RP-SMA plug", "a TNC plug": letters whose names start with a vowel sound.
+  function withArticle(phrase) {
+    return (/^[AEFHILMNORSX]/i.test(phrase) ? 'an ' : 'a ') + phrase;
+  }
+
   function complementaryMating(a, b) {
     if (!a || !b) return null;
     if (a === b) return false;
@@ -275,6 +280,17 @@
 
     if (!apConn.family || !antFamily) {
       return { status: 'review_required', code: 'CONNECTOR_UNKNOWN' };
+    }
+
+    // An NMO antenna screws into an NMO mount, never into the AP. The mount's cable has to end
+    // in the AP's connector, so it fits with that accessory.
+    if (antFamily === 'nmo') {
+      reasons.push(reason(
+        'NMO_MOUNT_REQUIRED',
+        'NMO antenna: needs an NMO mount with a cable ending in ' + withArticle(formatFamilyName(apConn.family) +
+          (apConn.mating === 'jack' ? ' plug' : ' connector')) + '.'
+      ));
+      return { status: 'adapter', code: 'NMO_MOUNT_REQUIRED' };
     }
 
     if (apConn.family !== antFamily) {
@@ -645,7 +661,50 @@
     }, extra || {});
   }
 
+  // Some antennas are sold in several connector versions (Mobile Mark's -RS RP-SMA plug and
+  // -S SMA plug, for example). Each version is scored on its own and the best one wins, with a
+  // note saying which version to order.
   function matchAntennaToAp(antenna, profile, options) {
+    var ifaces = (antenna && antenna.rf_interfaces) || [];
+    var withOptions = -1;
+    for (var k = 0; k < ifaces.length; k++) {
+      if (Array.isArray(ifaces[k].connector_options) && ifaces[k].connector_options.length) {
+        withOptions = k;
+        break;
+      }
+    }
+    if (withOptions < 0) return matchSingleVersion(antenna, profile, options);
+
+    var best = null;
+    var bestOption = null;
+    ifaces[withOptions].connector_options.forEach(function (opt) {
+      var iface = Object.assign({}, ifaces[withOptions], {
+        connector_family: opt.connector_family,
+        connector_variant: opt.connector_variant == null ? null : opt.connector_variant,
+        connector_label: opt.connector_label,
+        mating: opt.mating == null ? null : opt.mating
+      });
+      delete iface.connector_options;
+      var version = Object.assign({}, antenna, {
+        rf_interfaces: ifaces.map(function (f, i) { return i === withOptions ? iface : f; })
+      });
+      var r = matchSingleVersion(version, profile, options);
+      if (!best || STATUS_RANK[r.status] < STATUS_RANK[best.status]) {
+        best = r;
+        bestOption = opt;
+      }
+    });
+    if (best && best.status !== 'incompatible' && bestOption) {
+      best.reasons.push(reason(
+        'CONNECTOR_OPTION',
+        'Order the ' + (bestOption.order_code || 'matching') + ' version (' + bestOption.connector_label + ').'
+      ));
+      best.order_code = bestOption.order_code || null;
+    }
+    return best;
+  }
+
+  function matchSingleVersion(antenna, profile, options) {
     options = options || {};
     var antennaId = (antenna && (antenna.antenna_id || antenna._antenna_id)) || null;
     var reasons = [];
@@ -777,9 +836,13 @@
 
     // A jack-to-jack pair already calls for a jumper, so the antenna's own cable facts
     // don't change the answer.
-    var cable = conn.status === 'cable' ? { status: 'ok' } : evaluateCable(antIface, reasons, antenna);
-    if (conn.status === 'cable' || cable.byMount) {
+    var accessory = conn.status === 'cable' || conn.status === 'adapter';
+    var cable = accessory ? { status: 'ok' } : evaluateCable(antIface, reasons, antenna);
+    if (accessory || cable.byMount) {
       missing = missing.filter(function (f) { return f !== 'antenna.cable.included'; });
+    }
+    if (conn.status === 'adapter') {
+      missing = missing.filter(function (f) { return f !== 'antenna.connector.mating'; });
     }
 
     if (conn.status === 'ok') evidence.push('connector');
@@ -813,6 +876,16 @@
         confidence: 'low',
         evidence: evidence,
         units_required: paths.units_required
+      });
+    }
+
+    if (conn.status === 'adapter') {
+      return emptyResult(antennaId, 'requires_adapter', reasons, {
+        vendor_listed: vendorListed,
+        warnings: warnings,
+        confidence: 'medium',
+        evidence: evidence,
+        units_required: paths.units_required || 1
       });
     }
 
@@ -1022,6 +1095,22 @@
         text: q.length === 2
           ? 'Connector variant doesn’t match: the AP uses ' + variantName(q[0]) + ', this antenna is ' + variantName(q[1]) + '.'
           : 'Connector variant doesn’t match the AP (for example, 4-port vs 8-port DART).'
+      };
+    },
+    CONNECTOR_OPTION: function (msg) {
+      var m = /Order the (.+?) version \((.+)\)\./.exec(String(msg || ''));
+      return {
+        tone: 'match',
+        text: m ? 'Sold in more than one connector version: order the ' + m[1] + ' (' + m[2] + ').'
+          : 'Sold in more than one connector version: order the one that matches this AP.'
+      };
+    },
+    NMO_MOUNT_REQUIRED: function (msg) {
+      var m = /ending in (.+?)\.$/.exec(String(msg || ''));
+      return {
+        tone: 'match',
+        text: 'NMO antenna: it screws into an NMO mount, not the AP. Use an NMO mount whose cable ends in ' +
+          (m ? m[1] : 'the AP’s connector') + ', sold separately.'
       };
     },
     LEADS_INCLUDED: function () {

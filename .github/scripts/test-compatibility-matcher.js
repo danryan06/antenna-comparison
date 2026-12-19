@@ -419,6 +419,46 @@ console.log('compatibility matcher tests');
 }
 
 {
+  // Connector versions: the version that fits wins and says what to order.
+  const base = makeAntenna().rf_interfaces[0];
+  const versions = makeAntenna({
+    lead_count: 1,
+    rf_interfaces: [Object.assign({}, base, {
+      connector_family: null, mating: null, connector_label: 'Rev Pol SMA plug or SMA plug',
+      attachment: 'direct', connector_count: 1, physical_lead_count: 1, rf_path_count: 1,
+      cable: { included: false, length_mm: null, type: null, removable: null },
+      connector_options: [
+        { order_code: 'X-S', connector_family: 'sma', connector_variant: null, connector_label: 'SMA plug', mating: 'plug' },
+        { order_code: 'X-RS', connector_family: 'rp-sma', connector_variant: null, connector_label: 'Rev Pol SMA plug', mating: 'plug' }
+      ]
+    })]
+  });
+  const r = matcher.matchAntennaToAp(versions, makeAp());
+  assert.notStrictEqual(r.status, 'incompatible');
+  assert.strictEqual(r.order_code, 'X-RS');
+  assert.ok(r.reasons.some(x => x.code === 'CONNECTOR_OPTION' && /X-RS/.test(x.message)));
+  pass('connector versions: the fitting version wins and names what to order');
+}
+
+{
+  // NMO antennas need an NMO mount with a cable, never a direct fit.
+  const base = makeAntenna().rf_interfaces[0];
+  const nmo = makeAntenna({
+    lead_count: 1,
+    rf_interfaces: [Object.assign({}, base, {
+      connector_family: 'nmo', mating: null, connector_label: 'NMO mount', attachment: 'bulkhead',
+      connector_count: 1, physical_lead_count: 1, rf_path_count: 1,
+      cable: { included: false, length_mm: null, type: null, removable: null }
+    })]
+  });
+  const r = matcher.matchAntennaToAp(nmo, makeAp());
+  assert.ok(r.reasons.some(x => x.code === 'NMO_MOUNT_REQUIRED'));
+  assert.ok(['requires_adapter', 'incompatible'].includes(r.status));
+  assert.notStrictEqual(r.status, 'direct_fit');
+  pass('NMO antennas need an NMO mount with a cable');
+}
+
+{
   const envelope = {
     schema_name: 'apcomparison.external-antenna-profiles',
     schema_version: '2.0.0',
