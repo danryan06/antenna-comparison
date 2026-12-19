@@ -48456,7 +48456,7 @@
       "lead_count": "Install text: 'Attach the 2 cables to the AP' (matches part-number feed D).",
       "indoor_outdoor": "Indoor/Outdoor from the part number (decode page: \"AIO = indoor and outdoor\"), per Dan, 2026-12-16. The guide's spec table says \"Indoor\": \"AIO- Indoor Panel 2, RP-SMA 12 / 15 / N/A 45°/20° 45°/20°\".",
       "connector": "RP-SMA connectors must be weatherized before outdoor use (Extreme). Decode page: \"Some AIO - indoor and outdoor - antennas have a RP-SMA connector, which has to be weatherized before you use them outdoors.\"",
-      "mating": "https://documentation.extremenetworks.com/AIO-DD15020-RPSMA_Technical_Specification.pdf page 1 CONNECTOR TYPE: \"RP-SMA male\". Ordering line: two 100-cm RP-SMA cables. RP-SMA male does not settle mating. The sheet product photo is the front face and does not show cable ends. Left null.",
+      "mating": "https://documentation.extremenetworks.com/AIO-DD15020-RPSMA_Technical_Specification.pdf page 1: CONNECTOR TYPE \"RP-SMA male\" on the pigtails. Extreme calls its own AP RP-SMA ports jacks (Wi-Fi 6 Antennas Guide: \"reverse polarity SMA jack\"), and this antenna is sold for those APs, so its \"RP-SMA Male\" pigtails are plugs. Verified with Dan 2026-12-19.",
       "cable": "Same sheet ordering description: \"with two (2) 100-cm (39.3 inch.) RP-SMA cable\". cable.included true, length_mm 1000 (100 cm), attachment pigtail. Cable type and removable are not stated. Wi-Fi 7 install AIO-DD15020-RPSMA: \"Attach the 2 cables to the AP\"."
     },
     "datasheet_urls": [
@@ -48493,7 +48493,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA male",
-        "mating": null,
+        "mating": "plug",
         "orientation": null,
         "connector_count": 2,
         "physical_lead_count": 2,
@@ -48546,7 +48546,7 @@
       "beamwidth": "Horizontal 21° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 47°/20°, Vertical 48°/18°. Vertical not stated: the guide does not label the pairs per band.",
       "lead_count": "Install text: 'Attach the 4 cables to the AP' (matches part-number feed Q).",
       "connector": "RP-SMA connectors must be weatherized before outdoor use (Extreme). Decode page: \"Some AIO - indoor and outdoor - antennas have a RP-SMA connector, which has to be weatherized before you use them outdoors.\"",
-      "mating": "https://documentation.extremenetworks.com/AIO-DQ15021-RPSMA_Antenna_Technical_Specifications.pdf page 1 product photo: coupling nuts on the four RPSMA pigtails = plug."
+      "mating": "https://documentation.extremenetworks.com/AIO-DQ15021-RPSMA_Antenna_Technical_Specifications.pdf page 1: four RPSMA pigtails. Extreme calls its own AP RP-SMA ports jacks (Wi-Fi 6 Antennas Guide: \"reverse polarity SMA jack\"), and this antenna is sold for those APs, so its pigtails are plugs. The photo alone was not clear enough (audit 2026-12-19). Verified with Dan 2026-12-19."
     },
     "datasheet_urls": [
       {
@@ -48718,7 +48718,7 @@
       "gain_dbi": "From the guide's spec table row for this model: \"6 / 6 / 6\" (2.4/5.0/6.0 GHz columns). Part-number gain digits are not used.",
       "beamwidth": "Horizontal 120° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 120°/120°, Vertical 60°/50°. Vertical not stated: the guide does not label the pairs per band.",
       "lead_count": "Install text: 'Attach the 6 cables to the AP' (matches part-number feed H).",
-      "mating": "https://documentation.extremenetworks.com/AI-TH06120_Antenna_Technical_Specifications.pdf page 1 product photo: coupling nuts on RP-SMA pigtails = plug (PIGTAILS also lists \"1 meter / RP-SMA Male *6\")."
+      "mating": "https://documentation.extremenetworks.com/AI-TH06120_Antenna_Technical_Specifications.pdf page 1: PIGTAILS \"1 meter / RP-SMA Male *6\". Extreme calls its own AP RP-SMA ports jacks (Wi-Fi 6 Antennas Guide: \"reverse polarity SMA jack\"), and this antenna is sold for those APs, so its \"RP-SMA Male\" pigtails are plugs. Verified with Dan 2026-12-19."
     },
     "datasheet_urls": [
       {
@@ -48799,7 +48799,7 @@
       "gain_dbi": "From the guide's spec table row for this model: \"7 / 6 / 6\" (2.4/5.0/6.0 GHz columns). Part-number gain digits are not used.",
       "beamwidth": "Horizontal 55° from part number positions 8-10 (decode page: \"055 = 55 degree\"). Conflict: the matrix horizontal pair is 65°/55°, which does not start with 55°; part-number value kept. Matrix pairs for this row: Horizontal 65°/55°, Vertical 65°/65°. Vertical not stated: the guide does not label the pairs per band.",
       "lead_count": "Install text: 'Attach the 6 cables to the AP' (6 feeds, matches part-number feed H).",
-      "mating": "https://documentation.extremenetworks.com/AI-TH08055_Antenna_Technical_Specifications.pdf page 1: title \"6 port RP-SMA\"; PIGTAILS \"1 meter / RP-SMA Male*6\". RP-SMA male does not settle mating. Page 1 rear photo shows coiled white pigtails; the free ends are not readable. Left null.",
+      "mating": "https://documentation.extremenetworks.com/AI-TH08055_Antenna_Technical_Specifications.pdf page 1: PIGTAILS \"1 meter / RP-SMA Male*6\". Extreme calls its own AP RP-SMA ports jacks (Wi-Fi 6 Antennas Guide: \"reverse polarity SMA jack\"), and this antenna is sold for those APs, so its \"RP-SMA Male\" pigtails are plugs. Verified with Dan 2026-12-19.",
       "cable": "Same sheet page 1 PIGTAILS: \"1 meter / RP-SMA Male*6\". cable.included true, length_mm 1000, attachment pigtail. Cable type and whether the pigtails detach are not stated. Wi-Fi 7 Antenna Guide install AI-TH08055: \"Attach the 6 cables to the AP\"."
     },
     "datasheet_urls": [
@@ -48836,7 +48836,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RP-SMA Male",
-        "mating": null,
+        "mating": "plug",
         "orientation": null,
         "connector_count": 6,
         "physical_lead_count": 6,
@@ -49107,7 +49107,7 @@
       "gain_dbi": "From the guide's spec table row for this model: \"6 / 6 / 6\" (2.4/5.0/6.0 GHz columns). Part-number gain digits are not used.",
       "beamwidth": "Horizontal 120° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 120°/120°, Vertical 60°/50°. Vertical not stated: the guide does not label the pairs per band.",
       "lead_count": "Matrix Connectors column gives 4 RP-SMA connectors for this model.",
-      "mating": "https://documentation.extremenetworks.com/AI-TQ06120_Antenna_Technical_Specifications.pdf page 1 product photo: coupling nuts on RP-SMA pigtails = plug (PIGTAILS also lists \"1 meter / RP-SMA Male*4\")."
+      "mating": "https://documentation.extremenetworks.com/AI-TQ06120_Antenna_Technical_Specifications.pdf page 1: PIGTAILS \"1 meter / RP-SMA Male*4\". Extreme calls its own AP RP-SMA ports jacks (Wi-Fi 6 Antennas Guide: \"reverse polarity SMA jack\"), and this antenna is sold for those APs, so its \"RP-SMA Male\" pigtails are plugs. Verified with Dan 2026-12-19."
     },
     "mount_type": "Mounting bracket to wall or pole"
   },
@@ -49188,7 +49188,7 @@
       "gain_dbi": "From the guide's spec table row for this model: \"7 / 6 / 6\" (2.4/5.0/6.0 GHz columns). Part-number gain digits are not used.",
       "beamwidth": "Horizontal 55° from part number positions 8-10 (decode page: \"055 = 55 degree\"). Conflict: the matrix horizontal pair is 65°/55°, which does not start with 55°; part-number value kept. Matrix pairs for this row: Horizontal 65°/55°, Vertical 65°/55°. Vertical not stated: the guide does not label the pairs per band.",
       "lead_count": "Matrix Connectors column gives 4 RP-SMA connectors for this model.",
-      "mating": "https://documentation.extremenetworks.com/AI-TQ08055_Antenna_Technical_Specifications.pdf page 1 product photo: coupling nuts on RP-SMA pigtails = plug (PIGTAILS also lists \"1-meter / RP-SMA Male*4\")."
+      "mating": "https://documentation.extremenetworks.com/AI-TQ08055_Antenna_Technical_Specifications.pdf page 1: PIGTAILS \"1-meter / RP-SMA Male*4\". Extreme calls its own AP RP-SMA ports jacks (Wi-Fi 6 Antennas Guide: \"reverse polarity SMA jack\"), and this antenna is sold for those APs, so its \"RP-SMA Male\" pigtails are plugs. Verified with Dan 2026-12-19."
     },
     "mount_type": "Mounting bracket to wall or pole"
   },
@@ -72418,7 +72418,7 @@
       "polarization": "Chipdip/early revision text said Linear Vertical + omni azimuth; TE A4 / Arrow revision and te.com list Dual Slant ±45°. Primary uses Dual Slant.",
       "operating_temp": "A4/Arrow sheet -50 to +70 °C; earlier Chipdip copy -50 to +65 °C.",
       "pattern_images": "Datasheet El. Plane 1 (Phi 0°) mapped to Horizontal; El. Plane 2 (Phi 90°) to Vertical.",
-      "mating": "https://www.te.com/en/product-L000684-03.html: TE L000684-03 product photo: coupling nut on RPSMA pigtails = plug"
+      "mating": "https://www.te.com/en/product-L000684-03.html: TE L000684-03 product photo: coupling nut on RPSMA pigtails = plug Audit 2026-12-19: the datasheet says only \"RP-SMA\" and the catalog photo does not show the coupling nuts clearly, so mating is left null."
     },
     "sku": "L000684-03",
     "legacy_sku": "PSD24716-75RSMM",
@@ -72485,7 +72485,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA",
-        "mating": "plug",
+        "mating": null,
         "orientation": null,
         "connector_count": 2,
         "physical_lead_count": 2,
