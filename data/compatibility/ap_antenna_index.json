@@ -1,7 +1,7 @@
 {
   "schema_name": "antennacomparison.ap-antenna-index",
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-19T15:13:14.470Z",
+  "generated_at": "2026-12-19T15:46:02.944Z",
   "ap_export": {
     "schema_name": "apcomparison.external-antenna-profiles",
     "schema_version": "1.1.0",
@@ -23,11 +23,11 @@
   },
   "antenna_count": 679,
   "status_counts": {
-    "direct_fit": 3086,
+    "direct_fit": 3089,
     "requires_cable": 594,
     "requires_adapter": 70,
     "vendor_listed_unverified": 0,
-    "review_required": 361,
+    "review_required": 358,
     "incompatible": 54962
   },
   "disclaimer": "Compatibility results are best-effort informational guidance, not a manufacturer approval, warranty, installation instruction, regulatory determination, or guarantee of performance. Verify all part numbers, accessories, restrictions, and regional requirements with the manufacturers before purchase or installation.",
@@ -21885,10 +21885,9 @@
       "excluded_count": 665,
       "exclusion_reason_counts": {
         "CONNECTOR_FAMILY_MISMATCH": 581,
-        "CONNECTOR_EXACT": 76,
+        "CONNECTOR_EXACT": 77,
         "PATHS_INSUFFICIENT": 57,
         "BAND_MISSING": 45,
-        "CONNECTOR_GENDER_UNKNOWN": 1,
         "NMO_MOUNT_REQUIRED": 7,
         "PATHS_EXTRA": 7
       },
@@ -27559,6 +27558,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "meraki:ma-ant-3-a1",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "MOUNT_DIRECT"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "meraki:ma-ant-3-a5",
           "status": "direct_fit",
           "confidence": "medium",
@@ -28027,24 +28045,6 @@
             "NMO_MOUNT_REQUIRED",
             "MULTI_UNIT",
             "BANDS_COVERED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "meraki:ma-ant-3-a1",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         }
@@ -28544,6 +28544,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "meraki:ma-ant-3-a1",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "MOUNT_DIRECT"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "meraki:ma-ant-3-a5",
           "status": "direct_fit",
           "confidence": "medium",
@@ -29012,24 +29031,6 @@
             "NMO_MOUNT_REQUIRED",
             "MULTI_UNIT",
             "BANDS_COVERED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "meraki:ma-ant-3-a1",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         }
@@ -29529,6 +29530,25 @@
           "warning_codes": []
         },
         {
+          "antenna_id": "meraki:ma-ant-3-a1",
+          "status": "direct_fit",
+          "confidence": "medium",
+          "units_required": 4,
+          "vendor_listed": false,
+          "evidence": [
+            "connector",
+            "path_count",
+            "bands"
+          ],
+          "reason_codes": [
+            "CONNECTOR_EXACT",
+            "MULTI_UNIT",
+            "BANDS_COVERED",
+            "MOUNT_DIRECT"
+          ],
+          "warning_codes": []
+        },
+        {
           "antenna_id": "meraki:ma-ant-3-a5",
           "status": "direct_fit",
           "confidence": "medium",
@@ -29997,24 +30017,6 @@
             "NMO_MOUNT_REQUIRED",
             "MULTI_UNIT",
             "BANDS_COVERED"
-          ],
-          "warning_codes": []
-        },
-        {
-          "antenna_id": "meraki:ma-ant-3-a1",
-          "status": "review_required",
-          "confidence": "low",
-          "units_required": 4,
-          "vendor_listed": false,
-          "evidence": [
-            "path_count",
-            "bands"
-          ],
-          "reason_codes": [
-            "CONNECTOR_GENDER_UNKNOWN",
-            "MULTI_UNIT",
-            "BANDS_COVERED",
-            "CABLE_UNKNOWN"
           ],
           "warning_codes": []
         }
