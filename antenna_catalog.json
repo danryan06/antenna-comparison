@@ -12425,7 +12425,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA",
-        "mating": "plug",
+        "mating": null,
         "orientation": null,
         "connector_count": 8,
         "physical_lead_count": 8,
@@ -25017,7 +25017,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA",
-        "mating": "plug",
+        "mating": null,
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
@@ -27286,7 +27286,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA",
-        "mating": "plug",
+        "mating": null,
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
@@ -44262,6 +44262,12 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AIO-TS06360-N Antenna Technical Specifications",
+        "id": "aio-ts06360-n-tech-specs",
+        "url": "https://documentation.extremenetworks.com/AIO-TS06360-N_Antenna_Technical_Specifications.pdf",
+        "last_checked": "2026-12-19"
       }
     ],
     "rf_interfaces": [
@@ -47762,6 +47768,24 @@
         "id": "meraki-ant-faq",
         "url": "https://documentation.meraki.com/Wireless/Operate_and_Maintain/FAQs/Frequently_Asked_Questions_regarding_Cisco_Meraki_Antennas",
         "last_checked": "2026-11-22"
+      },
+      {
+        "label": "Meraki MR76 Installation Guide",
+        "id": "meraki-mr76-install",
+        "url": "https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/MR76_Installation_Guide",
+        "last_checked": "2026-12-19"
+      },
+      {
+        "label": "Meraki MR86 Installation Guide",
+        "id": "meraki-mr86-install",
+        "url": "https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/MR86_Installation_Guide",
+        "last_checked": "2026-12-19"
+      },
+      {
+        "label": "Meraki accessories page",
+        "id": "meraki-accessories",
+        "url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/Accessories",
+        "last_checked": "2026-12-19"
       }
     ],
     "rf_interfaces": [
@@ -48319,7 +48343,7 @@
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
-        "mating": "plug",
+        "mating": null,
         "orientation": null,
         "connector_count": 1,
         "physical_lead_count": 1,
@@ -48425,7 +48449,7 @@
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
-        "mating": "plug",
+        "mating": null,
         "orientation": null,
         "connector_count": 1,
         "physical_lead_count": 1,
@@ -48531,7 +48555,7 @@
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
-        "mating": "plug",
+        "mating": null,
         "orientation": null,
         "connector_count": 1,
         "physical_lead_count": 1,
@@ -48963,7 +48987,7 @@
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
-        "mating": "plug",
+        "mating": null,
         "orientation": null,
         "connector_count": 5,
         "physical_lead_count": 5,
@@ -49077,7 +49101,7 @@
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
-        "mating": "plug",
+        "mating": null,
         "orientation": null,
         "connector_count": 6,
         "physical_lead_count": 6,
@@ -49878,6 +49902,18 @@
         "id": "cisco-cat9163e-ds",
         "url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9163e-access-point/nb-06-cat-9163e-series-access-ds-cte-en.pdf",
         "last_checked": "2026-11-22"
+      },
+      {
+        "label": "Meraki CW9163E Installation Guide",
+        "id": "meraki-cw9163e-install",
+        "url": "https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/CW9163E-MR_Installation_Guide",
+        "last_checked": "2026-12-19"
+      },
+      {
+        "label": "Meraki accessories page",
+        "id": "meraki-accessories",
+        "url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/Accessories",
+        "last_checked": "2026-12-19"
       }
     ],
     "rf_interfaces": [
@@ -50015,6 +50051,12 @@
         "id": "cisco-cat9163e-ds",
         "url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9163e-access-point/nb-06-cat-9163e-series-access-ds-cte-en.pdf",
         "last_checked": "2026-11-22"
+      },
+      {
+        "label": "Meraki CW9163E Installation Guide",
+        "id": "meraki-cw9163e-install",
+        "url": "https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/CW9163E-MR_Installation_Guide",
+        "last_checked": "2026-12-19"
       }
     ],
     "rf_interfaces": [
@@ -50432,6 +50474,18 @@
         "id": "cisco-9174-ds",
         "url": "https://www.cisco.com/c/dam/en/us/products/collateral/networking/wireless/access-points/wireless-9174-series-access-points-ds.pdf",
         "last_checked": "2026-11-22"
+      },
+      {
+        "label": "Cisco Aironet and Catalyst Antennas and Accessories Reference Guide",
+        "id": "cisco-antennas-accessories-guide",
+        "url": "https://www.cisco.com/c/en/us/products/collateral/wireless/aironet-antennas-accessories/product_data_sheet09186a008008883b.html",
+        "last_checked": "2026-12-19"
+      },
+      {
+        "label": "Cisco Wireless 9174E Installation Guide",
+        "id": "cisco-cw9174e-install",
+        "url": "https://www.cisco.com/c/en/us/td/docs/wireless/access_point/cw917x/c9174e/install-guide/b-hig-cw9174e/installing-the-ap.html",
+        "last_checked": "2026-12-19"
       }
     ],
     "rf_interfaces": [
@@ -65569,7 +65623,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA",
-        "mating": "plug",
+        "mating": null,
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
@@ -65676,7 +65730,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA",
-        "mating": "plug",
+        "mating": null,
         "orientation": null,
         "connector_count": 2,
         "physical_lead_count": 2,
@@ -65783,7 +65837,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA",
-        "mating": "plug",
+        "mating": null,
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,

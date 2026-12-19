@@ -14334,7 +14334,7 @@
       "weight": "Taken from AccelTex sheet.",
       "ip_rating": "Taken from AccelTex sheet (IP66).",
       "bands": "Hubbell notes outdoor/connectorized 6 GHz use in the U.S. may require pending FCC equipment-approval updates.",
-      "mating": "https://hubbellcdn.com/specsheet/ATS-OP-2456-7-8RPSP-36%20Spec%20Sheet.pdf: AccelTex ATS-OP-2456-7-8RPSP-36 sheet product photo: coupling nut on antenna = plug"
+      "mating": "mating set back to null. https://www.hubbell.com/acceltex/en/products/2-456-ghz-7-dbi-8-element-indooroutdoor-patch-antenna-with-rpsma/p/19382996 Connector Type RPSMA and description \"RPSMA connectors\". SPEC https://hubbellcdn.com/specsheet/ATS-ATS02589-SPEC-EN.pdf and AccelTex sheet https://hubbellcdn.com/specsheet/ATS-OP-2456-7-8RPSP-36%20Spec%20Sheet.pdf say RPSMA only. Hubbell image https://hubbellcdn.com/prodimage515/ATS-OP-2456-7-8RPSP-36_1_copy-1_515.webp and both sheet photos crop the cable ends, so no coupling nut or external threads are visible. A distributor page saying RPSMA plugs was not used."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -14351,7 +14351,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA",
-        "mating": "plug",
+        "mating": null,
         "orientation": null,
         "connector_count": 8,
         "physical_lead_count": 8,
@@ -28384,7 +28384,7 @@
       "sku": "Primary identifier is the Ventev manufacturer part number M6120120MP1D43607 (how Ventev refers to its antennas); Ventev/Tessco SKU 610816 kept in legacy_sku as a searchable alias.",
       "weight": "2026-11-22 first-party Ventev correction (audit high confidence)",
       "frequency_range": "2026-11-22 first-party Ventev correction (audit high confidence)",
-      "mating": "https://ventevinfra.com/wp-content/uploads/vspecs_610816_2400-6000MHzDirectionalAnt_022025.pdf: Ventev SPEC 610816 product drawing: coupling nut on RPSMA pigtails = plug"
+      "mating": "mating set back to null. https://ventevinfra.com/product/terrawave-2400-2500-4900-6000-mhz-12-dbi-directional-antenna/ and SPEC https://ventevinfra.com/wp-content/uploads/vspecs_610816_2400-6000MHzDirectionalAnt_022025.pdf say RPSMA only. Product image https://ventevinfra.com/wp-content/uploads/610816.png shows the radome only. SPEC page 2 drawing labels the cable ends \"Connector\" and draws them as small blocks, too small to show a coupling nut or external threads."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -28399,7 +28399,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA",
-        "mating": "plug",
+        "mating": null,
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
@@ -30843,7 +30843,7 @@
       "qc": "Batch2 QC: fixed wrong crops / overlay-vs-split captions (Horizontal/Vertical only for true overlays).",
       "indoor_outdoor": "2026-11-23 maintainer rule: the datasheet names only a warehouse application and no install environment, so Indoor.",
       "applications": "2026-11-23 datasheet: 'ideal for warehouse deployments', 'concise coverage for aisles'.",
-      "mating": "https://ventevinfra.com/wp-content/uploads/vspec_607902_DirectionalAntenna_030824.pdf: Ventev SPEC 607902 product photo: coupling nut on RPSMA pigtails = plug"
+      "mating": "mating set back to null. https://ventevinfra.com/product/2-4-5-6-ghz-8dbi-directional-antenna/ and SPEC https://ventevinfra.com/wp-content/uploads/vspec_607902_DirectionalAntenna_030824.pdf say 4 RPSMA Connectors only. Product image https://ventevinfra.com/wp-content/uploads/607902.jpg shows small gold connector ends on the coiled leads. The ends are too small and soft to tell a coupling nut from external threads."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -30858,7 +30858,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA",
-        "mating": "plug",
+        "mating": null,
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
@@ -49619,6 +49619,12 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AIO-TS06360-N Antenna Technical Specifications",
+        "id": "aio-ts06360-n-tech-specs",
+        "url": "https://documentation.extremenetworks.com/AIO-TS06360-N_Antenna_Technical_Specifications.pdf",
+        "last_checked": "2026-12-19"
       }
     ],
     "field_notes": {
@@ -49627,7 +49633,7 @@
       "beamwidth": "Horizontal 360° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 360°/360°, Vertical 30°/25°. Vertical not stated: the guide does not label the pairs per band.",
       "form": "Dipole in the guide's table and \"Omni-directional antenna\" in the install section; form Omni per scope-antenna.",
       "mount": "Guide gives no mounting method for this model; mount_type not stated.",
-      "mating": "https://documentation.extremenetworks.com/AIO-TS06360-N_Antenna_Technical_Specifications.pdf page 1 Connector: \"N Male\" (N male = plug); product photo shows coupling nut on the N connector.",
+      "mating": "plug kept. https://documentation.extremenetworks.com/AIO-TS06360-N_Antenna_Technical_Specifications.pdf page 1 Connector: \"N Male\". N male maps to mating plug. The earlier photo note is no longer the basis. The Wi-Fi 7 Antenna Guide table says \"1, N-type\" only.",
       "cable": "https://documentation.extremenetworks.com/AIO-TS06360-N_Antenna_Technical_Specifications.pdf page 1: INSTALLATION HARDWARE \"Direct Connection to Access Point\"; no pigtail length or cable type listed. cable.included false; attachment direct."
     },
     "sku": "AIO-TS06360-N",
@@ -53495,12 +53501,30 @@
         "id": "meraki-ant-faq",
         "url": "https://documentation.meraki.com/Wireless/Operate_and_Maintain/FAQs/Frequently_Asked_Questions_regarding_Cisco_Meraki_Antennas",
         "last_checked": "2026-11-22"
+      },
+      {
+        "label": "Meraki MR76 Installation Guide",
+        "id": "meraki-mr76-install",
+        "url": "https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/MR76_Installation_Guide",
+        "last_checked": "2026-12-19"
+      },
+      {
+        "label": "Meraki MR86 Installation Guide",
+        "id": "meraki-mr86-install",
+        "url": "https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/MR86_Installation_Guide",
+        "last_checked": "2026-12-19"
+      },
+      {
+        "label": "Meraki accessories page",
+        "id": "meraki-accessories",
+        "url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/Accessories",
+        "last_checked": "2026-12-19"
       }
     ],
     "field_notes": {
       "packaging": "Sold as a set of two single-port omnis; lead_count is per antenna element.",
       "compatible_aps_on_sheet": "Datasheet lists MR62/66/72/74/84; FAQ also lists MR76/86.",
-      "mating": "https://documentation.meraki.com/@api/deki/files/30624/MA-ANT-20.png: Meraki Antenna FAQ product photo MA-ANT-20: coupling nut on antenna = plug"
+      "mating": "plug kept. https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/MR76_Installation_Guide and https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/MR86_Installation_Guide each say \"Four external N-type female antenna connectors\". N female maps to jack. https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/Accessories lists MA-ANT-20 as compatible with MR76 and MR86, and the MR76 datasheet lists MA-ANT-20. The antenna mounts directly on those ports, so the antenna connector is a plug. The accessories page does not say N-type (M) for MA-ANT-20. FAQ photo https://documentation.meraki.com/@api/deki/files/30624/MA-ANT-20.png and catalog photo images/meraki/ma-ant-20.jpg show the bases too soft to read a coupling nut."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -54124,7 +54148,7 @@
     ],
     "field_notes": {
       "pack_variants": "Same RF design as other MA-ANT-3-A* orderables; separate SKU for pack/port count.",
-      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-A.pdf: Meraki MA-ANT-3-A datasheet photo: dipole connector housing screws onto AP RP-TNC = plug"
+      "mating": "mating set back to null. The MA-ANT-3-A datasheet and MR46E materials say RP-TNC only, with no plug/jack wording and no AP jack wording. RP-TNC male or female wording was not used. https://documentation.meraki.com/@api/deki/files/30642/MA-ANT-3-A1.png shows a white base that covers the connector, so no coupling nut or external threads are visible."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -54142,7 +54166,7 @@
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
-        "mating": "plug",
+        "mating": null,
         "orientation": null,
         "connector_count": 1,
         "physical_lead_count": 1,
@@ -54242,7 +54266,7 @@
     ],
     "field_notes": {
       "pack_variants": "Same RF design as other MA-ANT-3-A* orderables; separate SKU for pack/port count.",
-      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-A.pdf: Meraki MA-ANT-3-A datasheet photo: dipole connector housing screws onto AP RP-TNC = plug"
+      "mating": "mating set back to null. The MA-ANT-3-A datasheet and MR42E guide say RP-TNC only, with no plug/jack wording and no AP jack wording. RP-TNC male or female wording was not used. https://documentation.meraki.com/@api/deki/files/30638/MA-ANT-3-A5.png shows white bases that cover the connectors, so no coupling nut or external threads are visible."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -54258,7 +54282,7 @@
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
-        "mating": "plug",
+        "mating": null,
         "orientation": null,
         "connector_count": 1,
         "physical_lead_count": 1,
@@ -54358,7 +54382,7 @@
     ],
     "field_notes": {
       "pack_variants": "Same RF design as other MA-ANT-3-A* orderables; separate SKU for pack/port count.",
-      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-A.pdf: Meraki MA-ANT-3-A datasheet photo: dipole connector housing screws onto AP RP-TNC = plug"
+      "mating": "mating set back to null. The MA-ANT-3-A datasheet and MR46E materials say RP-TNC only, with no plug/jack wording and no AP jack wording. RP-TNC male or female wording was not used. https://documentation.meraki.com/@api/deki/files/30644/MA-ANT-3-A6.png shows white bases that cover the connectors, so no coupling nut or external threads are visible."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -54375,7 +54399,7 @@
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
-        "mating": "plug",
+        "mating": null,
         "orientation": null,
         "connector_count": 1,
         "physical_lead_count": 1,
@@ -54475,7 +54499,7 @@
     ],
     "field_notes": {
       "pack_variants": "Same RF design as other MA-ANT-3-B* orderables; separate SKU for pack/port count.",
-      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-B.pdf: Meraki MA-ANT-3-B datasheet photo: knurled coupling nut on antenna = plug"
+      "mating": "plug kept from photo. No plug/jack wording, and no AP jack wording, was found for this RP-TNC antenna. Datasheets and the MR42E/MR46E guides say RP-TNC only. RP-TNC male or female wording was not used. https://documentation.meraki.com/@api/deki/files/30640/MA-ANT-3-B1.png: knurled coupling nut at the base of the single dipole. A coupling nut maps to mating plug."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -54593,7 +54617,7 @@
     ],
     "field_notes": {
       "pack_variants": "Same RF design as other MA-ANT-3-B* orderables; separate SKU for pack/port count.",
-      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-B.pdf: Meraki MA-ANT-3-B datasheet photo: knurled coupling nut on antenna = plug"
+      "mating": "plug kept from photo. No plug/jack wording, and no AP jack wording, was found for this RP-TNC antenna. Datasheets and the MR42E/MR46E guides say RP-TNC only. RP-TNC male or female wording was not used. https://documentation.meraki.com/@api/deki/files/30637/MA-ANT-3-B5.png: knurled coupling nut at the base of each dipole. A coupling nut maps to mating plug."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -54709,7 +54733,7 @@
     ],
     "field_notes": {
       "pack_variants": "Same RF design as other MA-ANT-3-B* orderables; separate SKU for pack/port count.",
-      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-B.pdf: Meraki MA-ANT-3-B datasheet photo: knurled coupling nut on antenna = plug"
+      "mating": "plug kept from photo. No plug/jack wording, and no AP jack wording, was found for this RP-TNC antenna. Datasheets and the MR42E/MR46E guides say RP-TNC only. RP-TNC male or female wording was not used. https://documentation.meraki.com/@api/deki/files/30646/MA-ANT-3-B6.png: knurled coupling nut at the base of each dipole. A coupling nut maps to mating plug."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -54834,7 +54858,7 @@
     ],
     "field_notes": {
       "pack_variants": "Same RF design as other MA-ANT-3-C* orderables; separate SKU for pack/port count.",
-      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-C.pdf: Meraki MA-ANT-3-C datasheet photo: coupling nut on RP-TNC pigtails = plug"
+      "mating": "mating set back to null. The MA-ANT-3-C datasheet and MR42E guide say RP-TNC only, with no plug/jack wording and no AP jack wording. RP-TNC male or female wording was not used. https://documentation.meraki.com/@api/deki/files/30635/MA-ANT-3-C5.png and catalog photo images/meraki/ma-ant-3-c.jpg show white boots that cover the connector ends, so no coupling nut or external threads are visible."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -54850,7 +54874,7 @@
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
-        "mating": "plug",
+        "mating": null,
         "orientation": null,
         "connector_count": 5,
         "physical_lead_count": 5,
@@ -54958,7 +54982,7 @@
     ],
     "field_notes": {
       "pack_variants": "Same RF design as other MA-ANT-3-C* orderables; separate SKU for pack/port count.",
-      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-C.pdf: Meraki MA-ANT-3-C datasheet photo: coupling nut on RP-TNC pigtails = plug"
+      "mating": "mating set back to null. The MA-ANT-3-C datasheet and MR46E materials say RP-TNC only, with no plug/jack wording and no AP jack wording. RP-TNC male or female wording was not used. https://documentation.meraki.com/@api/deki/files/30643/MA-ANT-3-C6.png shows white boots that cover the connector ends, so no coupling nut or external threads are visible."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -54976,7 +55000,7 @@
         "connector_family": "rp-tnc",
         "connector_variant": null,
         "connector_label": "RP-TNC",
-        "mating": "plug",
+        "mating": null,
         "orientation": null,
         "connector_count": 6,
         "physical_lead_count": 6,
@@ -55086,7 +55110,7 @@
       "gain": "Datasheet lists 2.9/3.7 dBi; FAQ outdoor/indoor table shows 2.4/3.7 for D6 — prefer datasheet.",
       "beamwidth": "Vertical HPBW centered at ±45° downtilt per datasheet.",
       "pack_variants": "Same RF design as other MA-ANT-3-D* orderables; separate SKU for pack/port count.",
-      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-D.pdf: Meraki MA-ANT-3-D datasheet photo: knurled coupling nut on pigtails = plug"
+      "mating": "plug kept from photo. No plug/jack wording, and no AP jack wording, was found for this RP-TNC antenna. Datasheets and the MR42E/MR46E guides say RP-TNC only. RP-TNC male or female wording was not used. https://documentation.meraki.com/@api/deki/files/30634/MA-ANT-3-D5.png: knurled coupling nuts on the exposed pigtail connector ends at the left of the photo. A coupling nut maps to mating plug."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -55212,7 +55236,7 @@
       "gain": "Datasheet lists 2.9/3.7 dBi; FAQ outdoor/indoor table shows 2.4/3.7 for D6 — prefer datasheet.",
       "beamwidth": "Vertical HPBW centered at ±45° downtilt per datasheet.",
       "pack_variants": "Same RF design as other MA-ANT-3-D* orderables; separate SKU for pack/port count.",
-      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-D.pdf: Meraki MA-ANT-3-D datasheet photo: knurled coupling nut on pigtails = plug"
+      "mating": "plug kept from photo. No plug/jack wording, and no AP jack wording, was found for this RP-TNC antenna. Datasheets and the MR42E/MR46E guides say RP-TNC only. RP-TNC male or female wording was not used. https://documentation.meraki.com/@api/deki/files/30641/MA-ANT-3-D6.png: knurled coupling nuts on the exposed pigtail connector ends at the left of the photo. A coupling nut maps to mating plug."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -55338,7 +55362,7 @@
     ],
     "field_notes": {
       "pack_variants": "Same RF design as other MA-ANT-3-E* orderables; separate SKU for pack/port count.",
-      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-E.pdf: Meraki MA-ANT-3-E datasheet photo: knurled coupling nut on pigtails = plug"
+      "mating": "plug kept from photo. No plug/jack wording, and no AP jack wording, was found for this RP-TNC antenna. Datasheets and the MR42E/MR46E guides say RP-TNC only. RP-TNC male or female wording was not used. https://documentation.meraki.com/@api/deki/files/30636/MA-ANT-3-E5.png: knurled coupling nuts on the pigtail ends at the lower left, including the open coupling face on one end. A coupling nut maps to mating plug."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -55462,7 +55486,7 @@
     ],
     "field_notes": {
       "pack_variants": "Same RF design as other MA-ANT-3-E* orderables; separate SKU for pack/port count.",
-      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-E.pdf: Meraki MA-ANT-3-E datasheet photo: knurled coupling nut on pigtails = plug"
+      "mating": "plug kept from photo. No plug/jack wording, and no AP jack wording, was found for this RP-TNC antenna. Datasheets and the MR42E/MR46E guides say RP-TNC only. RP-TNC male or female wording was not used. https://documentation.meraki.com/@api/deki/files/30645/MA-ANT-3-E6.png: knurled coupling nuts on the pigtail ends at the lower left, including the open coupling face on one end. A coupling nut maps to mating plug."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -55589,7 +55613,7 @@
     "field_notes": {
       "form": "30°×30° narrow patch classified as High-density patch.",
       "pack_variants": "Same RF design as other MA-ANT-3-F* orderables; separate SKU for pack/port count.",
-      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-F.pdf: Meraki MA-ANT-3-F datasheet photo: knurled coupling nut on pigtails = plug"
+      "mating": "plug kept from photo. No plug/jack wording, and no AP jack wording, was found for this RP-TNC antenna. Datasheets and the MR42E/MR46E guides say RP-TNC only. RP-TNC male or female wording was not used. https://documentation.meraki.com/@api/deki/files/30639/MA-ANT-3-F5.png: knurled coupling nuts on the pigtail ends at the left of the photo. A coupling nut maps to mating plug."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -55714,7 +55738,7 @@
     "field_notes": {
       "form": "30°×30° narrow patch classified as High-density patch.",
       "pack_variants": "Same RF design as other MA-ANT-3-F* orderables; separate SKU for pack/port count.",
-      "mating": "https://meraki.cisco.com/lib/pdf/meraki_datasheet_MA-ANT-3-F.pdf: Meraki MA-ANT-3-F datasheet photo: knurled coupling nut on pigtails = plug"
+      "mating": "plug kept from photo. No plug/jack wording, and no AP jack wording, was found for this RP-TNC antenna. Datasheets and the MR42E/MR46E guides say RP-TNC only. RP-TNC male or female wording was not used. https://documentation.meraki.com/@api/deki/files/30647/MA-ANT-3-F6.png: knurled coupling nuts on the pigtail ends at the left of the photo. A coupling nut maps to mating plug."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -55848,13 +55872,25 @@
         "id": "cisco-cat9163e-ds",
         "url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9163e-access-point/nb-06-cat-9163e-series-access-ds-cte-en.pdf",
         "last_checked": "2026-11-22"
+      },
+      {
+        "label": "Meraki CW9163E Installation Guide",
+        "id": "meraki-cw9163e-install",
+        "url": "https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/CW9163E-MR_Installation_Guide",
+        "last_checked": "2026-12-19"
+      },
+      {
+        "label": "Meraki accessories page",
+        "id": "meraki-accessories",
+        "url": "https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/Accessories",
+        "last_checked": "2026-12-19"
       }
     ],
     "field_notes": {
       "provenance": "Sold on Meraki accessories catalog and listed on Meraki CW9163E datasheet. Not dual-listed under Cisco — CW-ANT-O1-NS-00 absent from Cisco vendor rows on main. Patterns/product photo from shared Catalyst 9163E DS.",
       "gain": "Published as peak gain on Catalyst 9163E / Meraki CW9163E tables.",
       "packaging": "Sold individually; four required to fully populate CW9163E.",
-      "mating": "https://documentation.meraki.com/Wireless/Operate_and_Maintain/FAQs/Frequently_Asked_Questions_regarding_Cisco_Meraki_Antennas: Meraki Antenna FAQ product photo CW-ANT-O1-NS-00: coupling nut on antenna = plug"
+      "mating": "plug kept. https://documentation.meraki.com/Wireless/Product_Information/Overviews_and_Datasheets/Accessories CW-ANT-O1-NS-00 specifications: \"Direct connect with N-type (M) connector\". https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/CW9163E-MR_Installation_Guide antenna table Connector: \"N-type Male\". N male maps to mating plug."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -55998,13 +56034,19 @@
         "id": "cisco-cat9163e-ds",
         "url": "https://www.cisco.com/c/en/us/products/collateral/wireless/catalyst-9163e-access-point/nb-06-cat-9163e-series-access-ds-cte-en.pdf",
         "last_checked": "2026-11-22"
+      },
+      {
+        "label": "Meraki CW9163E Installation Guide",
+        "id": "meraki-cw9163e-install",
+        "url": "https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/CW9163E-MR_Installation_Guide",
+        "last_checked": "2026-12-19"
       }
     ],
     "field_notes": {
       "provenance": "Meraki accessories product page + Meraki CW9163E listing. Absent from Cisco vendor catalog rows. Patterns from Catalyst 9163E DS.",
       "gain": "Peak gain per Catalyst/Meraki tables.",
       "ports": "Two 2.4/5 dual-band ports and two 6 GHz-only ports; color-coded for CW9163E.",
-      "mating": "https://documentation.meraki.com/Wireless/Operate_and_Maintain/FAQs/Frequently_Asked_Questions_regarding_Cisco_Meraki_Antennas: Meraki Antenna FAQ product photo CW-ANT-D1-NS-00: coupling nut on N pigtails = plug"
+      "mating": "plug kept. https://documentation.meraki.com/Wireless/Install_and_Get_Started/Installation_Guides/CW9163E-MR_Installation_Guide antenna table Connector: \"N-type Male\" for CW-ANT-D1-NS-00. N male maps to mating plug. The accessories page says \"4 x N-type connectors\" only. FAQ photos https://documentation.meraki.com/@api/deki/files/26574/CW-ANT-D1-NS-00.png and https://documentation.meraki.com/@api/deki/files/27185/CW-ANT-D1-NS-00-patch-antennas.png cover the pigtail ends with boots."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -56449,13 +56491,25 @@
         "id": "cisco-9174-ds",
         "url": "https://www.cisco.com/c/dam/en/us/products/collateral/networking/wireless/access-points/wireless-9174-series-access-points-ds.pdf",
         "last_checked": "2026-11-22"
+      },
+      {
+        "label": "Cisco Aironet and Catalyst Antennas and Accessories Reference Guide",
+        "id": "cisco-antennas-accessories-guide",
+        "url": "https://www.cisco.com/c/en/us/products/collateral/wireless/aironet-antennas-accessories/product_data_sheet09186a008008883b.html",
+        "last_checked": "2026-12-19"
+      },
+      {
+        "label": "Cisco Wireless 9174E Installation Guide",
+        "id": "cisco-cw9174e-install",
+        "url": "https://www.cisco.com/c/en/us/td/docs/wireless/access_point/cw917x/c9174e/install-guide/b-hig-cw9174e/installing-the-ap.html",
+        "last_checked": "2026-12-19"
       }
     ],
     "field_notes": {
       "adapter": "CW9174E needs AIR-CAB002-D8-R= or CW-CAB-001-D8-R4; qty 8 (tri-band mode) or 4 (2.4/5 mode).",
       "provenance": "Meraki FAQ lists for CW9174E; RF from FAQ (3/5/5). Not in Cisco vendor catalog rows.",
       "pattern_orientation": "9174 DS publishes combined plots for O4-R; stored as Horizontal + Vertical.",
-      "mating": "https://documentation.meraki.com/Wireless/Operate_and_Maintain/FAQs/Frequently_Asked_Questions_regarding_Cisco_Meraki_Antennas CW-ANT-T-O4-R product photo: coupling nut on the RP-TNC dipole = plug."
+      "mating": "plug kept. https://www.cisco.com/c/en/us/products/collateral/wireless/aironet-antennas-accessories/product_data_sheet09186a008008883b.html Table 5, AIR-CAB002-D8-R=: \"2-ft (24-in.) breakout cable with DART-8 connector and eight RP-TNC jacks\". https://www.cisco.com/c/en/us/td/docs/wireless/access_point/cw917x/c9174e/install-guide/b-hig-cw9174e/installing-the-ap.html says CW-ANT-T-O4-R requires AIR-CAB002-D8-R= for tri-band operation. The antenna mates to those RP-TNC jacks, so the antenna connector is a plug. The 9174 data sheet and install guide otherwise say RP-TNC only. RP-TNC male or female wording was not used."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -72554,7 +72608,7 @@
       "polarization": "Chipdip/early revision text said Linear Vertical + omni azimuth; TE A4 / Arrow revision and te.com list Dual Slant ±45°. Primary uses Dual Slant.",
       "operating_temp": "A4/Arrow sheet -50 to +70 °C; earlier Chipdip copy -50 to +65 °C.",
       "pattern_images": "Datasheet El. Plane 1 (Phi 0°) mapped to Horizontal; El. Plane 2 (Phi 90°) to Vertical.",
-      "mating": "https://www.te.com/en/product-L000684-04.html: TE L000684-04 product photo: coupling nut on RPSMA pigtails = plug"
+      "mating": "mating set back to null. https://www.te.com/en/product-L000684-04.html says Antenna Termination RP-SMA and internal description RP-SMAM. RP-SMA male alone does not settle mating. The official datasheet and instruction manual URLs returned 403 in this check. Catalog photo images/te-connectivity/l000684-04.jpg and the alternate photo show gold tips too small to tell a coupling nut from external threads. te.com product images returned 403."
     },
     "sku": "L000684-04",
     "legacy_sku": "PSQ24716-75RSMM",
@@ -72621,7 +72675,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA",
-        "mating": "plug",
+        "mating": null,
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
@@ -72678,7 +72732,7 @@
       "gain_dbi": "te.com lists Gain (Max) 9.6 dB and drawing title 8 dBi; per-band table not captured from PLP. Used 8/9.6/8 as working values pending full PDF table QC.",
       "beamwidth": "Not published on te.com PLP summary; left null pending datasheet table.",
       "pattern_images": "Octopart mirror of TE/Laird datasheet radiation-pattern figures (last extracted 2026-11-23). Azimuth→Horizontal, Elevation→Vertical; mid-band frequencies preferred (≈2450/5400 MHz).",
-      "mating": "https://www.te.com/en/product-L000962-01.html: TE L000962-01 product photo: coupling nut on RPSMA pigtails = plug"
+      "mating": "mating set back to null. https://www.te.com/en/product-L000962-01.html says Antenna Termination RP-SMA and internal description RP-SMAM. RP-SMA male alone does not settle mating. The official datasheet URL returned 403. Catalog photo images/te-connectivity/l000962-01.jpg shows gold tips too small to tell a coupling nut from external threads. An older distributor copy of the datasheet was not used as a source."
     },
     "sku": "L000962-01",
     "legacy_sku": "PSD24718-75RSMM",
@@ -72711,7 +72765,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA",
-        "mating": "plug",
+        "mating": null,
         "orientation": null,
         "connector_count": 2,
         "physical_lead_count": 2,
@@ -72794,7 +72848,7 @@
       "gain_dbi": "te.com lists Gain (Max) 9.6 dB and drawing title 8 dBi; per-band table not captured from PLP. Used 8/9.6/8 as working values pending full PDF table QC.",
       "beamwidth": "Not published on te.com PLP summary; left null pending datasheet table.",
       "pattern_images": "Octopart mirror of TE/Laird datasheet radiation-pattern figures (last extracted 2026-11-23). Azimuth→Horizontal, Elevation→Vertical; mid-band frequencies preferred (≈2450/5400 MHz).",
-      "mating": "https://www.te.com/en/product-L000962-02.html: TE L000962-02 product photo: coupling nut on RPSMA pigtails = plug"
+      "mating": "mating set back to null. The TE L000962-02 product page lists RP-SMA and the same internal RP-SMAM wording as L000962-01. RP-SMA male alone does not settle mating. The official datasheet URL returned 403. Catalog photo images/te-connectivity/l000962-02.jpg shows gold tips too small to tell a coupling nut from external threads. An older distributor copy of the datasheet was not used as a source."
     },
     "sku": "L000962-02",
     "legacy_sku": "PSQ24718-75RSMM",
@@ -72827,7 +72881,7 @@
         "connector_family": "rp-sma",
         "connector_variant": null,
         "connector_label": "RPSMA",
-        "mating": "plug",
+        "mating": null,
         "orientation": null,
         "connector_count": 4,
         "physical_lead_count": 4,
