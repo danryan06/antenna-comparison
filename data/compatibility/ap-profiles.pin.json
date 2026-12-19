@@ -1,11 +1,11 @@
 {
-  "pinned_from": "https://github.com/danryan06/ap-comparison (main, PR #153 merged as 17ecc2c)",
-  "pin_ref": "17ecc2c (ap-comparison main)",
-  "pin_commit": "12ff52eda80c9e70fc7e2522bcb0520d82bf810b",
+  "pinned_from": "https://github.com/danryan06/ap-comparison (main, PR #154 merged as aeb2074)",
+  "pin_ref": "aeb2074 (ap-comparison main, PR #154 merged)",
+  "pin_commit": "c20f5c9f22ae9ca4f303d22405f5a0d3af812c13",
   "schema_name": "apcomparison.external-antenna-profiles",
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-18T22:51:16Z",
+  "generated_at": "2026-12-19T00:00:28Z",
   "profile_count": 88,
-  "sha256": "dcffb20d410e3bdcf1550d777e4f18199e5d9500a7e4b066bd51d99f988431bc",
-  "note": "Export copied from ap-comparison main after PR #153 (schema 1.1.0: connector_label for display, mating plug/jack for matching). pin_commit matches the envelope source_revision (required by the validator). Refresh by copying exports/antenna-compatibility/v1/ap-profiles.json and its schema from main and updating this file."
+  "sha256": "4e453f18b98d1eb32703bd451b9c2c06bbb9cebc04acb1abfb2ba878e291dac3",
+  "note": "Export copied from ap-comparison main after PR #154 (schema 1.1.0: connector_label for display, mating plug/jack for matching). pin_commit matches the envelope source_revision (required by the validator). Refresh by copying exports/antenna-compatibility/v1/ap-profiles.json and its schema from main and updating this file."
 }

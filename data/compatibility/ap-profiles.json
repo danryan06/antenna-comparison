@@ -1,8 +1,8 @@
 {
   "schema_name": "apcomparison.external-antenna-profiles",
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-18T22:51:16Z",
-  "source_revision": "12ff52eda80c9e70fc7e2522bcb0520d82bf810b",
+  "generated_at": "2026-12-19T00:00:28Z",
+  "source_revision": "c20f5c9f22ae9ca4f303d22405f5a0d3af812c13",
   "profile_count": 88,
   "profiles": [
     {
@@ -87,7 +87,7 @@
         ]
       },
       "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1320-datasheet-en.pdf",
-      "notes": "Datasheet: 4 RP-SMA female connectors; ANT0-ANT1 dual band, ANT2-ANT3 5GHz."
+      "notes": "Datasheet: 4 RP-SMA female connectors; ANT0-ANT1 dual band, ANT2-ANT3 5GHz. Mating left null: RP female alone is ambiguous; OmniAccess Stellar Antenna Guide ANT-O-6 listed for AP1322 says Connector RPSMA-J (not Plug); datasheet product photo has antennas attached so port threads are not visible; no AccelTex Plug listing found."
     },
     {
       "ap_id": "alcatel-lucent:ap1362",
@@ -204,7 +204,7 @@
                 "family": "rp-sma",
                 "variant": null,
                 "connector_label": "RP-SMA female",
-                "mating": null,
+                "mating": "jack",
                 "orientation": null
               },
               "connector_count": 8,
@@ -249,13 +249,11 @@
         }
       ],
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
-        ]
+        "status": "complete",
+        "missing": []
       },
       "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1540-datasheet-en.pdf",
-      "notes": "Datasheet: 8 RP-SMA female connectors, 4 for 2.4GHz and 5GHz and 4 for 5GHz and 6GHz."
+      "notes": "Datasheet: 8 RP-SMA female connectors, 4 for 2.4GHz and 5GHz and 4 for 5GHz and 6GHz. RP female alone does not settle mating. Mating jack from AP1540 series datasheet AP1542 back product photo (external threads on the eight side ports): https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1540-datasheet-en.pdf."
     },
     {
       "ap_id": "alcatel-lucent:ap1572",
@@ -4703,7 +4701,7 @@
                 "family": "rp-sma",
                 "variant": null,
                 "connector_label": "RP-SMA",
-                "mating": null,
+                "mating": "jack",
                 "orientation": null
               },
               "connector_count": 6,
@@ -4764,13 +4762,11 @@
         }
       ],
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
-        ]
+        "status": "complete",
+        "missing": []
       },
       "datasheet_url": "https://documentation.extremenetworks.com/AP4020FX%20Installation%20Guide/Wireless/Wireless_Hardware/ap4020fx_access_point_installation_guide/overview.shtml",
-      "notes": null
+      "notes": "Mating jack from Extreme AI-TS06360 datasheet (PIGTAILS 158 mm RP-SMA PLUG) listed for AP4020FX: https://documentation.extremenetworks.com/AI-TS06360_Antenna_Technical_Specifications.pdf (also on Wi-Fi7 Antenna Guide AP4020FX matrix)."
     },
     {
       "ap_id": "extreme:ap4020x",
@@ -4815,7 +4811,7 @@
                 "family": "rp-sma",
                 "variant": null,
                 "connector_label": "RP-SMA",
-                "mating": null,
+                "mating": "jack",
                 "orientation": null
               },
               "connector_count": 4,
@@ -4868,13 +4864,11 @@
         }
       ],
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
-        ]
+        "status": "complete",
+        "missing": []
       },
       "datasheet_url": "https://documentation.extremenetworks.com/AP4020X%20Installation%20Guide/Wireless/Wireless_Hardware/AP4020X/overview.shtml",
-      "notes": "External ports operate with permanently attached 6 GHz antennas simultaneously; IoT/5 GHz role on one path needs review."
+      "notes": "External ports operate with permanently attached 6 GHz antennas simultaneously; IoT/5 GHz role on one path needs review. Mating jack from Extreme AI-TS06360 datasheet (PIGTAILS 158 mm RP-SMA PLUG) listed for AP4020X: https://documentation.extremenetworks.com/AI-TS06360_Antenna_Technical_Specifications.pdf (also on Wi-Fi7 Antenna Guide AP4020X matrix)."
     },
     {
       "ap_id": "extreme:ap4060x",
@@ -5756,15 +5750,15 @@
           "integrated_antenna_groups": [],
           "external_interfaces": [
             {
-              "interface_id": "wifi-sma",
+              "interface_id": "wifi-rpsma",
               "purpose": "client_radio",
               "requirement": "required",
               "attachment": "bulkhead",
               "connector": {
-                "family": "sma",
+                "family": "rp-sma",
                 "variant": null,
-                "connector_label": "SMA",
-                "mating": null,
+                "connector_label": "RP-SMA",
+                "mating": "jack",
                 "orientation": null
               },
               "connector_count": 2,
@@ -5800,13 +5794,11 @@
         }
       ],
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.wifi-sma.connector.mating"
-        ]
+        "status": "complete",
+        "missing": []
       },
       "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-231g-233g-qsg",
-      "notes": "QuickStart guide: 4 antennas ship, 2 detachable (2.4/5GHz dipoles, SMA) and 2 non-detachable (2.4/5/6GHz). Only detachable SMA ports modeled. Gender not stated."
+      "notes": "FortiAP Series datasheet: Antenna Type Support RP-SMA (2 total) Dual Band Antenna (2); highlights 2 External RPSMA Connectors + 2 permanently attached: https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf. QSG ships 2 detachable 2.4/5GHz dipoles and 2 non-detachable 2.4/5/6GHz; only detachable ports modeled. Mating jack from FAP-231G/233G QSG Antenna Installation figure (A1/A4 mounts with external threads / fastening collar): https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/683cc45e-765b-11ed-8e6d-fa163e15d75b/FAP-231G-233G-QSG.pdf."
     },
     {
       "ap_id": "fortinet:fap-243k",
@@ -6287,15 +6279,15 @@
           "integrated_antenna_groups": [],
           "external_interfaces": [
             {
-              "interface_id": "wifi-sma",
+              "interface_id": "wifi-rpsma",
               "purpose": "client_radio",
               "requirement": "required",
               "attachment": "bulkhead",
               "connector": {
-                "family": "sma",
+                "family": "rp-sma",
                 "variant": null,
-                "connector_label": "SMA",
-                "mating": null,
+                "connector_label": "RP-SMA",
+                "mating": "jack",
                 "orientation": null
               },
               "connector_count": 1,
@@ -6323,12 +6315,11 @@
       "completeness": {
         "status": "incomplete",
         "missing": [
-          "antenna_configurations.default.external_interfaces.wifi-sma.connector.mating",
-          "antenna_configurations.default.external_interfaces.wifi-sma.path_groups"
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.path_groups"
         ]
       },
       "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-431f-433f-qsg",
-      "notes": "QuickStart guide lists external dipole antennas with SMA connectors but not the connector count or band map. connector_count 1 remains a schema placeholder; path_groups left empty."
+      "notes": "FortiAP Series datasheet: FAP-433F has 5 External (RP-SMA) antennas / Antenna Type Support RP-SMA (5 total): https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf. connector_count 1 remains a schema placeholder; path_groups left empty (QSG does not state band map). Mating jack from Fortinet Antenna Portfolio FANT-04ABGN-0606-O-R / FANT-04ABGN-0606-P-R (RPSMA Plug on leads) install schemes for FAP-433F: https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortinet-antennas.pdf; also FAP-431F/433F QSG Contents figure shows external threads on AP ports."
     },
     {
       "ap_id": "fortinet:fap-433g",
@@ -7717,7 +7708,7 @@
         ]
       },
       "datasheet_url": "https://docs.meter.com/hardware/access-points/mw09",
-      "notes": "Connector family unpublished; consumers must return review_required."
+      "notes": "Connector family unpublished; consumers must return review_required. Mating left null: no standard-coax family to settle, and no AccelTex/vendor Plug listing or clear port-thread photo found on Meter MW09 hardware docs."
     },
     {
       "ap_id": "ruckus:t350se",
@@ -7983,7 +7974,7 @@
         ]
       },
       "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap603-outdoor/#specifications",
-      "notes": "Datasheet: 2x external dual-band omnidirectional antennas. Connector family not stated on Omada datasheet/specs; left unpublished."
+      "notes": "Datasheet: 2x external dual-band omnidirectional antennas. Connector family not stated on Omada datasheet/specs; left unpublished. Mating left null: no standard-coax family to settle, and no AccelTex/vendor Plug listing or clear port-thread photo found."
     },
     {
       "ap_id": "tp-link-omada:eap625-outdoor-hd",
@@ -8059,7 +8050,7 @@
         ]
       },
       "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap625-outdoor-hd/#specifications",
-      "notes": "Spec/datasheet: 2x external dual-band omni antennas, detachable. Connector family not stated; left unpublished."
+      "notes": "Spec/datasheet: 2x external dual-band omni antennas, detachable. Connector family not stated; left unpublished. Mating left null: no standard-coax family to settle, and no AccelTex/vendor Plug listing or clear port-thread photo found."
     },
     {
       "ap_id": "tp-link-omada:eap668-outdoor-hd",
@@ -8093,7 +8084,7 @@
                 "family": "n",
                 "variant": null,
                 "connector_label": "N-Type",
-                "mating": null,
+                "mating": "jack",
                 "orientation": null
               },
               "connector_count": 4,
@@ -8129,13 +8120,11 @@
         }
       ],
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.wifi-n.connector.mating"
-        ]
+        "status": "complete",
+        "missing": []
       },
       "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap668-outdoor-hd/#specifications",
-      "notes": "Omada product page: 4x External N-Type Omni Antennas (dual-band, included). AP port gender not stated."
+      "notes": "Omada product page: 4x External N-Type Omni Antennas (dual-band, included). Mating jack from EAP668-Outdoor HD Quick Installation Guide Hardware Overview / Package Contents figures (four ports with external threads): https://static.tp-link.com/upload/manual/2025/202502/20250226/7106511951_EAP668-Outdoor%20HD_IG_V1%EF%BC%88170x110%EF%BC%89.pdf."
     },
     {
       "ap_id": "tp-link-omada:eap725-outdoor",
@@ -8202,7 +8191,7 @@
         ]
       },
       "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap725-outdoor/#specifications",
-      "notes": "Spec page: external omnidirectional antennas plus internal directional. Connector family and external port count not stated; left unpublished."
+      "notes": "Spec page: external omnidirectional antennas plus internal directional. Connector family and external port count not stated; left unpublished. Mating left null: no standard-coax family to settle, and no AccelTex/vendor Plug listing or clear port-thread photo found."
     },
     {
       "ap_id": "tp-link-omada:eap775-outdoor",
@@ -8279,7 +8268,7 @@
         ]
       },
       "datasheet_url": "https://static.tp-link.com/upload/product-overview/2026/202605/20260522/Datasheet_EAP775-Outdoor%20v1.pdf",
-      "notes": "Datasheet: 2x external omnidirectional antennas on 2.4/5 GHz; 6 GHz internal. Connector family not stated; left unpublished."
+      "notes": "Datasheet: 2x external omnidirectional antennas on 2.4/5 GHz; 6 GHz internal. Connector family not stated; left unpublished. Mating left null: no standard-coax family to settle, and no AccelTex/vendor Plug listing or clear port-thread photo found."
     },
     {
       "ap_id": "ubiquiti:u7-industrial",
@@ -8346,7 +8335,7 @@
         ]
       },
       "datasheet_url": "https://techspecs.ui.com/unifi/wifi/u7-industrial",
-      "notes": "Tech specs: directional internal (with optional reflectors) plus external omni antenna set. Connector family and count not stated on UI tech specs; left unpublished."
+      "notes": "Tech specs: directional internal (with optional reflectors) plus external omni antenna set. Connector family and count not stated on UI tech specs; left unpublished. Mating left null: no standard-coax family to settle, and no AccelTex/vendor Plug listing or clear port-thread photo found."
     },
     {
       "ap_id": "ubiquiti:u7-outdoor",
@@ -8380,7 +8369,7 @@
                 "family": "rp-sma",
                 "variant": null,
                 "connector_label": "RP-SMA",
-                "mating": null,
+                "mating": "jack",
                 "orientation": null
               },
               "connector_count": 2,
@@ -8416,13 +8405,11 @@
         }
       ],
       "completeness": {
-        "status": "incomplete",
-        "missing": [
-          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
-        ]
+        "status": "complete",
+        "missing": []
       },
       "datasheet_url": "https://techspecs.ui.com/unifi/wifi/u7-outdoor",
-      "notes": "Tech specs: (2) external omni antennas and (2) RP-SMA connectors. Jack/plug not stated."
+      "notes": "Tech specs: (2) external omni antennas and (2) RP-SMA connectors. Mating jack from Ubiquiti Store U7 Outdoor product photo (two ports with external threads on the top edge): https://store.ui.com/us/en/products/u7-outdoor (cdn image https://cdn.ecomm.ui.com/products/62cc30b7-9559-480f-9668-b9edf40c0772/2707abf2-1d65-4c5f-86a9-03d5ca47069c.png)."
     },
     {
       "ap_id": "ubiquiti:u7-pro-outdoor",
@@ -8491,7 +8478,7 @@
         ]
       },
       "datasheet_url": "https://techspecs.ui.com/unifi/wifi/u7-pro-outdoor-us",
-      "notes": "Tech specs: directional internal antennas plus external omni gains on 2.4/5 GHz. Connector family and count not stated on UI tech specs; left unpublished. Not an integrated-only model."
+      "notes": "Tech specs: directional internal antennas plus external omni gains on 2.4/5 GHz. Connector family and count not stated on UI tech specs; left unpublished. Not an integrated-only model. Mating left null: no standard-coax family to settle, and no AccelTex/vendor Plug listing or clear port-thread photo found."
     }
   ]
 }

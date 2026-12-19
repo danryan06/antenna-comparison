@@ -95,7 +95,7 @@ assert.ok(run('for AP-514', index).every(e => direct514.has(e.antenna_id)));
 // AP27E is settled (AccelTex lead-end RP-SMA plugs), so it has direct fits now.
 reads('works with Juniper AP27E', ['Direct fit for Juniper AP27E'], index);
 // An AP whose Wi-Fi port plug/jack is still unsourced only has fits that need review.
-assert.ok(labels('works with AP4020X', index)[0].includes('needs review'));
+assert.ok(labels('works with AP1322', index)[0].includes('needs review'));
 // The WRT54G easter egg is left out of antenna matching entirely.
 assert.ok(!index.by_ap['linksys:wrt54g']);
 // The AP47E's 6-pin ports are described now, so its AccelTex MPC antennas are direct fits.
