@@ -60197,7 +60197,50 @@
       "product_slug": "pskn3-24-55"
     },
     "antenna_id": "mobile-mark:pskn3-24-55",
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "direct",
+        "connector_family": null,
+        "connector_variant": null,
+        "connector_label": "Rev SMA plug or SMA male",
+        "mating": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": false,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        },
+        "connector_options": [
+          {
+            "order_code": "PSKN3-24/55RS",
+            "connector_family": "rp-sma",
+            "connector_variant": null,
+            "connector_label": "Rev SMA plug",
+            "mating": "plug"
+          },
+          {
+            "order_code": "PSKN3-24/55S",
+            "connector_family": "sma",
+            "connector_variant": null,
+            "connector_label": "SMA male",
+            "mating": "plug"
+          }
+        ]
+      }
+    ],
+    "field_notes": {
+      "connector_options": "https://www.mobilemark.com/download/2032/cellular-iot-m2m/7271/pskn3-2400-pskn3-3500-psn3-2400-pskn3-24-55s-spec-sheet.pdf: listed under 'Rev SMA Plug Connectors' as PSKN3-24/55RS and under 'SMA Male Connectors' as PSKN3-24/55S."
+    }
   },
   {
     "vendor": "Mobile Mark",
@@ -60218,7 +60261,7 @@
       },
       "vertical": {}
     },
-    "connector": "SMA / RPSMA (config)",
+    "connector": "SMA male",
     "lead_count": 1,
     "mount_type": "Direct connector knuckle-swivel",
     "image_url": "images/mobile-mark/pskn3-2400s.jpg",
@@ -60247,7 +60290,33 @@
       "product_slug": "pskn3-2400s"
     },
     "antenna_id": "mobile-mark:pskn3-2400s",
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "direct",
+        "connector_family": "sma",
+        "connector_variant": null,
+        "connector_label": "SMA male",
+        "mating": "plug",
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": false,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "field_notes": {
+      "mating": "https://www.mobilemark.com/download/2032/cellular-iot-m2m/7271/pskn3-2400-pskn3-3500-psn3-2400-pskn3-24-55s-spec-sheet.pdf: PSKN3-2400S is listed under 'SMA Male Connectors' only (no Rev SMA version on the sheet); SMA male = plug."
+    }
   },
   {
     "vendor": "Mobile Mark",
@@ -60374,14 +60443,56 @@
       }
     ],
     "field_notes": {
-      "connector": "Configs PSKN4-W6E-S (SMA) and PSKN4-W6E-RS (RPSMA)."
+      "connector": "Configs PSKN4-W6E-S (SMA) and PSKN4-W6E-RS (RPSMA).",
+      "connector_options": "https://www.mobilemark.com/download/2037/wifi-networks/9470/pskn4-w6e-spec-sheet.pdf: ordered as PSKN4-W6E-RS (Rev Pol SMA plug) or PSKN4-W6E-S (SMA plug)."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
       "product_slug": "pskn4-w6e-wifi-6e-rubber-duck"
     },
     "antenna_id": "mobile-mark:pskn4-w6e",
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "direct",
+        "connector_family": null,
+        "connector_variant": null,
+        "connector_label": "Rev Pol SMA plug or SMA plug",
+        "mating": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "2.4",
+          "5",
+          "6"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": false,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        },
+        "connector_options": [
+          {
+            "order_code": "PSKN4-W6E-RS",
+            "connector_family": "rp-sma",
+            "connector_variant": null,
+            "connector_label": "Rev Pol SMA plug",
+            "mating": "plug"
+          },
+          {
+            "order_code": "PSKN4-W6E-S",
+            "connector_family": "sma",
+            "connector_variant": null,
+            "connector_label": "SMA plug",
+            "mating": "plug"
+          }
+        ]
+      }
+    ]
   },
   {
     "vendor": "Mobile Mark",
@@ -60481,7 +60592,7 @@
       },
       "vertical": {}
     },
-    "connector": "SMA / TNC (config)",
+    "connector": "N plug (male)",
     "lead_count": 1,
     "mount_type": "Direct connector",
     "image_url": "images/mobile-mark/pstn2-2400-5600.jpg",
@@ -60516,7 +60627,34 @@
       "product_slug": "pstn2-2400-5600"
     },
     "antenna_id": "mobile-mark:pstn2-2400-5600",
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "direct",
+        "connector_family": "n",
+        "connector_variant": null,
+        "connector_label": "N Plug (Male)",
+        "mating": "plug",
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": false,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "field_notes": {
+      "mating": "https://www.mobilemark.com/download/2037/wifi-networks/7465/pstn2-2200-pstn2-3200-pstn2-4500-pstn2-2400-5500-spec-sheet.pdf: model table lists 'N Plug (Male)'; other connectors only by factory request. (Was recorded as SMA / TNC.)"
+    }
   },
   {
     "vendor": "Mobile Mark",
@@ -60537,7 +60675,7 @@
       },
       "vertical": {}
     },
-    "connector": "SMA / TNC (config)",
+    "connector": "SMA / RPSMA",
     "lead_count": 1,
     "mount_type": "Direct connector",
     "image_url": "images/mobile-mark/pstg0-2400.jpg",
@@ -60566,7 +60704,49 @@
       "product_slug": "pstg0-2400"
     },
     "antenna_id": "mobile-mark:pstg0-2400",
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "direct",
+        "connector_family": null,
+        "connector_variant": null,
+        "connector_label": "Rev Polarity SMA plug or SMA plug (male)",
+        "mating": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": false,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        },
+        "connector_options": [
+          {
+            "order_code": "PSTG0-2400HRS",
+            "connector_family": "rp-sma",
+            "connector_variant": null,
+            "connector_label": "Rev Polarity SMA plug",
+            "mating": "plug"
+          },
+          {
+            "order_code": "PSTG0-2400HS",
+            "connector_family": "sma",
+            "connector_variant": null,
+            "connector_label": "SMA plug (male)",
+            "mating": "plug"
+          }
+        ]
+      }
+    ],
+    "field_notes": {
+      "connector_options": "https://www.mobilemark.com/download/2032/cellular-iot-m2m/7274/pstg0-900-1900-pstg0-925-1800-pstg0-915-pstg0-2400-spec-sheet.pdf: PSTG0-2400HS 'SMA Plug (male)'; PSTG0-2400HRS 'with Rev Polarity SMA plug'. (Was recorded as SMA / TNC.)"
+    }
   },
   {
     "vendor": "Mobile Mark",
@@ -61744,7 +61924,33 @@
       "product_slug": "a10245b"
     },
     "antenna_id": "mobile-mark:a10245b",
-    "rf_interfaces": []
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "bulkhead",
+        "connector_family": "nmo",
+        "connector_variant": null,
+        "connector_label": "NMO mount",
+        "mating": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": false,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
+      }
+    ],
+    "field_notes": {
+      "connector": "https://www.mobilemark.com/download/2037/wifi-networks/7439/a10245b-spec-sheet.pdf: 'Mounting Standard TAD/NMO type'. NMO antennas screw into an NMO mount whose own cable ends in the radio's connector; they never attach to the AP directly."
+    }
   },
   {
     "vendor": "Mobile Mark",
@@ -76512,7 +76718,7 @@
     "field_notes": {
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
-      "connector": "Catalog row label is 'Termination'; 'Push pin' is the mount termination for an NMO base, not an RF connector family, so no rf_interfaces were written.",
+      "connector": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf: 'Push Pin' termination on an NMO base. NMO antennas screw into an NMO mount whose own cable ends in the radio's connector; they never attach to the AP directly.",
       "bands": "Band labels 2.4 and 5 are derived from the listed frequency ranges 2400-2500 and 4900-5850 MHz.",
       "spec block": "One spec block is shared by the white and black variants; each has its own part number."
     },
@@ -76528,6 +76734,31 @@
       {
         "label": "TE Connectivity Antenna Catalog",
         "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "bulkhead",
+        "connector_family": "nmo",
+        "connector_variant": null,
+        "connector_label": "NMO mount",
+        "mating": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": false,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
       }
     ]
   },
@@ -76631,7 +76862,7 @@
     "field_notes": {
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
-      "connector": "Catalog row label is 'Termination'; 'Push Pin' is the mount termination for an NMO base, not an RF connector family, so no rf_interfaces were written.",
+      "connector": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf: 'Push Pin' termination on an NMO base. NMO antennas screw into an NMO mount whose own cable ends in the radio's connector; they never attach to the AP directly.",
       "spec block": "One spec block is shared by the white and black variants; each has its own part number."
     },
     "sources": [
@@ -76646,6 +76877,30 @@
       {
         "label": "TE Connectivity Antenna Catalog",
         "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "bulkhead",
+        "connector_family": "nmo",
+        "connector_variant": null,
+        "connector_label": "NMO mount",
+        "mating": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": false,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
       }
     ]
   },
@@ -76815,7 +77070,7 @@
     "field_notes": {
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
-      "connector": "Catalog row label is 'Termination'; 'Push Pin' is the mount termination for an NMO base, not an RF connector family, so no rf_interfaces were written."
+      "connector": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf: 'Push Pin' termination on an NMO base. NMO antennas screw into an NMO mount whose own cable ends in the radio's connector; they never attach to the AP directly."
     },
     "sources": [
       {
@@ -76829,6 +77084,30 @@
       {
         "label": "TE Connectivity Antenna Catalog",
         "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "bulkhead",
+        "connector_family": "nmo",
+        "connector_variant": null,
+        "connector_label": "NMO mount",
+        "mating": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": false,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
       }
     ]
   },
@@ -76929,7 +77208,7 @@
     "field_notes": {
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
-      "connector": "Catalog row label is 'Termination'; 'Push pin' is the mount termination for an NMO base, not an RF connector family, so no rf_interfaces were written.",
+      "connector": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf: 'Push Pin' termination on an NMO base. NMO antennas screw into an NMO mount whose own cable ends in the radio's connector; they never attach to the AP directly.",
       "bands": "Band labels 2.4 and 5 are derived from the listed frequency ranges 2400-2500 and 4900-5850 MHz.",
       "spec block": "One spec block is shared by the white and black variants; each has its own part number."
     },
@@ -76945,6 +77224,31 @@
       {
         "label": "TE Connectivity Antenna Catalog",
         "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "bulkhead",
+        "connector_family": "nmo",
+        "connector_variant": null,
+        "connector_label": "NMO mount",
+        "mating": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "2.4",
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": false,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
       }
     ]
   },
@@ -77048,7 +77352,7 @@
     "field_notes": {
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
-      "connector": "Catalog row label is 'Termination'; 'Push Pin' is the mount termination for an NMO base, not an RF connector family, so no rf_interfaces were written.",
+      "connector": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf: 'Push Pin' termination on an NMO base. NMO antennas screw into an NMO mount whose own cable ends in the radio's connector; they never attach to the AP directly.",
       "spec block": "One spec block is shared by the white and black variants; each has its own part number."
     },
     "sources": [
@@ -77063,6 +77367,30 @@
       {
         "label": "TE Connectivity Antenna Catalog",
         "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "bulkhead",
+        "connector_family": "nmo",
+        "connector_variant": null,
+        "connector_label": "NMO mount",
+        "mating": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "2.4"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": false,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
       }
     ]
   },
@@ -77232,7 +77560,7 @@
     "field_notes": {
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
-      "connector": "Catalog row label is 'Termination'; 'Push Pin' is the mount termination for an NMO base, not an RF connector family, so no rf_interfaces were written."
+      "connector": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf: 'Push Pin' termination on an NMO base. NMO antennas screw into an NMO mount whose own cable ends in the radio's connector; they never attach to the AP directly."
     },
     "sources": [
       {
@@ -77246,6 +77574,30 @@
       {
         "label": "TE Connectivity Antenna Catalog",
         "url": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf"
+      }
+    ],
+    "rf_interfaces": [
+      {
+        "interface_id": "main",
+        "attachment": "bulkhead",
+        "connector_family": "nmo",
+        "connector_variant": null,
+        "connector_label": "NMO mount",
+        "mating": null,
+        "orientation": null,
+        "connector_count": 1,
+        "physical_lead_count": 1,
+        "rf_path_count": 1,
+        "bands": [
+          "5"
+        ],
+        "path_bands": null,
+        "cable": {
+          "included": false,
+          "length_mm": null,
+          "type": null,
+          "removable": null
+        }
       }
     ]
   },

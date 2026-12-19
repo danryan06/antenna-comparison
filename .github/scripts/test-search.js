@@ -68,7 +68,8 @@ for (const q of ['RP-SMA', 'rpsma', 'RP SMA', 'reverse polarity SMA']) reads(q, 
 for (const q of ['N-type', 'N type', 'type N', 'N female', 'N-style']) assert.ok(labels(q).includes('N-type'), q);
 reads('SMA', ['SMA']);
 reads('RP-TNC', ['RP-TNC']);
-const fam = e => (e.rf_interfaces || []).map(i => i.connector_family);
+const fam = e => (e.rf_interfaces || []).flatMap(i =>
+  (Array.isArray(i.connector_options) && i.connector_options.length ? i.connector_options : [i]).map(v => v.connector_family));
 assert.ok(run('RP-SMA').every(e => fam(e).length ? fam(e).includes('rp-sma') : /rp-?sma/i.test(e.connector)));
 assert.ok(run('SMA').every(e => !fam(e).includes('rp-sma') || fam(e).includes('sma')));
 
@@ -112,5 +113,9 @@ assert.deepStrictEqual(parse('omni for the gym bleachers').ignored.map(w => w.te
 // The page loads the format helpers, then the shared core, then the antenna rules.
 assert.ok(/<script src="antenna-format\.js"><\/script>\s*<script src="search-core\.js[^"]*"><\/script>\s*<script src="search-antenna\.js[^"]*"><\/script>\s*<script src="js\/index\.js/.test(html));
 assert.ok(/id="search-understood"/.test(html));
+
+// Antennas sold in more than one connector version match each version.
+assert.ok(run('RP-SMA').some(e => e.antenna_id === 'mobile-mark:pskn4-w6e'));
+assert.ok(run('SMA').some(e => e.antenna_id === 'mobile-mark:pskn4-w6e'));
 
 console.log('Plain-language search tests passed.');

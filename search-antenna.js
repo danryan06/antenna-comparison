@@ -230,8 +230,10 @@
     const vals = typeof h === 'string' ? [h] : Object.values(h || {});
     return vals.flatMap(v => String(v).match(/\d+(?:\.\d+)?/g) || []).map(Number);
   }
-  const families = e => (e.rf_interfaces || []).map(i => i.connector_family).filter(Boolean);
-  const matings = e => (e.rf_interfaces || []).map(i => i.mating).filter(Boolean);
+  // An interface sold in several connector versions counts as each of them.
+  const versions = i => (Array.isArray(i.connector_options) && i.connector_options.length ? i.connector_options : [i]);
+  const families = e => (e.rf_interfaces || []).flatMap(i => versions(i).map(v => v.connector_family)).filter(Boolean);
+  const matings = e => (e.rf_interfaces || []).flatMap(i => versions(i).map(v => v.mating)).filter(Boolean);
   const connText = e => String(e.connector || '').toLowerCase();
 
   // Connector family from the RF interfaces, or from the connector text when those are empty.
