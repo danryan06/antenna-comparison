@@ -365,7 +365,7 @@
   "extreme-ws-ao-5q04060n": "2026-12-19",
   "extreme-ws-ao-5q05025n": "2026-12-18",
   "extreme-ws-ao-dq04360n": "2026-12-18",
-  "extreme-ah-acc-ant-ax-kt": "2026-12-18",
+  "extreme-ah-acc-ant-ax-kt": "2026-12-19",
   "extreme-ai-ds0305360-rpsma": "2026-12-19",
   "extreme-aio-dd75060-rpsma": "2026-12-19",
   "extreme-aio-dd05120-rpsma": "2026-12-19",
@@ -683,6 +683,11 @@
  },
  "changes": [
   {
+   "date": "2026-12-19",
+   "pr": 96,
+   "title": "Fix TRA24003 connector label and fill remaining connector gaps"
+  },
+  {
    "date": "2026-12-18",
    "pr": 95,
    "title": "Fill mating and cable review gaps from vendor sheets"
@@ -826,11 +831,6 @@
    "date": "2026-11-23",
    "pr": 66,
    "title": "Ventev: use manufacturer part numbers as the primary identifier"
-  },
-  {
-   "date": "2026-11-23",
-   "pr": 65,
-   "title": "Datasheet pass: rubber-duck bands, warehouse tags, environment checks"
   }
  ]
 }
