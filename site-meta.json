@@ -684,6 +684,11 @@
  "changes": [
   {
    "date": "2027-01-01",
+   "pr": 99,
+   "title": "Antenna search: vendor-listed applications (\"warehouse\")"
+  },
+  {
+   "date": "2027-01-01",
    "pr": 98,
    "title": "Recheck photo-based antenna mating values"
   },
@@ -826,11 +831,6 @@
    "date": "2026-11-24",
    "pr": 69,
    "title": "Finder: plain-language \"Why this result?\" panel"
-  },
-  {
-   "date": "2026-11-24",
-   "pr": 68,
-   "title": "Finder AP results: drop redundant \"Needs review\" labels; Compare checkbox on cards"
   }
  ]
 }
