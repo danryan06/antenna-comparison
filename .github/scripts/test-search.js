@@ -125,4 +125,13 @@ assert.ok(S.needsApIndex('patch antenna AP-734'));
 assert.ok(S.needsApIndex('CW9163E'));
 assert.ok(!S.needsApIndex('8 dBi dual-band patch'));
 
+// Vendor-listed applications: "warehouse" finds every antenna whose vendor lists Warehouse,
+// not just ones with the word in their name.
+reads('warehouse', ['Vendor lists for: Warehouse']);
+const wh = run('warehouse');
+assert.ok(wh.length >= 20, 'warehouse matches ' + wh.length);
+assert.ok(wh.every(e => [].concat(e.applications || []).some(a => /warehouse/i.test(a))));
+assert.ok(wh.some(e => /AccelTex/.test(e.vendor)));
+reads('warehouses patch', ['Vendor lists for: Warehouse', 'Patch / directional']);
+
 console.log('Plain-language search tests passed.');

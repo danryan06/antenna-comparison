@@ -61,7 +61,7 @@
 
   const DEG = '(?:°|º|\\s*deg(?:rees?)?|\\s*degrees?)';
 
-  function rules(vendorsInData, apList) {
+  function rules(vendorsInData, apList, applicationsInData) {
     const present = new Set(vendorsInData);
     const aliases = Object.keys(VENDOR_ALIASES)
       .map(a => [a, VENDOR_ALIASES[a].filter(v => present.has(v))])
@@ -78,6 +78,17 @@
     const A = core.NUM_AFTER;
 
     const out = [];
+
+    // Applications the vendor itself lists ("Warehouse" on AccelTex sheets). Built from the
+    // catalog, so it only offers what some vendor has actually stated; we never map a venue
+    // to a spec ourselves. A trailing s or es is fine ("warehouses").
+    (applicationsInData || []).slice().sort((x, y) => y.length - x.length).forEach(app => {
+      const word = app.toLowerCase().split(/\s+/).map(w => core.reEsc(w)).join('[\\s-]+');
+      out.push({
+        re: new RegExp('\\b' + word + '(?:e?s)?\\b', 'g'),
+        make: () => ({ kind: 'app', value: app.toLowerCase(), label: 'Vendor lists for: ' + app })
+      });
+    });
 
     // "for an Aruba AP-514", "fits the CW9163E", "compatible with AP-584". Only APs the
     // compatibility index knows; the AP's own model is matched with or without its hyphen.
@@ -221,8 +232,11 @@
     const cat = catalog || [];
     const vendors = [...new Set(cat.map(e => e.vendor).filter(Boolean))];
     const modelNames = cat.flatMap(names);
+    const applications = [...new Map(cat.flatMap(e => [].concat(e.applications || []))
+      .filter(a => typeof a === 'string' && a.trim())
+      .map(a => [a.trim().toLowerCase(), a.trim()])).values()];
     return core.parseQuery(text, {
-      rules: rules(vendors, apListFromIndex(apIndex)),
+      rules: rules(vendors, apListFromIndex(apIndex), applications),
       stopwords: STOPWORDS,
       modelNames,
       skuNames: modelNames
@@ -310,6 +324,7 @@
     const mounts = by('mount').map(c => c.value);
     const pigtail = by('pigtail').length > 0;
     const fits = by('fitsap').map(c => fitsFor(apIndex, c.value));
+    const apps = by('app').map(c => c.value);
     const models = core.modelMatcher(parsed.models);
 
     return e => {
@@ -350,6 +365,7 @@
         !(m === 'pole' && /mast|pipe/.test(String(e.mount_type || '').toLowerCase())))) return false;
       if (pigtail && !(e.rf_interfaces || []).some(i => i.attachment === 'pigtail' || (i.cable && i.cable.included))) return false;
       if (fits.some(f => f.status !== 'unknown' && !f.ids.has(e.antenna_id))) return false;
+      if (apps.length && !apps.some(a => [].concat(e.applications || []).some(x => String(x).toLowerCase() === a))) return false;
       return true;
     };
   }
