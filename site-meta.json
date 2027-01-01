@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19",
+ "generated": "2027-01-01",
  "entries": {
   "acceltex-hubbell-ats-03414": "2026-12-19",
   "acceltex-hubbell-ats-01050": "2026-12-18",
@@ -683,6 +683,11 @@
  },
  "changes": [
   {
+   "date": "2027-01-01",
+   "pr": 98,
+   "title": "Recheck photo-based antenna mating values"
+  },
+  {
    "date": "2026-12-19",
    "pr": 97,
    "title": "Antenna search: bare AP model means \"fits that AP\""
@@ -826,11 +831,6 @@
    "date": "2026-11-24",
    "pr": 68,
    "title": "Finder AP results: drop redundant \"Needs review\" labels; Compare checkbox on cards"
-  },
-  {
-   "date": "2026-11-24",
-   "pr": 67,
-   "title": "Finder: Access point dropdown in Filters; rename to \"Antenna manufacturer\""
   }
  ]
 }
