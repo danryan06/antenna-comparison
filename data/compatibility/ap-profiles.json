@@ -1,8 +1,8 @@
 {
   "schema_name": "apcomparison.external-antenna-profiles",
   "schema_version": "1.1.0",
-  "generated_at": "2026-12-19T13:17:25Z",
-  "source_revision": "c5875a1d52b085ad65e0b0072de759503a09cf27",
+  "generated_at": "2026-12-19T15:15:26Z",
+  "source_revision": "508d17eaec6764fa9d39b9d791ff12d4c15efdd6",
   "profile_count": 88,
   "profiles": [
     {
@@ -204,7 +204,7 @@
                 "family": "rp-sma",
                 "variant": null,
                 "connector_label": "RP-SMA female",
-                "mating": "jack",
+                "mating": null,
                 "orientation": null
               },
               "connector_count": 8,
@@ -249,11 +249,13 @@
         }
       ],
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       },
       "datasheet_url": "https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1540-datasheet-en.pdf",
-      "notes": "Datasheet: 8 RP-SMA female connectors, 4 for 2.4GHz and 5GHz and 4 for 5GHz and 6GHz. RP female alone does not settle mating. Mating jack from AP1540 series datasheet AP1542 back product photo (external threads on the eight side ports): https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1540-datasheet-en.pdf."
+      "notes": "Datasheet: 8 RP-SMA female connectors, 4 for 2.4GHz and 5GHz and 4 for 5GHz and 6GHz (https://www.al-enterprise.com/api/media/file/omniaccess-stellar-oaw-ap1540-datasheet-en.pdf). RP-SMA female alone does not settle mating. External antennas for AP1542 are listed as TBC, so no listed antenna says Plug. OmniAccess Stellar Antenna Guide indoor antennas say Connector RPSMA-J and are not listed for AP1542 (https://www.al-enterprise.com/api/media/file/omniaccess-stellar-antenna-guide-en.pdf). Mating left null: the datasheet AP1542 back photo is small, the eight side ports do not clearly show a coupling nut or external threads, and that photo is embedded in the PDF with no separate image URL."
     },
     {
       "ap_id": "alcatel-lucent:ap1572",
@@ -1017,7 +1019,7 @@
         "missing": []
       },
       "datasheet_url": "https://www.arubanetworks.com/assets/ds/DS_AP500Series.pdf",
-      "notes": "Datasheet: two (female) RP-SMA connectors. Mating jack from HPE Aruba Networking AP-ANT-311 datasheet (RP SMA plug) listed in 500 Series QuickSpecs."
+      "notes": "Datasheet: two (female) RP-SMA connectors. RP-SMA female alone does not settle mating. Mating jack from the HPE Aruba Networking AP-ANT-311 datasheet (Fly cable length and type / connector: RP SMA plug), listed for the AP-504 in the 500 Series QuickSpecs (https://www.hpe.com/us/en/collaterals/collateral.a00067744enw.html). Datasheet URL: https://www.hpe.com/psnow/doc/PSN1014767318INEN.pdf. The plug wording was read from the same HPE datasheet content filed for FCC ID Q9DAPIN0654: https://fccid.io/m/af30d921e26c74066dcf11bc98a3d25849eeed362150bf8507e2288faff34595.pdf. AccelTex ATS-04012 lists Connector Type RPSMA Plug and compatibility Aruba/HP AP-504 (https://www.hubbell.com/hubbell/en/products/2-456-ghz-456-dbi-1-element-omni-white-antenna-with-rpsma/p/19383264); spec sheet Connector: RPSMA Plug (https://hubbellcdn.com/specsheet/ATS-04012_Spec_Sheet.pdf)."
     },
     {
       "ap_id": "aruba:ap-514",
@@ -1253,7 +1255,7 @@
         "missing": []
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00064816enw",
-      "notes": "Datasheet: four (female) RP-SMA connectors for external dual band antennas (A0 through A3). Mating jack from HPE Aruba Networking AP-ANT-311 datasheet (RP SMA plug) listed in 530 Series QuickSpecs."
+      "notes": "Datasheet: four (female) RP-SMA connectors for external dual band antennas (A0 through A3). RP-SMA female alone does not settle mating. Mating jack from the HPE Aruba Networking AP-ANT-311 datasheet (Fly cable length and type / connector: RP SMA plug), listed for the AP-534 in the 530 Series QuickSpecs (https://www.hpe.com/us/en/collaterals/collateral.a00060238enw.html). Datasheet URL: https://www.hpe.com/psnow/doc/PSN1014767318INEN.pdf. Plug wording read from the HPE datasheet content filed for FCC ID Q9DAPIN0654: https://fccid.io/m/af30d921e26c74066dcf11bc98a3d25849eeed362150bf8507e2288faff34595.pdf. AccelTex ATS-04012 lists Connector Type RPSMA Plug and compatibility Aruba/HP AP-534 (https://www.hubbell.com/hubbell/en/products/2-456-ghz-456-dbi-1-element-omni-white-antenna-with-rpsma/p/19383264)."
     },
     {
       "ap_id": "aruba:ap-574",
@@ -1919,7 +1921,7 @@
         "missing": []
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00140933enw.pdf",
-      "notes": "Datasheet: female RP-SMA. Mating jack from HPE Aruba Networking AP-ANT-311 datasheet (RP SMA plug) listed in 750 Series QuickSpecs."
+      "notes": "Datasheet: female RP-SMA. RP-SMA female alone does not settle mating. Mating jack from the HPE Aruba Networking AP-ANT-311 datasheet (Fly cable length and type / connector: RP SMA plug), listed for the AP-754 in the 750 Series QuickSpecs (https://www.hpe.com/us/en/collaterals/collateral.a50009211enw.html). The 750 Series installation guide also lists AP-ANT-311 for APIN0754 (https://arubanetworking.hpe.com/techdocs/hardware/aps/ap750/ig/AP-750_Install_Guide_EN.pdf). Datasheet URL: https://www.hpe.com/psnow/doc/PSN1014767318INEN.pdf. Plug wording read from the HPE datasheet content filed for FCC ID Q9DAPIN0654: https://fccid.io/m/af30d921e26c74066dcf11bc98a3d25849eeed362150bf8507e2288faff34595.pdf. AccelTex ATS-01066 lists Connector Type RPSMA Plug and compatibility Aruba/HP AP-754 (https://www.hubbell.com/hubbell/en/products/2-456-ghz-466-dbi-8-element-indooroutdoor-omni-antenna-with-rpsma/p/19382859)."
     },
     {
       "ap_id": "aruba:ap-764",
@@ -2066,7 +2068,7 @@
         ]
       },
       "datasheet_url": "https://www.hpe.com/psnow/doc/a00147705enw",
-      "notes": "Datasheet: female RP-SMA Wi-Fi. Mating jack on Wi-Fi from HPE Aruba Networking AP-ANT-311 datasheet (RP SMA plug) listed in 760 Series QuickSpecs. IoT/GNSS RP-SMA mating left null (no plug/male antenna wording found for those ports)."
+      "notes": "Datasheet: female RP-SMA Wi-Fi. RP-SMA female alone does not settle mating. Mating jack on Wi-Fi from the HPE Aruba Networking AP-ANT-311 datasheet (Fly cable length and type / connector: RP SMA plug), listed for the AP-764 in the 760 Series QuickSpecs (https://www.hpe.com/us/en/collaterals/collateral.a50009245enw.html). The 760 Series installation guide lists AP-ANT-311 for APEX0764 (https://arubanetworking.hpe.com/techdocs/hardware/aps/ap760/ig/AP-760_Install_Guide_EN.pdf). Datasheet URL: https://www.hpe.com/psnow/doc/PSN1014767318INEN.pdf. Plug wording read from the HPE datasheet content filed for FCC ID Q9DAPIN0654: https://fccid.io/m/af30d921e26c74066dcf11bc98a3d25849eeed362150bf8507e2288faff34595.pdf. IoT/GNSS RP-SMA mating left null (no plug/male antenna wording found for those ports)."
     },
     {
       "ap_id": "cambium:xe3-4tn",
@@ -5758,7 +5760,7 @@
                 "family": "rp-sma",
                 "variant": null,
                 "connector_label": "RP-SMA",
-                "mating": "jack",
+                "mating": null,
                 "orientation": null
               },
               "connector_count": 2,
@@ -5794,11 +5796,13 @@
         }
       ],
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       },
       "datasheet_url": "https://docs.fortinet.com/document/fortiap/hardware/fortiap-231g-233g-qsg",
-      "notes": "FortiAP Series datasheet: Antenna Type Support RP-SMA (2 total) Dual Band Antenna (2); highlights 2 External RPSMA Connectors + 2 permanently attached: https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf. QSG ships 2 detachable 2.4/5GHz dipoles and 2 non-detachable 2.4/5/6GHz; only detachable ports modeled. Mating jack from FAP-231G/233G QSG Antenna Installation figure (A1/A4 mounts with external threads / fastening collar): https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/683cc45e-765b-11ed-8e6d-fa163e15d75b/FAP-231G-233G-QSG.pdf."
+      "notes": "FortiAP Series datasheet: Antenna Type Support RP-SMA (2 total) Dual Band Antenna (2); highlights 2 External RPSMA Connectors + 2 permanently attached: https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf. QSG ships 2 detachable 2.4/5GHz dipoles and 2 non-detachable 2.4/5/6GHz; only detachable ports modeled. QSG antenna table lists the detachable dipoles as Connector SMA, with no plug or jack. Mating left null. Fortinet Antenna Portfolio FANT-02ACAX-0606-P-R says Connectors 2x RPSMA Plug and Connects to all access points with two RPSMA connectors, but it does not list FAP-233G (https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortinet-antennas.pdf). QSG page 9 Antenna Installation shows A1/A4 antennas already seated with fastening collars; bare AP port threads are not visible, and the figure has no separate image URL (PDF https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/683cc45e-765b-11ed-8e6d-fa163e15d75b/FAP-231G-233G-QSG.pdf)."
     },
     {
       "ap_id": "fortinet:fap-243k",
@@ -5834,7 +5838,7 @@
                 "family": "rp-sma",
                 "variant": null,
                 "connector_label": "RP-SMA",
-                "mating": "jack",
+                "mating": null,
                 "orientation": null
               },
               "connector_count": 4,
@@ -5874,7 +5878,7 @@
                 "family": "rp-sma",
                 "variant": null,
                 "connector_label": "RP-SMA",
-                "mating": "jack",
+                "mating": null,
                 "orientation": null
               },
               "connector_count": 2,
@@ -5911,11 +5915,14 @@
         }
       ],
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.scan-rpsma.connector.mating",
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortiap-series.pdf",
-      "notes": "Mating jack from Fortinet Antenna Portfolio RPSMA Male FANT antennas (including tri-band FANT-04BEAX-0606-P-R) for RP-SMA FortiAPs. Confirmed jack (AP ports are fixed threaded mounts; antennas use a fastening collar) from FortiAP 241K-243K QuickStart Guide page 11 Antenna Installation (FAP-243K only): https://docs.fortinet.com/document/fortiap/hardware/fortiap-241k-243k-quick-start-guide (PDF https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/cfef8737-b7ed-11ef-9411-ae1fcf29f169/FAP-241K-243K-QSG.pdf)."
+      "notes": "FortiAP Series datasheet: FAP-243K Antenna Type Support RP-SMA (6 total): https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf. QSG antenna table says Reverse SMA, with no plug or jack: https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/cfef8737-b7ed-11ef-9411-ae1fcf29f169/FAP-241K-243K-QSG.pdf. Mating left null on Wi-Fi and scan ports. Fortinet Antenna Portfolio lists FANT-04BEAX-0606-P-R as RPSMA Male, and RP-SMA male/female does not settle mating; the portfolio install schemes name FAP-433F, FAP-432F, and FAP-U433F, not FAP-243K (https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortinet-antennas.pdf). QSG page 11 Antenna Installation shows antennas already seated with fastening collars, so AP port threads are not visible, and that figure has no separate image URL. AccelTex Fortinet compatibility index lists only AP-1010e, FAP-432F, FAP-432FR, FAP-432G, and FAP-U432F, and no AccelTex antenna is listed for FAP-243K with Connector Type RPSMA Plug: https://www.hubbell.com/acceltex/en/compatibility/access-points/fortinet/cl/15639985. Wi-Fi mating stays null. Scan-port mating stays null because no listing covers the scan ports."
     },
     {
       "ap_id": "fortinet:fap-432f",
@@ -6383,7 +6390,7 @@
                 "family": "rp-sma",
                 "variant": null,
                 "connector_label": "RP-SMA",
-                "mating": "jack",
+                "mating": null,
                 "orientation": null
               },
               "connector_count": 4,
@@ -6419,11 +6426,13 @@
         }
       ],
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortiap-series.pdf",
-      "notes": "Mating jack from Fortinet Antenna Portfolio RPSMA Male FANT antennas (including tri-band FANT-04BEAX-0606-P-R) for RP-SMA FortiAPs. Confirmed jack (detachable antennas use a fastening collar onto fixed AP mounts) from FortiAP 431G/433G Series QSG page 9 Antenna Installation (FAP-433G only), fastening collar callout: https://docs.fortinet.com/document/fortiap/hardware/fortiap-431g-433g-series-qsg (PDF https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/baa97fc5-765b-11ed-8e6d-fa163e15d75b/FAP-431G-433G-QSG.pdf)."
+      "notes": "FortiAP Series datasheet: FAP-433G has 4 External RPSMA Connectors: https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf. Mating left null. Fortinet Antenna Portfolio connector type for the RP-SMA FANT antennas is RPSMA Male, which does not settle RP-SMA mating, and the install schemes name FAP-433F rather than FAP-433G (https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortinet-antennas.pdf). Official FAP-431G/433G QSG page 9 Antenna Installation shows the four detachable antennas already seated; AP port threads are not visible, and the figure has no separate image URL (PDF https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/baa97fc5-765b-11ed-8e6d-fa163e15d75b/FAP-431G-433G-QSG.pdf). AccelTex Fortinet compatibility index lists only AP-1010e, FAP-432F, FAP-432FR, FAP-432G, and FAP-U432F, and no AccelTex antenna is listed for FAP-433G with Connector Type RPSMA Plug: https://www.hubbell.com/acceltex/en/compatibility/access-points/fortinet/cl/15639985. Wi-Fi mating stays null."
     },
     {
       "ap_id": "fortinet:fap-443k",
@@ -6459,7 +6468,7 @@
                 "family": "rp-sma",
                 "variant": null,
                 "connector_label": "RP-SMA",
-                "mating": "jack",
+                "mating": null,
                 "orientation": null
               },
               "connector_count": 8,
@@ -6499,7 +6508,7 @@
                 "family": "rp-sma",
                 "variant": null,
                 "connector_label": "RP-SMA",
-                "mating": "jack",
+                "mating": null,
                 "orientation": null
               },
               "connector_count": 2,
@@ -6536,11 +6545,14 @@
         }
       ],
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.scan-rpsma.connector.mating",
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       },
       "datasheet_url": "https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortiap-series.pdf",
-      "notes": "Mating jack from Fortinet Antenna Portfolio RPSMA Male FANT antennas (including tri-band FANT-04BEAX-0606-P-R) for RP-SMA FortiAPs. Confirmed jack (AP Wi-Fi and GPS ports show external threads on fixed barrels; antennas use a fastening collar) from FortiAP 441K-443K QuickStart Guide page 7 Antenna Installation (FAP-443K only): https://docs.fortinet.com/document/fortiap/hardware/fortiap-441k-443k-quickstart-guide (PDF https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/a4b46ddb-b575-11ee-8673-fa163e15d75b/FAP-441K-443K-QSG.pdf)."
+      "notes": "FortiAP Series datasheet: FAP-443K external RPSMA connectors, Antenna Type Support RP-SMA: https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/pdf/fortiap-series.pdf. Mating left null on Wi-Fi and scan ports. Fortinet Antenna Portfolio lists the tri-band FANT RP-SMA antennas as RPSMA Male, which does not settle RP-SMA mating, and no install scheme names FAP-443K (https://www.fortinet.com/content/dam/fortinet/assets/data-sheets/fortinet-antennas.pdf). QSG page 7 Antenna Installation shows antennas already seated, so AP port threads and any coupling nut on the bare port are not visible, and the figure has no separate image URL (PDF https://fortinetweb.s3.amazonaws.com/docs.fortinet.com/v2/attachments/a4b46ddb-b575-11ee-8673-fa163e15d75b/FAP-441K-443K-QSG.pdf). AccelTex Fortinet compatibility index lists only AP-1010e, FAP-432F, FAP-432FR, FAP-432G, and FAP-U432F, and no AccelTex antenna is listed for FAP-443K with Connector Type RPSMA Plug: https://www.hubbell.com/acceltex/en/compatibility/access-points/fortinet/cl/15639985. Wi-Fi mating stays null. Scan-port mating stays null because no listing covers the scan ports."
     },
     {
       "ap_id": "fortinet:fap-u432f",
@@ -8074,7 +8086,7 @@
                 "family": "rp-sma",
                 "variant": null,
                 "connector_label": "RP-SMA",
-                "mating": "jack",
+                "mating": null,
                 "orientation": null
               },
               "connector_count": 2,
@@ -8110,11 +8122,13 @@
         }
       ],
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       },
       "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap625-outdoor-hd/#specifications",
-      "notes": "Datasheet: 2x detachable external dual-band omni antennas; connector family not stated (https://static.tp-link.com/upload/product-overview/2023/202312/20231228/Datasheet_EAP625-Outdoor%20HD.pdf). FCC ID 2BCGWEAP625ODHD report 2308TW0117-U4 Part 1, section 4 Antenna Requirements, contents page 18: The antenna of the device is an external antenna with a RP-SMA connector (https://fccid.io/m/b955890a53752bd74f83d860200daceb8d078a05332143dfeb769cf3e1048a0a.pdf). connector_label RP-SMA from that FCC sentence. Mating jack from EAP625-Outdoor HD QIG Antenna Installation figure (two top ports with external threads): https://static.tp-link.com/upload/manual/2026/202605/20260529/7100002797_EAP625-Outdoor%20HD_1.20_IG_140x120%EF%BC%88OmadaNewVI%EF%BC%89.pdf."
+      "notes": "Datasheet: 2x detachable external dual-band omni antennas; connector family not stated (https://static.tp-link.com/upload/product-overview/2023/202312/20231228/Datasheet_EAP625-Outdoor%20HD.pdf). FCC ID 2BCGWEAP625ODHD report 2308TW0117-U4 Part 1, section 4 Antenna Requirements, contents page 18: The antenna of the device is an external antenna with a RP-SMA connector (https://fccid.io/m/b955890a53752bd74f83d860200daceb8d078a05332143dfeb769cf3e1048a0a.pdf). connector_label RP-SMA from that FCC sentence. Mating left null. No Plug listing for this AP was found. Product photos show the antennas attached, so bare port threads are not visible (https://static.tp-link.com/upload/image-line/EAP625-Outdoor_HD_EU_1.0_01_large_20251226083825a.jpg). QIG Antenna Installation line drawing shows the antenna coupling nuts and short AP posts; the posts do not clearly show external threads, and the figure has no separate image URL (https://static.tp-link.com/upload/manual/2026/202605/20260529/7100002797_EAP625-Outdoor%20HD_1.20_IG_140x120%EF%BC%88OmadaNewVI%EF%BC%89.pdf)."
     },
     {
       "ap_id": "tp-link-omada:eap668-outdoor-hd",
@@ -8148,7 +8162,7 @@
                 "family": "n",
                 "variant": null,
                 "connector_label": "N-Type",
-                "mating": "jack",
+                "mating": null,
                 "orientation": null
               },
               "connector_count": 4,
@@ -8184,11 +8198,13 @@
         }
       ],
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-n.connector.mating"
+        ]
       },
       "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap668-outdoor-hd/#specifications",
-      "notes": "Omada product page: 4x External N-Type Omni Antennas (dual-band, included). Mating jack from EAP668-Outdoor HD Quick Installation Guide Hardware Overview / Package Contents figures (four ports with external threads): https://static.tp-link.com/upload/manual/2025/202502/20250226/7106511951_EAP668-Outdoor%20HD_IG_V1%EF%BC%88170x110%EF%BC%89.pdf."
+      "notes": "Datasheet and product page: 4x external N-type omni antennas; no N male or N female wording (https://static.tp-link.com/upload/product-overview/2026/202610/20261014/Datasheet_EAP668-Outdoor%20HD%201.20.pdf). Mating left null. No listed antenna states N plug or N male for this AP. Product photo https://static.tp-link.com/upload/image-line/EAP668-Outdoor_HD_UN_1.2_overview_01_large_20251013074857t.jpg shows the four antennas attached, with the antenna coupling nuts visible and the AP port threads hidden. QIG Hardware Overview line drawing shows short posts, but threads are not clear and the figure has no separate image URL (https://static.tp-link.com/upload/manual/2025/202502/20250226/7106511951_EAP668-Outdoor%20HD_IG_V1%EF%BC%88170x110%EF%BC%89.pdf)."
     },
     {
       "ap_id": "tp-link-omada:eap725-outdoor",
@@ -8222,7 +8238,7 @@
                 "family": "rp-sma",
                 "variant": null,
                 "connector_label": "RP-SMA",
-                "mating": "jack",
+                "mating": null,
                 "orientation": null
               },
               "connector_count": 2,
@@ -8258,11 +8274,13 @@
         }
       ],
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       },
       "datasheet_url": "https://www.omadanetworks.com/en/business-networking/omada-wifi-outdoor/eap725-outdoor/#specifications",
-      "notes": "Datasheet: internal directional plus detachable external omnidirectional antennas; connector family not stated (https://static.tp-link.com/upload/product-overview/2025/202509/20250926/Datasheet_EAP725-Outdoor%20v1.pdf). FCC ID 2BH7FEAP725OD Composite Gain Test Report External Antenna, section 1.2 Table 1-1: Ant1 and Ant2 Dipole, Connector RP-SMA, 2.4G&5G (https://fccid.io/m/d458e7359cff5215366111e56929bed7b2e25833408f12f09c8102be3de5bf4d.pdf). connector_label RP-SMA from that FCC table. QIG External Antenna Installation / Antenna Orientation: two top ports, both labeled 2.4/5 GHz; ports show external threads so mating jack (https://static.tp-link.com/upload/manual/2025/202511/20251104/7100002231_EAP725-Outdoor_120x110_IG%20[OmadaNewVI].pdf)."
+      "notes": "Datasheet: internal directional plus detachable external omnidirectional antennas; connector family not stated (https://static.tp-link.com/upload/product-overview/2025/202509/20250926/Datasheet_EAP725-Outdoor%20v1.pdf). FCC ID 2BH7FEAP725OD Composite Gain Test Report External Antenna, section 1.2 Table 1-1: Ant1 and Ant2 Dipole, Connector RP-SMA, 2.4G&5G (https://fccid.io/m/d458e7359cff5215366111e56929bed7b2e25833408f12f09c8102be3de5bf4d.pdf). connector_label RP-SMA from that FCC table. Mating left null. No Plug listing for this AP was found. Product photos show antennas attached or port caps in place, so bare port threads are not visible (https://static.tp-link.com/upload/image-line/EAP725-Outdoor_US_1.0_overview_1_large_20260120091622l.jpg and https://static.tp-link.com/upload/image-line/EAP725-Outdoor_US_1.0_overview_2_large_20250926033256m.jpg). QIG External Antenna Installation is a small line drawing inside the PDF; the two top ports do not clearly show a coupling nut or external threads, and the figure has no separate image URL (https://static.tp-link.com/upload/manual/2025/202511/20251104/7100002231_EAP725-Outdoor_120x110_IG%20[OmadaNewVI].pdf)."
     },
     {
       "ap_id": "tp-link-omada:eap775-outdoor",
@@ -8338,7 +8356,7 @@
         "missing": []
       },
       "datasheet_url": "https://static.tp-link.com/upload/product-overview/2026/202605/20260522/Datasheet_EAP775-Outdoor%20v1.pdf",
-      "notes": "Datasheet: 2x external omnidirectional antennas on 2.4/5 GHz; 6 GHz internal omni/directional; Connector Type SMA, male Note: external antenna type (https://static.tp-link.com/upload/product-overview/2026/202609/20260915/Datasheet_EAP775-Outdoor%20v1.pdf). Antenna-side SMA male (standard SMA) => AP mating jack; connector_label SMA. QIG External Antenna Installation also shows two top ports with external threads (jack): https://static.tp-link.com/upload/manual/2026/202608/20260821/7100003408_EAP775-Outdoor_140x120_IG.pdf."
+      "notes": "Datasheet: 2x external omnidirectional antennas on 2.4/5 GHz; 6 GHz internal omni/directional; Connector Type SMA, male; Note: external antenna type (https://static.tp-link.com/upload/product-overview/2026/202609/20260915/Datasheet_EAP775-Outdoor%20v1.pdf). SMA male is unambiguous for standard SMA, so AP mating is jack. connector_label SMA. Mating rests on that datasheet wording, not on the QIG figure."
     },
     {
       "ap_id": "ubiquiti:u7-industrial",
@@ -8448,7 +8466,7 @@
                 "family": "rp-sma",
                 "variant": null,
                 "connector_label": "RP-SMA",
-                "mating": "jack",
+                "mating": null,
                 "orientation": null
               },
               "connector_count": 2,
@@ -8484,11 +8502,13 @@
         }
       ],
       "completeness": {
-        "status": "complete",
-        "missing": []
+        "status": "incomplete",
+        "missing": [
+          "antenna_configurations.default.external_interfaces.wifi-rpsma.connector.mating"
+        ]
       },
       "datasheet_url": "https://techspecs.ui.com/unifi/wifi/u7-outdoor",
-      "notes": "Tech specs: (2) external omni antennas and (2) RP-SMA connectors. Mating jack from Ubiquiti Store U7 Outdoor product photo (two ports with external threads on the top edge): https://store.ui.com/us/en/products/u7-outdoor (cdn image https://cdn.ecomm.ui.com/products/62cc30b7-9559-480f-9668-b9edf40c0772/2707abf2-1d65-4c5f-86a9-03d5ca47069c.png)."
+      "notes": "Tech specs: (2) external omni antennas and (2) RP-SMA connectors; no plug or jack (https://techspecs.ui.com/unifi/wifi/u7-outdoor). Mating left null. No vendor or AccelTex/Hubbell antenna listed for U7 Outdoor with Connector Type Plug was found. Store photo https://cdn.ecomm.ui.com/products/62cc30b7-9559-480f-9668-b9edf40c0772/2707abf2-1d65-4c5f-86a9-03d5ca47069c.png shows the two recessed ports on the lower edge of the back, each with a metal barrel and center pin, but the barrel is seen end-on and external threads or a coupling nut are not clearly visible."
     },
     {
       "ap_id": "ubiquiti:u7-pro-outdoor",
