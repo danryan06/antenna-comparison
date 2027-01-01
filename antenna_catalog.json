@@ -55676,6 +55676,12 @@
     "lead_count": 1,
     "mount_type": "Base-station pole mount",
     "image_url": "images/mobile-mark/bs2400xl3.jpg",
+    "pattern_images": [
+      {
+        "label": "Vertical",
+        "url": "images/mobile-mark/bs2400xl3-pattern-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark BS2400XL3 spec sheet",
@@ -55745,6 +55751,12 @@
     "lead_count": 1,
     "mount_type": "Direct connector whip",
     "image_url": "images/mobile-mark/a10245b.jpg",
+    "pattern_images": [
+      {
+        "label": "Vertical",
+        "url": "images/mobile-mark/a10245b-pattern-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark A10245B spec sheet",
@@ -56044,6 +56056,20 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "<1.5:1",
     "image_url": "images/mobile-mark/xw-24-5xo-fps-711.jpg",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/mobile-mark/xw-24-5xo-fps-711-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/mobile-mark/xw-24-5xo-fps-711-pattern-2-4-ghz-2-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/mobile-mark/xw-24-5xo-fps-711-pattern-5-ghz-horizontal.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24/5XO-FPS-711 spec sheet",
@@ -56116,6 +56142,12 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "2:1 max",
     "image_url": "images/mobile-mark/xw-24o-fp14.jpg",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal/Vertical",
+        "url": "images/mobile-mark/xw-24o-fp14-pattern-2-4-ghz-horizontal-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-FP14 spec sheet",
@@ -56187,6 +56219,12 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "2:1 max",
     "image_url": "images/mobile-mark/xw-24o-fp7.jpg",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal/Vertical",
+        "url": "images/mobile-mark/xw-24o-fp7-pattern-2-4-ghz-horizontal-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-FP7 spec sheet",
@@ -56258,6 +56296,12 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "2:1 max",
     "image_url": "images/mobile-mark/xw-24o-fps11.jpg",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal/Vertical",
+        "url": "images/mobile-mark/xw-24o-fps11-pattern-2-4-ghz-horizontal-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-FPS11 spec sheet",
@@ -56329,6 +56373,12 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "2:1 max",
     "image_url": "images/mobile-mark/xw-24o-fps11m.jpg",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal/Vertical",
+        "url": "images/mobile-mark/xw-24o-fps11m-pattern-2-4-ghz-horizontal-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-FPS11M spec sheet",
@@ -56398,6 +56448,12 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "2:1 max",
     "image_url": "images/mobile-mark/xw-24o-h10.jpg",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal/Vertical",
+        "url": "images/mobile-mark/xw-24o-h10-pattern-2-4-ghz-horizontal-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-H10 spec sheet",
@@ -56467,6 +56523,12 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "2:1 max",
     "image_url": "images/mobile-mark/xw-24o-h13.jpg",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal/Vertical",
+        "url": "images/mobile-mark/xw-24o-h13-pattern-2-4-ghz-horizontal-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-H13 spec sheet",
@@ -56538,6 +56600,16 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "2:1 max",
     "image_url": "images/mobile-mark/xw-24o-oh7g.jpg",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/mobile-mark/xw-24o-oh7g-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/mobile-mark/xw-24o-oh7g-pattern-2-4-ghz-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-OH7G spec sheet",
@@ -56609,6 +56681,16 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "2:1 max",
     "image_url": "images/mobile-mark/xw-24o-oh7w.jpg",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/mobile-mark/xw-24o-oh7w-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/mobile-mark/xw-24o-oh7w-pattern-2-4-ghz-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-OH7W spec sheet",
@@ -56680,6 +56762,12 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "<1.5:1",
     "image_url": "images/mobile-mark/xw-5xo-fp13.jpg",
+    "pattern_images": [
+      {
+        "label": "5 GHz Horizontal/Vertical",
+        "url": "images/mobile-mark/xw-5xo-fp13-pattern-5-ghz-horizontal-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-5XO-FP13 spec sheet",
@@ -56751,6 +56839,12 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "<1.5:1",
     "image_url": "images/mobile-mark/xw-5xo-fp18.jpg",
+    "pattern_images": [
+      {
+        "label": "5 GHz Horizontal/Vertical",
+        "url": "images/mobile-mark/xw-5xo-fp18-pattern-5-ghz-horizontal-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-5XO-FP18 spec sheet",
@@ -56822,6 +56916,12 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "<1.5:1",
     "image_url": "images/mobile-mark/xw-5xo-fp7.jpg",
+    "pattern_images": [
+      {
+        "label": "5 GHz Horizontal/Vertical",
+        "url": "images/mobile-mark/xw-5xo-fp7-pattern-5-ghz-horizontal-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-5XO-FP7 spec sheet",
@@ -56893,6 +56993,12 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "<1.5:1",
     "image_url": "images/mobile-mark/xw-5xo-fps10.jpg",
+    "pattern_images": [
+      {
+        "label": "5 GHz Horizontal/Vertical",
+        "url": "images/mobile-mark/xw-5xo-fps10-pattern-5-ghz-horizontal-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-5XO-FPS10 spec sheet",
@@ -56968,6 +57074,12 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "<1.5:1",
     "image_url": "images/mobile-mark/xw-5xo-fps13.jpg",
+    "pattern_images": [
+      {
+        "label": "5 GHz Horizontal/Vertical",
+        "url": "images/mobile-mark/xw-5xo-fps13-pattern-5-ghz-horizontal-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-5XO-FPS13 spec sheet",
@@ -57039,6 +57151,12 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "<1.5:1",
     "image_url": "images/mobile-mark/xw-5xo-fps13m2.jpg",
+    "pattern_images": [
+      {
+        "label": "5 GHz Horizontal/Vertical",
+        "url": "images/mobile-mark/xw-5xo-fps13m2-pattern-5-ghz-horizontal-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-5XO-FPS13M2 spec sheet",
@@ -59214,6 +59332,16 @@
     "weight": "5.5 oz",
     "mount_type": "HDW-AM-ID indoor wall mount, included",
     "vswr": "< 1.5:1",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/mobile-mark/xw-24i-oh7g-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/mobile-mark/xw-24i-oh7g-pattern-2-4-ghz-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-OH7G and XW-24O-OH7W spec sheet",
@@ -59281,6 +59409,16 @@
     "weight": "5.5 oz",
     "mount_type": "HDW-AM-ID indoor wall mount, included",
     "vswr": "< 1.5:1",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/mobile-mark/xw-24i-oh7w-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/mobile-mark/xw-24i-oh7w-pattern-2-4-ghz-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-OH7G and XW-24O-OH7W spec sheet",

@@ -62057,6 +62057,12 @@
     "lead_count": 1,
     "mount_type": "Base-station pole mount",
     "image_url": "images/mobile-mark/bs2400xl3.jpg",
+    "pattern_images": [
+      {
+        "label": "Vertical",
+        "url": "images/mobile-mark/bs2400xl3-pattern-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark BS2400XL3 spec sheet",
@@ -62105,7 +62111,10 @@
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7444/bs2400xl3-data-sheet.pdf, page 1. The sheet shows one vertical pattern."
+    }
   },
   {
     "vendor": "Mobile Mark",
@@ -62130,6 +62139,12 @@
     "lead_count": 1,
     "mount_type": "Direct connector whip",
     "image_url": "images/mobile-mark/a10245b.jpg",
+    "pattern_images": [
+      {
+        "label": "Vertical",
+        "url": "images/mobile-mark/a10245b-pattern-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark A10245B spec sheet",
@@ -62190,7 +62205,8 @@
       }
     ],
     "field_notes": {
-      "connector": "https://www.mobilemark.com/download/2037/wifi-networks/7439/a10245b-spec-sheet.pdf: 'Mounting Standard TAD/NMO type'. NMO antennas screw into an NMO mount whose own cable ends in the radio's connector; they never attach to the AP directly."
+      "connector": "https://www.mobilemark.com/download/2037/wifi-networks/7439/a10245b-spec-sheet.pdf: 'Mounting Standard TAD/NMO type'. NMO antennas screw into an NMO mount whose own cable ends in the radio's connector; they never attach to the AP directly.",
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2040/mobile/7165/a10245bmm.pdf, page 1. The sheet shows one vertical pattern. The other cited sheet, https://www.mobilemark.com/download/2037/wifi-networks/7439/a10245b-spec-sheet.pdf, has no plot."
     }
   },
   {
@@ -62459,6 +62475,20 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "<1.5:1",
     "image_url": "images/mobile-mark/xw-24-5xo-fps-711.jpg",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/mobile-mark/xw-24-5xo-fps-711-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/mobile-mark/xw-24-5xo-fps-711-pattern-2-4-ghz-2-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/mobile-mark/xw-24-5xo-fps-711-pattern-5-ghz-horizontal.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24/5XO-FPS-711 spec sheet",
@@ -62480,7 +62510,8 @@
       }
     ],
     "field_notes": {
-      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark."
+      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/11910/xw-24-5xo-fps-711-spec-sheet.pdf, page 1. The sheet shows azimuth plots at 2400 MHz, 2500 MHz, 5000 MHz, and 6000 MHz. The 6000 MHz plot is omitted because this entry lists 2.4 GHz and 5 GHz only."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -62538,6 +62569,12 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "2:1 max",
     "image_url": "images/mobile-mark/xw-24o-fp14.jpg",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal/Vertical",
+        "url": "images/mobile-mark/xw-24o-fp14-pattern-2-4-ghz-horizontal-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-FP14 spec sheet",
@@ -62559,7 +62596,8 @@
       }
     ],
     "field_notes": {
-      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark."
+      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7481/xw-24o-fp14-spec-sheet.pdf, page 1. The sheet shows one radiation pattern plot for this model."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -62616,6 +62654,12 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "2:1 max",
     "image_url": "images/mobile-mark/xw-24o-fp7.jpg",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal/Vertical",
+        "url": "images/mobile-mark/xw-24o-fp7-pattern-2-4-ghz-horizontal-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-FP7 spec sheet",
@@ -62637,7 +62681,8 @@
       }
     ],
     "field_notes": {
-      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark."
+      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7480/xw-24o-fp7-spec-sheet.pdf, page 1. The sheet shows one radiation pattern plot for this model."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -62694,6 +62739,12 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "2:1 max",
     "image_url": "images/mobile-mark/xw-24o-fps11.jpg",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal/Vertical",
+        "url": "images/mobile-mark/xw-24o-fps11-pattern-2-4-ghz-horizontal-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-FPS11 spec sheet",
@@ -62715,7 +62766,8 @@
       }
     ],
     "field_notes": {
-      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark."
+      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7482/xw-24o-fps11-spec-sheet.pdf, page 1. The sheet shows one radiation pattern plot for this model."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -62772,6 +62824,12 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "2:1 max",
     "image_url": "images/mobile-mark/xw-24o-fps11m.jpg",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal/Vertical",
+        "url": "images/mobile-mark/xw-24o-fps11m-pattern-2-4-ghz-horizontal-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-FPS11M spec sheet",
@@ -62793,7 +62851,8 @@
       }
     ],
     "field_notes": {
-      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark."
+      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7479/xw-24o-fps11m-spec-sheet.pdf, page 1. The sheet shows one radiation pattern plot for this model."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -62848,6 +62907,12 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "2:1 max",
     "image_url": "images/mobile-mark/xw-24o-h10.jpg",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal/Vertical",
+        "url": "images/mobile-mark/xw-24o-h10-pattern-2-4-ghz-horizontal-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-H10 spec sheet",
@@ -62869,7 +62934,8 @@
       }
     ],
     "field_notes": {
-      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark."
+      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7959/xw-24-h10-and-xw-24-h13-spec-sheet-2.pdf, page 1. Used the plot labeled 10dBi for XW-24O-H10. The sheet labels a separate 13dBi plot for XW-24O-H13."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -62924,6 +62990,12 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "2:1 max",
     "image_url": "images/mobile-mark/xw-24o-h13.jpg",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal/Vertical",
+        "url": "images/mobile-mark/xw-24o-h13-pattern-2-4-ghz-horizontal-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-H13 spec sheet",
@@ -62945,7 +63017,8 @@
       }
     ],
     "field_notes": {
-      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark."
+      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7959/xw-24-h10-and-xw-24-h13-spec-sheet-2.pdf, page 1. Used the plot labeled 13dBi for XW-24O-H13. The sheet labels a separate 10dBi plot for XW-24O-H10."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -63002,6 +63075,16 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "2:1 max",
     "image_url": "images/mobile-mark/xw-24o-oh7g.jpg",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/mobile-mark/xw-24o-oh7g-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/mobile-mark/xw-24o-oh7g-pattern-2-4-ghz-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-OH7G spec sheet",
@@ -63023,7 +63106,8 @@
       }
     ],
     "field_notes": {
-      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark."
+      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf, page 1. The sheet names XW-24O-OH7G, XW-24O-OH7W, XW-24I-OH7G, and XW-24I-OH7W and shows one elevation plot and one azimuth plot for those models. Gray, white, indoor, and outdoor entries use those two plots."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -63080,6 +63164,16 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "2:1 max",
     "image_url": "images/mobile-mark/xw-24o-oh7w.jpg",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/mobile-mark/xw-24o-oh7w-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/mobile-mark/xw-24o-oh7w-pattern-2-4-ghz-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-OH7W spec sheet",
@@ -63101,7 +63195,8 @@
       }
     ],
     "field_notes": {
-      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark."
+      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf, page 1. The sheet names XW-24O-OH7G, XW-24O-OH7W, XW-24I-OH7G, and XW-24I-OH7W and shows one elevation plot and one azimuth plot for those models. Gray, white, indoor, and outdoor entries use those two plots."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -63158,6 +63253,12 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "<1.5:1",
     "image_url": "images/mobile-mark/xw-5xo-fp13.jpg",
+    "pattern_images": [
+      {
+        "label": "5 GHz Horizontal/Vertical",
+        "url": "images/mobile-mark/xw-5xo-fp13-pattern-5-ghz-horizontal-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-5XO-FP13 spec sheet",
@@ -63179,7 +63280,8 @@
       }
     ],
     "field_notes": {
-      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark."
+      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7473/xw-5xo-fp13-spec-sheet.pdf, page 1. The sheet shows one radiation pattern plot for this model."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -63236,6 +63338,12 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "<1.5:1",
     "image_url": "images/mobile-mark/xw-5xo-fp18.jpg",
+    "pattern_images": [
+      {
+        "label": "5 GHz Horizontal/Vertical",
+        "url": "images/mobile-mark/xw-5xo-fp18-pattern-5-ghz-horizontal-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-5XO-FP18 spec sheet",
@@ -63257,7 +63365,8 @@
       }
     ],
     "field_notes": {
-      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark."
+      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7475/xw-5xo-fp18-spec-sheet.pdf, page 1. The sheet shows one radiation pattern plot for this model."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -63314,6 +63423,12 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "<1.5:1",
     "image_url": "images/mobile-mark/xw-5xo-fp7.jpg",
+    "pattern_images": [
+      {
+        "label": "5 GHz Horizontal/Vertical",
+        "url": "images/mobile-mark/xw-5xo-fp7-pattern-5-ghz-horizontal-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-5XO-FP7 spec sheet",
@@ -63335,7 +63450,8 @@
       }
     ],
     "field_notes": {
-      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark."
+      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7472/xw-5xo-fp7-spec-sheet.pdf, page 1. The sheet shows one radiation pattern plot for this model."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -63392,6 +63508,12 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "<1.5:1",
     "image_url": "images/mobile-mark/xw-5xo-fps10.jpg",
+    "pattern_images": [
+      {
+        "label": "5 GHz Horizontal/Vertical",
+        "url": "images/mobile-mark/xw-5xo-fps10-pattern-5-ghz-horizontal-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-5XO-FPS10 spec sheet",
@@ -63413,7 +63535,8 @@
       }
     ],
     "field_notes": {
-      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark."
+      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7476/xw-5xo-fps10-spec-sheet.pdf, page 1. The sheet shows one radiation pattern plot for this model."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -63472,6 +63595,12 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "<1.5:1",
     "image_url": "images/mobile-mark/xw-5xo-fps13.jpg",
+    "pattern_images": [
+      {
+        "label": "5 GHz Horizontal/Vertical",
+        "url": "images/mobile-mark/xw-5xo-fps13-pattern-5-ghz-horizontal-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-5XO-FPS13 spec sheet",
@@ -63493,7 +63622,8 @@
       }
     ],
     "field_notes": {
-      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark."
+      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7477/xw-5xo-fps13-spec-sheet.pdf, page 1. The sheet shows one radiation pattern plot for this model."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -63552,6 +63682,12 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "<1.5:1",
     "image_url": "images/mobile-mark/xw-5xo-fps13m2.jpg",
+    "pattern_images": [
+      {
+        "label": "5 GHz Horizontal/Vertical",
+        "url": "images/mobile-mark/xw-5xo-fps13m2-pattern-5-ghz-horizontal-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-5XO-FPS13M2 spec sheet",
@@ -63573,7 +63709,8 @@
       }
     ],
     "field_notes": {
-      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark."
+      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2035/specialty-networks/7433/xw-5xo-fps13m2-spec-sheet.pdf, page 1. The sheet shows one radiation pattern plot for this model."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -65860,6 +65997,16 @@
     "vswr": "< 1.5:1",
     "dimensions": "W: 4.00” (101.6mm), L: 4.00” (101.6mm), H: 2.45” (62.23mm)",
     "weight": "5.5 oz",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/mobile-mark/xw-24i-oh7g-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/mobile-mark/xw-24i-oh7g-pattern-2-4-ghz-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-OH7G and XW-24O-OH7W spec sheet",
@@ -65878,7 +66025,8 @@
       "source": "Shared sheet for XW-24O-OH7G/W (outdoor) and XW-24I-OH7G/W (indoor); one spec table with no per-model columns.",
       "weight": "Sheet prints \"Weight 5.5 oz (124.7 Kg)\"; 124.7 Kg is an obvious misprint for 5.5 oz, so only 5.5 oz is stored (omitted, not converted). Dan to confirm with vendor.",
       "beamwidth": "Sheet prints \"Azimuth Beam Width 75 degrees (-3dB), 145 degrees (-6 dB)\" and \"Elevation Beam Width 360 Degrees (+/- 1 dB)\"; entered as printed. Existing XW-24O-OH7G entry shows 360 deg horizontal.",
-      "rf_interfaces_counts": "Mobile Mark XW-24O-OH7G and XW-24O-OH7W spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf: \"Connector N Female\" (singular) for Indoor XW-24I-OH7G / XW-24I-OH7W."
+      "rf_interfaces_counts": "Mobile Mark XW-24O-OH7G and XW-24O-OH7W spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf: \"Connector N Female\" (singular) for Indoor XW-24I-OH7G / XW-24I-OH7W.",
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf, page 1. The sheet names XW-24O-OH7G, XW-24O-OH7W, XW-24I-OH7G, and XW-24I-OH7W and shows one elevation plot and one azimuth plot for those models. Gray, white, indoor, and outdoor entries use those two plots."
     },
     "antenna_id": "mobile-mark:xw-24i-oh7g",
     "rf_interfaces": [
@@ -65933,6 +66081,16 @@
     "vswr": "< 1.5:1",
     "dimensions": "W: 4.00” (101.6mm), L: 4.00” (101.6mm), H: 2.45” (62.23mm)",
     "weight": "5.5 oz",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/mobile-mark/xw-24i-oh7w-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/mobile-mark/xw-24i-oh7w-pattern-2-4-ghz-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-OH7G and XW-24O-OH7W spec sheet",
@@ -65952,7 +66110,8 @@
       "weight": "Sheet prints \"Weight 5.5 oz (124.7 Kg)\"; 124.7 Kg is an obvious misprint for 5.5 oz, so only 5.5 oz is stored (omitted, not converted). Dan to confirm with vendor.",
       "sku": "Table prints \"XW 24I-OH7W\" (space). The ship list prints \"XW-24I-OH7W\"; the hyphenated form is used.",
       "beamwidth": "Sheet prints \"Azimuth Beam Width 75 degrees (-3dB), 145 degrees (-6 dB)\" and \"Elevation Beam Width 360 Degrees (+/- 1 dB)\"; entered as printed. Existing XW-24O-OH7G entry shows 360 deg horizontal.",
-      "rf_interfaces_counts": "Mobile Mark XW-24O-OH7G and XW-24O-OH7W spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf: \"Connector N Female\" (singular) for Indoor XW-24I-OH7G / XW-24I-OH7W."
+      "rf_interfaces_counts": "Mobile Mark XW-24O-OH7G and XW-24O-OH7W spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf: \"Connector N Female\" (singular) for Indoor XW-24I-OH7G / XW-24I-OH7W.",
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf, page 1. The sheet names XW-24O-OH7G, XW-24O-OH7W, XW-24I-OH7G, and XW-24I-OH7W and shows one elevation plot and one azimuth plot for those models. Gray, white, indoor, and outdoor entries use those two plots."
     },
     "antenna_id": "mobile-mark:xw-24i-oh7w",
     "rf_interfaces": [
