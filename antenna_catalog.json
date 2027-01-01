@@ -56144,7 +56144,7 @@
     "image_url": "images/mobile-mark/xw-24o-fp14.jpg",
     "pattern_images": [
       {
-        "label": "2.4 GHz Horizontal/Vertical",
+        "label": "2.4 GHz",
         "url": "images/mobile-mark/xw-24o-fp14-pattern-2-4-ghz-horizontal-vertical.jpg"
       }
     ],
@@ -56221,7 +56221,7 @@
     "image_url": "images/mobile-mark/xw-24o-fp7.jpg",
     "pattern_images": [
       {
-        "label": "2.4 GHz Horizontal/Vertical",
+        "label": "2.4 GHz",
         "url": "images/mobile-mark/xw-24o-fp7-pattern-2-4-ghz-horizontal-vertical.jpg"
       }
     ],
@@ -56375,7 +56375,7 @@
     "image_url": "images/mobile-mark/xw-24o-fps11m.jpg",
     "pattern_images": [
       {
-        "label": "2.4 GHz Horizontal/Vertical",
+        "label": "2.4 GHz",
         "url": "images/mobile-mark/xw-24o-fps11m-pattern-2-4-ghz-horizontal-vertical.jpg"
       }
     ],
@@ -56450,7 +56450,7 @@
     "image_url": "images/mobile-mark/xw-24o-h10.jpg",
     "pattern_images": [
       {
-        "label": "2.4 GHz Horizontal/Vertical",
+        "label": "2.4 GHz",
         "url": "images/mobile-mark/xw-24o-h10-pattern-2-4-ghz-horizontal-vertical.jpg"
       }
     ],
@@ -56525,7 +56525,7 @@
     "image_url": "images/mobile-mark/xw-24o-h13.jpg",
     "pattern_images": [
       {
-        "label": "2.4 GHz Horizontal/Vertical",
+        "label": "2.4 GHz",
         "url": "images/mobile-mark/xw-24o-h13-pattern-2-4-ghz-horizontal-vertical.jpg"
       }
     ],
@@ -56764,7 +56764,7 @@
     "image_url": "images/mobile-mark/xw-5xo-fp13.jpg",
     "pattern_images": [
       {
-        "label": "5 GHz Horizontal/Vertical",
+        "label": "5 GHz",
         "url": "images/mobile-mark/xw-5xo-fp13-pattern-5-ghz-horizontal-vertical.jpg"
       }
     ],
@@ -56841,7 +56841,7 @@
     "image_url": "images/mobile-mark/xw-5xo-fp18.jpg",
     "pattern_images": [
       {
-        "label": "5 GHz Horizontal/Vertical",
+        "label": "5 GHz",
         "url": "images/mobile-mark/xw-5xo-fp18-pattern-5-ghz-horizontal-vertical.jpg"
       }
     ],
@@ -56918,7 +56918,7 @@
     "image_url": "images/mobile-mark/xw-5xo-fp7.jpg",
     "pattern_images": [
       {
-        "label": "5 GHz Horizontal/Vertical",
+        "label": "5 GHz",
         "url": "images/mobile-mark/xw-5xo-fp7-pattern-5-ghz-horizontal-vertical.jpg"
       }
     ],
@@ -57153,7 +57153,7 @@
     "image_url": "images/mobile-mark/xw-5xo-fps13m2.jpg",
     "pattern_images": [
       {
-        "label": "5 GHz Horizontal/Vertical",
+        "label": "5 GHz",
         "url": "images/mobile-mark/xw-5xo-fps13m2-pattern-5-ghz-horizontal-vertical.jpg"
       }
     ],

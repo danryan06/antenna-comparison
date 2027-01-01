@@ -62511,7 +62511,7 @@
     ],
     "field_notes": {
       "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
-      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/11910/xw-24-5xo-fps-711-spec-sheet.pdf, page 1. The sheet shows azimuth plots at 2400 MHz, 2500 MHz, 5000 MHz, and 6000 MHz. The 6000 MHz plot is omitted because this entry lists 2.4 GHz and 5 GHz only."
+      "pattern_images": "Cropped from a 600 DPI page render of https://www.mobilemark.com/download/2037/wifi-networks/11910/xw-24-5xo-fps-711-spec-sheet.pdf, page 1. Each kept plot is titled as an azimuth plot, so the labels use Horizontal. The 2400 MHz and 2500 MHz crops keep their own titles, which distinguish those two 2.4 GHz plots. The 6000 MHz plot is omitted because this entry lists 2.4 GHz and 5 GHz only."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -62571,7 +62571,7 @@
     "image_url": "images/mobile-mark/xw-24o-fp14.jpg",
     "pattern_images": [
       {
-        "label": "2.4 GHz Horizontal/Vertical",
+        "label": "2.4 GHz",
         "url": "images/mobile-mark/xw-24o-fp14-pattern-2-4-ghz-horizontal-vertical.jpg"
       }
     ],
@@ -62597,7 +62597,7 @@
     ],
     "field_notes": {
       "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
-      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7481/xw-24o-fp14-spec-sheet.pdf, page 1. The sheet shows one radiation pattern plot for this model."
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7481/xw-24o-fp14-spec-sheet.pdf, page 1. The plot shows one trace. The sheet shows one radiation pattern and does not name azimuth, elevation, horizontal, or vertical. The label is 2.4 GHz. The filename uses horizontal-vertical because ANTENNA_TEMPLATE_GUIDE.md requires an orientation token in the filename, and the plot was not split."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -62656,7 +62656,7 @@
     "image_url": "images/mobile-mark/xw-24o-fp7.jpg",
     "pattern_images": [
       {
-        "label": "2.4 GHz Horizontal/Vertical",
+        "label": "2.4 GHz",
         "url": "images/mobile-mark/xw-24o-fp7-pattern-2-4-ghz-horizontal-vertical.jpg"
       }
     ],
@@ -62682,7 +62682,7 @@
     ],
     "field_notes": {
       "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
-      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7480/xw-24o-fp7-spec-sheet.pdf, page 1. The sheet shows one radiation pattern plot for this model."
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7480/xw-24o-fp7-spec-sheet.pdf, page 1. The plot shows one trace. The sheet shows one radiation pattern and does not name azimuth, elevation, horizontal, or vertical. The label is 2.4 GHz. The filename uses horizontal-vertical because ANTENNA_TEMPLATE_GUIDE.md requires an orientation token in the filename, and the plot was not split."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -62767,7 +62767,7 @@
     ],
     "field_notes": {
       "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
-      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7482/xw-24o-fps11-spec-sheet.pdf, page 1. The sheet shows one radiation pattern plot for this model."
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7482/xw-24o-fps11-spec-sheet.pdf, page 1. The plot legend names Azimuth and Elevation, so the label is 2.4 GHz Horizontal/Vertical. Azimuth is stored as Horizontal and Elevation as Vertical."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -62826,7 +62826,7 @@
     "image_url": "images/mobile-mark/xw-24o-fps11m.jpg",
     "pattern_images": [
       {
-        "label": "2.4 GHz Horizontal/Vertical",
+        "label": "2.4 GHz",
         "url": "images/mobile-mark/xw-24o-fps11m-pattern-2-4-ghz-horizontal-vertical.jpg"
       }
     ],
@@ -62852,7 +62852,7 @@
     ],
     "field_notes": {
       "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
-      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7479/xw-24o-fps11m-spec-sheet.pdf, page 1. The sheet shows one radiation pattern plot for this model."
+      "pattern_images": "Cropped from a 600 DPI page render of https://www.mobilemark.com/download/2037/wifi-networks/7479/xw-24o-fps11m-spec-sheet.pdf, page 1. The legend names Left Hand CP and Right Hand CP. The sheet shows one radiation pattern and does not name azimuth, elevation, horizontal, or vertical. The label is 2.4 GHz. The filename uses horizontal-vertical because ANTENNA_TEMPLATE_GUIDE.md requires an orientation token in the filename, and the plot was not split."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -62909,7 +62909,7 @@
     "image_url": "images/mobile-mark/xw-24o-h10.jpg",
     "pattern_images": [
       {
-        "label": "2.4 GHz Horizontal/Vertical",
+        "label": "2.4 GHz",
         "url": "images/mobile-mark/xw-24o-h10-pattern-2-4-ghz-horizontal-vertical.jpg"
       }
     ],
@@ -62935,7 +62935,7 @@
     ],
     "field_notes": {
       "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
-      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7959/xw-24-h10-and-xw-24-h13-spec-sheet-2.pdf, page 1. Used the plot labeled 10dBi for XW-24O-H10. The sheet labels a separate 13dBi plot for XW-24O-H13."
+      "pattern_images": "Cropped from a 600 DPI page render of https://www.mobilemark.com/download/2037/wifi-networks/7959/xw-24-h10-and-xw-24-h13-spec-sheet-2.pdf, page 1. Used the plot labeled 10dBi for XW-24O-H10. The sheet labels a separate 13dBi plot for XW-24O-H13. The plot shows two traces and no azimuth or elevation legend. The sheet shows one radiation pattern and does not name azimuth, elevation, horizontal, or vertical. The label is 2.4 GHz. The filename uses horizontal-vertical because ANTENNA_TEMPLATE_GUIDE.md requires an orientation token in the filename, and the plot was not split."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -62992,7 +62992,7 @@
     "image_url": "images/mobile-mark/xw-24o-h13.jpg",
     "pattern_images": [
       {
-        "label": "2.4 GHz Horizontal/Vertical",
+        "label": "2.4 GHz",
         "url": "images/mobile-mark/xw-24o-h13-pattern-2-4-ghz-horizontal-vertical.jpg"
       }
     ],
@@ -63018,7 +63018,7 @@
     ],
     "field_notes": {
       "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
-      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7959/xw-24-h10-and-xw-24-h13-spec-sheet-2.pdf, page 1. Used the plot labeled 13dBi for XW-24O-H13. The sheet labels a separate 10dBi plot for XW-24O-H10."
+      "pattern_images": "Cropped from a 600 DPI page render of https://www.mobilemark.com/download/2037/wifi-networks/7959/xw-24-h10-and-xw-24-h13-spec-sheet-2.pdf, page 1. Used the plot labeled 13dBi for XW-24O-H13. The sheet labels a separate 10dBi plot for XW-24O-H10. The plot shows two traces and no azimuth or elevation legend. The sheet shows one radiation pattern and does not name azimuth, elevation, horizontal, or vertical. The label is 2.4 GHz. The filename uses horizontal-vertical because ANTENNA_TEMPLATE_GUIDE.md requires an orientation token in the filename, and the plot was not split."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -63107,7 +63107,7 @@
     ],
     "field_notes": {
       "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
-      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf, page 1. The sheet names XW-24O-OH7G, XW-24O-OH7W, XW-24I-OH7G, and XW-24I-OH7W and shows one elevation plot and one azimuth plot for those models. Gray, white, indoor, and outdoor entries use those two plots."
+      "pattern_images": "Cropped from a 600 DPI page render of https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf, page 1. The left plot is labeled Elevation Radiation Pattern and is stored as Vertical. The right plot is labeled Normalized Azimuth Radiation Pattern and is stored as Horizontal. The sheet names XW-24O-OH7G, XW-24O-OH7W, XW-24I-OH7G, and XW-24I-OH7W and shows those two plots for all four part numbers, so the same crops are used on each entry."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -63196,7 +63196,7 @@
     ],
     "field_notes": {
       "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
-      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf, page 1. The sheet names XW-24O-OH7G, XW-24O-OH7W, XW-24I-OH7G, and XW-24I-OH7W and shows one elevation plot and one azimuth plot for those models. Gray, white, indoor, and outdoor entries use those two plots."
+      "pattern_images": "Cropped from a 600 DPI page render of https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf, page 1. The left plot is labeled Elevation Radiation Pattern and is stored as Vertical. The right plot is labeled Normalized Azimuth Radiation Pattern and is stored as Horizontal. The sheet names XW-24O-OH7G, XW-24O-OH7W, XW-24I-OH7G, and XW-24I-OH7W and shows those two plots for all four part numbers, so the same crops are used on each entry."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -63255,7 +63255,7 @@
     "image_url": "images/mobile-mark/xw-5xo-fp13.jpg",
     "pattern_images": [
       {
-        "label": "5 GHz Horizontal/Vertical",
+        "label": "5 GHz",
         "url": "images/mobile-mark/xw-5xo-fp13-pattern-5-ghz-horizontal-vertical.jpg"
       }
     ],
@@ -63281,7 +63281,7 @@
     ],
     "field_notes": {
       "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
-      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7473/xw-5xo-fp13-spec-sheet.pdf, page 1. The sheet shows one radiation pattern plot for this model."
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7473/xw-5xo-fp13-spec-sheet.pdf, page 1. The plot shows one trace. The sheet shows one radiation pattern and does not name azimuth, elevation, horizontal, or vertical. The label is 5 GHz. The filename uses horizontal-vertical because ANTENNA_TEMPLATE_GUIDE.md requires an orientation token in the filename, and the plot was not split."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -63340,7 +63340,7 @@
     "image_url": "images/mobile-mark/xw-5xo-fp18.jpg",
     "pattern_images": [
       {
-        "label": "5 GHz Horizontal/Vertical",
+        "label": "5 GHz",
         "url": "images/mobile-mark/xw-5xo-fp18-pattern-5-ghz-horizontal-vertical.jpg"
       }
     ],
@@ -63366,7 +63366,7 @@
     ],
     "field_notes": {
       "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
-      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7475/xw-5xo-fp18-spec-sheet.pdf, page 1. The sheet shows one radiation pattern plot for this model."
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7475/xw-5xo-fp18-spec-sheet.pdf, page 1. The plot shows one trace. The sheet shows one radiation pattern and does not name azimuth, elevation, horizontal, or vertical. The label is 5 GHz. The filename uses horizontal-vertical because ANTENNA_TEMPLATE_GUIDE.md requires an orientation token in the filename, and the plot was not split."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -63425,7 +63425,7 @@
     "image_url": "images/mobile-mark/xw-5xo-fp7.jpg",
     "pattern_images": [
       {
-        "label": "5 GHz Horizontal/Vertical",
+        "label": "5 GHz",
         "url": "images/mobile-mark/xw-5xo-fp7-pattern-5-ghz-horizontal-vertical.jpg"
       }
     ],
@@ -63451,7 +63451,7 @@
     ],
     "field_notes": {
       "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
-      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7472/xw-5xo-fp7-spec-sheet.pdf, page 1. The sheet shows one radiation pattern plot for this model."
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7472/xw-5xo-fp7-spec-sheet.pdf, page 1. The plot shows one trace. The sheet shows one radiation pattern and does not name azimuth, elevation, horizontal, or vertical. The label is 5 GHz. The filename uses horizontal-vertical because ANTENNA_TEMPLATE_GUIDE.md requires an orientation token in the filename, and the plot was not split."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -63536,7 +63536,7 @@
     ],
     "field_notes": {
       "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
-      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7476/xw-5xo-fps10-spec-sheet.pdf, page 1. The sheet shows one radiation pattern plot for this model."
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7476/xw-5xo-fps10-spec-sheet.pdf, page 1. The plot legend names Azimuth and Elevation, so the label is 5 GHz Horizontal/Vertical. Azimuth is stored as Horizontal and Elevation as Vertical."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -63623,7 +63623,7 @@
     ],
     "field_notes": {
       "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
-      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7477/xw-5xo-fps13-spec-sheet.pdf, page 1. The sheet shows one radiation pattern plot for this model."
+      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7477/xw-5xo-fps13-spec-sheet.pdf, page 1. The plot legend names Azimuth and Elevation, so the label is 5 GHz Horizontal/Vertical. Azimuth is stored as Horizontal and Elevation as Vertical."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -63684,7 +63684,7 @@
     "image_url": "images/mobile-mark/xw-5xo-fps13m2.jpg",
     "pattern_images": [
       {
-        "label": "5 GHz Horizontal/Vertical",
+        "label": "5 GHz",
         "url": "images/mobile-mark/xw-5xo-fps13m2-pattern-5-ghz-horizontal-vertical.jpg"
       }
     ],
@@ -63710,7 +63710,7 @@
     ],
     "field_notes": {
       "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
-      "pattern_images": "Cropped from https://www.mobilemark.com/download/2035/specialty-networks/7433/xw-5xo-fps13m2-spec-sheet.pdf, page 1. The sheet shows one radiation pattern plot for this model."
+      "pattern_images": "Cropped from a 600 DPI page render of https://www.mobilemark.com/download/2035/specialty-networks/7433/xw-5xo-fps13m2-spec-sheet.pdf, page 1. The legend names RHCP and LHCP. The sheet shows one radiation pattern and does not name azimuth, elevation, horizontal, or vertical. The label is 5 GHz. The filename uses horizontal-vertical because ANTENNA_TEMPLATE_GUIDE.md requires an orientation token in the filename, and the plot was not split."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -63788,7 +63788,8 @@
       }
     ],
     "field_notes": {
-      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark."
+      "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
+      "pattern_images": "Left empty. The cited sheet is https://www.mobilemark.com/download/2037/wifi-networks/7477/xw-5xo-fps13-spec-sheet.pdf, the XW-5XO-FPS13 sheet, and that sheet's radiation pattern is for XW-5XO-FPS13."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -66026,7 +66027,7 @@
       "weight": "Sheet prints \"Weight 5.5 oz (124.7 Kg)\"; 124.7 Kg is an obvious misprint for 5.5 oz, so only 5.5 oz is stored (omitted, not converted). Dan to confirm with vendor.",
       "beamwidth": "Sheet prints \"Azimuth Beam Width 75 degrees (-3dB), 145 degrees (-6 dB)\" and \"Elevation Beam Width 360 Degrees (+/- 1 dB)\"; entered as printed. Existing XW-24O-OH7G entry shows 360 deg horizontal.",
       "rf_interfaces_counts": "Mobile Mark XW-24O-OH7G and XW-24O-OH7W spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf: \"Connector N Female\" (singular) for Indoor XW-24I-OH7G / XW-24I-OH7W.",
-      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf, page 1. The sheet names XW-24O-OH7G, XW-24O-OH7W, XW-24I-OH7G, and XW-24I-OH7W and shows one elevation plot and one azimuth plot for those models. Gray, white, indoor, and outdoor entries use those two plots."
+      "pattern_images": "Cropped from a 600 DPI page render of https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf, page 1. The left plot is labeled Elevation Radiation Pattern and is stored as Vertical. The right plot is labeled Normalized Azimuth Radiation Pattern and is stored as Horizontal. The sheet names XW-24O-OH7G, XW-24O-OH7W, XW-24I-OH7G, and XW-24I-OH7W and shows those two plots for all four part numbers, so the same crops are used on each entry."
     },
     "antenna_id": "mobile-mark:xw-24i-oh7g",
     "rf_interfaces": [
@@ -66111,7 +66112,7 @@
       "sku": "Table prints \"XW 24I-OH7W\" (space). The ship list prints \"XW-24I-OH7W\"; the hyphenated form is used.",
       "beamwidth": "Sheet prints \"Azimuth Beam Width 75 degrees (-3dB), 145 degrees (-6 dB)\" and \"Elevation Beam Width 360 Degrees (+/- 1 dB)\"; entered as printed. Existing XW-24O-OH7G entry shows 360 deg horizontal.",
       "rf_interfaces_counts": "Mobile Mark XW-24O-OH7G and XW-24O-OH7W spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf: \"Connector N Female\" (singular) for Indoor XW-24I-OH7G / XW-24I-OH7W.",
-      "pattern_images": "Cropped from https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf, page 1. The sheet names XW-24O-OH7G, XW-24O-OH7W, XW-24I-OH7G, and XW-24I-OH7W and shows one elevation plot and one azimuth plot for those models. Gray, white, indoor, and outdoor entries use those two plots."
+      "pattern_images": "Cropped from a 600 DPI page render of https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf, page 1. The left plot is labeled Elevation Radiation Pattern and is stored as Vertical. The right plot is labeled Normalized Azimuth Radiation Pattern and is stored as Horizontal. The sheet names XW-24O-OH7G, XW-24O-OH7W, XW-24I-OH7G, and XW-24I-OH7W and shows those two plots for all four part numbers, so the same crops are used on each entry."
     },
     "antenna_id": "mobile-mark:xw-24i-oh7w",
     "rf_interfaces": [
