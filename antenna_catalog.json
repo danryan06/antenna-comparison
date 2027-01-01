@@ -36221,6 +36221,72 @@
     "mount_type": "Wall mount",
     "vswr": "2:1 or less",
     "operating_temp": "-40\u00b0 to 70\u00b0 C",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Port A Horizontal",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-2-4-ghz-port-a-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Port A Vertical",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-2-4-ghz-port-a-vertical.jpg"
+      },
+      {
+        "label": "2.4 GHz Port B Horizontal",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-2-4-ghz-port-b-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Port B Vertical",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-2-4-ghz-port-b-vertical.jpg"
+      },
+      {
+        "label": "2.4 GHz Port C Horizontal",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-2-4-ghz-port-c-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Port C Vertical",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-2-4-ghz-port-c-vertical.jpg"
+      },
+      {
+        "label": "2.4 GHz Port D Horizontal",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-2-4-ghz-port-d-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Port D Vertical",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-2-4-ghz-port-d-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Port A Horizontal",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-5-ghz-port-a-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Port A Vertical",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-5-ghz-port-a-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Port B Horizontal",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-5-ghz-port-b-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Port B Vertical",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-5-ghz-port-b-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Port C Horizontal",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-5-ghz-port-c-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Port C Vertical",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-5-ghz-port-c-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Port D Horizontal",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-5-ghz-port-d-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Port D Vertical",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-5-ghz-port-d-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Cisco installation guide",
@@ -36319,6 +36385,16 @@
     ],
     "vswr": "<2.0",
     "operating_temp": "-30 to 70\u00b0C",
+    "pattern_images": [
+      {
+        "label": "2.4/5 GHz Horizontal",
+        "url": "images/cisco/air-ant2588p4m-ns-pattern-2-4-5-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4/5 GHz Vertical",
+        "url": "images/cisco/air-ant2588p4m-ns-pattern-2-4-5-ghz-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Cisco installation guide",
@@ -43184,6 +43260,72 @@
     "dimensions": "305 x 305 x 32 mm (12.0 in. x 12.0 in x 1.26 in.)",
     "weight": "1.5 kg (3.31 lb)",
     "mount_type": "Mounting bracket to wall or pole",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Port 1 Horizontal",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-2-4-ghz-port-1-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Port 1 Vertical",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-2-4-ghz-port-1-vertical.jpg"
+      },
+      {
+        "label": "5.1 GHz Port 1 Horizontal",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-5-ghz-5-1-port-1-horizontal.jpg"
+      },
+      {
+        "label": "5.1 GHz Port 1 Vertical",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-5-ghz-5-1-port-1-vertical.jpg"
+      },
+      {
+        "label": "5.5 GHz Port 1 Horizontal",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-5-ghz-5-5-port-1-horizontal.jpg"
+      },
+      {
+        "label": "5.5 GHz Port 1 Vertical",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-5-ghz-5-5-port-1-vertical.jpg"
+      },
+      {
+        "label": "5.8 GHz Port 1 Horizontal",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-5-ghz-5-8-port-1-horizontal.jpg"
+      },
+      {
+        "label": "5.8 GHz Port 1 Vertical",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-5-ghz-5-8-port-1-vertical.jpg"
+      },
+      {
+        "label": "2.4 GHz Port 2 Horizontal",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-2-4-ghz-port-2-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Port 2 Vertical",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-2-4-ghz-port-2-vertical.jpg"
+      },
+      {
+        "label": "5.1 GHz Port 2 Horizontal",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-5-ghz-5-1-port-2-horizontal.jpg"
+      },
+      {
+        "label": "5.1 GHz Port 2 Vertical",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-5-ghz-5-1-port-2-vertical.jpg"
+      },
+      {
+        "label": "5.5 GHz Port 2 Horizontal",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-5-ghz-5-5-port-2-horizontal.jpg"
+      },
+      {
+        "label": "5.5 GHz Port 2 Vertical",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-5-ghz-5-5-port-2-vertical.jpg"
+      },
+      {
+        "label": "5.8 GHz Port 2 Horizontal",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-5-ghz-5-8-port-2-horizontal.jpg"
+      },
+      {
+        "label": "5.8 GHz Port 2 Vertical",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-5-ghz-5-8-port-2-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
@@ -43336,6 +43478,24 @@
     "cable_length": "1 m",
     "dimensions": "290mm x 185mm x 50 mm (11.41 inches x 7.28 inches x 1.96 inches)",
     "mount_type": "Mounting bracket to wall or pole",
+    "pattern_images": [
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/aio-hq17020-pattern-5-ghz-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/aio-hq17020-pattern-5-ghz-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Horizontal",
+        "url": "images/extreme/aio-hq17020-pattern-6-ghz-horizontal.jpg"
+      },
+      {
+        "label": "6 GHz Vertical",
+        "url": "images/extreme/aio-hq17020-pattern-6-ghz-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
@@ -43494,6 +43654,32 @@
     "dimensions": "250mm x 250mm x 25mm (9.84in x 9.84in. x 0.98in)",
     "weight": "1.0 kg (2.2 lbs)",
     "mount_type": "Mounting bracket to wall or pole",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/extreme/ai-th08055-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/extreme/ai-th08055-pattern-2-4-ghz-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/ai-th08055-pattern-5-ghz-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/ai-th08055-pattern-5-ghz-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Horizontal",
+        "url": "images/extreme/ai-th08055-pattern-6-ghz-horizontal.jpg"
+      },
+      {
+        "label": "6 GHz Vertical",
+        "url": "images/extreme/ai-th08055-pattern-6-ghz-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
@@ -43577,6 +43763,32 @@
     "dimensions": "370mm x 370mm x 25mm (14.56in x 14.56in. x 0.98in)",
     "weight": "2.34 kg (5.16 lbs)",
     "mount_type": "Mounting bracket to wall or pole",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/extreme/ai-th14035-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/extreme/ai-th14035-pattern-2-4-ghz-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/ai-th14035-pattern-5-ghz-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/ai-th14035-pattern-5-ghz-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Horizontal",
+        "url": "images/extreme/ai-th14035-pattern-6-ghz-horizontal.jpg"
+      },
+      {
+        "label": "6 GHz Vertical",
+        "url": "images/extreme/ai-th14035-pattern-6-ghz-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
