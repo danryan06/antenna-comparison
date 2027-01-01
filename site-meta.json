@@ -684,6 +684,11 @@
  "changes": [
   {
    "date": "2027-01-01",
+   "pr": 101,
+   "title": "Bump the actions group with 2 updates"
+  },
+  {
+   "date": "2027-01-01",
    "pr": 99,
    "title": "Antenna search: vendor-listed applications (\"warehouse\")"
   },
@@ -826,11 +831,6 @@
    "date": "2026-11-24",
    "pr": 70,
    "title": "Finder: compact AP bar, one-line banner, land on results from AP Comparison"
-  },
-  {
-   "date": "2026-11-24",
-   "pr": 69,
-   "title": "Finder: plain-language \"Why this result?\" panel"
   }
  ]
 }
