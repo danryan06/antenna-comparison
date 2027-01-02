@@ -23863,7 +23863,7 @@
     "field_notes": {
       "sku": "Primary identifier is the Ventev manufacturer part number M6012013D1D83620 (how Ventev refers to its antennas); Ventev/Tessco SKU 265253 kept in legacy_sku as a searchable alias.",
       "datasheet": "Missing on-page datasheet PDF (inventory gap).",
-      "pattern_images": "No datasheet PDF available on product page or common upload paths; patterns unavailable."
+      "pattern_images": "No polar radiation-pattern plot. Ventev product page https://ventevinfra.com/product/2-4-5ghz-12-13dbi-wi-fi-directional-antenna-with-8-rpsma-connectors/ has an empty Downloads section and does not link a spec sheet PDF. The product page itself shows the product photo and specification table only."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -25739,7 +25739,7 @@
     ],
     "field_notes": {
       "sku": "Primary identifier is the Ventev manufacturer part number M6110135MP1D3620 (how Ventev refers to its antennas); Ventev/Tessco SKU 374697 kept in legacy_sku as a searchable alias.",
-      "pattern_images": "Dynamic per-figure pymupdf crops; near-zero top pad; short edge ≥~1000px; H/V from nearby H/E-plane labels when present.",
+      "pattern_images": "No polar radiation-pattern plot. Ventev SPEC https://ventevinfra.com/wp-content/uploads/374697.pdf, PDF pages 1.",
       "qc": "Datasheet PDF is a marketing selection slide without usable radiation pattern plots; pattern_images cleared by QC."
     },
     "internal_notes": {
@@ -27515,7 +27515,7 @@
     ],
     "field_notes": {
       "sku": "Primary identifier is the Ventev manufacturer part number TWS244950-RPSMA-W (how Ventev refers to its antennas); Ventev/Tessco SKU 500865 kept in legacy_sku as a searchable alias.",
-      "pattern_images": "Datasheet/product sheet does not include radiation pattern plots.",
+      "pattern_images": "No polar radiation-pattern plot. Ventev SPEC https://ventevinfra.com/wp-content/uploads/vspec_500865rubberduckant_011023.pdf, PDF pages 1.",
       "gain_dbi": "2026-11-22 first-party Ventev correction (audit high confidence)",
       "cable_mount": "Ventev SPEC 500865 rubber duck RPSMA Male; no cable. Direct connector mount. Cited: https://ventevinfra.com/wp-content/uploads/vspec_500865rubberduckant_011023.pdf; https://ventevinfra.com/product/2-4-5ghz-3-5-6dbi-wi-fi-omni-antenna-with-1-rpsma-connector/. FILL A plug cable/mount verification 2026-12-18."
     },
@@ -28118,7 +28118,7 @@
     "field_notes": {
       "sku": "Primary identifier is the Ventev manufacturer part number M7040070O10007GB (how Ventev refers to its antennas); Ventev/Tessco SKU 612235 kept in legacy_sku as a searchable alias.",
       "form": "Inventory classified Patch; datasheet/name indicate Omni — using Omni.",
-      "pattern_images": "No radiation pattern figures extracted from datasheet.",
+      "pattern_images": "No polar radiation-pattern plot. Ventev SPEC https://ventevinfra.com/wp-content/uploads/612235-1.pdf, PDF pages 1-2.",
       "gain_dbi": "Gain from datasheet '4/7' mapped onto bands ['2.4', '5', '6'].",
       "radome": "Cleared SKU erroneously stored as radome (2026-11-22 audit)",
       "dimensions": "From the 612235 sheet (25 diameter x 200 mm; checked by Dan 2026-12-18, since text extraction drops its diameter symbol and a digit). Ventev's 607966 sheet for M7040070O10007B lists 0.98 diameter x 8.27 in (210 mm); the 612235 sheet governs for this SKU.",
@@ -30139,7 +30139,7 @@
     ],
     "field_notes": {
       "sku": "Primary identifier is the Ventev manufacturer part number M6040070MP1D103688 (how Ventev refers to its antennas); Ventev/Tessco SKU 607085 kept in legacy_sku as a searchable alias.",
-      "pattern_images": "No radiation pattern figures extracted from datasheet.",
+      "pattern_images": "No polar radiation-pattern plot. Ventev SPEC https://ventevinfra.com/wp-content/uploads/vspecs_607085_MimoPatch_072324-3.pdf, PDF pages 1.",
       "gain_dbi": "Gain from datasheet '4/7/7' mapped onto bands ['2.4', '5', '6'].",
       "polarization": "2026-11-22 first-party Ventev correction (audit high confidence)"
     },
@@ -34364,7 +34364,7 @@
     ],
     "field_notes": {
       "sku": "Primary identifier is the Ventev manufacturer part number M6080080P1D63620 (how Ventev refers to its antennas); Ventev/Tessco SKU 237129 kept in legacy_sku as a searchable alias.",
-      "pattern_images": "No radiation pattern figures extracted from datasheet.",
+      "pattern_images": "Ventev SPEC https://ventevinfra.com/wp-content/uploads/vspecs_237129Directional_110222.pdf, PDF page 1. Radiation patterns for 2.4 GHz and 5 GHz, vertical and horizontal.",
       "weight": "2026-11-22 first-party Ventev correction (audit high confidence)",
       "mount_type": "2026-11-22 first-party Ventev correction (audit high confidence)",
       "polarization": "2026-11-22 first-party Ventev correction (audit high confidence)",
@@ -40706,6 +40706,72 @@
     "ip_rating": "IP54",
     "vswr": "2:1 or less",
     "operating_temp": "-40° to 70° C",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Port A Horizontal",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-2-4-ghz-port-a-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Port A Vertical",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-2-4-ghz-port-a-vertical.jpg"
+      },
+      {
+        "label": "2.4 GHz Port B Horizontal",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-2-4-ghz-port-b-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Port B Vertical",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-2-4-ghz-port-b-vertical.jpg"
+      },
+      {
+        "label": "2.4 GHz Port C Horizontal",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-2-4-ghz-port-c-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Port C Vertical",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-2-4-ghz-port-c-vertical.jpg"
+      },
+      {
+        "label": "2.4 GHz Port D Horizontal",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-2-4-ghz-port-d-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Port D Vertical",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-2-4-ghz-port-d-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Port A Horizontal",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-5-ghz-port-a-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Port A Vertical",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-5-ghz-port-a-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Port B Horizontal",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-5-ghz-port-b-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Port B Vertical",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-5-ghz-port-b-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Port C Horizontal",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-5-ghz-port-c-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Port C Vertical",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-5-ghz-port-c-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Port D Horizontal",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-5-ghz-port-d-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Port D Vertical",
+        "url": "images/cisco/air-ant2566p4w-ds-pattern-5-ghz-port-d-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Cisco installation guide",
@@ -40773,7 +40839,8 @@
     "field_notes": {
       "self_identifying": "Vendor: 'The antenna also includes self-identifying circuitry.' DART (-DS) variant; separate entry from AIR-ANT2566P4W-R and -RS.",
       "gain_dbi": "Spec table gives 6 dBi (2.4 GHz) and 5 dBi (5 GHz); the -R/-RS entries on the site list 6/6.",
-      "rf_interfaces": "cable.length_mm 914 is the vendor's 91.4 cm written in millimetres, as in the sibling DART entries."
+      "rf_interfaces": "cable.length_mm 914 is the vendor's 91.4 cm written in millimetres, as in the sibling DART entries.",
+      "pattern_images": "Cisco installation guide https://www.cisco.com/c/en/us/td/docs/wireless/antenna/installation/guide/ant2566p4w-ds.html, PDF pages 3-18, Figures 1-16. Azimuth plots are stored as Horizontal and elevation plots as Vertical, one image per port and band."
     }
   },
   {
@@ -40817,6 +40884,16 @@
     ],
     "vswr": "<2.0",
     "operating_temp": "-30 to 70°C",
+    "pattern_images": [
+      {
+        "label": "2.4/5 GHz Horizontal",
+        "url": "images/cisco/air-ant2588p4m-ns-pattern-2-4-5-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4/5 GHz Vertical",
+        "url": "images/cisco/air-ant2588p4m-ns-pattern-2-4-5-ghz-vertical.jpg"
+      }
+    ],
     "datasheet_urls": [
       {
         "label": "Cisco installation guide",
@@ -40839,7 +40916,8 @@
       "self_identifying": "Vendor says the antenna \"includes self-identifying circuitry\". The mount diagram marks \"Port A (SIA supported)\" and \"Ports B, C, C (Non SIA)\".",
       "weight": "Weight is stated without mount.",
       "included_parts": "Datasheet says \"Remove antenna and mount kit from packaging\" but does not state the kit's part list or quantity. Cable is not described as included; Cisco offers AIR-CAB005LL-N and AIR-CAB010LL-N cables for purchase.",
-      "model": "The About text names 'AIR-ANT2588P4M-N' while the page title and spec heading say AIR-ANT2588P4M-NS. Entry kept as -NS (page title); the text also says the antenna includes self-identifying circuitry."
+      "model": "The About text names 'AIR-ANT2588P4M-N' while the page title and spec heading say AIR-ANT2588P4M-NS. Entry kept as -NS (page title); the text also says the antenna includes self-identifying circuitry.",
+      "pattern_images": "Cisco installation guide https://www.cisco.com/c/en/us/td/docs/wireless/antenna/installation/guide/b-air-ant2588p4m-ns.html, PDF page 4 azimuth (Horizontal) and PDF page 5 elevation (Vertical). Each chart overlays the 2.4 GHz and 5 GHz traces, so each plane is one image."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -48427,6 +48505,72 @@
   {
     "vendor": "Extreme",
     "sku": "AIO-DD15020-RPSMA",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Port 1 Horizontal",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-2-4-ghz-port-1-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Port 1 Vertical",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-2-4-ghz-port-1-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Port 1 Horizontal",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-5-ghz-5-1-port-1-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Port 1 Vertical",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-5-ghz-5-1-port-1-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Port 1 Horizontal",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-5-ghz-5-5-port-1-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Port 1 Vertical",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-5-ghz-5-5-port-1-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Port 1 Horizontal",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-5-ghz-5-8-port-1-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Port 1 Vertical",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-5-ghz-5-8-port-1-vertical.jpg"
+      },
+      {
+        "label": "2.4 GHz Port 2 Horizontal",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-2-4-ghz-port-2-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Port 2 Vertical",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-2-4-ghz-port-2-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Port 2 Horizontal",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-5-ghz-5-1-port-2-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Port 2 Vertical",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-5-ghz-5-1-port-2-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Port 2 Horizontal",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-5-ghz-5-5-port-2-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Port 2 Vertical",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-5-ghz-5-5-port-2-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Port 2 Horizontal",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-5-ghz-5-8-port-2-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Port 2 Vertical",
+        "url": "images/extreme/aio-dd15020-rpsma-pattern-5-ghz-5-8-port-2-vertical.jpg"
+      }
+    ],
     "antenna_id": "extreme:aio-dd15020-rpsma",
     "name": "Dual-band indoor/outdoor panel, RP-SMA",
     "form": "Patch",
@@ -48457,7 +48601,8 @@
       "indoor_outdoor": "Indoor/Outdoor from the part number (decode page: \"AIO = indoor and outdoor\"), per Dan, 2026-12-16. The guide's spec table says \"Indoor\": \"AIO- Indoor Panel 2, RP-SMA 12 / 15 / N/A 45°/20° 45°/20°\".",
       "connector": "RP-SMA connectors must be weatherized before outdoor use (Extreme). Decode page: \"Some AIO - indoor and outdoor - antennas have a RP-SMA connector, which has to be weatherized before you use them outdoors.\"",
       "mating": "https://documentation.extremenetworks.com/AIO-DD15020-RPSMA_Technical_Specification.pdf page 1: CONNECTOR TYPE \"RP-SMA male\" on the pigtails. Extreme calls its own AP RP-SMA ports jacks (Wi-Fi 6 Antennas Guide: \"reverse polarity SMA jack\"), and this antenna is sold for those APs, so its \"RP-SMA Male\" pigtails are plugs. Verified with Dan 2026-12-19.",
-      "cable": "Same sheet ordering description: \"with two (2) 100-cm (39.3 inch.) RP-SMA cable\". cable.included true, length_mm 1000 (100 cm), attachment pigtail. Cable type and removable are not stated. Wi-Fi 7 install AIO-DD15020-RPSMA: \"Attach the 2 cables to the AP\"."
+      "cable": "Same sheet ordering description: \"with two (2) 100-cm (39.3 inch.) RP-SMA cable\". cable.included true, length_mm 1000 (100 cm), attachment pigtail. Cable type and removable are not stated. Wi-Fi 7 install AIO-DD15020-RPSMA: \"Attach the 2 cables to the AP\".",
+      "pattern_images": "Extreme AIO-DD15020-RPSMA technical specification (9039602-00 Rev AA) https://documentation.extremenetworks.com/AIO-DD15020-RPSMA_Technical_Specification.pdf, PDF pages 3-6. Each frequency shows a separate E-Plane chart and H-Plane chart. PDF page 2 drawing labels connector 1/A as V-Pol and connector 2/B as H-Pol. For the V-Pol port, E-Plane is stored as Vertical and H-Plane as Horizontal. For the H-Pol port, E-Plane is stored as Horizontal and H-Plane as Vertical."
     },
     "datasheet_urls": [
       {
@@ -48518,6 +48663,56 @@
   {
     "vendor": "Extreme",
     "sku": "AIO-DQ15021-RPSMA",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/extreme/aio-dq15021-rpsma-pattern-2-4-ghz-vertical.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/extreme/aio-dq15021-rpsma-pattern-2-4-ghz-2-45-vertical.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/extreme/aio-dq15021-rpsma-pattern-2-4-ghz-2-5-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/aio-dq15021-rpsma-pattern-5-ghz-4-9-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/aio-dq15021-rpsma-pattern-5-ghz-5-5-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/aio-dq15021-rpsma-pattern-5-ghz-5-9-vertical.jpg"
+      },
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/extreme/aio-dq15021-rpsma-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/extreme/aio-dq15021-rpsma-pattern-2-4-ghz-2-45-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/extreme/aio-dq15021-rpsma-pattern-2-4-ghz-2-5-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/aio-dq15021-rpsma-pattern-5-ghz-4-5-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/aio-dq15021-rpsma-pattern-5-ghz-4-9-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/aio-dq15021-rpsma-pattern-5-ghz-5-95-horizontal.jpg"
+      }
+    ],
     "antenna_id": "extreme:aio-dq15021-rpsma",
     "name": "Dual-band indoor/outdoor panel, RP-SMA",
     "form": "Patch",
@@ -48546,12 +48741,17 @@
       "beamwidth": "Horizontal 21° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 47°/20°, Vertical 48°/18°. Vertical not stated: the guide does not label the pairs per band.",
       "lead_count": "Install text: 'Attach the 4 cables to the AP' (matches part-number feed Q).",
       "connector": "RP-SMA connectors must be weatherized before outdoor use (Extreme). Decode page: \"Some AIO - indoor and outdoor - antennas have a RP-SMA connector, which has to be weatherized before you use them outdoors.\"",
-      "mating": "https://documentation.extremenetworks.com/AIO-DQ15021-RPSMA_Antenna_Technical_Specifications.pdf page 1: four RPSMA pigtails. Extreme calls its own AP RP-SMA ports jacks (Wi-Fi 6 Antennas Guide: \"reverse polarity SMA jack\"), and this antenna is sold for those APs, so its pigtails are plugs. The photo alone was not clear enough (audit 2026-12-19). Verified with Dan 2026-12-19."
+      "mating": "https://documentation.extremenetworks.com/AIO-DQ15021-RPSMA_Antenna_Technical_Specifications.pdf page 1: four RPSMA pigtails. Extreme calls its own AP RP-SMA ports jacks (Wi-Fi 6 Antennas Guide: \"reverse polarity SMA jack\"), and this antenna is sold for those APs, so its pigtails are plugs. The photo alone was not clear enough (audit 2026-12-19). Verified with Dan 2026-12-19.",
+      "pattern_images": "Extreme AIO-DQ15021-RPSMA technical specifications (9039486-00 Rev AC) https://documentation.extremenetworks.com/AIO-DQ15021-RPSMA_Antenna_Technical_Specifications.pdf, PDF pages 2-3 vertical patterns and PDF pages 4-5 horizontal patterns. Each frequency figure shows two unlabeled polar charts, stored as one image. Sheet frequencies: 2.4, 2.45, and 2.5 GHz; 4.9, 5.5, and 5.9 GHz vertical; 4.5, 4.9, and 5.95 GHz horizontal."
     },
     "datasheet_urls": [
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AIO-DQ15021-RPSMA technical specifications (9039486-00 Rev AC)",
+        "url": "https://documentation.extremenetworks.com/AIO-DQ15021-RPSMA_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -48564,6 +48764,11 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AIO-DQ15021-RPSMA technical specifications (9039486-00 Rev AC)",
+        "id": "AIO-DQ15021-RPSMA_Antenna_Technical_Specifications",
+        "url": "https://documentation.extremenetworks.com/AIO-DQ15021-RPSMA_Antenna_Technical_Specifications.pdf"
       }
     ],
     "rf_interfaces": [
@@ -48597,6 +48802,24 @@
   {
     "vendor": "Extreme",
     "sku": "AIO-HQ17020",
+    "pattern_images": [
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/aio-hq17020-pattern-5-ghz-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/aio-hq17020-pattern-5-ghz-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Horizontal",
+        "url": "images/extreme/aio-hq17020-pattern-6-ghz-horizontal.jpg"
+      },
+      {
+        "label": "6 GHz Vertical",
+        "url": "images/extreme/aio-hq17020-pattern-6-ghz-vertical.jpg"
+      }
+    ],
     "antenna_id": "extreme:aio-hq17020",
     "name": "Dual-band (5/6 GHz) indoor/outdoor panel, RP-SMA",
     "form": "Patch",
@@ -48627,7 +48850,8 @@
       "connector": "RP-SMA connectors must be weatherized before outdoor use (Extreme). Decode page: \"Some AIO - indoor and outdoor - antennas have a RP-SMA connector, which has to be weatherized before you use them outdoors.\"",
       "indoor_outdoor": "Indoor/Outdoor from the part number (decode page: \"AIO = indoor and outdoor\"), per Dan, 2026-12-16. The guide's spec table says \"Indoor\": \"AIO-HQ17020 Indoor Panel 4, RP-SMA n/a / 16.4 / 17.0 21°/20° 20°/16°\". The table adds \"(Indoor use. For outdoor use, connectors must be weatherized.)\" and the install steps say \"The AIO-HQ17020 is considered an indoor antenna. If the antenna is deployed outdoor, weatherize the RP-SMA connectors.\"",
       "mating": "https://documentation.extremenetworks.com/AIO-HQ17020_Antenna_Technical_Specifications.pdf page 1: \"detachable 1 meter 4-port RP-SMA cable\" and \"1000mm RP-SMA*4\", without plug/jack. FCC ID QXO-AP4020FX antenna exhibit https://fccid.io/m/3c3d43d90b603623a2e424407588c498df4d810dfa5ca3ad3290967ef9ae0e7e.pdf PIGTAILS \"1000mm /RP SMA*4\". Page 1 photo shows connectors at the antenna body; the AP-facing cable ends are not shown. Left null.",
-      "cable": "Same Extreme sheet ordering line: \"detachable 1 meter 4-port RP-SMA cable\". cable.included true, length_mm 1000, removable true, attachment pigtail. Cable type is not stated."
+      "cable": "Same Extreme sheet ordering line: \"detachable 1 meter 4-port RP-SMA cable\". cable.included true, length_mm 1000, removable true, attachment pigtail. Cable type is not stated.",
+      "pattern_images": "Extreme AIO-HQ17020 technical specifications (9039485-00 Rev AB) https://documentation.extremenetworks.com/AIO-HQ17020_Antenna_Technical_Specifications.pdf, PDF page 2. Vertical patterns are the top pair and horizontal patterns are the bottom pair, 5 GHz left and 6 GHz right."
     },
     "datasheet_urls": [
       {
@@ -48688,6 +48912,32 @@
   {
     "vendor": "Extreme",
     "sku": "AI-TH06120",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/extreme/ai-th06120-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/extreme/ai-th06120-pattern-2-4-ghz-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/ai-th06120-pattern-5-ghz-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/ai-th06120-pattern-5-ghz-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Horizontal",
+        "url": "images/extreme/ai-th06120-pattern-6-ghz-horizontal.jpg"
+      },
+      {
+        "label": "6 GHz Vertical",
+        "url": "images/extreme/ai-th06120-pattern-6-ghz-vertical.jpg"
+      }
+    ],
     "antenna_id": "extreme:ai-th06120",
     "name": "Tri-band indoor panel, RP-SMA",
     "form": "Patch",
@@ -48718,12 +48968,17 @@
       "gain_dbi": "From the guide's spec table row for this model: \"6 / 6 / 6\" (2.4/5.0/6.0 GHz columns). Part-number gain digits are not used.",
       "beamwidth": "Horizontal 120° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 120°/120°, Vertical 60°/50°. Vertical not stated: the guide does not label the pairs per band.",
       "lead_count": "Install text: 'Attach the 6 cables to the AP' (matches part-number feed H).",
-      "mating": "https://documentation.extremenetworks.com/AI-TH06120_Antenna_Technical_Specifications.pdf page 1: PIGTAILS \"1 meter / RP-SMA Male *6\". Extreme calls its own AP RP-SMA ports jacks (Wi-Fi 6 Antennas Guide: \"reverse polarity SMA jack\"), and this antenna is sold for those APs, so its \"RP-SMA Male\" pigtails are plugs. Verified with Dan 2026-12-19."
+      "mating": "https://documentation.extremenetworks.com/AI-TH06120_Antenna_Technical_Specifications.pdf page 1: PIGTAILS \"1 meter / RP-SMA Male *6\". Extreme calls its own AP RP-SMA ports jacks (Wi-Fi 6 Antennas Guide: \"reverse polarity SMA jack\"), and this antenna is sold for those APs, so its \"RP-SMA Male\" pigtails are plugs. Verified with Dan 2026-12-19.",
+      "pattern_images": "Extreme AI-TH06120 technical specifications (9039455-00 Rev AC) https://documentation.extremenetworks.com/AI-TH06120_Antenna_Technical_Specifications.pdf, PDF page 2 vertical patterns and PDF page 3 horizontal patterns, 2.4 GHz, 5 GHz, and 6 GHz."
     },
     "datasheet_urls": [
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AI-TH06120 technical specifications (9039455-00 Rev AC)",
+        "url": "https://documentation.extremenetworks.com/AI-TH06120_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -48736,6 +48991,11 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AI-TH06120 technical specifications (9039455-00 Rev AC)",
+        "id": "AI-TH06120_Antenna_Technical_Specifications",
+        "url": "https://documentation.extremenetworks.com/AI-TH06120_Antenna_Technical_Specifications.pdf"
       }
     ],
     "rf_interfaces": [
@@ -48769,6 +49029,32 @@
   {
     "vendor": "Extreme",
     "sku": "AI-TH08055",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/extreme/ai-th08055-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/extreme/ai-th08055-pattern-2-4-ghz-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/ai-th08055-pattern-5-ghz-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/ai-th08055-pattern-5-ghz-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Horizontal",
+        "url": "images/extreme/ai-th08055-pattern-6-ghz-horizontal.jpg"
+      },
+      {
+        "label": "6 GHz Vertical",
+        "url": "images/extreme/ai-th08055-pattern-6-ghz-vertical.jpg"
+      }
+    ],
     "antenna_id": "extreme:ai-th08055",
     "name": "Tri-band indoor panel, RP-SMA",
     "form": "Patch",
@@ -48800,7 +49086,8 @@
       "beamwidth": "Horizontal 55° from part number positions 8-10 (decode page: \"055 = 55 degree\"). Conflict: the matrix horizontal pair is 65°/55°, which does not start with 55°; part-number value kept. Matrix pairs for this row: Horizontal 65°/55°, Vertical 65°/65°. Vertical not stated: the guide does not label the pairs per band.",
       "lead_count": "Install text: 'Attach the 6 cables to the AP' (6 feeds, matches part-number feed H).",
       "mating": "https://documentation.extremenetworks.com/AI-TH08055_Antenna_Technical_Specifications.pdf page 1: PIGTAILS \"1 meter / RP-SMA Male*6\". Extreme calls its own AP RP-SMA ports jacks (Wi-Fi 6 Antennas Guide: \"reverse polarity SMA jack\"), and this antenna is sold for those APs, so its \"RP-SMA Male\" pigtails are plugs. Verified with Dan 2026-12-19.",
-      "cable": "Same sheet page 1 PIGTAILS: \"1 meter / RP-SMA Male*6\". cable.included true, length_mm 1000, attachment pigtail. Cable type and whether the pigtails detach are not stated. Wi-Fi 7 Antenna Guide install AI-TH08055: \"Attach the 6 cables to the AP\"."
+      "cable": "Same sheet page 1 PIGTAILS: \"1 meter / RP-SMA Male*6\". cable.included true, length_mm 1000, attachment pigtail. Cable type and whether the pigtails detach are not stated. Wi-Fi 7 Antenna Guide install AI-TH08055: \"Attach the 6 cables to the AP\".",
+      "pattern_images": "Extreme AI-TH08055 technical specifications (9039454-00 Rev AC) https://documentation.extremenetworks.com/AI-TH08055_Antenna_Technical_Specifications.pdf, PDF page 2 vertical patterns and PDF page 3 horizontal patterns, 2.4 GHz, 5 GHz, and 6 GHz."
     },
     "datasheet_urls": [
       {
@@ -48885,6 +49172,32 @@
     "lead_count": 6,
     "dimensions": "370mm x 370mm x 25mm (14.56in x 14.56in. x 0.98in)",
     "weight": "2.34 kg (5.16 lbs)",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/extreme/ai-th14035-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/extreme/ai-th14035-pattern-2-4-ghz-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/ai-th14035-pattern-5-ghz-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/ai-th14035-pattern-5-ghz-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Horizontal",
+        "url": "images/extreme/ai-th14035-pattern-6-ghz-horizontal.jpg"
+      },
+      {
+        "label": "6 GHz Vertical",
+        "url": "images/extreme/ai-th14035-pattern-6-ghz-vertical.jpg"
+      }
+    ],
     "antenna_id": "extreme:ai-th14035",
     "rf_interfaces": [
       {
@@ -48946,13 +49259,68 @@
       "lead_count": "Conflict: spec table row says Panel 6 (6 RP-SMA connectors); install text says \"Attach the 4 cables to the AP for the specified frequencies.\" Spec table value (6) used.",
       "mating": "Same sheet page 1 PIGTAILS: \"SMA Female*6\". The title, ordering line, and Wi-Fi 7 matrix say RP-SMA, so this is treated as an RP-SMA female wording. RP-SMA male/female does not settle mating. Page 1 photo shows black cables at the antenna rear; the AP-facing ends are not readable. Left null.",
       "connector_family": "Family stays rp-sma. Sheet https://documentation.extremenetworks.com/AI-TH14035_Antenna_Technical_Specifications.pdf page 1 title and ordering line: \"6 port RP-SMA\". Wi-Fi 7 Antenna Guide Antenna Specifications Matrix: AI-TH14035 \"6, RP-SMA\". Install AI-TH14035 page 25: \"Tighten the RP-SMA connectors\". Page 1 PIGTAILS says \"SMA Female*6\", which conflicts with those RP-SMA lines and was not used to change the family.",
-      "cable": "Sheet page 1 lists PIGTAILS and the photo shows leads on the rear. cable.included true, attachment pigtail. The individual sheet does not state cable length or type, so length_mm and type stay null. Wi-Fi 7 install says \"Attach the 4 cables\" while the matrix and lead count are 6; length is still unpublished."
+      "cable": "Sheet page 1 lists PIGTAILS and the photo shows leads on the rear. cable.included true, attachment pigtail. The individual sheet does not state cable length or type, so length_mm and type stay null. Wi-Fi 7 install says \"Attach the 4 cables\" while the matrix and lead count are 6; length is still unpublished.",
+      "pattern_images": "Extreme AI-TH14035 technical specifications (9039459-00 Rev AC) https://documentation.extremenetworks.com/AI-TH14035_Antenna_Technical_Specifications.pdf, PDF page 2 vertical patterns and PDF page 3 horizontal patterns, 2.4 GHz, 5 GHz, and 6 GHz."
     },
     "mount_type": "Mounting bracket to wall or pole"
   },
   {
     "vendor": "Extreme",
     "sku": "AI-TP05360",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Antenna 1",
+        "url": "images/extreme/ai-tp05360-pattern-2-4-ghz-antenna-1-horizontal-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Antenna 1",
+        "url": "images/extreme/ai-tp05360-pattern-5-ghz-antenna-1-horizontal-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Antenna 1",
+        "url": "images/extreme/ai-tp05360-pattern-6-ghz-antenna-1-horizontal-vertical.jpg"
+      },
+      {
+        "label": "2.4 GHz Antenna 2",
+        "url": "images/extreme/ai-tp05360-pattern-2-4-ghz-antenna-2-horizontal-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Antenna 2",
+        "url": "images/extreme/ai-tp05360-pattern-5-ghz-antenna-2-horizontal-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Antenna 2",
+        "url": "images/extreme/ai-tp05360-pattern-6-ghz-antenna-2-horizontal-vertical.jpg"
+      },
+      {
+        "label": "2.4 GHz Antenna 3",
+        "url": "images/extreme/ai-tp05360-pattern-2-4-ghz-antenna-3-horizontal-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Antenna 3",
+        "url": "images/extreme/ai-tp05360-pattern-5-ghz-antenna-3-horizontal-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Antenna 3",
+        "url": "images/extreme/ai-tp05360-pattern-6-ghz-antenna-3-horizontal-vertical.jpg"
+      },
+      {
+        "label": "2.4 GHz Antenna 4",
+        "url": "images/extreme/ai-tp05360-pattern-2-4-ghz-antenna-4-horizontal-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Antenna 4",
+        "url": "images/extreme/ai-tp05360-pattern-5-ghz-antenna-4-horizontal-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Antenna 4",
+        "url": "images/extreme/ai-tp05360-pattern-6-ghz-antenna-4-horizontal-vertical.jpg"
+      },
+      {
+        "label": "2.4 GHz IoT",
+        "url": "images/extreme/ai-tp05360-pattern-2-4-ghz-iot-horizontal-vertical.jpg"
+      }
+    ],
     "name": "Tri-band indoor omni, RP-SMA",
     "form": "Omni",
     "indoor_outdoor": "Indoor",
@@ -49008,6 +49376,10 @@
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AI-TP05360 technical specifications (9039483-00 Rev AA)",
+        "url": "https://documentation.extremenetworks.com/AI-TP05360_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -49020,6 +49392,11 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AI-TP05360 technical specifications (9039483-00 Rev AA)",
+        "id": "AI-TP05360_Antenna_Technical_Specifications",
+        "url": "https://documentation.extremenetworks.com/AI-TP05360_Antenna_Technical_Specifications.pdf"
       }
     ],
     "field_notes": {
@@ -49027,12 +49404,39 @@
       "gain_dbi": "From the guide's spec table row for this model: \"4.4 / 5.2 / 4.7\" (2.4/5.0/6.0 GHz columns). Part-number gain digits are not used.",
       "beamwidth": "Horizontal 360° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 21°/20°, Vertical 20°/16°. Conflict: the matrix pairs are directional (Tables 9 and 11 and the HTML matrix) and match the AIO-HQ17020 row, which contradicts the 360° from the part number; part-number value kept. Vertical not stated: the guide does not label the pairs per band.",
       "lead_count": "Matrix Connectors column gives 5 RP-SMA connectors for this model.",
-      "mating": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf: Extreme Wi-Fi 7 Antenna Guide install: thread antennas onto AP RP-SMA connectors = plug"
+      "mating": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf: Extreme Wi-Fi 7 Antenna Guide install: thread antennas onto AP RP-SMA connectors = plug",
+      "pattern_images": "Extreme AI-TP05360 technical specifications (9039483-00 Rev AA) https://documentation.extremenetworks.com/AI-TP05360_Antenna_Technical_Specifications.pdf, PDF pages 2-7. Each figure shows three plane cuts for one antenna or the IoT lead, with frequency traces overlaid. Page 2 Antenna 1 at 2 GHz; page 3 Antenna 1 at 5 GHz and 6 GHz; page 4 Antenna 2; page 5 Antenna 3; page 6 Antenna 4; page 7 IoT at 2 GHz. The sheet labels the low band 2 GHz."
     }
   },
   {
     "vendor": "Extreme",
     "sku": "AI-TQ06120",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/extreme/ai-tq06120-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/extreme/ai-tq06120-pattern-2-4-ghz-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/ai-tq06120-pattern-5-ghz-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/ai-tq06120-pattern-5-ghz-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Horizontal",
+        "url": "images/extreme/ai-tq06120-pattern-6-ghz-horizontal.jpg"
+      },
+      {
+        "label": "6 GHz Vertical",
+        "url": "images/extreme/ai-tq06120-pattern-6-ghz-vertical.jpg"
+      }
+    ],
     "name": "Tri-band indoor panel, RP-SMA",
     "form": "Patch",
     "indoor_outdoor": "Indoor",
@@ -49088,6 +49492,10 @@
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AI-TQ06120 technical specifications (9039453-00 Rev AC)",
+        "url": "https://documentation.extremenetworks.com/AI-TQ06120_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -49100,6 +49508,11 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AI-TQ06120 technical specifications (9039453-00 Rev AC)",
+        "id": "AI-TQ06120_Antenna_Technical_Specifications",
+        "url": "https://documentation.extremenetworks.com/AI-TQ06120_Antenna_Technical_Specifications.pdf"
       }
     ],
     "field_notes": {
@@ -49107,13 +49520,40 @@
       "gain_dbi": "From the guide's spec table row for this model: \"6 / 6 / 6\" (2.4/5.0/6.0 GHz columns). Part-number gain digits are not used.",
       "beamwidth": "Horizontal 120° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 120°/120°, Vertical 60°/50°. Vertical not stated: the guide does not label the pairs per band.",
       "lead_count": "Matrix Connectors column gives 4 RP-SMA connectors for this model.",
-      "mating": "https://documentation.extremenetworks.com/AI-TQ06120_Antenna_Technical_Specifications.pdf page 1: PIGTAILS \"1 meter / RP-SMA Male*4\". Extreme calls its own AP RP-SMA ports jacks (Wi-Fi 6 Antennas Guide: \"reverse polarity SMA jack\"), and this antenna is sold for those APs, so its \"RP-SMA Male\" pigtails are plugs. Verified with Dan 2026-12-19."
+      "mating": "https://documentation.extremenetworks.com/AI-TQ06120_Antenna_Technical_Specifications.pdf page 1: PIGTAILS \"1 meter / RP-SMA Male*4\". Extreme calls its own AP RP-SMA ports jacks (Wi-Fi 6 Antennas Guide: \"reverse polarity SMA jack\"), and this antenna is sold for those APs, so its \"RP-SMA Male\" pigtails are plugs. Verified with Dan 2026-12-19.",
+      "pattern_images": "Extreme AI-TQ06120 technical specifications (9039453-00 Rev AC) https://documentation.extremenetworks.com/AI-TQ06120_Antenna_Technical_Specifications.pdf, PDF page 2 vertical patterns and PDF page 3 horizontal patterns, 2.4 GHz, 5 GHz, and 6 GHz."
     },
     "mount_type": "Mounting bracket to wall or pole"
   },
   {
     "vendor": "Extreme",
     "sku": "AI-TQ08055",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/extreme/ai-tq08055-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/extreme/ai-tq08055-pattern-2-4-ghz-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/ai-tq08055-pattern-5-ghz-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/ai-tq08055-pattern-5-ghz-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Horizontal",
+        "url": "images/extreme/ai-tq08055-pattern-6-ghz-horizontal.jpg"
+      },
+      {
+        "label": "6 GHz Vertical",
+        "url": "images/extreme/ai-tq08055-pattern-6-ghz-vertical.jpg"
+      }
+    ],
     "name": "Tri-band indoor panel, RP-SMA",
     "form": "Patch",
     "indoor_outdoor": "Indoor",
@@ -49169,6 +49609,10 @@
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AI-TQ08055 technical specifications (9039452-00 AC)",
+        "url": "https://documentation.extremenetworks.com/AI-TQ08055_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -49181,6 +49625,11 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AI-TQ08055 technical specifications (9039452-00 AC)",
+        "id": "AI-TQ08055_Antenna_Technical_Specifications",
+        "url": "https://documentation.extremenetworks.com/AI-TQ08055_Antenna_Technical_Specifications.pdf"
       }
     ],
     "field_notes": {
@@ -49188,13 +49637,40 @@
       "gain_dbi": "From the guide's spec table row for this model: \"7 / 6 / 6\" (2.4/5.0/6.0 GHz columns). Part-number gain digits are not used.",
       "beamwidth": "Horizontal 55° from part number positions 8-10 (decode page: \"055 = 55 degree\"). Conflict: the matrix horizontal pair is 65°/55°, which does not start with 55°; part-number value kept. Matrix pairs for this row: Horizontal 65°/55°, Vertical 65°/55°. Vertical not stated: the guide does not label the pairs per band.",
       "lead_count": "Matrix Connectors column gives 4 RP-SMA connectors for this model.",
-      "mating": "https://documentation.extremenetworks.com/AI-TQ08055_Antenna_Technical_Specifications.pdf page 1: PIGTAILS \"1-meter / RP-SMA Male*4\". Extreme calls its own AP RP-SMA ports jacks (Wi-Fi 6 Antennas Guide: \"reverse polarity SMA jack\"), and this antenna is sold for those APs, so its \"RP-SMA Male\" pigtails are plugs. Verified with Dan 2026-12-19."
+      "mating": "https://documentation.extremenetworks.com/AI-TQ08055_Antenna_Technical_Specifications.pdf page 1: PIGTAILS \"1-meter / RP-SMA Male*4\". Extreme calls its own AP RP-SMA ports jacks (Wi-Fi 6 Antennas Guide: \"reverse polarity SMA jack\"), and this antenna is sold for those APs, so its \"RP-SMA Male\" pigtails are plugs. Verified with Dan 2026-12-19.",
+      "pattern_images": "Extreme AI-TQ08055 technical specifications (9039452-00 AC) https://documentation.extremenetworks.com/AI-TQ08055_Antenna_Technical_Specifications.pdf, PDF page 2 vertical patterns and PDF page 3 horizontal patterns, 2.4 GHz, 5 GHz, and 6 GHz."
     },
     "mount_type": "Mounting bracket to wall or pole"
   },
   {
     "vendor": "Extreme",
     "sku": "AI-TS06360",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/extreme/ai-ts06360-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/extreme/ai-ts06360-pattern-2-4-ghz-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/ai-ts06360-pattern-5-ghz-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/ai-ts06360-pattern-5-ghz-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Horizontal",
+        "url": "images/extreme/ai-ts06360-pattern-6-ghz-horizontal.jpg"
+      },
+      {
+        "label": "6 GHz Vertical",
+        "url": "images/extreme/ai-ts06360-pattern-6-ghz-vertical.jpg"
+      }
+    ],
     "name": "Tri-band indoor dipole, RP-SMA",
     "form": "Omni",
     "indoor_outdoor": "Indoor",
@@ -49250,6 +49726,10 @@
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AI-TS06360 technical specifications (9039451-00 Rev AC)",
+        "url": "https://documentation.extremenetworks.com/AI-TS06360_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -49262,6 +49742,11 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AI-TS06360 technical specifications (9039451-00 Rev AC)",
+        "id": "AI-TS06360_Antenna_Technical_Specifications",
+        "url": "https://documentation.extremenetworks.com/AI-TS06360_Antenna_Technical_Specifications.pdf"
       }
     ],
     "field_notes": {
@@ -49270,12 +49755,31 @@
       "beamwidth": "Horizontal 360° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Conflict: matrix pairs are directional and contradict the 360° from the part number (the horizontal pair 65°/55° is the AI-TQ08055 row's). Matrix pairs for this row: Horizontal 65°/55°; Vertical 65°/55° in Tables 9 and 11 and the HTML matrix, but PDF Table 8 (AP4020X) gives \"AI-TS06360 Indoor Dipole 1, RP-SMA 3/5/5 65°/55° 65°/65°\" (vertical 65°/65°). Part-number value kept. Vertical not stated: the guide does not label the pairs per band.",
       "lead_count": "Matrix Connectors column gives 1 RP-SMA connectors for this model.",
       "mating": "https://documentation.extremenetworks.com/AI-TS06360_Antenna_Technical_Specifications.pdf page 1 PIGTAILS: \"158 mm RP-SMA PLUG\" = plug.",
-      "cable": "https://documentation.extremenetworks.com/AI-TS06360_Antenna_Technical_Specifications.pdf page 1 TECHNICAL SPECIFICATIONS PIGTAILS: \"158 mm RP-SMA PLUG\" (length_mm 158; type not named). Mating already plug; note also strengthens mating from RP-SMA PLUG."
+      "cable": "https://documentation.extremenetworks.com/AI-TS06360_Antenna_Technical_Specifications.pdf page 1 TECHNICAL SPECIFICATIONS PIGTAILS: \"158 mm RP-SMA PLUG\" (length_mm 158; type not named). Mating already plug; note also strengthens mating from RP-SMA PLUG.",
+      "pattern_images": "Extreme AI-TS06360 technical specifications (9039451-00 Rev AC) https://documentation.extremenetworks.com/AI-TS06360_Antenna_Technical_Specifications.pdf, PDF page 2 vertical and horizontal patterns. The sheet labels the low band 2 GHz."
     }
   },
   {
     "vendor": "Extreme",
     "sku": "AIO-HQ17020-N",
+    "pattern_images": [
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/aio-hq17020-n-pattern-5-ghz-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/aio-hq17020-n-pattern-5-ghz-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Horizontal",
+        "url": "images/extreme/aio-hq17020-n-pattern-6-ghz-horizontal.jpg"
+      },
+      {
+        "label": "6 GHz Vertical",
+        "url": "images/extreme/aio-hq17020-n-pattern-6-ghz-vertical.jpg"
+      }
+    ],
     "antenna_id": "extreme:aio-hq17020-n",
     "name": "Dual-band (5/6 GHz) indoor/outdoor panel, N-type",
     "form": "Patch",
@@ -49304,12 +49808,17 @@
       "beamwidth": "Horizontal 20° from part number positions 8-10 (decode page: \"020 = 20 degree\"). Conflict: the matrix horizontal pair is 21°/20°, which does not start with 20°; part-number value kept. Matrix pairs for this row: Horizontal 21°/20°, Vertical 20°/16°. Vertical not stated: the guide does not label the pairs per band.",
       "lead_count": "Install text: 'Attach the 4 cables to the AP' (matches part-number feed Q).",
       "connector": "N-type per spec table (Table 10 AP4060X, 'Panel 4, N-type'). This is the -N part; AIO-HQ17020 (no -N) is not this entry.",
-      "mating": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf: Extreme Wi-Fi 7 Antenna Guide: outdoor antennas typically have a Type N Male connector = plug"
+      "mating": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf: Extreme Wi-Fi 7 Antenna Guide: outdoor antennas typically have a Type N Male connector = plug",
+      "pattern_images": "Extreme AIO-HQ17020-N technical specifications (9039484-00 Rev AA) https://documentation.extremenetworks.com/AIO-HQ17020-N_Antenna_Technical_Specifications.pdf, PDF page 2. Vertical patterns are the top pair and horizontal patterns are the bottom pair, 5 GHz left and 6 GHz right."
     },
     "datasheet_urls": [
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AIO-HQ17020-N technical specifications (9039484-00 Rev AA)",
+        "url": "https://documentation.extremenetworks.com/AIO-HQ17020-N_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -49322,6 +49831,11 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AIO-HQ17020-N technical specifications (9039484-00 Rev AA)",
+        "id": "AIO-HQ17020-N_Antenna_Technical_Specifications",
+        "url": "https://documentation.extremenetworks.com/AIO-HQ17020-N_Antenna_Technical_Specifications.pdf"
       }
     ],
     "rf_interfaces": [
@@ -49360,6 +49874,10 @@
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AIO-TQ06120-N technical specifications (9039460-00 Rev AC)",
+        "url": "https://documentation.extremenetworks.com/AIO-TQ06120-N_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -49372,6 +49890,11 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AIO-TQ06120-N technical specifications (9039460-00 Rev AC)",
+        "id": "AIO-TQ06120-N_Antenna_Technical_Specifications",
+        "url": "https://documentation.extremenetworks.com/AIO-TQ06120-N_Antenna_Technical_Specifications.pdf"
       }
     ],
     "field_notes": {
@@ -49381,9 +49904,36 @@
       "form": "Vertical panel antenna per install section; cataloged as Patch.",
       "mount": "Ships with a mounting bracket (\"It ships with a mounting bracket.\"); bracket to wall or pole per install step 3.",
       "connector": "Conflict: spec table (Table 10) says \"Panel 4, N-type\" and the -N part number decodes to N-type, but install step 5 says \"Tighten the RP-SMA connectors to 5 inch-pounds\". N-type used (spec table plus part-number decode).",
-      "mating": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf: Extreme Wi-Fi 7 Antenna Guide: outdoor antennas typically have a Type N Male connector = plug"
+      "mating": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf: Extreme Wi-Fi 7 Antenna Guide: outdoor antennas typically have a Type N Male connector = plug",
+      "pattern_images": "Extreme AIO-TQ06120-N technical specifications (9039460-00 Rev AC) https://documentation.extremenetworks.com/AIO-TQ06120-N_Antenna_Technical_Specifications.pdf, PDF page 2 vertical patterns and PDF page 3 horizontal patterns, 2.4 GHz, 5 GHz, and 6 GHz."
     },
     "sku": "AIO-TQ06120-N",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/extreme/aio-tq06120-n-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/extreme/aio-tq06120-n-pattern-2-4-ghz-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/aio-tq06120-n-pattern-5-ghz-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/aio-tq06120-n-pattern-5-ghz-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Horizontal",
+        "url": "images/extreme/aio-tq06120-n-pattern-6-ghz-horizontal.jpg"
+      },
+      {
+        "label": "6 GHz Vertical",
+        "url": "images/extreme/aio-tq06120-n-pattern-6-ghz-vertical.jpg"
+      }
+    ],
     "name": "Tri-band indoor/outdoor panel, N-type",
     "form": "Patch",
     "indoor_outdoor": "Indoor/Outdoor",
@@ -49442,6 +49992,10 @@
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AIO-TQ08055-N technical specifications (9039457-00 Rev AC)",
+        "url": "https://documentation.extremenetworks.com/AIO-TQ08055-N_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -49454,6 +50008,11 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AIO-TQ08055-N technical specifications (9039457-00 Rev AC)",
+        "id": "AIO-TQ08055-N_Antenna_Technical_Specifications",
+        "url": "https://documentation.extremenetworks.com/AIO-TQ08055-N_Antenna_Technical_Specifications.pdf"
       }
     ],
     "field_notes": {
@@ -49462,9 +50021,36 @@
       "beamwidth": "Horizontal 55° from part number positions 8-10 (decode page: \"055 = 55 degree\"). Conflict: the matrix horizontal pair is 65°/55°, which does not start with 55°; part-number value kept. Matrix pairs for this row: Horizontal 65°/55°, Vertical 65°/55°. Vertical not stated: the guide does not label the pairs per band.",
       "form": "Panel: \"AIO-TQ08055-N is a dual polarized panel antenna.\" Cataloged as Patch.",
       "mount": "Ships with a mounting bracket (\"It ships with a mounting bracket.\"); bracket to wall or pole per install step 3.",
-      "mating": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf: Extreme Wi-Fi 7 Antenna Guide: outdoor antennas typically have a Type N Male connector = plug"
+      "mating": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf: Extreme Wi-Fi 7 Antenna Guide: outdoor antennas typically have a Type N Male connector = plug",
+      "pattern_images": "Extreme AIO-TQ08055-N technical specifications (9039457-00 Rev AC) https://documentation.extremenetworks.com/AIO-TQ08055-N_Antenna_Technical_Specifications.pdf, PDF page 2 vertical patterns and PDF page 3 horizontal patterns, 2.4 GHz, 5 GHz, and 6 GHz."
     },
     "sku": "AIO-TQ08055-N",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/extreme/aio-tq08055-n-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/extreme/aio-tq08055-n-pattern-2-4-ghz-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/aio-tq08055-n-pattern-5-ghz-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/aio-tq08055-n-pattern-5-ghz-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Horizontal",
+        "url": "images/extreme/aio-tq08055-n-pattern-6-ghz-horizontal.jpg"
+      },
+      {
+        "label": "6 GHz Vertical",
+        "url": "images/extreme/aio-tq08055-n-pattern-6-ghz-vertical.jpg"
+      }
+    ],
     "name": "Tri-band indoor/outdoor panel, N-type",
     "form": "Patch",
     "indoor_outdoor": "Indoor/Outdoor",
@@ -49525,6 +50111,10 @@
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AIO-TQ14035-N technical specifications (9039458-00 Rev AC)",
+        "url": "https://documentation.extremenetworks.com/AIO-TQ14035-N_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -49537,6 +50127,11 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AIO-TQ14035-N technical specifications (9039458-00 Rev AC)",
+        "id": "AIO-TQ14035-N_Antenna_Technical_Specifications",
+        "url": "https://documentation.extremenetworks.com/AIO-TQ14035-N_Antenna_Technical_Specifications.pdf"
       }
     ],
     "field_notes": {
@@ -49545,9 +50140,36 @@
       "beamwidth": "Horizontal 35° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 35°/40°, Vertical 35°/40°. Vertical not stated: the guide does not label the pairs per band.",
       "form": "Dual polarized panel per install section; cataloged as Patch.",
       "mount": "Ships with a mounting bracket (\"It ships with a mounting bracket.\"); bracket to wall or pole per install step 3.",
-      "mating": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf: Extreme Wi-Fi 7 Antenna Guide: outdoor antennas typically have a Type N Male connector = plug"
+      "mating": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf: Extreme Wi-Fi 7 Antenna Guide: outdoor antennas typically have a Type N Male connector = plug",
+      "pattern_images": "Extreme AIO-TQ14035-N technical specifications (9039458-00 Rev AC) https://documentation.extremenetworks.com/AIO-TQ14035-N_Antenna_Technical_Specifications.pdf, PDF page 2 vertical patterns and PDF page 3 horizontal patterns, 2.4 GHz, 5 GHz, and 6 GHz."
     },
     "sku": "AIO-TQ14035-N",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/extreme/aio-tq14035-n-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/extreme/aio-tq14035-n-pattern-2-4-ghz-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/aio-tq14035-n-pattern-5-ghz-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/aio-tq14035-n-pattern-5-ghz-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Horizontal",
+        "url": "images/extreme/aio-tq14035-n-pattern-6-ghz-horizontal.jpg"
+      },
+      {
+        "label": "6 GHz Vertical",
+        "url": "images/extreme/aio-tq14035-n-pattern-6-ghz-vertical.jpg"
+      }
+    ],
     "name": "Tri-band indoor/outdoor panel, N-type",
     "form": "Patch",
     "indoor_outdoor": "Indoor/Outdoor",
@@ -49607,6 +50229,10 @@
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AIO-TS06360-N technical specifications (9039456-00 Rev AC)",
+        "url": "https://documentation.extremenetworks.com/AIO-TS06360-N_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -49634,9 +50260,36 @@
       "form": "Dipole in the guide's table and \"Omni-directional antenna\" in the install section; form Omni per scope-antenna.",
       "mount": "Guide gives no mounting method for this model; mount_type not stated.",
       "mating": "plug kept. https://documentation.extremenetworks.com/AIO-TS06360-N_Antenna_Technical_Specifications.pdf page 1 Connector: \"N Male\". N male maps to mating plug. The earlier photo note is no longer the basis. The Wi-Fi 7 Antenna Guide table says \"1, N-type\" only.",
-      "cable": "https://documentation.extremenetworks.com/AIO-TS06360-N_Antenna_Technical_Specifications.pdf page 1: INSTALLATION HARDWARE \"Direct Connection to Access Point\"; no pigtail length or cable type listed. cable.included false; attachment direct."
+      "cable": "https://documentation.extremenetworks.com/AIO-TS06360-N_Antenna_Technical_Specifications.pdf page 1: INSTALLATION HARDWARE \"Direct Connection to Access Point\"; no pigtail length or cable type listed. cable.included false; attachment direct.",
+      "pattern_images": "Extreme AIO-TS06360-N technical specifications (9039456-00 Rev AC) https://documentation.extremenetworks.com/AIO-TS06360-N_Antenna_Technical_Specifications.pdf, PDF page 2 vertical patterns and PDF page 3 horizontal patterns, 2.4 GHz, 5 GHz, and 6 GHz."
     },
     "sku": "AIO-TS06360-N",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/extreme/aio-ts06360-n-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/extreme/aio-ts06360-n-pattern-2-4-ghz-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/aio-ts06360-n-pattern-5-ghz-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/aio-ts06360-n-pattern-5-ghz-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Horizontal",
+        "url": "images/extreme/aio-ts06360-n-pattern-6-ghz-horizontal.jpg"
+      },
+      {
+        "label": "6 GHz Vertical",
+        "url": "images/extreme/aio-ts06360-n-pattern-6-ghz-vertical.jpg"
+      }
+    ],
     "name": "Tri-band indoor/outdoor dipole, N-type",
     "form": "Omni",
     "indoor_outdoor": "Indoor/Outdoor",
@@ -52252,7 +52905,7 @@
       "beamwidth": "Interpreted datasheet “Bandwidth H/V @ 3 dB 31-33/31-27 degrees” as H 31°/33° and V 31°/27° for 2.4/5 GHz. T750 accessory text approximates “30 degrees”. Alternate reading (H 31–33° and V 31–27° as ranges on both bands) noted but not used.",
       "gain_dbi": "Datasheet Antenna Gain 14 dBi/14.5 dBi mapped as 2.4 = 14 and 5 = 14.5 (same order as T750 accessory text).",
       "cable_length": "Datasheet: four rear N-type connectors; no cable included.",
-      "pattern_images": "First-party antenna datasheet and product page do not publish radiation-pattern plots for this SKU."
+      "pattern_images": "No polar radiation-pattern plot. RUCKUS ANT-2120-0000 datasheet https://productresources.vistancenetworks.com/admin/ImageServer.php?ID=122f5b292ae2e21f5b66fb0ce2ac13dfa645e2a9f5c2664690ab6809b008bb40:209378@kbl572&class=Mamfile&rand=972ecf313d7dc210e5033948ae9ccf2c&omitPreview=true&downloadname=RUCKUS_ANT-2120-0000_external.pdf, PDF pages 1-2. The datasheet shows the product photo and specifications only."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -52371,7 +53024,7 @@
       "gain_dbi": "Antenna sheet 11 dBi/10.5 dBi matches T350 text 11.0 / 10.5 dBi for 2.4 / 5.",
       "frequency_range": "Taken from T350 accessory note (antenna sheet only lists Wi-Fi Band 2.4 | 5 GHz).",
       "cable_length": "Datasheet: two rear N-type connectors; no cable included.",
-      "pattern_images": "First-party antenna datasheet and product page do not publish radiation-pattern plots for this SKU."
+      "pattern_images": "No polar radiation-pattern plot. RUCKUS ANT-2140-0000 datasheet https://productresources.vistancenetworks.com/admin/ImageServer.php?ID=89f424f4a0e3343d987b57fddf72875d6b8a46d26d3f7cff65302a117e32f38b:209380@kbl572&class=Mamfile&rand=246bf36cb7ea1510695ab9b2b21a86c7&omitPreview=true&downloadname=RUCKUS_ANT-2140-0000_external.pdf, PDF pages 1-2. The datasheet shows the product photo and specifications only."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -52986,7 +53639,8 @@
       "gain_dbi": "Antenna Guide Peak Gain 11.5 / 14 dBi matches AP data sheet ordering (11.5/14dBi). Values are peak.",
       "beamwidth": "Horizontal 30° taken from product title / page-1 coverage type. Elevation beamwidth is not published in the Antenna Guide.",
       "frequency_range": "Guide prints “MHz” on the frequency row; interpreted as GHz (2.3–2.7 / 4.9–5.925).",
-      "images": "No product photograph or radiation-pattern figures for this SKU in the XE3-4TN Antenna Guide (spec table only)."
+      "images": "No product photograph or radiation-pattern figures for this SKU in the XE3-4TN Antenna Guide (spec table only).",
+      "pattern_images": "No polar radiation-pattern plot for this antenna. Cambium XE3-4TN Antenna Selection Guide https://www.cambiumnetworks.com/wp-content/uploads/Cambium_Networks_XE3-4TN_Antenna_Guide.pdf, PDF page 4, lists ANT-D30-2X2-02 as a specification table with no gain-pattern chart. Cambium XE3-4TN data sheet https://brandcentral.cambiumnetworks.com/m/1605ffefa3814519/original/XE3-4TN-Wi-Fi-6-Outdoor-Access-Point-Data-Sheet.pdf, PDF pages 1-7, has no antenna pattern plot."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -53107,7 +53761,8 @@
       "frequency_range": "Guide prints “MHz” on the frequency row; interpreted as GHz.",
       "images": "No product photograph or radiation-pattern figures for this SKU in the XE3-4TN Antenna Guide.",
       "mating": "https://www.cambiumnetworks.com/wp-content/uploads/Cambium_Networks_XE3-4TN_Antenna_Guide.pdf ANT-D60-2X2-02 Connector row: \"2 x N-type connectors\" without male/female. Sibling ANT-D30-2X2-02 on the same guide lists \"N female x2\"; that wording is not on this SKU and was not copied. https://brandcentral.cambiumnetworks.com/m/1605ffefa3814519/original/XE3-4TN-Wi-Fi-6-Outdoor-Access-Point-Data-Sheet.pdf Antenna Ordering Information: ANT-D60-2X2-02 line says \"cables sold separately\" and does not state connector gender. The guide has no product photo for this SKU. Left null.",
-      "cable": "Data sheet Antenna Ordering Information, ANT-D60-2X2-02: \"With Bracket. cables sold separately.\" cable.included false. Cable length and type are not stated on the antenna row. Separate cable SKUs ANT-CB-10MM-03 and ANT-CB-10MM-04 are 3 m and are not included with the antenna."
+      "cable": "Data sheet Antenna Ordering Information, ANT-D60-2X2-02: \"With Bracket. cables sold separately.\" cable.included false. Cable length and type are not stated on the antenna row. Separate cable SKUs ANT-CB-10MM-03 and ANT-CB-10MM-04 are 3 m and are not included with the antenna.",
+      "pattern_images": "No polar radiation-pattern plot for this antenna. Cambium XE3-4TN Antenna Selection Guide https://www.cambiumnetworks.com/wp-content/uploads/Cambium_Networks_XE3-4TN_Antenna_Guide.pdf, PDF page 4, lists ANT-D60-2X2-02 as a specification table with no gain-pattern chart. Cambium XE3-4TN data sheet https://brandcentral.cambiumnetworks.com/m/1605ffefa3814519/original/XE3-4TN-Wi-Fi-6-Outdoor-Access-Point-Data-Sheet.pdf, PDF pages 1-7, has no antenna pattern plot."
     },
     "internal_notes": {
       "compatible_aps": [
@@ -65988,7 +66643,8 @@
     "pattern_images": [],
     "field_notes": {
       "gain_dbi": "Catalog uses ground-plane peak gains (5.5/4.5/4.5 dBi); free-space gains are lower on the datasheet.",
-      "cable_mount": "Mount/datasheet indicates direct connect (Terminal swivel (direct connector mount)). No included pigtail. Cited: https://pctel.com/datasheets/wifi-6e-7-terminal-tri-band-antenna.pdf. FILL A plug cable/mount verification 2026-12-18."
+      "cable_mount": "Mount/datasheet indicates direct connect (Terminal swivel (direct connector mount)). No included pigtail. Cited: https://pctel.com/datasheets/wifi-6e-7-terminal-tri-band-antenna.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "pattern_images": "No polar radiation-pattern plot. PCTEL Smarteq Wi-Fi 6E/7 Terminal Tri-Band Antenna datasheet https://pctel.com/datasheets/wifi-6e-7-terminal-tri-band-antenna.pdf, PDF pages 1-4."
     },
     "internal_notes": {
       "maintainer": "PCTEL first-party datasheet mine 2026-11-22"
@@ -66075,7 +66731,8 @@
     "pattern_images": [],
     "field_notes": {
       "gain_dbi": "Catalog uses ground-plane peak gains (5.5/4.5/4.5 dBi); free-space gains are lower on the datasheet.",
-      "cable_mount": "Mount/datasheet indicates direct connect (Terminal swivel (direct connector mount)). No included pigtail. Cited: https://pctel.com/datasheets/wifi-6e-7-terminal-tri-band-antenna.pdf. FILL A plug cable/mount verification 2026-12-18."
+      "cable_mount": "Mount/datasheet indicates direct connect (Terminal swivel (direct connector mount)). No included pigtail. Cited: https://pctel.com/datasheets/wifi-6e-7-terminal-tri-band-antenna.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "pattern_images": "No polar radiation-pattern plot. PCTEL Smarteq Wi-Fi 6E/7 Terminal Tri-Band Antenna datasheet https://pctel.com/datasheets/wifi-6e-7-terminal-tri-band-antenna.pdf, PDF pages 1-4."
     },
     "internal_notes": {
       "maintainer": "PCTEL first-party datasheet mine 2026-11-22"
@@ -66241,7 +66898,10 @@
           "removable": false
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "pattern_images": "No polar radiation-pattern plot. PCTEL Smarteq Wi-Fi Dual Band Omnidirectional Antenna datasheet https://pctel.com/datasheets/smarteq-wifi-dualband-omnidirectional-antenna.pdf, PDF pages 1-4."
+    }
   },
   {
     "vendor": "PCTEL",
@@ -66258,7 +66918,8 @@
     ],
     "pattern_images": [],
     "field_notes": {
-      "gain_dbi": "Typical gain with 20 cm cable per datasheet footnote."
+      "gain_dbi": "Typical gain with 20 cm cable per datasheet footnote.",
+      "pattern_images": "No polar radiation-pattern plot. PCTEL Low-Profile Wi-Fi 6E/7 Antenna Platform datasheet https://pctel.com/datasheets/low-profile-wifi-6e-7-antenna.pdf, PDF pages 1-4."
     },
     "internal_notes": {
       "maintainer": "PCTEL first-party datasheet mine 2026-11-22"
@@ -66356,7 +67017,8 @@
     ],
     "pattern_images": [],
     "field_notes": {
-      "gain_dbi": "Typical gain with 20 cm cable per datasheet footnote."
+      "gain_dbi": "Typical gain with 20 cm cable per datasheet footnote.",
+      "pattern_images": "No polar radiation-pattern plot. PCTEL Low-Profile Wi-Fi 6E/7 Antenna Platform datasheet https://pctel.com/datasheets/low-profile-wifi-6e-7-antenna.pdf, PDF pages 1-4."
     },
     "internal_notes": {
       "maintainer": "PCTEL first-party datasheet mine 2026-11-22"
@@ -66454,7 +67116,8 @@
     ],
     "pattern_images": [],
     "field_notes": {
-      "gain_dbi": "Typical gain with 20 cm cable per datasheet footnote."
+      "gain_dbi": "Typical gain with 20 cm cable per datasheet footnote.",
+      "pattern_images": "No polar radiation-pattern plot. PCTEL Low-Profile Wi-Fi 6E/7 Antenna Platform datasheet https://pctel.com/datasheets/low-profile-wifi-6e-7-antenna.pdf, PDF pages 1-4."
     },
     "internal_notes": {
       "maintainer": "PCTEL first-party datasheet mine 2026-11-22"
@@ -66554,7 +67217,8 @@
     "field_notes": {
       "name": "Black radome variant",
       "cable_mount": "PCTEL sheet: integral N Male at base for direct mount; no included pigtail. Entry mount: Direct mount; BAM-1009 sold separately Cited: https://pctel.com/datasheets/dual-band-high-performance-omnidirectional-wifi-antennas.pdf. FILL A plug cable/mount verification 2026-12-18.",
-      "cable_mount_contradiction": "Optional mast mount path needs a separate N-female bulkhead cable assembly (per PCTEL sheet)."
+      "cable_mount_contradiction": "Optional mast mount path needs a separate N-female bulkhead cable assembly (per PCTEL sheet).",
+      "pattern_images": "No polar radiation-pattern plot. PCTEL Dual Band High Performance Omnidirectional Wi-Fi Antennas datasheet https://pctel.com/datasheets/dual-band-high-performance-omnidirectional-wifi-antennas.pdf, PDF pages 1."
     },
     "internal_notes": {
       "maintainer": "PCTEL first-party datasheet mine 2026-11-22"
@@ -66717,7 +67381,8 @@
       }
     ],
     "field_notes": {
-      "cable_mount": "PCTEL sheet: integral N Male at base for direct mount; no included pigtail. Entry mount: Direct mount Cited: https://pctel.com/datasheets/omnidirectional-low-profile-ground-plane-independent-dual-band-wi-fi-antenna.pdf. FILL A plug cable/mount verification 2026-12-18."
+      "cable_mount": "PCTEL sheet: integral N Male at base for direct mount; no included pigtail. Entry mount: Direct mount Cited: https://pctel.com/datasheets/omnidirectional-low-profile-ground-plane-independent-dual-band-wi-fi-antenna.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "pattern_images": "No polar radiation-pattern plot. PCTEL Omnidirectional Low Profile Ground Plane Independent Dual Band Wi-Fi Antenna datasheet https://pctel.com/datasheets/omnidirectional-low-profile-ground-plane-independent-dual-band-wi-fi-antenna.pdf, PDF pages 1."
     }
   },
   {
@@ -68882,7 +69547,10 @@
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "pattern_images": "No polar radiation-pattern plot. PCTEL Dual-Polarized Directional Array Antenna datasheet https://pctel.com/datasheets/dual-polarized-directional-array-antenna.pdf, PDF pages 1."
+    }
   },
   {
     "vendor": "PCTEL",
@@ -68897,7 +69565,8 @@
     "pattern_images": [],
     "field_notes": {
       "bands": "Only FP4959-22DP mined from FP series; FP1800/2327/3637 are cellular bands and excluded.",
-      "datasheet_urls": "Datasheet is filed under cellular antennas but FP4959 covers 4.9–5.9 GHz Wi-Fi."
+      "datasheet_urls": "Datasheet is filed under cellular antennas but FP4959 covers 4.9–5.9 GHz Wi-Fi.",
+      "pattern_images": "No polar radiation-pattern plot. PCTEL VenU Dual-Polarized Directional Panel Antennas (FP Series) datasheet https://pctel.com/datasheets/dual-polarized-directional-panel-antennas-venu-fp-series.pdf, PDF pages 1-4."
     },
     "internal_notes": {
       "maintainer": "PCTEL first-party datasheet mine 2026-11-22"
@@ -69178,7 +69847,8 @@
     ],
     "field_notes": {
       "cable_mount": "Remote mount (Ceiling screw mount (plastic screws included)) with plug on body; no included cable on datasheet. Cited: https://pctel.com/datasheets/miniature-ceiling-mount-dual-band-antenna.pdf. FILL A plug cable/mount verification 2026-12-18.",
-      "cable_mount_contradiction": "Mast/wall/ceiling/surface mount with a body connector; needs an extension cable to the AP."
+      "cable_mount_contradiction": "Mast/wall/ceiling/surface mount with a body connector; needs an extension cable to the AP.",
+      "pattern_images": "No polar radiation-pattern plot. PCTEL Miniature Ceiling Mount Dual Band Antenna datasheet https://pctel.com/datasheets/miniature-ceiling-mount-dual-band-antenna.pdf, PDF pages 1."
     }
   },
   {
@@ -70149,7 +70819,8 @@
     ],
     "field_notes": {
       "cable_mount": "PCTEL sheet: integral N Male at base for direct mount; no included pigtail. Entry mount: Direct mount; BAM-1009 sold separately Cited: https://pctel.com/datasheets/dual-band-high-performance-omnidirectional-wifi-antennas.pdf. FILL A plug cable/mount verification 2026-12-18.",
-      "cable_mount_contradiction": "Optional mast mount path needs a separate N-female bulkhead cable assembly (per PCTEL sheet)."
+      "cable_mount_contradiction": "Optional mast mount path needs a separate N-female bulkhead cable assembly (per PCTEL sheet).",
+      "pattern_images": "No polar radiation-pattern plot. PCTEL Dual Band High Performance Omnidirectional Wi-Fi Antennas datasheet https://pctel.com/datasheets/dual-band-high-performance-omnidirectional-wifi-antennas.pdf, PDF pages 1."
     }
   },
   {
@@ -70243,7 +70914,10 @@
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "pattern_images": "No polar radiation-pattern plot. PCTEL VenU Sealed Dual Band High Performance Omnidirectional Antennas datasheet https://pctel.com/datasheets/venu-dual-band-high-performance-omnidirectional-antennas.pdf, PDF pages 1-4."
+    }
   },
   {
     "vendor": "PCTEL",
@@ -70338,7 +71012,8 @@
     ],
     "field_notes": {
       "cable_mount": "PCTEL sheet: integral N Male at base for direct mount; no included pigtail. Entry mount: Direct mount; BAM-1009 sold separately Cited: https://pctel.com/datasheets/dual-band-high-performance-omnidirectional-wifi-antennas.pdf. FILL A plug cable/mount verification 2026-12-18.",
-      "cable_mount_contradiction": "Optional mast mount path needs a separate N-female bulkhead cable assembly (per PCTEL sheet)."
+      "cable_mount_contradiction": "Optional mast mount path needs a separate N-female bulkhead cable assembly (per PCTEL sheet).",
+      "pattern_images": "No polar radiation-pattern plot. PCTEL Dual Band High Performance Omnidirectional Wi-Fi Antennas datasheet https://pctel.com/datasheets/dual-band-high-performance-omnidirectional-wifi-antennas.pdf, PDF pages 1."
     }
   },
   {
@@ -70435,7 +71110,8 @@
     ],
     "field_notes": {
       "cable_mount": "PCTEL sheet: integral N Male at base for direct mount; no included pigtail. Entry mount: Direct mount; BAM-1009 sold separately Cited: https://pctel.com/datasheets/venu-dual-band-high-performance-omnidirectional-antennas.pdf. FILL A plug cable/mount verification 2026-12-18.",
-      "cable_mount_contradiction": "Optional mast mount path needs a separate N-female bulkhead cable assembly (per PCTEL sheet)."
+      "cable_mount_contradiction": "Optional mast mount path needs a separate N-female bulkhead cable assembly (per PCTEL sheet).",
+      "pattern_images": "No polar radiation-pattern plot. PCTEL VenU Sealed Dual Band High Performance Omnidirectional Antennas datasheet https://pctel.com/datasheets/venu-dual-band-high-performance-omnidirectional-antennas.pdf, PDF pages 1-4."
     }
   },
   {
@@ -70521,7 +71197,8 @@
       }
     ],
     "field_notes": {
-      "cable_mount": "PCTEL sheet: integral N Male at base for direct mount; no included pigtail. Entry mount: Direct mount Cited: https://pctel.com/datasheets/omnidirectional-low-profile-ground-plane-independent-dual-band-wi-fi-antenna.pdf. FILL A plug cable/mount verification 2026-12-18."
+      "cable_mount": "PCTEL sheet: integral N Male at base for direct mount; no included pigtail. Entry mount: Direct mount Cited: https://pctel.com/datasheets/omnidirectional-low-profile-ground-plane-independent-dual-band-wi-fi-antenna.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "pattern_images": "No polar radiation-pattern plot. PCTEL Omnidirectional Low Profile Ground Plane Independent Dual Band Wi-Fi Antenna datasheet https://pctel.com/datasheets/omnidirectional-low-profile-ground-plane-independent-dual-band-wi-fi-antenna.pdf, PDF pages 1."
     }
   },
   {
@@ -70530,7 +71207,8 @@
     "images": [],
     "pattern_images": [],
     "field_notes": {
-      "gain_dbi": "Datasheet lists 5 dBi / 7 dBi across 2.4 and 4.94–7.125 GHz rows."
+      "gain_dbi": "Datasheet lists 5 dBi / 7 dBi across 2.4 and 4.94–7.125 GHz rows.",
+      "pattern_images": "No polar radiation-pattern plot. PCTEL Tri-band Wi-Fi Sealed Omnidirectional MHOTB datasheet https://pctel.com/datasheets/tri-band-wifi-sealed-omnidirectional-mhotb-antennas.pdf, PDF pages 1-4."
     },
     "internal_notes": {
       "maintainer": "PCTEL first-party datasheet mine 2026-11-22"
@@ -70620,7 +71298,8 @@
     "field_notes": {
       "gain_dbi": "Datasheet lists 5 dBi / 7 dBi across 2.4 and 4.94–7.125 GHz rows.",
       "cable_mount": "PCTEL sheet: integral N Male at base for direct mount; no included pigtail. Entry mount: Direct mount; BAM-1009 sold separately Cited: https://pctel.com/datasheets/tri-band-wifi-sealed-omnidirectional-mhotb-antennas.pdf. FILL A plug cable/mount verification 2026-12-18.",
-      "cable_mount_contradiction": "Optional mast mount path needs a separate N-female bulkhead cable assembly (per PCTEL sheet)."
+      "cable_mount_contradiction": "Optional mast mount path needs a separate N-female bulkhead cable assembly (per PCTEL sheet).",
+      "pattern_images": "No polar radiation-pattern plot. PCTEL Tri-band Wi-Fi Sealed Omnidirectional MHOTB datasheet https://pctel.com/datasheets/tri-band-wifi-sealed-omnidirectional-mhotb-antennas.pdf, PDF pages 1-4."
     },
     "internal_notes": {
       "maintainer": "PCTEL first-party datasheet mine 2026-11-22"
@@ -71318,7 +71997,8 @@
     "images": [],
     "pattern_images": [],
     "field_notes": {
-      "gain_dbi": "Datasheet lists 3–4 dBi across both bands; catalog uses 3.5 dBi."
+      "gain_dbi": "Datasheet lists 3–4 dBi across both bands; catalog uses 3.5 dBi.",
+      "pattern_images": "No polar radiation-pattern plot. PCTEL Multiband MIMO Antennas for Secure Temporary Mount Applications datasheet https://pctel.com/datasheets/multiband-mimo-antennas-for-secure-temporary-mount-applications.pdf, PDF pages 1."
     },
     "internal_notes": {
       "maintainer": "PCTEL first-party datasheet mine 2026-11-22"
@@ -71514,7 +72194,8 @@
     "images": [],
     "pattern_images": [],
     "field_notes": {
-      "gain_dbi": "Datasheet lists 3–4 dBi across both bands; catalog uses 3.5 dBi."
+      "gain_dbi": "Datasheet lists 3–4 dBi across both bands; catalog uses 3.5 dBi.",
+      "pattern_images": "No polar radiation-pattern plot. PCTEL Multiband MIMO Antennas for Secure Temporary Mount Applications datasheet https://pctel.com/datasheets/multiband-mimo-antennas-for-secure-temporary-mount-applications.pdf, PDF pages 1."
     },
     "internal_notes": {
       "maintainer": "PCTEL first-party datasheet mine 2026-11-22"
@@ -71710,7 +72391,8 @@
     "images": [],
     "pattern_images": [],
     "field_notes": {
-      "gain_dbi": "Datasheet lists 3–4 dBi across both bands; catalog uses 3.5 dBi."
+      "gain_dbi": "Datasheet lists 3–4 dBi across both bands; catalog uses 3.5 dBi.",
+      "pattern_images": "No polar radiation-pattern plot. PCTEL Multiband MIMO Antennas for Secure Temporary Mount Applications datasheet https://pctel.com/datasheets/multiband-mimo-antennas-for-secure-temporary-mount-applications.pdf, PDF pages 1."
     },
     "internal_notes": {
       "maintainer": "PCTEL first-party datasheet mine 2026-11-22"
@@ -72119,7 +72801,8 @@
     "images": [],
     "pattern_images": [],
     "field_notes": {
-      "gain_dbi": "Datasheet lists 16.5 dBi (4.9–5.4) and 15.5 dBi (5.4–5.99); catalog uses 16 dBi nominal."
+      "gain_dbi": "Datasheet lists 16.5 dBi (4.9–5.4) and 15.5 dBi (5.4–5.99); catalog uses 16 dBi nominal.",
+      "pattern_images": "No polar radiation-pattern plot. PCTEL Sector Panel Antenna datasheet https://pctel.com/datasheets/sector-panel-antenna.pdf, PDF pages 1."
     },
     "internal_notes": {
       "maintainer": "PCTEL first-party datasheet mine 2026-11-22"
@@ -74771,7 +75454,8 @@
     },
     "field_notes": {
       "lead_count": "Catalog marketing line said 4-port; datasheet configuration is 3× RP-SMA. Primary uses datasheet (3).",
-      "mating": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf: TE Antenna Catalog: Termination RP-SMA plug = plug"
+      "mating": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf: TE Antenna Catalog: Termination RP-SMA plug = plug",
+      "pattern_images": "Could not retrieve the cited TE datasheet https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=ANT-DS-S24517PT&DocType=DS&DocLang=EN. The Document Delivery URL was opened in the browser and showed the TE site-unavailable page, not a PDF. curl also returned HTTP 403. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf was retrieved and does not list S24517PT36RSM. The distributor mirror was not used."
     },
     "image_url": "images/te-connectivity/s24517pt36rsm.jpg",
     "antenna_id": "te-connectivity:s24517pt36rsm",
@@ -74876,7 +75560,8 @@
       }
     ],
     "field_notes": {
-      "mating": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf: TE Antenna Catalog: Termination RP-SMA plug = plug"
+      "mating": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf: TE Antenna Catalog: Termination RP-SMA plug = plug",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf was retrieved (234 PDF pages) and does not list S24493TS36RSM. Catalog summary cards in the Wi-Fi section show a Radiation Pattern field (Directional or Omnidirectional) and no polar plot."
     }
   },
   {
@@ -74945,7 +75630,8 @@
       "maintainer": "Catalog peak 2.9/3.3; older drawing cites 3.5/6.0 at tilted angles — primary uses catalog."
     },
     "field_notes": {
-      "gain_dbi": "Catalog electrical card 2.9/3.3 dBi; drawing lists 3.5/6.0 at elevated angles. Primary catalog."
+      "gain_dbi": "Catalog electrical card 2.9/3.3 dBi; drawing lists 3.5/6.0 at elevated angles. Primary catalog.",
+      "pattern_images": "Could not retrieve the cited TE datasheet https://www.te.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=CMM24513S4-91RSM&DocType=DS&DocLang=EN. The Document Delivery URL was opened in the browser and showed the TE site-unavailable page, not a PDF. curl also returned HTTP 403. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf was retrieved and does not list CMM24513S4-91RSM. The distributor mirror was not used."
     },
     "image_url": "images/te-connectivity/cmm24513s4-91rsm.jpg",
     "cable_type": "RG-58 plenum",
@@ -75490,7 +76176,8 @@
       }
     ],
     "field_notes": {
-      "cable_included": "Cited TE catalog lacks this SKU string (nearby PDM24519 is a different panel). FILL A 2026-12-18."
+      "cable_included": "Cited TE catalog lacks this SKU string (nearby PDM24519 is a different panel). FILL A 2026-12-18.",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf was retrieved (234 PDF pages) and does not list OC24519-FNM. Catalog summary cards in the Wi-Fi section show a Radiation Pattern field (Directional or Omnidirectional) and no polar plot."
     }
   },
   {
@@ -75565,7 +76252,10 @@
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf was retrieved (234 PDF pages) and does not list OC24527-FNF. Catalog summary cards in the Wi-Fi section show a Radiation Pattern field (Directional or Omnidirectional) and no polar plot."
+    }
   },
   {
     "vendor": "TE Connectivity",
@@ -75645,7 +76335,8 @@
       }
     ],
     "field_notes": {
-      "cable_mount": "TE Antenna Catalog: Mounting Type Connector mount; Termination N Plug; no cable length. Cited: https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf. FILL A plug cable/mount verification 2026-12-18."
+      "cable_mount": "TE Antenna Catalog: Mounting Type Connector mount; Termination N Plug; no cable length. Cited: https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 137 (printed PAGE 138). The ANT-W63-IPW1-NP card lists a Radiation Pattern value and shows no polar plot."
     }
   },
   {
@@ -75726,7 +76417,8 @@
       }
     ],
     "field_notes": {
-      "cable_mount": "TE Antenna Catalog: Mounting Type Connector Mount; Termination N Plug; no cable length. Cited: https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf. FILL A plug cable/mount verification 2026-12-18."
+      "cable_mount": "TE Antenna Catalog: Mounting Type Connector Mount; Termination N Plug; no cable length. Cited: https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 47 (printed PAGE 48); PDF page 100 (printed PAGE 101); PDF page 137 (printed PAGE 138). The ANT-5GW-IPW2-NP card lists a Radiation Pattern value and shows no polar plot."
     }
   },
   {
@@ -75807,7 +76499,8 @@
       }
     ],
     "field_notes": {
-      "cable_mount": "TE Antenna Catalog: Mounting Type Connector mount; Termination N-Type Plug; no cable length. Cited: https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf. FILL A plug cable/mount verification 2026-12-18."
+      "cable_mount": "TE Antenna Catalog: Mounting Type Connector mount; Termination N-Type Plug; no cable length. Cited: https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 48 (printed PAGE 49); PDF page 99 (printed PAGE 100); PDF page 137 (printed PAGE 138). The ANT-5GW-IPW3-NP card lists a Radiation Pattern value and shows no polar plot."
     }
   },
   {
@@ -75878,7 +76571,10 @@
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 135 (printed PAGE 136). The OC24005-FNF card lists a Radiation Pattern value and shows no polar plot."
+    }
   },
   {
     "vendor": "TE Connectivity",
@@ -75948,7 +76644,10 @@
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 136 (printed PAGE 137). The FG24008 card lists a Radiation Pattern value and shows no polar plot."
+    }
   },
   {
     "vendor": "TE Connectivity",
@@ -76018,7 +76717,10 @@
           "removable": null
         }
       }
-    ]
+    ],
+    "field_notes": {
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf was retrieved (234 PDF pages) and does not list S5156WBSFNM. Catalog summary cards in the Wi-Fi section show a Radiation Pattern field (Directional or Omnidirectional) and no polar plot."
+    }
   },
   {
     "vendor": "TE Connectivity",
@@ -76090,7 +76792,8 @@
       }
     ],
     "field_notes": {
-      "cable_included": "Cited TE catalog has OC51505-FNF but not OC515010H-FNM. FILL A 2026-12-18."
+      "cable_included": "Cited TE catalog has OC51505-FNF but not OC515010H-FNM. FILL A 2026-12-18.",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf was retrieved (234 PDF pages) and does not list OC515010H-FNM. Catalog summary cards in the Wi-Fi section show a Radiation Pattern field (Directional or Omnidirectional) and no polar plot."
     }
   },
   {
@@ -76135,7 +76838,8 @@
       "maintainer": "Directional infrastructure antenna from TE Antenna Catalog."
     },
     "field_notes": {
-      "beamwidth": "Not listed on catalog card."
+      "beamwidth": "Not listed on catalog card.",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 139 (printed PAGE 140). The S2401240P12NF card lists a Radiation Pattern value and shows no polar plot."
     },
     "image_url": "images/te-connectivity/s2401240p12nf.jpg",
     "antenna_id": "te-connectivity:s2401240p12nf",
@@ -76205,7 +76909,8 @@
       "maintainer": "Directional infrastructure antenna from TE Antenna Catalog."
     },
     "field_notes": {
-      "beamwidth": "Not listed on catalog card."
+      "beamwidth": "Not listed on catalog card.",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 139 (printed PAGE 140). The MD24-12 card lists a Radiation Pattern value and shows no polar plot."
     },
     "image_url": "images/te-connectivity/md24-12.jpg",
     "antenna_id": "te-connectivity:md24-12",
@@ -76434,7 +77139,8 @@
       "maintainer": "Schema has no Yagi form; stored as Patch per template guide (sector/yagi → Patch)."
     },
     "field_notes": {
-      "beamwidth": "Not listed on catalog card."
+      "beamwidth": "Not listed on catalog card.",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf was retrieved (234 PDF pages) and does not list YE240015. Catalog summary cards in the Wi-Fi section show a Radiation Pattern field (Directional or Omnidirectional) and no polar plot."
     },
     "image_url": "images/te-connectivity/ye240015.jpg",
     "antenna_id": "te-connectivity:ye240015",
@@ -76522,7 +77228,8 @@
       "beamwidth": "Not listed in the catalog.",
       "bands": "Band labels 2.4, 5 and 6 are derived from the listed frequency ranges.",
       "efficiency": "Efficiency (89/85/87 %) is listed but has no field on this site.",
-      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.143): \"Termination N Jack\" (singular) on ANT-W63-SPNF1 block."
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.143): \"Termination N Jack\" (singular) on ANT-W63-SPNF1 block.",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 133 (printed PAGE 134). The ANT-W63-SPNF1 card lists a Radiation Pattern value and shows no polar plot."
     },
     "sources": [
       {
@@ -76594,7 +77301,8 @@
       "termination": "Catalog block lists both N-Type female and N-Type male under one spec table (OC24005-FNF / OC24005-FNM).",
       "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.146): OC24005-* block lists Termination* \"N-Type female / N-Type male\" as gender options for one outdoor dipole baton; FNM is the male variant.",
       "cable_mount": "TE Antenna Catalog OC24005-FNM: Pole/Mast Mount; N-Type male termination on body; no cable on this SKU. Cited: https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf. FILL A plug cable/mount verification 2026-12-18.",
-      "cable_mount_contradiction": "Pole/mast mount with body N-male; needs a plug-to-jack extension to the AP."
+      "cable_mount_contradiction": "Pole/mast mount with body N-male; needs a plug-to-jack extension to the AP.",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 135 (printed PAGE 136). The OC24005-FNM card lists a Radiation Pattern value and shows no polar plot."
     },
     "sources": [
       {
@@ -76664,7 +77372,8 @@
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
       "termination": "Catalog block lists both N-Type female and N-Type male under one spec table (OC24006-FNF / OC24006-FNM).",
-      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.147): OC24006-* block lists Termination \"N-Type female / N-Type male\" as gender options for one outdoor dipole baton; FNF is the female variant."
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.147): OC24006-* block lists Termination \"N-Type female / N-Type male\" as gender options for one outdoor dipole baton; FNF is the female variant.",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 135 (printed PAGE 136). The OC24006-FNF card lists a Radiation Pattern value and shows no polar plot."
     },
     "sources": [
       {
@@ -76736,7 +77445,8 @@
       "termination": "Catalog block lists both N-Type female and N-Type male under one spec table (OC24006-FNF / OC24006-FNM).",
       "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.147): OC24006-* block lists Termination \"N-Type female / N-Type male\" as gender options for one outdoor dipole baton; FNM is the male variant.",
       "cable_mount": "TE Antenna Catalog OC24006-FNM: Pole/Mast Mount; N-Type male termination on body; no cable on this SKU. Cited: https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf. FILL A plug cable/mount verification 2026-12-18.",
-      "cable_mount_contradiction": "Pole/mast mount with body N-male; needs a plug-to-jack extension to the AP."
+      "cable_mount_contradiction": "Pole/mast mount with body N-male; needs a plug-to-jack extension to the AP.",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 135 (printed PAGE 136). The OC24006-FNM card lists a Radiation Pattern value and shows no polar plot."
     },
     "sources": [
       {
@@ -76805,7 +77515,8 @@
     "field_notes": {
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
-      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.151): OC51505-* block: \"Termination N-Type female\" (singular)."
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.151): OC51505-* block: \"Termination N-Type female\" (singular).",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 138 (printed PAGE 139). The OC51505-FNF card lists a Radiation Pattern value and shows no polar plot."
     },
     "sources": [
       {
@@ -76874,7 +77585,8 @@
     "field_notes": {
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
-      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.147): OD24-7D5 block: \"Termination N-Type female\" (singular)."
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.147): OD24-7D5 block: \"Termination N-Type female\" (singular).",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 136 (printed PAGE 137). The OD24-7D5 card lists a Radiation Pattern value and shows no polar plot."
     },
     "sources": [
       {
@@ -76943,7 +77655,8 @@
     "field_notes": {
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
-      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.146): OD24M-5 block: \"Termination N-Type female\" (singular)."
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.146): OD24M-5 block: \"Termination N-Type female\" (singular).",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 135 (printed PAGE 136). The OD24M-5 card lists a Radiation Pattern value and shows no polar plot."
     },
     "sources": [
       {
@@ -76991,7 +77704,8 @@
       "beamwidth": "Not listed in the catalog.",
       "connector": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf: 'Push Pin' termination on an NMO base. NMO antennas screw into an NMO mount whose own cable ends in the radio's connector; they never attach to the AP directly.",
       "bands": "Band labels 2.4 and 5 are derived from the listed frequency ranges 2400-2500 and 4900-5850 MHz.",
-      "spec block": "One spec block is shared by the white and black variants; each has its own part number."
+      "spec block": "One spec block is shared by the white and black variants; each has its own part number.",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 132 (printed PAGE 133). The TRA24-49003 card lists a Radiation Pattern value and shows no polar plot."
     },
     "sources": [
       {
@@ -77089,7 +77803,8 @@
       "beamwidth": "Not listed in the catalog.",
       "bands": "Band labels 2.4 and 5 are derived from the listed frequency ranges 2400-2500 and 4900-5850 MHz.",
       "spec block": "One spec block is shared by the white and black variants; each has its own part number.",
-      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.142): TRA24-49003P / TRAB24-49003P block: \"Termination N Type female\" (singular)."
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.142): TRA24-49003P / TRAB24-49003P block: \"Termination N Type female\" (singular).",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 132 (printed PAGE 133). The TRA24-49003P card lists a Radiation Pattern value and shows no polar plot."
     },
     "sources": [
       {
@@ -77135,7 +77850,8 @@
       "beamwidth": "Not listed in the catalog.",
       "connector": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf catalog page 131, TRA24003 (White) / TRAB24003 (Black) block: Mounting Type \"NMO Base\", Termination \"Push Pin\". connector_label is the catalog termination wording, not \"NMO mount\". NMO antennas screw into an NMO mount whose own cable ends in the radio's connector; they never attach to the AP directly.",
       "spec block": "One spec block is shared by the white and black variants; each has its own part number.",
-      "connector_label": "Corrected from \"NMO mount\" to \"Push Pin\". Same catalog page 131 block: Termination Push Pin. The catalog uses NMO Mount for other models; this block does not say NMO mount."
+      "connector_label": "Corrected from \"NMO mount\" to \"Push Pin\". Same catalog page 131 block: Termination Push Pin. The catalog uses NMO Mount for other models; this block does not say NMO mount.",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 131 (printed PAGE 132). The TRA24003 card lists a Radiation Pattern value and shows no polar plot."
     },
     "sources": [
       {
@@ -77229,7 +77945,8 @@
       "beamwidth": "Not listed in the catalog.",
       "mount_type": "Catalog also says 'No Ground plane required' for the NP model.",
       "spec block": "One spec block is shared by the white and black variants; each has its own part number.",
-      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.141): TRA24003NP / TRAB24003NP block: \"Termination N Type female\" (singular)."
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.141): TRA24003NP / TRAB24003NP block: \"Termination N Type female\" (singular).",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 131 (printed PAGE 132). The TRA24003NP card lists a Radiation Pattern value and shows no polar plot."
     },
     "sources": [
       {
@@ -77298,7 +78015,8 @@
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
       "spec block": "One spec block is shared by the white and black variants; each has its own part number.",
-      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.141): TRA24003P / TRAB24003P block: \"Termination N Type female\" (singular)."
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.141): TRA24003P / TRAB24003P block: \"Termination N Type female\" (singular).",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 131 (printed PAGE 132). The TRA24003P card lists a Radiation Pattern value and shows no polar plot."
     },
     "sources": [
       {
@@ -77342,7 +78060,8 @@
     "field_notes": {
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
-      "connector": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf: 'Push Pin' termination on an NMO base. NMO antennas screw into an NMO mount whose own cable ends in the radio's connector; they never attach to the AP directly."
+      "connector": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf: 'Push Pin' termination on an NMO base. NMO antennas screw into an NMO mount whose own cable ends in the radio's connector; they never attach to the AP directly.",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 132 (printed PAGE 133); PDF page 133 (printed PAGE 134). The TRA58003 card lists a Radiation Pattern value and shows no polar plot."
     },
     "sources": [
       {
@@ -77434,7 +78153,8 @@
     "field_notes": {
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
-      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.143): TRA58003P block: \"Termination N Type female\" (singular)."
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.143): TRA58003P block: \"Termination N Type female\" (singular).",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 133 (printed PAGE 134). The TRA58003P card lists a Radiation Pattern value and shows no polar plot."
     },
     "sources": [
       {
@@ -77482,7 +78202,8 @@
       "beamwidth": "Not listed in the catalog.",
       "connector": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf: 'Push Pin' termination on an NMO base. NMO antennas screw into an NMO mount whose own cable ends in the radio's connector; they never attach to the AP directly.",
       "bands": "Band labels 2.4 and 5 are derived from the listed frequency ranges 2400-2500 and 4900-5850 MHz.",
-      "spec block": "One spec block is shared by the white and black variants; each has its own part number."
+      "spec block": "One spec block is shared by the white and black variants; each has its own part number.",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 132 (printed PAGE 133). The TRAB24-49003 card lists a Radiation Pattern value and shows no polar plot."
     },
     "sources": [
       {
@@ -77580,7 +78301,8 @@
       "beamwidth": "Not listed in the catalog.",
       "bands": "Band labels 2.4 and 5 are derived from the listed frequency ranges 2400-2500 and 4900-5850 MHz.",
       "spec block": "One spec block is shared by the white and black variants; each has its own part number.",
-      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.142): TRA24-49003P / TRAB24-49003P block: \"Termination N Type female\" (singular)."
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.142): TRA24-49003P / TRAB24-49003P block: \"Termination N Type female\" (singular).",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 132 (printed PAGE 133). The TRAB24-49003P card lists a Radiation Pattern value and shows no polar plot."
     },
     "sources": [
       {
@@ -77625,7 +78347,8 @@
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
       "connector": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf: 'Push Pin' termination on an NMO base. NMO antennas screw into an NMO mount whose own cable ends in the radio's connector; they never attach to the AP directly.",
-      "spec block": "One spec block is shared by the white and black variants; each has its own part number."
+      "spec block": "One spec block is shared by the white and black variants; each has its own part number.",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 131 (printed PAGE 132). The TRAB24003 card lists a Radiation Pattern value and shows no polar plot."
     },
     "sources": [
       {
@@ -77719,7 +78442,8 @@
       "beamwidth": "Not listed in the catalog.",
       "mount_type": "Catalog also says 'No Ground plane required' for the NP model.",
       "spec block": "One spec block is shared by the white and black variants; each has its own part number.",
-      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.141): TRA24003NP / TRAB24003NP block: \"Termination N Type female\" (singular)."
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.141): TRA24003NP / TRAB24003NP block: \"Termination N Type female\" (singular).",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 131 (printed PAGE 132). The TRAB24003NP card lists a Radiation Pattern value and shows no polar plot."
     },
     "sources": [
       {
@@ -77788,7 +78512,8 @@
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
       "spec block": "One spec block is shared by the white and black variants; each has its own part number.",
-      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.141): TRA24003P / TRAB24003P block: \"Termination N Type female\" (singular)."
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.141): TRA24003P / TRAB24003P block: \"Termination N Type female\" (singular).",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 131 (printed PAGE 132). The TRAB24003P card lists a Radiation Pattern value and shows no polar plot."
     },
     "sources": [
       {
@@ -77832,7 +78557,8 @@
     "field_notes": {
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
-      "connector": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf: 'Push Pin' termination on an NMO base. NMO antennas screw into an NMO mount whose own cable ends in the radio's connector; they never attach to the AP directly."
+      "connector": "https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf: 'Push Pin' termination on an NMO base. NMO antennas screw into an NMO mount whose own cable ends in the radio's connector; they never attach to the AP directly.",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 132 (printed PAGE 133). The TRAB58003 card lists a Radiation Pattern value and shows no polar plot."
     },
     "sources": [
       {
@@ -77932,7 +78658,8 @@
       "cable_length": "Catalog lists 'Cable Length* 5180mm 3000mm' for the shared block with no per-part mapping, so cable length is not stated here.",
       "spec block": "One spec block is shared by VLQ24593BN4N-300F (N-Type male), VLQ24593BN4N-518B (black, RP-SMA) and VLQ24593WN4N-518BA (white, RP-SMA); each has its own part number.",
       "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.144): VLQ24593BN4N-* / VLQ24593WN4N-518BA overview: \"Dual Band 4-port MiMO Monopole Dome\"; Cable Length* listed (pigtails).",
-      "cable_mount": "TE Antenna Catalog VLQ24593BN4N-300F: Cable Length 3000mm; Cable Type RG-58; Panel w. Screw. Cited: https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf. FILL A plug cable/mount verification 2026-12-18."
+      "cable_mount": "TE Antenna Catalog VLQ24593BN4N-300F: Cable Length 3000mm; Cable Type RG-58; Panel w. Screw. Cited: https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 134 (printed PAGE 135). The VLQ24593BN4N-300F card lists a Radiation Pattern value and shows no polar plot."
     },
     "sources": [
       {
@@ -78008,7 +78735,8 @@
       "cable_length": "Catalog lists 'Cable Length* 5180mm 3000mm' for the shared block with no per-part mapping, so cable length is not stated here.",
       "spec block": "One spec block is shared by VLQ24593BN4N-300F (N-Type male), VLQ24593BN4N-518B (black, RP-SMA) and VLQ24593WN4N-518BA (white, RP-SMA); each has its own part number.",
       "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.144): VLQ24593BN4N-* / VLQ24593WN4N-518BA overview: \"Dual Band 4-port MiMO Monopole Dome\"; Cable Length* listed (pigtails).",
-      "cable_mount": "TE Antenna Catalog VLQ24593BN4N-518B: Cable Length 5180mm; Cable Type RG-58; Panel w. Screw. Cited: https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf. FILL A plug cable/mount verification 2026-12-18."
+      "cable_mount": "TE Antenna Catalog VLQ24593BN4N-518B: Cable Length 5180mm; Cable Type RG-58; Panel w. Screw. Cited: https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 134 (printed PAGE 135). The VLQ24593BN4N-518B card lists a Radiation Pattern value and shows no polar plot."
     },
     "sources": [
       {
@@ -78084,7 +78812,8 @@
       "cable_length": "Catalog lists 'Cable Length* 5180mm 3000mm' for the shared block with no per-part mapping, so cable length is not stated here.",
       "spec block": "One spec block is shared by VLQ24593BN4N-300F (N-Type male), VLQ24593BN4N-518B (black, RP-SMA) and VLQ24593WN4N-518BA (white, RP-SMA); each has its own part number.",
       "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.144): VLQ24593BN4N-* / VLQ24593WN4N-518BA overview: \"Dual Band 4-port MiMO Monopole Dome\"; Cable Length* listed (pigtails).",
-      "cable_mount": "TE Antenna Catalog VLQ24593WN4N-518BA: Cable Length 5180mm; Cable Type RG-58; Panel w. Screw. Cited: https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf. FILL A plug cable/mount verification 2026-12-18."
+      "cable_mount": "TE Antenna Catalog VLQ24593WN4N-518BA: Cable Length 5180mm; Cable Type RG-58; Panel w. Screw. Cited: https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf. FILL A plug cable/mount verification 2026-12-18.",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 134 (printed PAGE 135). The VLQ24593WN4N-518BA card lists a Radiation Pattern value and shows no polar plot."
     },
     "sources": [
       {
@@ -78158,7 +78887,8 @@
       "source": "Only source is the multi-model TE Connectivity Antenna Catalog, not a per-model datasheet.",
       "beamwidth": "Not listed in the catalog.",
       "bands": "Band labels 2.4 and 5 are derived from the listed frequency ranges 2400-2500 and 4900-5850 MHz.",
-      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.144): VMD24493RSM-366 overview: \"Dual Band 2-port MIMO Monopole Dome\"; Termination RP-SMA plug; Cable Length 3660mm."
+      "rf_interfaces_counts": "TE Connectivity Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf (catalog p.144): VMD24493RSM-366 overview: \"Dual Band 2-port MIMO Monopole Dome\"; Termination RP-SMA plug; Cable Length 3660mm.",
+      "pattern_images": "No polar radiation-pattern plot. TE Antenna Catalog https://www.te.com/content/dam/te-com/documents/consumer-devices/global/te-connectivity-antenna-catalog.pdf, PDF page 134 (printed PAGE 135). The VMD24493RSM-366 card lists a Radiation Pattern value and shows no polar plot."
     },
     "sources": [
       {
