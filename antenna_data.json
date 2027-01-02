@@ -23863,7 +23863,7 @@
     "field_notes": {
       "sku": "Primary identifier is the Ventev manufacturer part number M6012013D1D83620 (how Ventev refers to its antennas); Ventev/Tessco SKU 265253 kept in legacy_sku as a searchable alias.",
       "datasheet": "Missing on-page datasheet PDF (inventory gap).",
-      "pattern_images": "No polar radiation-pattern plot. Ventev product page https://ventevinfra.com/product/2-4-5ghz-12-13dbi-wi-fi-directional-antenna-with-8-rpsma-connectors/. The page shows the product photo and specification table only."
+      "pattern_images": "No polar radiation-pattern plot. Ventev product page https://ventevinfra.com/product/2-4-5ghz-12-13dbi-wi-fi-directional-antenna-with-8-rpsma-connectors/ has an empty Downloads section and does not link a spec sheet PDF. The product page itself shows the product photo and specification table only."
     },
     "internal_notes": {
       "compatible_aps": [],
@@ -34364,7 +34364,7 @@
     ],
     "field_notes": {
       "sku": "Primary identifier is the Ventev manufacturer part number M6080080P1D63620 (how Ventev refers to its antennas); Ventev/Tessco SKU 237129 kept in legacy_sku as a searchable alias.",
-      "pattern_images": "No radiation pattern figures extracted from datasheet.",
+      "pattern_images": "Ventev SPEC https://ventevinfra.com/wp-content/uploads/vspecs_237129Directional_110222.pdf, PDF page 1. Radiation patterns for 2.4 GHz and 5 GHz, vertical and horizontal.",
       "weight": "2026-11-22 first-party Ventev correction (audit high confidence)",
       "mount_type": "2026-11-22 first-party Ventev correction (audit high confidence)",
       "polarization": "2026-11-22 first-party Ventev correction (audit high confidence)",
@@ -48663,6 +48663,56 @@
   {
     "vendor": "Extreme",
     "sku": "AIO-DQ15021-RPSMA",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/extreme/aio-dq15021-rpsma-pattern-2-4-ghz-vertical.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/extreme/aio-dq15021-rpsma-pattern-2-4-ghz-2-45-vertical.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/extreme/aio-dq15021-rpsma-pattern-2-4-ghz-2-5-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/aio-dq15021-rpsma-pattern-5-ghz-4-9-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/aio-dq15021-rpsma-pattern-5-ghz-5-5-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/aio-dq15021-rpsma-pattern-5-ghz-5-9-vertical.jpg"
+      },
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/extreme/aio-dq15021-rpsma-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/extreme/aio-dq15021-rpsma-pattern-2-4-ghz-2-45-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/extreme/aio-dq15021-rpsma-pattern-2-4-ghz-2-5-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/aio-dq15021-rpsma-pattern-5-ghz-4-5-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/aio-dq15021-rpsma-pattern-5-ghz-4-9-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/aio-dq15021-rpsma-pattern-5-ghz-5-95-horizontal.jpg"
+      }
+    ],
     "antenna_id": "extreme:aio-dq15021-rpsma",
     "name": "Dual-band indoor/outdoor panel, RP-SMA",
     "form": "Patch",
@@ -48692,12 +48742,16 @@
       "lead_count": "Install text: 'Attach the 4 cables to the AP' (matches part-number feed Q).",
       "connector": "RP-SMA connectors must be weatherized before outdoor use (Extreme). Decode page: \"Some AIO - indoor and outdoor - antennas have a RP-SMA connector, which has to be weatherized before you use them outdoors.\"",
       "mating": "https://documentation.extremenetworks.com/AIO-DQ15021-RPSMA_Antenna_Technical_Specifications.pdf page 1: four RPSMA pigtails. Extreme calls its own AP RP-SMA ports jacks (Wi-Fi 6 Antennas Guide: \"reverse polarity SMA jack\"), and this antenna is sold for those APs, so its pigtails are plugs. The photo alone was not clear enough (audit 2026-12-19). Verified with Dan 2026-12-19.",
-      "pattern_images": "No polar radiation-pattern plot. Extreme Wi-Fi 7 Antenna Guide https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf, PDF pages 28. The guide shows installation photos and specifications, not polar plots."
+      "pattern_images": "Extreme AIO-DQ15021-RPSMA technical specifications (9039486-00 Rev AC) https://documentation.extremenetworks.com/AIO-DQ15021-RPSMA_Antenna_Technical_Specifications.pdf, PDF pages 2-3 vertical patterns and PDF pages 4-5 horizontal patterns. Each frequency figure shows two unlabeled polar charts, stored as one image. Sheet frequencies: 2.4, 2.45, and 2.5 GHz; 4.9, 5.5, and 5.9 GHz vertical; 4.5, 4.9, and 5.95 GHz horizontal."
     },
     "datasheet_urls": [
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AIO-DQ15021-RPSMA technical specifications (9039486-00 Rev AC)",
+        "url": "https://documentation.extremenetworks.com/AIO-DQ15021-RPSMA_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -48710,6 +48764,11 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AIO-DQ15021-RPSMA technical specifications (9039486-00 Rev AC)",
+        "id": "AIO-DQ15021-RPSMA_Antenna_Technical_Specifications",
+        "url": "https://documentation.extremenetworks.com/AIO-DQ15021-RPSMA_Antenna_Technical_Specifications.pdf"
       }
     ],
     "rf_interfaces": [
@@ -48853,6 +48912,32 @@
   {
     "vendor": "Extreme",
     "sku": "AI-TH06120",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/extreme/ai-th06120-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/extreme/ai-th06120-pattern-2-4-ghz-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/ai-th06120-pattern-5-ghz-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/ai-th06120-pattern-5-ghz-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Horizontal",
+        "url": "images/extreme/ai-th06120-pattern-6-ghz-horizontal.jpg"
+      },
+      {
+        "label": "6 GHz Vertical",
+        "url": "images/extreme/ai-th06120-pattern-6-ghz-vertical.jpg"
+      }
+    ],
     "antenna_id": "extreme:ai-th06120",
     "name": "Tri-band indoor panel, RP-SMA",
     "form": "Patch",
@@ -48884,12 +48969,16 @@
       "beamwidth": "Horizontal 120° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 120°/120°, Vertical 60°/50°. Vertical not stated: the guide does not label the pairs per band.",
       "lead_count": "Install text: 'Attach the 6 cables to the AP' (matches part-number feed H).",
       "mating": "https://documentation.extremenetworks.com/AI-TH06120_Antenna_Technical_Specifications.pdf page 1: PIGTAILS \"1 meter / RP-SMA Male *6\". Extreme calls its own AP RP-SMA ports jacks (Wi-Fi 6 Antennas Guide: \"reverse polarity SMA jack\"), and this antenna is sold for those APs, so its \"RP-SMA Male\" pigtails are plugs. Verified with Dan 2026-12-19.",
-      "pattern_images": "No polar radiation-pattern plot. Extreme Wi-Fi 7 Antenna Guide https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf, PDF pages 27. The guide shows installation photos and specifications, not polar plots."
+      "pattern_images": "Extreme AI-TH06120 technical specifications (9039455-00 Rev AC) https://documentation.extremenetworks.com/AI-TH06120_Antenna_Technical_Specifications.pdf, PDF page 2 vertical patterns and PDF page 3 horizontal patterns, 2.4 GHz, 5 GHz, and 6 GHz."
     },
     "datasheet_urls": [
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AI-TH06120 technical specifications (9039455-00 Rev AC)",
+        "url": "https://documentation.extremenetworks.com/AI-TH06120_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -48902,6 +48991,11 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AI-TH06120 technical specifications (9039455-00 Rev AC)",
+        "id": "AI-TH06120_Antenna_Technical_Specifications",
+        "url": "https://documentation.extremenetworks.com/AI-TH06120_Antenna_Technical_Specifications.pdf"
       }
     ],
     "rf_interfaces": [
@@ -49173,6 +49267,60 @@
   {
     "vendor": "Extreme",
     "sku": "AI-TP05360",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Antenna 1",
+        "url": "images/extreme/ai-tp05360-pattern-2-4-ghz-antenna-1-horizontal-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Antenna 1",
+        "url": "images/extreme/ai-tp05360-pattern-5-ghz-antenna-1-horizontal-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Antenna 1",
+        "url": "images/extreme/ai-tp05360-pattern-6-ghz-antenna-1-horizontal-vertical.jpg"
+      },
+      {
+        "label": "2.4 GHz Antenna 2",
+        "url": "images/extreme/ai-tp05360-pattern-2-4-ghz-antenna-2-horizontal-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Antenna 2",
+        "url": "images/extreme/ai-tp05360-pattern-5-ghz-antenna-2-horizontal-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Antenna 2",
+        "url": "images/extreme/ai-tp05360-pattern-6-ghz-antenna-2-horizontal-vertical.jpg"
+      },
+      {
+        "label": "2.4 GHz Antenna 3",
+        "url": "images/extreme/ai-tp05360-pattern-2-4-ghz-antenna-3-horizontal-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Antenna 3",
+        "url": "images/extreme/ai-tp05360-pattern-5-ghz-antenna-3-horizontal-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Antenna 3",
+        "url": "images/extreme/ai-tp05360-pattern-6-ghz-antenna-3-horizontal-vertical.jpg"
+      },
+      {
+        "label": "2.4 GHz Antenna 4",
+        "url": "images/extreme/ai-tp05360-pattern-2-4-ghz-antenna-4-horizontal-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Antenna 4",
+        "url": "images/extreme/ai-tp05360-pattern-5-ghz-antenna-4-horizontal-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Antenna 4",
+        "url": "images/extreme/ai-tp05360-pattern-6-ghz-antenna-4-horizontal-vertical.jpg"
+      },
+      {
+        "label": "2.4 GHz IoT",
+        "url": "images/extreme/ai-tp05360-pattern-2-4-ghz-iot-horizontal-vertical.jpg"
+      }
+    ],
     "name": "Tri-band indoor omni, RP-SMA",
     "form": "Omni",
     "indoor_outdoor": "Indoor",
@@ -49228,6 +49376,10 @@
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AI-TP05360 technical specifications (9039483-00 Rev AA)",
+        "url": "https://documentation.extremenetworks.com/AI-TP05360_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -49240,6 +49392,11 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AI-TP05360 technical specifications (9039483-00 Rev AA)",
+        "id": "AI-TP05360_Antenna_Technical_Specifications",
+        "url": "https://documentation.extremenetworks.com/AI-TP05360_Antenna_Technical_Specifications.pdf"
       }
     ],
     "field_notes": {
@@ -49248,12 +49405,38 @@
       "beamwidth": "Horizontal 360° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 21°/20°, Vertical 20°/16°. Conflict: the matrix pairs are directional (Tables 9 and 11 and the HTML matrix) and match the AIO-HQ17020 row, which contradicts the 360° from the part number; part-number value kept. Vertical not stated: the guide does not label the pairs per band.",
       "lead_count": "Matrix Connectors column gives 5 RP-SMA connectors for this model.",
       "mating": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf: Extreme Wi-Fi 7 Antenna Guide install: thread antennas onto AP RP-SMA connectors = plug",
-      "pattern_images": "No polar radiation-pattern plot. Extreme Wi-Fi 7 Antenna Guide https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf, PDF pages 21. The guide shows installation photos and specifications, not polar plots."
+      "pattern_images": "Extreme AI-TP05360 technical specifications (9039483-00 Rev AA) https://documentation.extremenetworks.com/AI-TP05360_Antenna_Technical_Specifications.pdf, PDF pages 2-7. Each figure shows three plane cuts for one antenna or the IoT lead, with frequency traces overlaid. Page 2 Antenna 1 at 2 GHz; page 3 Antenna 1 at 5 GHz and 6 GHz; page 4 Antenna 2; page 5 Antenna 3; page 6 Antenna 4; page 7 IoT at 2 GHz. The sheet labels the low band 2 GHz."
     }
   },
   {
     "vendor": "Extreme",
     "sku": "AI-TQ06120",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/extreme/ai-tq06120-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/extreme/ai-tq06120-pattern-2-4-ghz-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/ai-tq06120-pattern-5-ghz-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/ai-tq06120-pattern-5-ghz-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Horizontal",
+        "url": "images/extreme/ai-tq06120-pattern-6-ghz-horizontal.jpg"
+      },
+      {
+        "label": "6 GHz Vertical",
+        "url": "images/extreme/ai-tq06120-pattern-6-ghz-vertical.jpg"
+      }
+    ],
     "name": "Tri-band indoor panel, RP-SMA",
     "form": "Patch",
     "indoor_outdoor": "Indoor",
@@ -49309,6 +49492,10 @@
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AI-TQ06120 technical specifications (9039453-00 Rev AC)",
+        "url": "https://documentation.extremenetworks.com/AI-TQ06120_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -49321,6 +49508,11 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AI-TQ06120 technical specifications (9039453-00 Rev AC)",
+        "id": "AI-TQ06120_Antenna_Technical_Specifications",
+        "url": "https://documentation.extremenetworks.com/AI-TQ06120_Antenna_Technical_Specifications.pdf"
       }
     ],
     "field_notes": {
@@ -49329,13 +49521,39 @@
       "beamwidth": "Horizontal 120° from part number positions 8-10 (decode page: \"3dBi beam width in degrees.\"), per Dan, 2026-12-16. Matrix pairs for this row: Horizontal 120°/120°, Vertical 60°/50°. Vertical not stated: the guide does not label the pairs per band.",
       "lead_count": "Matrix Connectors column gives 4 RP-SMA connectors for this model.",
       "mating": "https://documentation.extremenetworks.com/AI-TQ06120_Antenna_Technical_Specifications.pdf page 1: PIGTAILS \"1 meter / RP-SMA Male*4\". Extreme calls its own AP RP-SMA ports jacks (Wi-Fi 6 Antennas Guide: \"reverse polarity SMA jack\"), and this antenna is sold for those APs, so its \"RP-SMA Male\" pigtails are plugs. Verified with Dan 2026-12-19.",
-      "pattern_images": "No polar radiation-pattern plot. Extreme Wi-Fi 7 Antenna Guide https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf, PDF pages 24-25. The guide shows installation photos and specifications, not polar plots."
+      "pattern_images": "Extreme AI-TQ06120 technical specifications (9039453-00 Rev AC) https://documentation.extremenetworks.com/AI-TQ06120_Antenna_Technical_Specifications.pdf, PDF page 2 vertical patterns and PDF page 3 horizontal patterns, 2.4 GHz, 5 GHz, and 6 GHz."
     },
     "mount_type": "Mounting bracket to wall or pole"
   },
   {
     "vendor": "Extreme",
     "sku": "AI-TQ08055",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/extreme/ai-tq08055-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/extreme/ai-tq08055-pattern-2-4-ghz-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/ai-tq08055-pattern-5-ghz-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/ai-tq08055-pattern-5-ghz-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Horizontal",
+        "url": "images/extreme/ai-tq08055-pattern-6-ghz-horizontal.jpg"
+      },
+      {
+        "label": "6 GHz Vertical",
+        "url": "images/extreme/ai-tq08055-pattern-6-ghz-vertical.jpg"
+      }
+    ],
     "name": "Tri-band indoor panel, RP-SMA",
     "form": "Patch",
     "indoor_outdoor": "Indoor",
@@ -49391,6 +49609,10 @@
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AI-TQ08055 technical specifications (9039452-00 AC)",
+        "url": "https://documentation.extremenetworks.com/AI-TQ08055_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -49403,6 +49625,11 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AI-TQ08055 technical specifications (9039452-00 AC)",
+        "id": "AI-TQ08055_Antenna_Technical_Specifications",
+        "url": "https://documentation.extremenetworks.com/AI-TQ08055_Antenna_Technical_Specifications.pdf"
       }
     ],
     "field_notes": {
@@ -49411,13 +49638,39 @@
       "beamwidth": "Horizontal 55° from part number positions 8-10 (decode page: \"055 = 55 degree\"). Conflict: the matrix horizontal pair is 65°/55°, which does not start with 55°; part-number value kept. Matrix pairs for this row: Horizontal 65°/55°, Vertical 65°/55°. Vertical not stated: the guide does not label the pairs per band.",
       "lead_count": "Matrix Connectors column gives 4 RP-SMA connectors for this model.",
       "mating": "https://documentation.extremenetworks.com/AI-TQ08055_Antenna_Technical_Specifications.pdf page 1: PIGTAILS \"1-meter / RP-SMA Male*4\". Extreme calls its own AP RP-SMA ports jacks (Wi-Fi 6 Antennas Guide: \"reverse polarity SMA jack\"), and this antenna is sold for those APs, so its \"RP-SMA Male\" pigtails are plugs. Verified with Dan 2026-12-19.",
-      "pattern_images": "No polar radiation-pattern plot. Extreme Wi-Fi 7 Antenna Guide https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf, PDF pages 23-24. The guide shows installation photos and specifications, not polar plots."
+      "pattern_images": "Extreme AI-TQ08055 technical specifications (9039452-00 AC) https://documentation.extremenetworks.com/AI-TQ08055_Antenna_Technical_Specifications.pdf, PDF page 2 vertical patterns and PDF page 3 horizontal patterns, 2.4 GHz, 5 GHz, and 6 GHz."
     },
     "mount_type": "Mounting bracket to wall or pole"
   },
   {
     "vendor": "Extreme",
     "sku": "AI-TS06360",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/extreme/ai-ts06360-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/extreme/ai-ts06360-pattern-2-4-ghz-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/ai-ts06360-pattern-5-ghz-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/ai-ts06360-pattern-5-ghz-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Horizontal",
+        "url": "images/extreme/ai-ts06360-pattern-6-ghz-horizontal.jpg"
+      },
+      {
+        "label": "6 GHz Vertical",
+        "url": "images/extreme/ai-ts06360-pattern-6-ghz-vertical.jpg"
+      }
+    ],
     "name": "Tri-band indoor dipole, RP-SMA",
     "form": "Omni",
     "indoor_outdoor": "Indoor",
@@ -49473,6 +49726,10 @@
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AI-TS06360 technical specifications (9039451-00 Rev AC)",
+        "url": "https://documentation.extremenetworks.com/AI-TS06360_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -49485,6 +49742,11 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AI-TS06360 technical specifications (9039451-00 Rev AC)",
+        "id": "AI-TS06360_Antenna_Technical_Specifications",
+        "url": "https://documentation.extremenetworks.com/AI-TS06360_Antenna_Technical_Specifications.pdf"
       }
     ],
     "field_notes": {
@@ -49494,12 +49756,30 @@
       "lead_count": "Matrix Connectors column gives 1 RP-SMA connectors for this model.",
       "mating": "https://documentation.extremenetworks.com/AI-TS06360_Antenna_Technical_Specifications.pdf page 1 PIGTAILS: \"158 mm RP-SMA PLUG\" = plug.",
       "cable": "https://documentation.extremenetworks.com/AI-TS06360_Antenna_Technical_Specifications.pdf page 1 TECHNICAL SPECIFICATIONS PIGTAILS: \"158 mm RP-SMA PLUG\" (length_mm 158; type not named). Mating already plug; note also strengthens mating from RP-SMA PLUG.",
-      "pattern_images": "No polar radiation-pattern plot. Extreme Wi-Fi 7 Antenna Guide https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf, PDF pages 22-23. The guide shows installation photos and specifications, not polar plots."
+      "pattern_images": "Extreme AI-TS06360 technical specifications (9039451-00 Rev AC) https://documentation.extremenetworks.com/AI-TS06360_Antenna_Technical_Specifications.pdf, PDF page 2 vertical and horizontal patterns. The sheet labels the low band 2 GHz."
     }
   },
   {
     "vendor": "Extreme",
     "sku": "AIO-HQ17020-N",
+    "pattern_images": [
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/aio-hq17020-n-pattern-5-ghz-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/aio-hq17020-n-pattern-5-ghz-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Horizontal",
+        "url": "images/extreme/aio-hq17020-n-pattern-6-ghz-horizontal.jpg"
+      },
+      {
+        "label": "6 GHz Vertical",
+        "url": "images/extreme/aio-hq17020-n-pattern-6-ghz-vertical.jpg"
+      }
+    ],
     "antenna_id": "extreme:aio-hq17020-n",
     "name": "Dual-band (5/6 GHz) indoor/outdoor panel, N-type",
     "form": "Patch",
@@ -49529,12 +49809,16 @@
       "lead_count": "Install text: 'Attach the 4 cables to the AP' (matches part-number feed Q).",
       "connector": "N-type per spec table (Table 10 AP4060X, 'Panel 4, N-type'). This is the -N part; AIO-HQ17020 (no -N) is not this entry.",
       "mating": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf: Extreme Wi-Fi 7 Antenna Guide: outdoor antennas typically have a Type N Male connector = plug",
-      "pattern_images": "No polar radiation-pattern plot. Extreme Wi-Fi 7 Antenna Guide https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf, PDF pages 33-34. The guide shows installation photos and specifications, not polar plots."
+      "pattern_images": "Extreme AIO-HQ17020-N technical specifications (9039484-00 Rev AA) https://documentation.extremenetworks.com/AIO-HQ17020-N_Antenna_Technical_Specifications.pdf, PDF page 2. Vertical patterns are the top pair and horizontal patterns are the bottom pair, 5 GHz left and 6 GHz right."
     },
     "datasheet_urls": [
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AIO-HQ17020-N technical specifications (9039484-00 Rev AA)",
+        "url": "https://documentation.extremenetworks.com/AIO-HQ17020-N_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -49547,6 +49831,11 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AIO-HQ17020-N technical specifications (9039484-00 Rev AA)",
+        "id": "AIO-HQ17020-N_Antenna_Technical_Specifications",
+        "url": "https://documentation.extremenetworks.com/AIO-HQ17020-N_Antenna_Technical_Specifications.pdf"
       }
     ],
     "rf_interfaces": [
@@ -49585,6 +49874,10 @@
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AIO-TQ06120-N technical specifications (9039460-00 Rev AC)",
+        "url": "https://documentation.extremenetworks.com/AIO-TQ06120-N_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -49597,6 +49890,11 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AIO-TQ06120-N technical specifications (9039460-00 Rev AC)",
+        "id": "AIO-TQ06120-N_Antenna_Technical_Specifications",
+        "url": "https://documentation.extremenetworks.com/AIO-TQ06120-N_Antenna_Technical_Specifications.pdf"
       }
     ],
     "field_notes": {
@@ -49607,9 +49905,35 @@
       "mount": "Ships with a mounting bracket (\"It ships with a mounting bracket.\"); bracket to wall or pole per install step 3.",
       "connector": "Conflict: spec table (Table 10) says \"Panel 4, N-type\" and the -N part number decodes to N-type, but install step 5 says \"Tighten the RP-SMA connectors to 5 inch-pounds\". N-type used (spec table plus part-number decode).",
       "mating": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf: Extreme Wi-Fi 7 Antenna Guide: outdoor antennas typically have a Type N Male connector = plug",
-      "pattern_images": "No polar radiation-pattern plot. Extreme Wi-Fi 7 Antenna Guide https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf, PDF pages 36. The guide shows installation photos and specifications, not polar plots."
+      "pattern_images": "Extreme AIO-TQ06120-N technical specifications (9039460-00 Rev AC) https://documentation.extremenetworks.com/AIO-TQ06120-N_Antenna_Technical_Specifications.pdf, PDF page 2 vertical patterns and PDF page 3 horizontal patterns, 2.4 GHz, 5 GHz, and 6 GHz."
     },
     "sku": "AIO-TQ06120-N",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/extreme/aio-tq06120-n-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/extreme/aio-tq06120-n-pattern-2-4-ghz-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/aio-tq06120-n-pattern-5-ghz-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/aio-tq06120-n-pattern-5-ghz-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Horizontal",
+        "url": "images/extreme/aio-tq06120-n-pattern-6-ghz-horizontal.jpg"
+      },
+      {
+        "label": "6 GHz Vertical",
+        "url": "images/extreme/aio-tq06120-n-pattern-6-ghz-vertical.jpg"
+      }
+    ],
     "name": "Tri-band indoor/outdoor panel, N-type",
     "form": "Patch",
     "indoor_outdoor": "Indoor/Outdoor",
@@ -49668,6 +49992,10 @@
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AIO-TQ08055-N technical specifications (9039457-00 Rev AC)",
+        "url": "https://documentation.extremenetworks.com/AIO-TQ08055-N_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -49680,6 +50008,11 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AIO-TQ08055-N technical specifications (9039457-00 Rev AC)",
+        "id": "AIO-TQ08055-N_Antenna_Technical_Specifications",
+        "url": "https://documentation.extremenetworks.com/AIO-TQ08055-N_Antenna_Technical_Specifications.pdf"
       }
     ],
     "field_notes": {
@@ -49689,9 +50022,35 @@
       "form": "Panel: \"AIO-TQ08055-N is a dual polarized panel antenna.\" Cataloged as Patch.",
       "mount": "Ships with a mounting bracket (\"It ships with a mounting bracket.\"); bracket to wall or pole per install step 3.",
       "mating": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf: Extreme Wi-Fi 7 Antenna Guide: outdoor antennas typically have a Type N Male connector = plug",
-      "pattern_images": "No polar radiation-pattern plot. Extreme Wi-Fi 7 Antenna Guide https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf, PDF pages 35-36. The guide shows installation photos and specifications, not polar plots."
+      "pattern_images": "Extreme AIO-TQ08055-N technical specifications (9039457-00 Rev AC) https://documentation.extremenetworks.com/AIO-TQ08055-N_Antenna_Technical_Specifications.pdf, PDF page 2 vertical patterns and PDF page 3 horizontal patterns, 2.4 GHz, 5 GHz, and 6 GHz."
     },
     "sku": "AIO-TQ08055-N",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/extreme/aio-tq08055-n-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/extreme/aio-tq08055-n-pattern-2-4-ghz-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/aio-tq08055-n-pattern-5-ghz-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/aio-tq08055-n-pattern-5-ghz-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Horizontal",
+        "url": "images/extreme/aio-tq08055-n-pattern-6-ghz-horizontal.jpg"
+      },
+      {
+        "label": "6 GHz Vertical",
+        "url": "images/extreme/aio-tq08055-n-pattern-6-ghz-vertical.jpg"
+      }
+    ],
     "name": "Tri-band indoor/outdoor panel, N-type",
     "form": "Patch",
     "indoor_outdoor": "Indoor/Outdoor",
@@ -49752,6 +50111,10 @@
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AIO-TQ14035-N technical specifications (9039458-00 Rev AC)",
+        "url": "https://documentation.extremenetworks.com/AIO-TQ14035-N_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -49764,6 +50127,11 @@
         "label": "Extreme Wi-Fi 7 Antenna Guide: Antenna Part Numbers Explained",
         "id": "antenna-part-numbers-explained",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/Wireless/Wireless_Hardware/Wi-Fi7_Antenna_Guide/antenna_part_numbers_explained.shtml"
+      },
+      {
+        "label": "Extreme AIO-TQ14035-N technical specifications (9039458-00 Rev AC)",
+        "id": "AIO-TQ14035-N_Antenna_Technical_Specifications",
+        "url": "https://documentation.extremenetworks.com/AIO-TQ14035-N_Antenna_Technical_Specifications.pdf"
       }
     ],
     "field_notes": {
@@ -49773,9 +50141,35 @@
       "form": "Dual polarized panel per install section; cataloged as Patch.",
       "mount": "Ships with a mounting bracket (\"It ships with a mounting bracket.\"); bracket to wall or pole per install step 3.",
       "mating": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf: Extreme Wi-Fi 7 Antenna Guide: outdoor antennas typically have a Type N Male connector = plug",
-      "pattern_images": "No polar radiation-pattern plot. Extreme Wi-Fi 7 Antenna Guide https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf, PDF pages 37. The guide shows installation photos and specifications, not polar plots."
+      "pattern_images": "Extreme AIO-TQ14035-N technical specifications (9039458-00 Rev AC) https://documentation.extremenetworks.com/AIO-TQ14035-N_Antenna_Technical_Specifications.pdf, PDF page 2 vertical patterns and PDF page 3 horizontal patterns, 2.4 GHz, 5 GHz, and 6 GHz."
     },
     "sku": "AIO-TQ14035-N",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/extreme/aio-tq14035-n-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/extreme/aio-tq14035-n-pattern-2-4-ghz-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/aio-tq14035-n-pattern-5-ghz-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/aio-tq14035-n-pattern-5-ghz-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Horizontal",
+        "url": "images/extreme/aio-tq14035-n-pattern-6-ghz-horizontal.jpg"
+      },
+      {
+        "label": "6 GHz Vertical",
+        "url": "images/extreme/aio-tq14035-n-pattern-6-ghz-vertical.jpg"
+      }
+    ],
     "name": "Tri-band indoor/outdoor panel, N-type",
     "form": "Patch",
     "indoor_outdoor": "Indoor/Outdoor",
@@ -49835,6 +50229,10 @@
       {
         "label": "Extreme Wi-Fi 7 Antenna Guide",
         "url": "https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf"
+      },
+      {
+        "label": "Extreme AIO-TS06360-N technical specifications (9039456-00 Rev AC)",
+        "url": "https://documentation.extremenetworks.com/AIO-TS06360-N_Antenna_Technical_Specifications.pdf"
       }
     ],
     "sources": [
@@ -49863,9 +50261,35 @@
       "mount": "Guide gives no mounting method for this model; mount_type not stated.",
       "mating": "plug kept. https://documentation.extremenetworks.com/AIO-TS06360-N_Antenna_Technical_Specifications.pdf page 1 Connector: \"N Male\". N male maps to mating plug. The earlier photo note is no longer the basis. The Wi-Fi 7 Antenna Guide table says \"1, N-type\" only.",
       "cable": "https://documentation.extremenetworks.com/AIO-TS06360-N_Antenna_Technical_Specifications.pdf page 1: INSTALLATION HARDWARE \"Direct Connection to Access Point\"; no pigtail length or cable type listed. cable.included false; attachment direct.",
-      "pattern_images": "No polar radiation-pattern plot. Extreme Wi-Fi 7 Antenna Guide https://documentation.extremenetworks.com/Wi-Fi7%20Antenna%20Guide/downloads/Wi-Fi7_Antenna_Guide.pdf, PDF pages 34-35. The guide shows installation photos and specifications, not polar plots."
+      "pattern_images": "Extreme AIO-TS06360-N technical specifications (9039456-00 Rev AC) https://documentation.extremenetworks.com/AIO-TS06360-N_Antenna_Technical_Specifications.pdf, PDF page 2 vertical patterns and PDF page 3 horizontal patterns, 2.4 GHz, 5 GHz, and 6 GHz."
     },
     "sku": "AIO-TS06360-N",
+    "pattern_images": [
+      {
+        "label": "2.4 GHz Horizontal",
+        "url": "images/extreme/aio-ts06360-n-pattern-2-4-ghz-horizontal.jpg"
+      },
+      {
+        "label": "2.4 GHz Vertical",
+        "url": "images/extreme/aio-ts06360-n-pattern-2-4-ghz-vertical.jpg"
+      },
+      {
+        "label": "5 GHz Horizontal",
+        "url": "images/extreme/aio-ts06360-n-pattern-5-ghz-horizontal.jpg"
+      },
+      {
+        "label": "5 GHz Vertical",
+        "url": "images/extreme/aio-ts06360-n-pattern-5-ghz-vertical.jpg"
+      },
+      {
+        "label": "6 GHz Horizontal",
+        "url": "images/extreme/aio-ts06360-n-pattern-6-ghz-horizontal.jpg"
+      },
+      {
+        "label": "6 GHz Vertical",
+        "url": "images/extreme/aio-ts06360-n-pattern-6-ghz-vertical.jpg"
+      }
+    ],
     "name": "Tri-band indoor/outdoor dipole, N-type",
     "form": "Omni",
     "indoor_outdoor": "Indoor/Outdoor",
