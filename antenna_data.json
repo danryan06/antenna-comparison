@@ -63075,16 +63075,7 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "2:1 max",
     "image_url": "images/mobile-mark/xw-24o-oh7g.jpg",
-    "pattern_images": [
-      {
-        "label": "2.4 GHz Horizontal",
-        "url": "images/mobile-mark/xw-24o-oh7g-pattern-2-4-ghz-horizontal.jpg"
-      },
-      {
-        "label": "2.4 GHz Vertical",
-        "url": "images/mobile-mark/xw-24o-oh7g-pattern-2-4-ghz-vertical.jpg"
-      }
-    ],
+    "pattern_images": [],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-OH7G spec sheet",
@@ -63107,7 +63098,7 @@
     ],
     "field_notes": {
       "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
-      "pattern_images": "Cropped from a 600 DPI page render of https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf, page 1. The left plot is labeled Elevation Radiation Pattern and is stored as Vertical. The right plot is labeled Normalized Azimuth Radiation Pattern and is stored as Horizontal. The sheet names XW-24O-OH7G, XW-24O-OH7W, XW-24I-OH7G, and XW-24I-OH7W and shows those two plots for all four part numbers, so the same crops are used on each entry."
+      "pattern_images": "Left empty. The plots on https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf, page 1, are too small to reproduce legibly. The embedded elevation and azimuth images are about 85 px. No sharper Mobile Mark document for this model was found."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -63164,16 +63155,7 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "2:1 max",
     "image_url": "images/mobile-mark/xw-24o-oh7w.jpg",
-    "pattern_images": [
-      {
-        "label": "2.4 GHz Horizontal",
-        "url": "images/mobile-mark/xw-24o-oh7w-pattern-2-4-ghz-horizontal.jpg"
-      },
-      {
-        "label": "2.4 GHz Vertical",
-        "url": "images/mobile-mark/xw-24o-oh7w-pattern-2-4-ghz-vertical.jpg"
-      }
-    ],
+    "pattern_images": [],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-OH7W spec sheet",
@@ -63196,7 +63178,7 @@
     ],
     "field_notes": {
       "heritage": "X-Wav / Luxul Clear-WAV circular-polarization Wi-Fi site antennas under Mobile Mark.",
-      "pattern_images": "Cropped from a 600 DPI page render of https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf, page 1. The left plot is labeled Elevation Radiation Pattern and is stored as Vertical. The right plot is labeled Normalized Azimuth Radiation Pattern and is stored as Horizontal. The sheet names XW-24O-OH7G, XW-24O-OH7W, XW-24I-OH7G, and XW-24I-OH7W and shows those two plots for all four part numbers, so the same crops are used on each entry."
+      "pattern_images": "Left empty. The plots on https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf, page 1, are too small to reproduce legibly. The embedded elevation and azimuth images are about 85 px. No sharper Mobile Mark document for this model was found."
     },
     "internal_notes": {
       "maintainer": "Mobile Mark Wi-Fi AP/site mine 2026-11-22; fleet multi-radio cellular combos excluded.",
@@ -65998,16 +65980,7 @@
     "vswr": "< 1.5:1",
     "dimensions": "W: 4.00” (101.6mm), L: 4.00” (101.6mm), H: 2.45” (62.23mm)",
     "weight": "5.5 oz",
-    "pattern_images": [
-      {
-        "label": "2.4 GHz Horizontal",
-        "url": "images/mobile-mark/xw-24i-oh7g-pattern-2-4-ghz-horizontal.jpg"
-      },
-      {
-        "label": "2.4 GHz Vertical",
-        "url": "images/mobile-mark/xw-24i-oh7g-pattern-2-4-ghz-vertical.jpg"
-      }
-    ],
+    "pattern_images": [],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-OH7G and XW-24O-OH7W spec sheet",
@@ -66027,7 +66000,7 @@
       "weight": "Sheet prints \"Weight 5.5 oz (124.7 Kg)\"; 124.7 Kg is an obvious misprint for 5.5 oz, so only 5.5 oz is stored (omitted, not converted). Dan to confirm with vendor.",
       "beamwidth": "Sheet prints \"Azimuth Beam Width 75 degrees (-3dB), 145 degrees (-6 dB)\" and \"Elevation Beam Width 360 Degrees (+/- 1 dB)\"; entered as printed. Existing XW-24O-OH7G entry shows 360 deg horizontal.",
       "rf_interfaces_counts": "Mobile Mark XW-24O-OH7G and XW-24O-OH7W spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf: \"Connector N Female\" (singular) for Indoor XW-24I-OH7G / XW-24I-OH7W.",
-      "pattern_images": "Cropped from a 600 DPI page render of https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf, page 1. The left plot is labeled Elevation Radiation Pattern and is stored as Vertical. The right plot is labeled Normalized Azimuth Radiation Pattern and is stored as Horizontal. The sheet names XW-24O-OH7G, XW-24O-OH7W, XW-24I-OH7G, and XW-24I-OH7W and shows those two plots for all four part numbers, so the same crops are used on each entry."
+      "pattern_images": "Left empty. The plots on https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf, page 1, are too small to reproduce legibly. The embedded elevation and azimuth images are about 85 px. No sharper Mobile Mark document for this model was found. That sheet is filed under the outdoor part numbers and explicitly lists Indoor XW-24I-OH7G and XW-24I-OH7W. Mobile Mark site search found no separate XW-24I sheet."
     },
     "antenna_id": "mobile-mark:xw-24i-oh7g",
     "rf_interfaces": [
@@ -66082,16 +66055,7 @@
     "vswr": "< 1.5:1",
     "dimensions": "W: 4.00” (101.6mm), L: 4.00” (101.6mm), H: 2.45” (62.23mm)",
     "weight": "5.5 oz",
-    "pattern_images": [
-      {
-        "label": "2.4 GHz Horizontal",
-        "url": "images/mobile-mark/xw-24i-oh7w-pattern-2-4-ghz-horizontal.jpg"
-      },
-      {
-        "label": "2.4 GHz Vertical",
-        "url": "images/mobile-mark/xw-24i-oh7w-pattern-2-4-ghz-vertical.jpg"
-      }
-    ],
+    "pattern_images": [],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-OH7G and XW-24O-OH7W spec sheet",
@@ -66112,7 +66076,7 @@
       "sku": "Table prints \"XW 24I-OH7W\" (space). The ship list prints \"XW-24I-OH7W\"; the hyphenated form is used.",
       "beamwidth": "Sheet prints \"Azimuth Beam Width 75 degrees (-3dB), 145 degrees (-6 dB)\" and \"Elevation Beam Width 360 Degrees (+/- 1 dB)\"; entered as printed. Existing XW-24O-OH7G entry shows 360 deg horizontal.",
       "rf_interfaces_counts": "Mobile Mark XW-24O-OH7G and XW-24O-OH7W spec sheet https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf: \"Connector N Female\" (singular) for Indoor XW-24I-OH7G / XW-24I-OH7W.",
-      "pattern_images": "Cropped from a 600 DPI page render of https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf, page 1. The left plot is labeled Elevation Radiation Pattern and is stored as Vertical. The right plot is labeled Normalized Azimuth Radiation Pattern and is stored as Horizontal. The sheet names XW-24O-OH7G, XW-24O-OH7W, XW-24I-OH7G, and XW-24I-OH7W and shows those two plots for all four part numbers, so the same crops are used on each entry."
+      "pattern_images": "Left empty. The plots on https://www.mobilemark.com/download/2037/wifi-networks/7483/xw-24o-oh7g-and-xw-24o-oh7w-spec-sheet.pdf, page 1, are too small to reproduce legibly. The embedded elevation and azimuth images are about 85 px. No sharper Mobile Mark document for this model was found. That sheet is filed under the outdoor part numbers and explicitly lists Indoor XW-24I-OH7G and XW-24I-OH7W. Mobile Mark site search found no separate XW-24I sheet."
     },
     "antenna_id": "mobile-mark:xw-24i-oh7w",
     "rf_interfaces": [

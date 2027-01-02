@@ -56600,16 +56600,7 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "2:1 max",
     "image_url": "images/mobile-mark/xw-24o-oh7g.jpg",
-    "pattern_images": [
-      {
-        "label": "2.4 GHz Horizontal",
-        "url": "images/mobile-mark/xw-24o-oh7g-pattern-2-4-ghz-horizontal.jpg"
-      },
-      {
-        "label": "2.4 GHz Vertical",
-        "url": "images/mobile-mark/xw-24o-oh7g-pattern-2-4-ghz-vertical.jpg"
-      }
-    ],
+    "pattern_images": [],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-OH7G spec sheet",
@@ -56681,16 +56672,7 @@
     "mount_type": "Outdoor bracket (HDW-AM-UOD or equivalent where supplied)",
     "vswr": "2:1 max",
     "image_url": "images/mobile-mark/xw-24o-oh7w.jpg",
-    "pattern_images": [
-      {
-        "label": "2.4 GHz Horizontal",
-        "url": "images/mobile-mark/xw-24o-oh7w-pattern-2-4-ghz-horizontal.jpg"
-      },
-      {
-        "label": "2.4 GHz Vertical",
-        "url": "images/mobile-mark/xw-24o-oh7w-pattern-2-4-ghz-vertical.jpg"
-      }
-    ],
+    "pattern_images": [],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-OH7W spec sheet",
@@ -59332,16 +59314,7 @@
     "weight": "5.5 oz",
     "mount_type": "HDW-AM-ID indoor wall mount, included",
     "vswr": "< 1.5:1",
-    "pattern_images": [
-      {
-        "label": "2.4 GHz Horizontal",
-        "url": "images/mobile-mark/xw-24i-oh7g-pattern-2-4-ghz-horizontal.jpg"
-      },
-      {
-        "label": "2.4 GHz Vertical",
-        "url": "images/mobile-mark/xw-24i-oh7g-pattern-2-4-ghz-vertical.jpg"
-      }
-    ],
+    "pattern_images": [],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-OH7G and XW-24O-OH7W spec sheet",
@@ -59409,16 +59382,7 @@
     "weight": "5.5 oz",
     "mount_type": "HDW-AM-ID indoor wall mount, included",
     "vswr": "< 1.5:1",
-    "pattern_images": [
-      {
-        "label": "2.4 GHz Horizontal",
-        "url": "images/mobile-mark/xw-24i-oh7w-pattern-2-4-ghz-horizontal.jpg"
-      },
-      {
-        "label": "2.4 GHz Vertical",
-        "url": "images/mobile-mark/xw-24i-oh7w-pattern-2-4-ghz-vertical.jpg"
-      }
-    ],
+    "pattern_images": [],
     "datasheet_urls": [
       {
         "label": "Mobile Mark XW-24O-OH7G and XW-24O-OH7W spec sheet",
